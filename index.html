@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel dos HDs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sala de controle da Backstage — calma, precisa, sempre ligada
+   IDEA: um radar de estúdio que orbita o Mac mini e acompanha cada HD
+   PICTURE: órbita grande com o Mac mini no centro e os HDs girando, varredura em círculo
+   COLOUR and TYPE: marca Cine Holding — verde-escuro #0B2A1E, verde floresta #073C30, dourado #D8BE82; Times New Roman dourada + Michroma espaçada
+   LAYOUT: barra fina no topo, órbita à esquerda e cards dos HDs à direita, trilha de etapas e registro embaixo */
+:root{color-scheme:dark;--bg:#0B2A1E;--bg2:#073C30;--line:rgba(216,190,130,.22);--ink:#f4efe2;--dim:#a8b8ad;--acc:#D8BE82;--acc2:#c5a568;--ok:#8fe0b4;--warn:#e8735a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:
+ linear-gradient(rgba(216,190,130,.05) 1px,transparent 1px) 0 0/48px 48px,
+ linear-gradient(90deg,rgba(216,190,130,.05) 1px,transparent 1px) 0 0/48px 48px,
+ radial-gradient(1100px 700px at 30% 45%,rgba(216,190,130,.14),transparent 70%),
+ radial-gradient(900px 600px at 90% 10%,#0f3a2b,transparent 70%),#06180f;
+ color:var(--ink);font:16px/1.55 Sora,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1{font-family:"Times New Roman",Times,serif;font-weight:400;color:var(--acc);text-shadow:0 0 24px rgba(216,190,130,.35)}
+h2,h3,.clock,.steps b,.log time{font-family:Michroma,Sora,sans-serif;letter-spacing:.08em}
+.clock{color:var(--acc);text-shadow:0 0 18px rgba(216,190,130,.45)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:18px max(4vw,16px);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin:0;font-weight:400;text-wrap:balance}
+.sub{color:var(--dim);font-size:14px;margin-top:4px}
+.clock{font-size:clamp(22px,2.4vw,32px);text-align:right}
+.date{color:var(--dim);font-size:13px;text-align:right}
+button{font:600 14px Sora,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+button:hover{border-color:var(--acc)}button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,2.5vw,36px);padding:clamp(16px,2.5vw,32px) max(4vw,16px)}
+.fig{position:relative;min-height:min(62vh,560px);aspect-ratio:1/1;max-height:640px;width:100%}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.sweep{transform-origin:50% 50%;animation:spin 6s linear infinite}
+.orbit{transform-origin:50% 50%;animation:spin 90s linear infinite}
+.orbit .node{animation:spin 90s linear infinite reverse;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.4)}}
+.cards{display:grid;gap:12px;align-content:start}
+.card{box-shadow:0 0 0 1px rgba(216,190,130,.06),0 10px 30px rgba(0,0,0,.35);display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;background:color-mix(in srgb,var(--bg2) 85%,transparent);border:1px solid var(--line);border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
+.disk{width:52px;height:52px;border-radius:50%;background:repeating-radial-gradient(circle,color-mix(in srgb,var(--ink) 18%,transparent) 0 1px,transparent 1px 4px),radial-gradient(circle,var(--bg2) 0 18%,color-mix(in srgb,var(--acc) 30%,var(--bg2)) 19% 100%);position:relative;animation:spin 3s linear infinite}
+.disk::after{content:"";position:absolute;inset:4px 50% 50% 4px;background:linear-gradient(135deg,color-mix(in srgb,var(--ink) 40%,transparent),transparent 70%);border-radius:100% 0 0 0}
+.card h2{margin:0;font-size:15px;line-height:1.3}
+.meta{font-size:13px;color:var(--dim)}
+.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:40%;background:linear-gradient(90deg,transparent,var(--acc),transparent);animation:scan 2.2s ease-in-out infinite}
+@keyframes scan{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+.tag{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap;border:1px solid currentColor}
+.tag.ok{color:var(--ok)}.tag.wait{color:var(--acc)}.tag.warn{color:var(--warn)}
+.band{padding:clamp(16px,2.5vw,32px) max(4vw,16px);border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.steps li{border-top:3px solid var(--line);padding-top:10px}
+.steps li.now{border-color:var(--acc)}.steps li.done{border-color:var(--ok)}
+.steps b{display:block;font-size:13px;color:var(--acc)}
+.steps span{font-size:13px;color:var(--dim)}
+.low{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,2.5vw,36px)}
+.log{list-style:none;margin:0;padding:0;font-size:14px;max-height:220px;overflow:hidden}
+.log li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);animation:in .6s ease-out both}
+.log time{color:var(--acc);font-size:12px;white-space:nowrap}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.todo{list-style:none;margin:0;padding:0;font-size:14px}
+.todo li{padding:7px 0 7px 26px;position:relative;border-bottom:1px solid var(--line)}
+.todo li::before{content:"";position:absolute;left:0;top:12px;width:14px;height:14px;border:2px solid var(--dim);border-radius:4px}
+.todo li.done::before{background:var(--ok);border-color:var(--ok)}
+h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
+.note{font-size:13px;color:var(--dim);margin-top:12px}
+@media(max-width:900px){.main,.low{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}.clock,.date{text-align:left}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Organização de HD — 5 HDs conectados, nenhuma cópia em andamento</h1>
+    <div class="sub">Cine Holding · Backstage · Mac mini · estado conferido em 26/11/2026 às 12:30</div>
+  </div>
+  <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+    <div><div class="clock" id="clock">--:--:--</div><div class="date" id="date"></div></div>
+    <button id="fs" type="button">Tela cheia</button>
+  </div>
+</header>
+
+<section class="main">
+  <div class="fig"><svg id="radar" viewBox="0 0 600 600" role="img" aria-label="Órbita dos HDs ao redor do Mac mini"></svg></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="band">
+  <ol class="steps" id="steps"></ol>
+</section>
+
+<section class="band low">
+  <div>
+    <h3>Registro</h3>
+    <ul class="log" id="log"></ul>
+  </div>
+  <div>
+    <h3>Para liberar a varredura</h3>
+    <ul class="todo" id="todo"></ul>
+    <p class="note">Esta tela mostra o que o Claude conferiu no Mac mini e é atualizada a cada etapa. Ela não lê os HDs ao vivo: capacidade e conteúdo aparecem depois da varredura.</p>
+  </div>
+</section>
+
+<script>
+{
+const drives=[
+  {n:'BCKSTG 2TB',cap:'2 TB',st:'wait',t:'Aguardando varredura'},
+  {n:'HD 12',cap:'Capacidade a medir',st:'wait',t:'Aguardando varredura'},
+  {n:'HD 10',cap:'Capacidade a medir',st:'wait',t:'Aguardando varredura'},
+  {n:'A003',cap:'Capacidade a medir',st:'wait',t:'Aguardando varredura'},
+  {n:'Claude',cap:'Capacidade a medir',st:'wait',t:'Aguardando varredura'}
+];
+const steps=[
+  {b:'Cópias da noite',s:'Concluídas, sem erro no Finder',c:'done'},
+  {b:'Varredura',s:'Leitura de cada HD, sem mexer em nada',c:'now'},
+  {b:'Catálogo',s:'Uma linha por projeto',c:''},
+  {b:'Diagnóstico',s:'Duplicados, sem backup, HDs cheios',c:''},
+  {b:'Reorganização',s:'Só com a sua aprovação',c:''}
+];
+const log=[
+  ['12:30','Finder sem janelas de cópia e sem avisos de erro: transferências da noite finalizadas'],
+  ['12:30','HDs detectados: Claude, HD 12, A003, BCKSTG 2TB, HD 10'],
+  ['12:28','Regras de organização definidas: código por HD, pastas AAAA-MM-DD_Cliente_Projeto, 3-2-1'],
+  ['12:25','Projeto Organização de HD iniciado']
+];
+const todo=[
+  ['Atualizar o app do Claude no Mac mini',0],
+  ['Impedir repouso do Mac e dos discos',0],
+  ['Acesso Total ao Disco para o Claude',0],
+  ['Adicionar cada HD em + → Adicionar pasta',0],
+  ['Conectar os demais HDs',0]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cards').innerHTML=drives.map(d=>`<article class="card"><div class="disk" aria-hidden="true"></div><div><h2>${esc(d.n)}</h2><div class="meta">${esc(d.cap)}</div><div class="bar"><i></i></div></div><span class="tag ${d.st}">${esc(d.t)}</span></article>`).join('');
+document.getElementById('steps').innerHTML=steps.map(s=>`<li class="${s.c}"><b>${esc(s.b)}</b><span>${esc(s.s)}</span></li>`).join('');
+document.getElementById('log').innerHTML=log.map(l=>`<li><time>${esc(l[0])}</time><span>${esc(l[1])}</span></li>`).join('');
+document.getElementById('todo').innerHTML=todo.map(t=>`<li class="${t[1]?'done':''}">${esc(t[0])}</li>`).join('');
+
+const svg=document.getElementById('radar'),C=300;
+let g=`<defs><radialGradient id="core"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--acc)" stop-opacity="0"/><stop offset="1" stop-color="var(--acc)" stop-opacity=".45"/></linearGradient></defs>`;
+[90,150,210,270].forEach(r=>g+=`<circle cx="${C}" cy="${C}" r="${r}" fill="none" stroke="var(--line)" stroke-width="1"/>`);
+for(let a=0;a<360;a+=10){const r1=a%30?280:272,x1=C+r1*Math.cos(a*Math.PI/180),y1=C+r1*Math.sin(a*Math.PI/180),x2=C+288*Math.cos(a*Math.PI/180),y2=C+288*Math.sin(a*Math.PI/180);g+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--dim)" stroke-width="1"/>`}
+g+=`<g class="sweep"><path d="M${C} ${C} L${C+270} ${C} A270 270 0 0 0 ${C+270*Math.cos(-0.6)} ${C+270*Math.sin(-0.6)} Z" fill="url(#sw)"/><line x1="${C}" y1="${C}" x2="${C+270}" y2="${C}" stroke="var(--acc)" stroke-width="2"/></g>`;
+g+=`<g class="orbit">`;
+drives.forEach((d,i)=>{const r=[150,210,270,210,150][i],a=i*72*Math.PI/180-Math.PI/2,x=C+r*Math.cos(a),y=C+r*Math.sin(a);
+ g+=`<line x1="${C}" y1="${C}" x2="${x}" y2="${y}" stroke="var(--acc)" stroke-opacity=".25" stroke-dasharray="3 6"/>
+ <g class="node"><circle class="pulse" cx="${x}" cy="${y}" r="16" fill="none" stroke="var(--acc)"/>
+ <circle cx="${x}" cy="${y}" r="16" fill="var(--bg2)" stroke="var(--acc)" stroke-width="2"/><circle cx="${x}" cy="${y}" r="4" fill="var(--acc)"/>
+ <rect x="${x-60}" y="${y+22}" width="120" height="26" rx="6" fill="var(--bg)" stroke="var(--line)"/>
+ <text x="${x}" y="${y+40}" text-anchor="middle" fill="var(--ink)" font-family="Michroma" font-size="11">${esc(d.n)}</text></g>`});
+g+=`</g><circle cx="${C}" cy="${C}" r="70" fill="url(#core)" opacity=".35"/><circle class="pulse" cx="${C}" cy="${C}" r="46" fill="none" stroke="var(--acc)"/>
+<rect x="${C-46}" y="${C-28}" width="92" height="56" rx="12" fill="var(--bg2)" stroke="var(--acc)" stroke-width="2"/>
+<text x="${C}" y="${C+6}" text-anchor="middle" fill="var(--ink)" font-family="Michroma" font-size="12">Mac mini</text>`;
+svg.innerHTML=g;
+
+const ck=document.getElementById('clock'),dt=document.getElementById('date');
+const tick=()=>{const n=new Date();ck.textContent=n.toLocaleTimeString('pt-BR',{timeZone:'America/Sao_Paulo'});dt.textContent=n.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo',weekday:'long',day:'2-digit',month:'long'})};
+tick();setInterval(tick,1000);
+
+let lock=null;
+document.getElementById('fs').addEventListener('click',async()=>{
+  try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()}catch(e){}
+  try{if('wakeLock' in navigator&&!lock)lock=await navigator.wakeLock.request('screen')}catch(e){}
+});
+}
+</script>
+</body>
+</html>
