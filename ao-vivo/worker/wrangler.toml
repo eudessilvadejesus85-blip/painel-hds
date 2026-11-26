@@ -1,0 +1,11 @@
+name = "painel-hds"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[[durable_objects.bindings]]
+name = "PAINEL"
+class_name = "Painel"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Painel"]
