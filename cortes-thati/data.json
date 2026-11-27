@@ -1,0 +1,158 @@
+{
+ "atualizado": "2026-11-27T21:30:00Z",
+ "canais": [
+  {
+   "canal": "Instagram",
+   "perfil": "@cortes.thatideandhela",
+   "seguidores": 0,
+   "visualizacoes": 64,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "posts": 2
+  },
+  {
+   "canal": "TikTok",
+   "perfil": "@cortes.thatideandhela",
+   "seguidores": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "posts": 1
+  },
+  {
+   "canal": "YouTube",
+   "perfil": "@cortes.thatideandhela",
+   "seguidores": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "posts": 0
+  }
+ ],
+ "cortes": [
+  {
+   "post": "teste-01",
+   "titulo": "Por dentro da Imersão Palcos Milionários",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
+  },
+  {
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 63,
+   "tt_views": 0,
+   "yt_views": 0
+  }
+ ],
+ "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-27 16:00",
+   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
+   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
+   "capa": "capa-C02.jpg",
+   "views": 63,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-27 02:04",
+   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
+   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
+   "capa": "capa-teste-01.jpg",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-27 02:05",
+   "texto": "Por dentro da Imersão Palcos Milionários 🎤",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712666515132222738",
+   "capa": "capa-teste-01.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  }
+ ],
+ "base": [],
+ "analise": [
+  {
+   "ordem": 1,
+   "grupo": "Post de teste (26/11)",
+   "titulo": "O teste foi um teaser, não um corte",
+   "texto": "O primeiro post é o teaser de 58 s da Imersão Palcos Milionários. Ele mostra o evento, mas não entrega uma lição da Thati. Os próximos posts devem ser os cortes de palestra (uma ideia forte por corte), que é o formato que o canal promete.",
+   "prioridade": "Alta"
+  },
+  {
+   "ordem": 2,
+   "grupo": "Post de teste (26/11)",
+   "titulo": "Gancho nos 3 primeiros segundos",
+   "texto": "O teaser abre com imagens de plateia e cidade antes de a Thati aparecer falando. Regra da produtora: o corte abre na frase mais forte, curta (até ~3 s, 7–9 palavras) e provocativa.",
+   "prioridade": "Alta"
+  },
+  {
+   "ordem": 3,
+   "grupo": "Post de teste (26/11)",
+   "titulo": "Sem legenda queimada no vídeo",
+   "texto": "Boa parte das pessoas assiste sem som. Os cortes da agenda devem sair com a legenda da marca dentro do vídeo.",
+   "prioridade": "Alta"
+  },
+  {
+   "ordem": 4,
+   "grupo": "Post de teste (26/11)",
+   "titulo": "YouTube ficou de fora",
+   "texto": "O YouTube recusou o envio por limite (canal novo). Reenviar o mesmo vídeo para as três redes terem os mesmos números de comparação.",
+   "prioridade": "Média"
+  },
+  {
+   "ordem": 5,
+   "grupo": "Post de teste (26/11)",
+   "titulo": "Texto sem a frase dela",
+   "texto": "As legendas do teste não citam a Thati porque o áudio não foi transcrito. Nos cortes, a primeira linha da legenda repete a frase do gancho.",
+   "prioridade": "Média"
+  },
+  {
+   "ordem": 6,
+   "grupo": "Formatos para testar (base da produtora)",
+   "titulo": "Cinema / trailer (estilo Diary of a CEO)",
+   "texto": "Abertura fria no meio de uma frase forte, música que cresce no problema, silêncio antes da frase mais forte e aproximação lenta na tensão.",
+   "prioridade": "Ideia"
+  },
+  {
+   "ordem": 7,
+   "grupo": "Formatos para testar (base da produtora)",
+   "titulo": "Cinético (ritmo Hormozi)",
+   "texto": "Corte a cada 1–3 s alternando plano médio e fechado, zero ar morto, efeito curto nas trocas. Bom para dicas rápidas de venda e preço de palestra.",
+   "prioridade": "Ideia"
+  },
+  {
+   "ordem": 8,
+   "grupo": "Formatos para testar (base da produtora)",
+   "titulo": "Título fixo no alto",
+   "texto": "Vídeo em tela cheia com o tema escrito no alto por até 10 s (ex.: “Quer cobrar mais por palestra?”). Ajuda quem chega pelo feed a entender o assunto na hora.",
+   "prioridade": "Ideia"
+  },
+  {
+   "ordem": 9,
+   "grupo": "Concorrentes",
+   "titulo": "Pesquisa de concorrentes: próxima etapa",
+   "texto": "Ainda não foi feita. Vai listar os perfis de cortes e de mentoras de palestra/oratória que mais crescem, os vídeos que viralizaram e o que dá para adaptar ao estilo da Thati.",
+   "prioridade": "Pendente"
+  }
+ ],
+ "totais": {
+  "seguidores": 0,
+  "visualizacoes": 0,
+  "interacoes": 0,
+  "posts": 2
+ }
+}

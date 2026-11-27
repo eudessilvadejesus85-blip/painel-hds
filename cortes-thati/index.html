@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central ao vivo · Cortes Thati Deandhela</title>
+<style>
+:root { --ig:#ff3ea5; --tt:#25f4ee; --yt:#ff4b4b; --ou:#e7c27d; --tx:#e8f3ff; --mu:#7f93b5; --ln:rgba(90,200,255,.22);
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+* { box-sizing:border-box; }
+html,body { margin:0; background:#04060d; color:var(--tx); font-family:var(--sans); }
+body { min-height:100vh; padding: clamp(12px,2.4vw,28px);
+  background: radial-gradient(900px 420px at 0% 0%, rgba(37,244,238,.14), transparent 60%),
+              radial-gradient(800px 420px at 100% 0%, rgba(255,62,165,.13), transparent 60%),
+              radial-gradient(700px 500px at 50% 120%, rgba(231,194,125,.10), transparent 60%), #04060d; }
+body::before { content:""; position:fixed; inset:0; pointer-events:none;
+  background-image: linear-gradient(rgba(90,200,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(90,200,255,.06) 1px, transparent 1px);
+  background-size: 32px 32px; mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 85%); }
+body::after { content:""; position:fixed; inset:0; pointer-events:none; opacity:.22; background: repeating-linear-gradient(180deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px); }
+main { position:relative; z-index:1; max-width:1500px; margin:0 auto; }
+.top { display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; align-items:center; }
+.marca { display:flex; gap:14px; align-items:center; }
+.radar { width:56px; height:56px; border-radius:50%; border:1px solid var(--ln); position:relative; flex:none;
+  background: radial-gradient(circle, rgba(37,244,238,.2) 0 2px, transparent 3px), repeating-radial-gradient(circle, transparent 0 10px, rgba(37,244,238,.18) 10px 11px); }
+.radar::after { content:""; position:absolute; inset:0; border-radius:50%; background: conic-gradient(from 0deg, rgba(37,244,238,.55), transparent 25%); animation: gira 3.2s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+.kick { font: 600 11px/1 var(--mono); letter-spacing:.34em; text-transform:uppercase; color: var(--tt); }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size: clamp(26px,3.6vw,44px); margin:6px 0 0; line-height:1.05;
+  background: linear-gradient(90deg,#fff,#bdeeff 45%,var(--ou)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.status { display:flex; flex-direction:column; align-items:flex-end; gap:6px; font: 500 12px/1.3 var(--mono); color: var(--mu); text-align:right; }
+.live { display:inline-flex; gap:8px; align-items:center; color:#fff; letter-spacing:.2em; border:1px solid rgba(37,244,238,.45); border-radius:999px; padding:6px 12px; background: rgba(37,244,238,.08); }
+.pulso { width:8px; height:8px; border-radius:50%; background: var(--tt); animation: pul 1.6s ease-in-out infinite; }
+@keyframes pul { 0%,100% { opacity:1; box-shadow:0 0 12px var(--tt); } 50% { opacity:.3; } }
+.lead { margin: 12px 0 0; color: var(--mu); max-width: 80ch; }
+.lead b { color:#fff; }
+.fita { margin-top:16px; border-block:1px solid var(--ln); overflow:hidden; white-space:nowrap; font: 500 12.5px/2.3 var(--mono); color: #bfe9ff; background: rgba(37,244,238,.04); }
+.fita span { display:inline-block; padding-left:100%; animation: fita 45s linear infinite; }
+@keyframes fita { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.abas { display:flex; gap:6px; margin-top:18px; flex-wrap:wrap; }
+.aba { font: 600 12px/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; padding:12px 16px; border-radius:10px 10px 0 0; cursor:pointer;
+  color: var(--mu); background: rgba(255,255,255,.03); border:1px solid var(--ln); border-bottom-color: transparent; }
+.aba[aria-selected="true"] { color:#fff; background: linear-gradient(180deg, rgba(37,244,238,.16), rgba(37,244,238,.02)); box-shadow: inset 0 2px 0 var(--tt); }
+.painel { border:1px solid var(--ln); border-radius: 0 14px 14px 14px; padding: clamp(12px,2vw,22px); background: rgba(6,12,26,.72); }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(190px,1fr)); gap:12px; }
+.card { position:relative; border:1px solid var(--ln); border-radius:12px; padding:16px; background: linear-gradient(165deg, rgba(25,55,105,.32), rgba(5,10,22,.7)); transition: transform .3s, border-color .3s; }
+.card:hover { transform: translateY(-2px); border-color: rgba(37,244,238,.5); }
+.card::before, .card::after { content:""; position:absolute; width:12px; height:12px; border:2px solid var(--c, var(--tt)); }
+.card::before { top:-1px; left:-1px; border-right:0; border-bottom:0; border-top-left-radius:12px; }
+.card::after { bottom:-1px; right:-1px; border-left:0; border-top:0; border-bottom-right-radius:12px; }
+.rot { font: 600 11px/1 var(--mono); letter-spacing:.22em; text-transform:uppercase; color: var(--mu); }
+.num { font: 500 clamp(30px,3.6vw,48px)/1.1 var(--mono); letter-spacing:-.02em; margin-top:10px; color:#fff; font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 22px color-mix(in srgb, var(--c, var(--tt)) 55%, transparent); }
+.sub { font-size:12px; color: var(--mu); margin-top:6px; }
+.delta { font: 600 12px var(--mono); color: var(--tt); margin-left:8px; opacity:0; transition: opacity .6s; }
+.delta.on { opacity:1; }
+h2 { font: 600 11.5px/1 var(--mono); letter-spacing:.3em; text-transform:uppercase; color: var(--ou); margin: 26px 0 12px; display:flex; gap:10px; align-items:center; }
+h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, rgba(231,194,125,.55), transparent); }
+.canal h3 { margin:0; display:flex; justify-content:space-between; align-items:center; font-size:15px; font-weight:600; }
+.canal h3 small { font: 500 11px var(--mono); color: var(--mu); }
+.mini { display:grid; grid-template-columns: repeat(3,1fr); gap:6px; margin-top:12px; }
+.mini div { background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
+.mini b { display:block; font: 600 16px var(--mono); color:#fff; font-variant-numeric: tabular-nums; }
+.mini small { color: var(--mu); font-size: 10.5px; letter-spacing:.08em; text-transform: uppercase; }
+.barra { height:4px; border-radius:4px; background: rgba(255,255,255,.06); margin-top:12px; overflow:hidden; }
+.barra i { display:block; height:100%; background: var(--c); box-shadow: 0 0 10px var(--c); width:0; transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
+.box { border:1px solid var(--ln); border-radius:12px; padding:14px; background: rgba(4,9,20,.6); }
+.leg { display:flex; gap:14px; flex-wrap:wrap; font: 11px var(--mono); color: var(--mu); margin-bottom:8px; }
+.leg i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+.chart { position:relative; min-height:240px; }
+.chart svg { display:block; width:100%; height:auto; }
+.chart text { fill:#90a6c8; font: 11px var(--mono); }
+.tip { position:absolute; pointer-events:none; background:#07101f; border:1px solid rgba(37,244,238,.55); color:#fff; border-radius:8px; padding:7px 10px; font: 12px var(--mono); white-space:nowrap; opacity:0; }
+.filtros { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px; }
+.chip { font: 600 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; border-radius:999px; cursor:pointer; color: var(--mu); background: transparent; border:1px solid var(--ln); }
+.chip[aria-pressed="true"] { color:#04060d; background: var(--c, var(--tt)); border-color: var(--c, var(--tt)); box-shadow: 0 0 14px var(--c, var(--tt)); }
+.feed { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap:12px; }
+.post { border:1px solid var(--ln); border-radius:12px; overflow:hidden; background: rgba(5,10,22,.85); display:flex; flex-direction:column; }
+.post .faixa { height:3px; background: var(--c); box-shadow: 0 0 12px var(--c); }
+.post .capa { aspect-ratio: 4/5; background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--c) 35%, transparent), #050a16 70%); display:flex; align-items:flex-end; }
+.post .capa img { width:100%; height:100%; object-fit:cover; display:block; }
+.post .capa .sem { padding:14px; font: 600 12px var(--mono); letter-spacing:.2em; color: rgba(255,255,255,.7); text-transform:uppercase; }
+.post .corpo { padding:12px; display:flex; flex-direction:column; gap:8px; }
+.post .rede { font: 600 10.5px var(--mono); letter-spacing:.22em; text-transform:uppercase; color: var(--c); display:flex; justify-content:space-between; }
+.post .rede span { color: var(--mu); letter-spacing:.06em; }
+.post .txt { font-size:13px; line-height:1.35; color:#dfe9fb; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.post .met { display:grid; grid-template-columns: repeat(4,1fr); gap:4px; text-align:center; }
+.post .met b { display:block; font: 600 14px var(--mono); color:#fff; }
+.post .met small { font-size:10px; color: var(--mu); text-transform:uppercase; letter-spacing:.08em; }
+.post a { color:#bfe9ff; font: 600 11px var(--mono); letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
+.itens { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap:10px; }
+.item { border:1px solid var(--ln); border-left:3px solid var(--c, var(--tt)); border-radius:10px; padding:12px 14px; background: rgba(5,10,22,.7); }
+.item .pri { font: 600 10px/1 var(--mono); letter-spacing:.2em; text-transform:uppercase; color: var(--c, var(--tt)); }
+.item b { display:block; margin:8px 0 6px; font-size:14px; color:#fff; }
+.item p { margin:0; font-size:13px; line-height:1.45; color:#c9d6ec; }
+h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:uppercase; color: var(--ou); margin: 20px 0 10px; }
+.vazio { color: var(--mu); text-align:center; padding:24px; font: 13px var(--mono); }
+.rodape { margin-top:16px; color: var(--mu); font: 11.5px var(--mono); }
+@media (prefers-reduced-motion: reduce) { .radar::after, .pulso, .fita span { animation:none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="marca"><div class="radar" aria-hidden="true"></div>
+      <div><div class="kick">Central de cortes · tempo real</div><h1>Cortes Thati Deandhela</h1></div></div>
+    <div class="status">
+      <span class="live"><span class="pulso"></span>AO VIVO</span>
+      <span id="relogio">—</span>
+      <span id="dados">—</span>
+    </div>
+  </div>
+  <p class="lead" id="resumo">Carregando os números…</p>
+  <div class="fita" aria-label="Últimos números"><span id="fita"></span></div>
+
+  <div class="abas" role="tablist">
+    <button class="aba" role="tab" aria-selected="true" data-aba="geral">Visão geral</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="posts">Posts · 3 redes</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="base">Crescimento</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="analise">Análise · melhorias</button>
+  </div>
+
+  <section class="painel" data-painel="geral">
+    <div class="grid">
+      <div class="card"><div class="rot">Seguidores somados</div><div class="num" data-k="totais.seguidores">0</div><div class="sub">Instagram + TikTok + YouTube</div></div>
+      <div class="card" style="--c:var(--ig)"><div class="rot">Visualizações</div><div class="num" data-k="totais.visualizacoes">0</div><div class="sub">todos os cortes, nas três redes</div></div>
+      <div class="card" style="--c:var(--ou)"><div class="rot">Interações</div><div class="num" data-k="totais.interacoes">0</div><div class="sub">curtidas + comentários + compartilhamentos</div></div>
+      <div class="card" style="--c:var(--yt)"><div class="rot">Posts publicados</div><div class="num" data-k="totais.posts">0</div><div class="sub">somando as três redes</div></div>
+    </div>
+    <h2>Canais</h2>
+    <div class="grid" id="canais"></div>
+    <h2>Visualizações por corte</h2>
+    <div class="box"><div class="leg"><span><i style="background:#ff3ea5"></i>Instagram</span><span><i style="background:#25f4ee"></i>TikTok</span><span><i style="background:#ff4b4b"></i>YouTube</span></div>
+      <div class="chart" id="barras"></div></div>
+  </section>
+
+  <section class="painel" data-painel="posts" hidden>
+    <div class="filtros">
+      <button class="chip" data-rede="" aria-pressed="true">Todas</button>
+      <button class="chip" data-rede="Instagram" aria-pressed="false" style="--c:var(--ig)">Instagram</button>
+      <button class="chip" data-rede="TikTok" aria-pressed="false" style="--c:var(--tt)">TikTok</button>
+      <button class="chip" data-rede="YouTube" aria-pressed="false" style="--c:var(--yt)">YouTube</button>
+    </div>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <section class="painel" data-painel="base" hidden>
+    <div class="box"><div class="leg"><span><i style="background:#ff3ea5"></i>Novos seguidores no Instagram</span><span><i style="background:#25f4ee"></i>Novos seguidores no TikTok</span></div>
+      <div class="chart" id="linhas"></div></div>
+  </section>
+
+  <section class="painel" data-painel="analise" hidden>
+    <p class="lead">O que melhorar nos próximos cortes, formatos para testar e ideias de concorrentes. Atualizado pelo Claude a cada rodada de posts.</p>
+    <div id="analise"></div>
+  </section>
+
+  <p class="rodape">Números do Instagram e TikTok (Supermetrics) e do YouTube (Windsor.ai), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
+</main>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const fmt = (v) => Math.round(+v || 0).toLocaleString('pt-BR');
+  const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const cores = { Instagram: '#ff3ea5', TikTok: '#25f4ee', YouTube: '#ff4b4b' };
+  const move = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let D = null, rede = '', versao = '';
+  const atual = new WeakMap();
+
+  function conta(el, alvo) {
+    const de = atual.get(el) ?? 0; atual.set(el, alvo);
+    if (!move || de === alvo) { el.textContent = fmt(alvo); return; }
+    const t0 = performance.now(), dur = 1500;
+    const passo = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(de + (alvo - de) * e); if (k < 1) requestAnimationFrame(passo); };
+    requestAnimationFrame(passo);
+  }
+  const pega = (o, path) => path.split('.').reduce((a, k) => (a || {})[k], o);
+
+  function canais() {
+    const box = $('#canais');
+    if (!box.children.length) {
+      for (const c of D.canais) {
+        const cor = cores[c.canal];
+        const card = mk('div', 'card canal'); card.style.setProperty('--c', cor); card.dataset.canal = c.canal;
+        const h = mk('h3', null, c.canal); h.append(mk('small', null, c.perfil || '')); card.append(h);
+        const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos' : 'seguidores'));
+        const mini = mk('div', 'mini');
+        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
+        card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar); box.append(card);
+      }
+    }
+    const tot = D.canais.reduce((s, c) => s + (+c.visualizacoes || 0), 0);
+    for (const card of box.children) {
+      const c = D.canais.find((x) => x.canal === card.dataset.canal) || {};
+      for (const el of card.querySelectorAll('[data-f]')) conta(el, +c[el.dataset.f] || 0);
+      card.querySelector('.barra i').style.width = tot ? (100 * (+c.visualizacoes || 0) / tot).toFixed(1) + '%' : '0%';
+    }
+  }
+
+  function barras() {
+    const el = $('#barras'); el.replaceChildren();
+    const rows = D.cortes || []; if (!rows.length) { el.append(mk('div', 'vazio', 'Nenhum corte na agenda ainda.')); return; }
+    const W = Math.max(320, el.clientWidth), H = 250, m = { t: 10, r: 10, b: 46, l: 48 };
+    const ch = [['ig_views', '#ff3ea5', 'Instagram'], ['tt_views', '#25f4ee', 'TikTok'], ['yt_views', '#ff4b4b', 'YouTube']];
+    const max = Math.max(10, ...rows.flatMap((r) => ch.map((c) => +r[c[0]] || 0)));
+    const topo = Math.pow(10, Math.ceil(Math.log10(max))) * (max <= Math.pow(10, Math.ceil(Math.log10(max))) / 2 ? 0.5 : 1);
+    const y = (v) => H - m.b - (H - m.t - m.b) * (v / topo);
+    const gw = (W - m.l - m.r) / rows.length, bw = Math.min(46, gw * 0.7 / 3);
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Visualizações de cada corte por rede');
+    const add = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
+    for (let i = 0; i <= 4; i++) { const v = topo * i / 4, yy = y(v); add('line', { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: 'rgba(90,200,255,.12)' }); add('text', { x: m.l - 6, y: yy + 4, 'text-anchor': 'end' }).textContent = fmt(v); }
+    const tip = mk('div', 'tip'); el.append(svg, tip);
+    rows.forEach((r, i) => {
+      const x0 = m.l + gw * i + (gw - bw * 3 - 8) / 2;
+      ch.forEach((c, j) => {
+        const v = +r[c[0]] || 0, rect = add('rect', { x: x0 + j * (bw + 4), width: bw, rx: 3, y: y(0), height: 0, fill: c[1], style: `filter:drop-shadow(0 0 7px ${c[1]});transition:all 1.1s cubic-bezier(.2,.8,.2,1)` });
+        requestAnimationFrame(() => requestAnimationFrame(() => { rect.setAttribute('y', y(v)); rect.setAttribute('height', Math.max(1, y(0) - y(v))); }));
+        rect.addEventListener('pointermove', (ev) => { const b = el.getBoundingClientRect(); tip.style.opacity = 1; tip.style.left = Math.min(ev.clientX - b.left + 12, b.width - 180) + 'px'; tip.style.top = (ev.clientY - b.top - 10) + 'px'; tip.textContent = `${c[2]}: ${fmt(v)} views`; });
+        rect.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
+      });
+      const t = r.titulo || r.post; add('text', { x: m.l + gw * i + gw / 2, y: H - m.b + 18, 'text-anchor': 'middle' }).textContent = t.length > 30 ? t.slice(0, 29) + '…' : t;
+    });
+  }
+
+  function linhas() {
+    const el = $('#linhas'); el.replaceChildren();
+    const rows = D.base || []; if (!rows.length) { el.append(mk('div', 'vazio', 'Os novos seguidores por dia aparecem aqui assim que as redes informarem.')); return; }
+    const W = Math.max(320, el.clientWidth), H = 240, m = { t: 12, r: 12, b: 28, l: 36 };
+    const max = Math.max(5, ...rows.map((r) => Math.max(+r.instagram || 0, +r.tiktok || 0)));
+    const x = (i) => m.l + (W - m.l - m.r) * (rows.length > 1 ? i / (rows.length - 1) : 0.5), y = (v) => H - m.b - (H - m.t - m.b) * (v / max);
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Novos seguidores por dia');
+    const add = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
+    for (let i = 0; i <= 4; i++) { const v = max * i / 4; add('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: 'rgba(90,200,255,.12)' }); add('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }).textContent = Math.round(v); }
+    const passo = Math.max(1, Math.ceil(rows.length / Math.floor(W / 80)));
+    rows.forEach((r, i) => { if (i % passo === 0) add('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }).textContent = String(r.data).slice(8, 10) + '/' + String(r.data).slice(5, 7); });
+    for (const [k, cor] of [['instagram', '#ff3ea5'], ['tiktok', '#25f4ee']]) {
+      const pts = rows.map((r, i) => [i, r[k]]).filter((p) => p[1] != null);
+      if (pts.length) add('polyline', { points: pts.map(([i, v]) => `${x(i)},${y(+v)}`).join(' '), fill: 'none', stroke: cor, 'stroke-width': 2, style: `filter:drop-shadow(0 0 5px ${cor})` });
+    }
+    el.append(svg);
+  }
+
+  function feed() {
+    const el = $('#feed'); el.replaceChildren();
+    const lista = (D.feed || []).filter((p) => !rede || p.rede === rede);
+    if (!lista.length) { el.append(mk('div', 'vazio', 'Nenhum post nesta rede ainda.')); return; }
+    for (const p of lista) {
+      const card = mk('article', 'post'); card.style.setProperty('--c', cores[p.rede] || '#25f4ee'); card.append(mk('div', 'faixa'));
+      const capa = mk('div', 'capa');
+      if (p.capa && /^[\w.-]+\.(jpe?g|png|webp)$/i.test(p.capa)) { const img = new Image(); img.src = p.capa; img.alt = 'Capa do corte'; img.loading = 'lazy'; capa.append(img); } else capa.append(mk('div', 'sem', p.rede));
+      card.append(capa);
+      const corpo = mk('div', 'corpo'); const rd = mk('div', 'rede', p.rede); rd.append(mk('span', null, p.quando || '')); corpo.append(rd, mk('div', 'txt', p.texto || ''));
+      const met = mk('div', 'met');
+      for (const [v, r] of [[p.views, 'views'], [p.curtidas, 'curtidas'], [p.comentarios, 'coment.'], [p.compart, 'compart.']]) { const d = mk('div'); d.append(mk('b', null, fmt(v)), mk('small', null, r)); met.append(d); }
+      corpo.append(met);
+      if (typeof p.link === 'string' && p.link.startsWith('https://')) { const a = mk('a', null, 'Abrir na rede ↗'); a.href = p.link; a.target = '_blank'; a.rel = 'noopener'; corpo.append(a); }
+      card.append(corpo); el.append(card);
+    }
+  }
+
+  function analise() {
+    const el = $('#analise'); el.replaceChildren();
+    const rows = D.analise || []; const cor = { 'Alta': '#ff4b4b', 'Média': '#e7c27d', 'Ideia': '#25f4ee', 'Pendente': '#7f93b5' };
+    for (const g of [...new Set(rows.map((r) => r.grupo))]) {
+      el.append(mk('h3', 'grupo', g)); const box = mk('div', 'itens');
+      for (const r of rows.filter((x) => x.grupo === g).sort((a, b) => (+a.ordem || 0) - (+b.ordem || 0))) { const it = mk('div', 'item'); it.style.setProperty('--c', cor[r.prioridade] || '#25f4ee'); it.append(mk('span', 'pri', r.prioridade || ''), mk('b', null, r.titulo || ''), mk('p', null, r.texto || '')); box.append(it); }
+      el.append(box);
+    }
+  }
+
+  function resumo() {
+    const el = $('#resumo'); el.replaceChildren(); const t = D.totais || {};
+    const b = (s) => mk('b', null, s);
+    const lider = [...D.canais].sort((a, b2) => (+b2.visualizacoes || 0) - (+a.visualizacoes || 0))[0];
+    if (!+t.visualizacoes) el.append('Perfis no ar: ', b(fmt(t.posts)), ' posts publicados nas três redes. As primeiras visualizações chegam nas próximas horas.');
+    else el.append('Os cortes somam ', b(fmt(t.visualizacoes)), ' visualizações. A rede que mais entrega agora é o ', b(lider.canal), ', com ', b(fmt(lider.visualizacoes)), '.');
+    const txt = (D.feed || []).slice(0, 12).map((p) => `● ${String(p.rede).toUpperCase()}  ${String(p.texto || '').split('\n')[0].slice(0, 48)}  ▸ ${fmt(p.views)} views  ♥ ${fmt(p.curtidas)}  ✎ ${fmt(p.comentarios)}`).join('        ');
+    $('#fita').textContent = txt ? txt + '        ' + txt : '';
+  }
+
+  function desenha() {
+    for (const el of document.querySelectorAll('[data-k]')) conta(el, +pega(D, el.dataset.k) || 0);
+    canais(); resumo(); barras(); linhas(); feed(); analise();
+    const d = new Date(D.atualizado); $('#dados').textContent = 'dados de ' + (isNaN(d) ? '—' : d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }));
+  }
+
+  async function carrega() {
+    try {
+      const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status);
+      const novo = await r.json(); const v = JSON.stringify(novo);
+      if (v !== versao) { versao = v; D = novo; desenha(); }
+    } catch (e) { if (!D) $('#resumo').textContent = 'Não consegui ler os números agora. Tento de novo em 1 minuto.'; }
+  }
+
+  for (const b of document.querySelectorAll('.aba')) b.addEventListener('click', () => {
+    for (const x of document.querySelectorAll('.aba')) x.setAttribute('aria-selected', String(x === b));
+    for (const s of document.querySelectorAll('[data-painel]')) s.hidden = s.dataset.painel !== b.dataset.aba;
+    history.replaceState(null, '', '#' + b.dataset.aba); if (D) { barras(); linhas(); }
+  });
+  for (const c of document.querySelectorAll('.chip')) c.addEventListener('click', () => {
+    rede = c.dataset.rede; for (const x of document.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x === c)); if (D) feed();
+  });
+  if (location.hash) { const a = document.querySelector(`.aba[data-aba="${location.hash.slice(1)}"]`); if (a) a.click(); }
+  let w = innerWidth; addEventListener('resize', () => { if (D && Math.abs(innerWidth - w) > 40) { w = innerWidth; barras(); linhas(); } });
+  setInterval(() => { $('#relogio').textContent = 'agora ' + new Date().toLocaleTimeString('pt-BR'); }, 1000);
+  carrega(); setInterval(carrega, 60000);
+})();
+</script>
+</body>
+</html>
