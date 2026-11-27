@@ -29,7 +29,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 0
+   "posts": 1
   }
  ],
  "cortes": [
@@ -49,6 +49,17 @@
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-11-27 21:05",
+   "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
+   "capa": "capa-C02.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-11-27 16:00",
@@ -120,9 +131,9 @@
   {
    "ordem": 4,
    "grupo": "Post de teste (26/11)",
-   "titulo": "YouTube ficou de fora",
-   "texto": "O YouTube recusou o envio por limite (canal novo). Reenviar o mesmo vídeo para as três redes terem os mesmos números de comparação.",
-   "prioridade": "Média"
+   "titulo": "YouTube no ar",
+   "texto": "O C02 foi postado no YouTube Shorts (canal de cortes) em 27/11. Agora as três redes têm o mesmo corte para comparar.",
+   "prioridade": "Feito"
   },
   {
    "ordem": 5,
@@ -164,6 +175,6 @@
   "seguidores": 0,
   "visualizacoes": 68,
   "interacoes": 2,
-  "posts": 4
+  "posts": 5
  }
 }
