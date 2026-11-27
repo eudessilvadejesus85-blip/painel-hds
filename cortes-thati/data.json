@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T21:30:00Z",
+ "atualizado": "2026-11-27T21:42:00Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -19,7 +19,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 1
+   "posts": 2
   },
   {
    "canal": "YouTube",
@@ -57,6 +57,17 @@
    "capa": "capa-C02.jpg",
    "views": 63,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-27 18:41",
+   "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
+   "capa": "capa-C02.jpg",
+   "views": 0,
+   "curtidas": 0,
    "comentarios": 0,
    "compart": 0
   },
