@@ -82,8 +82,8 @@ h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
 <body>
 <header class="top">
   <div>
-    <h1 id="titulo">Organização de HD — aguardando dados ao vivo</h1>
-    <div class="sub" id="sub">Cine Holding · Backstage · Mac mini, Windows e MacBook</div>
+    <h1 id="titulo">Organização de HD — 14 HDs no mapa, 2 transferências a conferir</h1>
+    <div class="sub" id="sub">Cine Holding · Backstage · dados do Mac mini, do PC Windows e do Mac principal · atualizado em 27/11 13:40</div>
   </div>
   <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
     <span class="live" id="live"><i></i><span id="livetxt">Aguardando agentes</span></span>
@@ -109,7 +109,7 @@ h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
   <div>
     <h3>Próximos passos</h3>
     <ul class="todo" id="todo"></ul>
-    <p class="note" id="nota">Os HDs aparecem aqui ao vivo, a cada 20 segundos, quando o agente estiver instalado em cada máquina. Até lá, a tela mostra o último estado conferido pelo Claude.</p>
+    <p class="note" id="nota">Números juntados do histórico de todas as máquinas (Diário no Drive). Quando o agente estiver instalado em cada máquina, os HDs ligados passam a aparecer ao vivo, a cada 20 segundos.</p>
   </div>
 </section>
 
@@ -117,30 +117,45 @@ h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
 {
 const API='https://painel-hds.eudessilvadejesus85.workers.dev/status';
 let drives=[
-  {nome:'BCKSTG 2TB',maq:'Mac mini',cap:'2 TB',estado:'wait'},
-  {nome:'HD 12',maq:'Mac mini',estado:'wait'},
-  {nome:'HD 10',maq:'Mac mini',estado:'wait'},
-  {nome:'A003',maq:'Mac mini',estado:'wait'}
+  {nome:'HD 10',maq:'Mac mini',totalKB:10000000000,usadoKB:6930000000,livreKB:3070000000,estado:'hist',papel:'Arquivo',sit:'ok'},
+  {nome:'HD 12',maq:'Mac mini',totalKB:3700000000,usadoKB:3589000000,livreKB:111000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
+  {nome:'HD 03',maq:'Mac principal',totalKB:8000000000,usadoKB:6810000000,livreKB:1190000000,estado:'hist',papel:'Arquivo · instável',sit:'warn'},
+  {nome:'HD 01',maq:'PC Windows',totalKB:10900000000,usadoKB:9300000000,livreKB:1600000000,estado:'hist',papel:'Arquivo',sit:'ok'},
+  {nome:'BCKSTG 10',maq:'PC Windows',totalKB:5450000000,usadoKB:2850000000,livreKB:2600000000,estado:'hist',papel:'Arquivo',sit:'ok'},
+  {nome:'PINOTTI',maq:'PC Windows',totalKB:4540000000,usadoKB:4466000000,livreKB:74000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
+  {nome:'HD 07',maq:'PC Windows',estado:'hist',papel:'Arquivo',sit:'ok'},
+  {nome:'Atem 2TB',maq:'Mac mini',totalKB:1900000000,usadoKB:1169000000,livreKB:731000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
+  {nome:'CAM 2',maq:'Mac mini',totalKB:932000000,usadoKB:493000000,livreKB:439000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
+  {nome:'A003',maq:'Mac mini',totalKB:932000000,usadoKB:691000000,livreKB:241000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
+  {nome:'BCKSTG 2TB',maq:'PC Windows',totalKB:1900000000,usadoKB:1819999999,livreKB:80000000,estado:'hist',papel:'Gravação · falta 1 evento',sit:'pend'},
+  {nome:'1002',maq:'desligado',totalKB:931000000,usadoKB:699000000,livreKB:232000000,estado:'hist',papel:'Gravação · cópia a conferir',sit:'pend'},
+  {nome:'A002',maq:'PC Windows',estado:'hist',papel:'Gravação · liberado',sit:'ok'},
+  {nome:'INTERNO 02',maq:'PC Windows',totalKB:930000000,usadoKB:850000000,livreKB:80000000,estado:'hist',papel:'Disco do PC · 91% cheio',sit:'warn'}
 ];
 const steps=[
-  {b:'Cópias da noite',s:'Concluídas, sem erro no Finder',c:'done'},
-  {b:'Painel ao vivo',s:'Agentes no Mac mini, Windows e MacBook',c:'now'},
-  {b:'Varredura',s:'Leitura de cada HD, sem mexer em nada',c:''},
-  {b:'Catálogo e diagnóstico',s:'Projetos, duplicados, sem backup',c:''},
-  {b:'Reorganização',s:'Só com a sua aprovação',c:''}
+  {b:'Varredura',s:'Mac mini, Windows e Mac principal',c:'done'},
+  {b:'Catálogo',s:'14 HDs no catálogo privado',c:'done'},
+  {b:'Transferências',s:'2 pendentes de conferência',c:'now'},
+  {b:'Liberar gravação',s:'Depois de 3 meses',c:''},
+  {b:'Painel ao vivo',s:'Agentes nas máquinas',c:''}
 ];
 const log=[
-  ['13:55','Painel ao vivo montado: agentes leem os HDs a cada 20 s'],
-  ['12:59','Painel publicado no GitHub Pages'],
-  ['12:30','Finder sem cópias ativas: transferências da noite finalizadas'],
-  ['12:28','Regras de organização definidas: código por HD, pastas AAAA-MM-DD_Cliente_Projeto, 3-2-1']
+  ['27/11 10:00','Atem 2TB → HD 10: 301 arquivos, 886 GB, conferido sem diferença'],
+  ['27/11 10:05','Windows: lixeira do HD 07 resgatada (276 GB), nada apagado'],
+  ['26/11 22:11','Mac mini: cópia Atem 2TB → HD 10 iniciada'],
+  ['26/11 20:53','Windows: HD 1002 copiado para o BCKSTG 10 e desligado (falta conferir)'],
+  ['26/11 20:28','Mac mini: projetos antigos resgatados da lixeira do HD 10'],
+  ['26/11 16:53','Windows: HD A002 conferido e liberado para formatar'],
+  ['26/11 14:20','Mac mini: A003 → HD 12 conferido, 0 diferença'],
+  ['26/11 14:25','Mac mini: BCKSTG 2TB → HD 12 conferido (falta 1 evento)'],
+  ['23/11','Mac principal: HD 03 — 774 GB de backup repetido separados para apagar']
 ];
 const todo=[
-  ['Ativar o serviço ao vivo no Cloudflare',0],
-  ['Instalar o agente no Mac mini',0],
-  ['Instalar o agente no Windows e no MacBook',0],
-  ['Liberar os HDs para a varredura do Claude',0],
-  ['Ligar o HD PINOTTI (única cópia do Unity)',0]
+  ['Conferir cópia do HD 1002 no BCKSTG 10',0],
+  ['Terminar e conferir o evento que falta do BCKSTG 2TB',0],
+  ['Copiar o cartão de câmera "Untitled" para um HD de arquivo',0],
+  ['HD 03 instável: usar só com fonte na tomada',0],
+  ['Instalar o painel ao vivo nas máquinas',0]
 ];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -150,7 +165,8 @@ const hhmm=()=>new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Sao_Paul
 function cards(){
   $('cards').innerHTML=drives.map(d=>{
     let meta,bar,tag;
-    if(d.estado==='wait'){meta=`${d.maq} · ${d.cap||'Capacidade a medir'}`;bar='<div class="bar"><i></i></div>';tag='<span class="tag wait">Aguardando</span>'}
+    if(d.estado==='hist'){const p=d.totalKB?Math.round(d.usadoKB/d.totalKB*100):0;meta=`${d.maq} · ${d.papel}`+(d.totalKB?` · ${tam(d.livreKB)} livres de ${tam(d.totalKB)}`:'');bar=d.totalKB?`<div class="bar"><b class="${p>=80?'cheio':''}" style="width:${p}%"></b></div>`:'<div class="bar"><i></i></div>';tag=d.sit==='ok'?'<span class="tag ok">OK</span>':d.sit==='pend'?'<span class="tag wait">Pendente</span>':'<span class="tag warn">Atenção</span>'}
+    else if(d.estado==='wait'){meta=`${d.maq} · ${d.cap||'Capacidade a medir'}`;bar='<div class="bar"><i></i></div>';tag='<span class="tag wait">Aguardando</span>'}
     else{
       const p=d.totalKB?Math.round(d.usadoKB/d.totalKB*100):0;
       meta=`${d.maq} · ${tam(d.livreKB)} livres de ${tam(d.totalKB)}${d.fs?' · '+d.fs:''}`;
@@ -166,7 +182,7 @@ function orbita(){
   for(let a=0;a<360;a+=10){const k=Math.PI/180,r1=a%30?280:272;g+=`<line x1="${C+r1*Math.cos(a*k)}" y1="${C+r1*Math.sin(a*k)}" x2="${C+288*Math.cos(a*k)}" y2="${C+288*Math.sin(a*k)}" stroke="var(--dim)"/>`}
   g+=`<g class="sweep"><path d="M${C} ${C} L${C+270} ${C} A270 270 0 0 0 ${C+270*Math.cos(-0.6)} ${C+270*Math.sin(-0.6)} Z" fill="url(#sw)"/><line x1="${C}" y1="${C}" x2="${C+270}" y2="${C}" stroke="var(--acc)" stroke-width="2"/></g><g class="orbit">`;
   const n=Math.max(drives.length,1),raios=[170,230,270];
-  drives.slice(0,12).forEach((d,i)=>{const r=raios[i%3],a=i*2*Math.PI/Math.min(n,12)-Math.PI/2,x=C+r*Math.cos(a),y=C+r*Math.sin(a),cor=d.estado==='off'?'var(--warn)':'var(--acc)';
+  drives.slice(0,14).forEach((d,i)=>{const r=raios[i%3],a=i*2*Math.PI/Math.min(n,14)-Math.PI/2,x=C+r*Math.cos(a),y=C+r*Math.sin(a),cor=d.estado==='off'?'var(--warn)':'var(--acc)';
     g+=`<line x1="${C}" y1="${C}" x2="${x}" y2="${y}" stroke="${cor}" stroke-opacity=".25" stroke-dasharray="3 6"/><g class="node"><circle class="pulse" cx="${x}" cy="${y}" r="14" fill="none" stroke="${cor}"/><circle cx="${x}" cy="${y}" r="14" fill="var(--bg2)" stroke="${cor}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="4" fill="${cor}"/><rect x="${x-62}" y="${y+20}" width="124" height="24" rx="6" fill="var(--bg)" stroke="var(--line)"/><text x="${x}" y="${y+36}" text-anchor="middle" fill="var(--ink)" font-family="Michroma" font-size="10">${esc(d.nome.slice(0,16))}</text></g>`});
   const nucleo=maqs.length>1?maqs.length+' máquinas':(maqs[0]||'Mac mini');
   g+=`</g><circle cx="${C}" cy="${C}" r="70" fill="url(#core)" opacity=".35"/><circle class="pulse" cx="${C}" cy="${C}" r="46" fill="none" stroke="var(--acc)"/><rect x="${C-56}" y="${C-28}" width="112" height="56" rx="12" fill="var(--bg2)" stroke="var(--acc)" stroke-width="2"/><text x="${C}" y="${C+5}" text-anchor="middle" fill="var(--ink)" font-family="Michroma" font-size="11">${esc(nucleo)}</text>`;
