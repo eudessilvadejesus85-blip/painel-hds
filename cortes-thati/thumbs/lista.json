@@ -1,11 +1,12 @@
 {
- "atualizado": "27/11 22:10",
+ "atualizado": "27/11 23:00",
  "cortes": [
   {
    "id": "C01",
    "titulo": "O SEGREDO PARA FICAR RICO",
    "status": "Para aprovar",
-   "agenda": {}
+   "agenda": {},
+   "v": 2
   },
   {
    "id": "C02",
@@ -15,49 +16,192 @@
     "tt": "27/11 18:41",
     "yt": "27/11 21:05",
     "ig": "27/11 16:00"
-   }
+   },
+   "v": 2
   },
   {
    "id": "C03",
    "titulo": "EU FIZ O TRABALHO. ELA LEVOU O EMPREGO",
    "status": "Para aprovar",
-   "agenda": {}
+   "agenda": {},
+   "v": 2
   },
   {
    "id": "C04",
    "titulo": "TREINE ATÉ FALAREM QUE VOCÊ TEM TALENTO",
-   "status": "Aprovado",
-   "agenda": {}
+   "status": "Agendado",
+   "agenda": {
+    "tt": "sáb 28/11 12h (aguardando aprovação)",
+    "yt": "sáb 28/11 12h ✓",
+    "ig": "sáb 28/11 19h (aguardando aprovação)"
+   },
+   "v": 2
   },
   {
    "id": "C05",
    "titulo": "POR QUE VOCÊ TEM MEDO DE FALAR EM PÚBLICO",
    "status": "Para aprovar",
-   "agenda": {}
+   "agenda": {},
+   "v": 2
   },
   {
    "id": "C06",
    "titulo": "MÉDICO NÃO PODE FAZER PROPAGANDA. ENTÃO...",
-   "status": "Aprovado",
-   "agenda": {}
+   "status": "Agendado",
+   "agenda": {
+    "tt": "sáb 28/11 19h (aguardando aprovação)",
+    "yt": "sáb 28/11 20h ✓",
+    "ig": "dom 29/11 19h (aguardando aprovação)"
+   },
+   "v": 2
   },
   {
    "id": "C07",
    "titulo": "BILIONÁRIO QUE QUER PALESTRAR DE GRAÇA",
-   "status": "Aprovado",
-   "agenda": {}
+   "status": "Agendado",
+   "agenda": {
+    "tt": "dom 29/11 12h (aguardando aprovação)",
+    "yt": "dom 29/11 12h ✓",
+    "ig": "seg 30/11 19h (aguardando aprovação)"
+   },
+   "v": 2
   },
   {
    "id": "C08",
    "titulo": "QUANTO GANHA UM PALESTRANTE INICIANTE",
-   "status": "Aprovado",
-   "agenda": {}
+   "status": "Agendado",
+   "agenda": {
+    "tt": "dom 29/11 19h (aguardando aprovação)",
+    "yt": "dom 29/11 20h ✓",
+    "ig": "ter 01/12 19h (aguardando aprovação)"
+   },
+   "v": 2
+  },
+  {
+   "id": "C09",
+   "titulo": "ESQUEÇA O “VAI COM MEDO MESMO”",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
   },
   {
    "id": "C10",
    "titulo": "NINGUÉM DÁ CARONA ESTANDO A PÉ",
    "status": "Para aprovar",
-   "agenda": {}
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C11",
+   "titulo": "NUNCA É SOBRE VOCÊ. É SOBRE QUEM TE OUVE",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C12",
+   "titulo": "SUA PIOR FASE PODE VIRAR SUA MELHOR PALESTRA",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C13",
+   "titulo": "TRAVOU? ENTRE EM MOVIMENTO",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C14",
+   "titulo": "TEM MERCADO PARA TANTO PALESTRANTE?",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C15",
+   "titulo": "A FAMA NÃO VEM ANTES. ELA VEM DEPOIS",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C16",
+   "titulo": "PALESTREI DEPOIS DE UMA CELEBRIDADE",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C17",
+   "titulo": "QUER ESCREVER UM LIVRO? COMECE PELO PALCO",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C18",
+   "titulo": "O TRUQUE DOS 7 MINUTOS",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C19",
+   "titulo": "O MAIOR INIMIGO ESTÁ NA SUA CABEÇA",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C20",
+   "titulo": "PALESTRA DE GRAÇA ATRAPALHA",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C21",
+   "titulo": "POR QUE QUEM GANHA NA LOTERIA FICA POBRE",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C22",
+   "titulo": "DECISÃO É UMA RUPTURA",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C23",
+   "titulo": "ELA ACHOU QUE FALTAVA HARMONIZAÇÃO FACIAL",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C24",
+   "titulo": "1 HORA DE ESTUDO, 3 HORAS DE PRÁTICA",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C25",
+   "titulo": "POSICIONAMENTO É REPETIÇÃO",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C26",
+   "titulo": "O QUE VOCÊ ESTÁ FAZENDO DIFERENTE?",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
   }
  ]
 }
