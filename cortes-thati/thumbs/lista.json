@@ -1,0 +1,63 @@
+{
+ "atualizado": "27/11 22:10",
+ "cortes": [
+  {
+   "id": "C01",
+   "titulo": "O SEGREDO PARA FICAR RICO",
+   "status": "Para aprovar",
+   "agenda": {}
+  },
+  {
+   "id": "C02",
+   "titulo": "SEU MEDO NÃO É DE FRACASSAR",
+   "status": "Postado",
+   "agenda": {
+    "tt": "27/11 18:41",
+    "yt": "27/11 21:05",
+    "ig": "27/11 16:00"
+   }
+  },
+  {
+   "id": "C03",
+   "titulo": "EU FIZ O TRABALHO. ELA LEVOU O EMPREGO",
+   "status": "Para aprovar",
+   "agenda": {}
+  },
+  {
+   "id": "C04",
+   "titulo": "TREINE ATÉ FALAREM QUE VOCÊ TEM TALENTO",
+   "status": "Aprovado",
+   "agenda": {}
+  },
+  {
+   "id": "C05",
+   "titulo": "POR QUE VOCÊ TEM MEDO DE FALAR EM PÚBLICO",
+   "status": "Para aprovar",
+   "agenda": {}
+  },
+  {
+   "id": "C06",
+   "titulo": "MÉDICO NÃO PODE FAZER PROPAGANDA. ENTÃO...",
+   "status": "Aprovado",
+   "agenda": {}
+  },
+  {
+   "id": "C07",
+   "titulo": "BILIONÁRIO QUE QUER PALESTRAR DE GRAÇA",
+   "status": "Aprovado",
+   "agenda": {}
+  },
+  {
+   "id": "C08",
+   "titulo": "QUANTO GANHA UM PALESTRANTE INICIANTE",
+   "status": "Aprovado",
+   "agenda": {}
+  },
+  {
+   "id": "C10",
+   "titulo": "NINGUÉM DÁ CARONA ESTANDO A PÉ",
+   "status": "Para aprovar",
+   "agenda": {}
+  }
+ ]
+}
