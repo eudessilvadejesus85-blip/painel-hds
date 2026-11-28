@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-11-28T16:29:40Z",
+ "atualizado": "2026-11-28T17:29:57Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 0,
-   "visualizacoes": 74,
-   "curtidas": 2,
+   "seguidores": 1,
+   "visualizacoes": 79,
+   "curtidas": 3,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 2
@@ -66,8 +66,8 @@
    "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
    "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
    "capa": "capa-C02.jpg",
-   "views": 73,
-   "curtidas": 2,
+   "views": 76,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0
   },
@@ -88,7 +88,7 @@
    "texto": "Isso é a Imersão Palcos Milionários. 🎤",
    "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
    "capa": "capa-teste-01.jpg",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -172,9 +172,9 @@
   }
  ],
  "totais": {
-  "seguidores": 0,
-  "visualizacoes": 74,
-  "interacoes": 2,
+  "seguidores": 1,
+  "visualizacoes": 79,
+  "interacoes": 3,
   "posts": 6
  }
 }
