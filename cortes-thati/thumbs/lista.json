@@ -216,6 +216,27 @@
    "status": "Para aprovar",
    "agenda": {},
    "v": 2
+  },
+  {
+   "id": "C29",
+   "titulo": "Ele montou a palestra em 7 minutos",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
+  },
+  {
+   "id": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "status": "Para aprovar",
+   "agenda": {},
+   "v": 2
   }
  ]
 }
