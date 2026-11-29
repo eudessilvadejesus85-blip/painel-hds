@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T22:29:00Z",
+ "atualizado": "2026-11-29T23:35:00Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,8 +25,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 346,
-   "curtidas": 8,
+   "visualizacoes": 529,
+   "curtidas": 10,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 5
@@ -51,11 +51,22 @@
  "feed": [
   {
    "rede": "YouTube",
+   "quando": "2026-11-29 20:00",
+   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/05bDwi3T2Fo",
+   "capa": "capa-C02.jpg",
+   "views": 178,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
    "quando": "2026-11-29 12:00",
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "capa-C02.jpg",
-   "views": 20,
+   "views": 23,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -66,7 +77,7 @@
    "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "capa-C02.jpg",
-   "views": 65,
+   "views": 67,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -78,17 +89,6 @@
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "capa-C02.jpg",
    "views": 90,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-27 22:16",
-   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/05bDwi3T2Fo",
-   "capa": "capa-C02.jpg",
-   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -217,8 +217,8 @@
  ],
  "totais": {
   "seguidores": 1,
-  "visualizacoes": 425,
-  "interacoes": 11,
+  "visualizacoes": 608,
+  "interacoes": 13,
   "posts": 9
  }
 }
