@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T19:29:00Z",
+ "atualizado": "2026-11-29T20:30:00Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,11 +25,11 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 247,
-   "curtidas": 0,
+   "visualizacoes": 344,
+   "curtidas": 8,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 4
+   "posts": 5
   }
  ],
  "cortes": [
@@ -45,18 +45,62 @@
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 76,
    "tt_views": 0,
-   "yt_views": 0
+   "yt_views": 171
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-11-29 12:00",
+   "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/pDhUWrwC38Y",
+   "capa": "capa-C02.jpg",
+   "views": 18,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-11-28 20:00",
+   "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/yro-NOevD_k",
+   "capa": "capa-C02.jpg",
+   "views": 65,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-11-28 12:00",
+   "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
+   "capa": "capa-C02.jpg",
+   "views": 90,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-11-27 22:16",
+   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/05bDwi3T2Fo",
+   "capa": "capa-C02.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-11-27 21:05",
    "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "capa-C02.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 171,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -173,8 +217,8 @@
  ],
  "totais": {
   "seguidores": 1,
-  "visualizacoes": 326,
-  "interacoes": 3,
-  "posts": 8
+  "visualizacoes": 423,
+  "interacoes": 11,
+  "posts": 9
  }
 }
