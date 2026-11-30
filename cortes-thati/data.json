@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T00:29:00Z",
+ "atualizado": "2026-11-30T01:29:00Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -9,17 +9,17 @@
    "curtidas": 3,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 2
+   "posts": 3
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 0,
-   "curtidas": 0,
+   "visualizacoes": 19,
+   "curtidas": 1,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 2
+   "posts": 6
   },
   {
    "canal": "YouTube",
@@ -49,6 +49,61 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-29 22:22",
+   "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
+   "link": "https://www.instagram.com/reel/DgWNordvrTG/",
+   "capa": "capa-C02.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+   "capa": "capa-C02.jpg",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+   "capa": "capa-C02.jpg",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+   "capa": "capa-C02.jpg",
+   "views": 7,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Quanto ganha um palestrante iniciante? 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+   "capa": "capa-C02.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
@@ -105,17 +160,6 @@
    "compart": 0
   },
   {
-   "rede": "Instagram",
-   "quando": "2026-11-27 16:00",
-   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
-   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
-   "capa": "capa-C02.jpg",
-   "views": 76,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
    "rede": "TikTok",
    "quando": "2026-11-27 18:41",
    "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
@@ -128,12 +172,12 @@
   },
   {
    "rede": "Instagram",
-   "quando": "2026-11-27 02:04",
-   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
-   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
-   "capa": "capa-teste-01.jpg",
-   "views": 3,
-   "curtidas": 0,
+   "quando": "2026-11-27 16:00",
+   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
+   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
+   "capa": "capa-C02.jpg",
+   "views": 76,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0
   },
@@ -144,6 +188,17 @@
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712666515132222738",
    "capa": "capa-teste-01.jpg",
    "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-27 02:04",
+   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
+   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
+   "capa": "capa-teste-01.jpg",
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -217,8 +272,8 @@
  ],
  "totais": {
   "seguidores": 1,
-  "visualizacoes": 608,
-  "interacoes": 13,
-  "posts": 9
+  "visualizacoes": 674,
+  "interacoes": 14,
+  "posts": 14
  }
 }
