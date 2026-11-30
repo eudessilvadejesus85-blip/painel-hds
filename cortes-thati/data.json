@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-11-30T08:30:00Z",
+ "atualizado": "2026-11-30T09:29:08Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 1,
-   "visualizacoes": 198,
+   "visualizacoes": 215,
    "curtidas": 4,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -14,9 +14,9 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 2,
-   "visualizacoes": 212,
-   "curtidas": 11,
+   "seguidores": 3,
+   "visualizacoes": 262,
+   "curtidas": 13,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 6
@@ -66,7 +66,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "capa-C02.jpg",
-   "views": 49,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1
@@ -77,8 +77,8 @@
    "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
    "capa": "capa-C02.jpg",
-   "views": 60,
-   "curtidas": 4,
+   "views": 67,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -88,8 +88,8 @@
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
    "capa": "capa-C02.jpg",
-   "views": 54,
-   "curtidas": 3,
+   "views": 73,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0
   },
@@ -99,7 +99,7 @@
    "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
    "capa": "capa-C02.jpg",
-   "views": 50,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0
@@ -110,7 +110,7 @@
    "texto": "Quanto ganha um palestrante iniciante? 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
    "capa": "capa-C02.jpg",
-   "views": 48,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -282,9 +282,9 @@
   }
  ],
  "totais": {
-  "seguidores": 3,
-  "visualizacoes": 1151,
-  "interacoes": 26,
+  "seguidores": 4,
+  "visualizacoes": 1218,
+  "interacoes": 28,
   "posts": 15
  }
 }
