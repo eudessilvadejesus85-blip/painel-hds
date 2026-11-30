@@ -1,22 +1,22 @@
 {
- "atualizado": "2026-11-30T02:29:00Z",
+ "atualizado": "2026-11-30T03:29:00Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 1,
-   "visualizacoes": 101,
+   "visualizacoes": 125,
    "curtidas": 4,
    "comentarios": 0,
-   "compartilhamentos": 0,
+   "compartilhamentos": 1,
    "posts": 4
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 62,
-   "curtidas": 4,
+   "visualizacoes": 108,
+   "curtidas": 7,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 6
@@ -55,7 +55,7 @@
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
    "link": "https://www.instagram.com/reel/DgWT5Och6b-/",
    "capa": "capa-C02.jpg",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -66,10 +66,10 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "capa-C02.jpg",
-   "views": 22,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
-   "compart": 0
+   "compart": 1
   },
   {
    "rede": "TikTok",
@@ -77,8 +77,8 @@
    "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
    "capa": "capa-C02.jpg",
-   "views": 19,
-   "curtidas": 3,
+   "views": 39,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0
   },
@@ -88,8 +88,8 @@
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
    "capa": "capa-C02.jpg",
-   "views": 18,
-   "curtidas": 0,
+   "views": 26,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0
   },
@@ -99,8 +99,8 @@
    "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
    "capa": "capa-C02.jpg",
-   "views": 14,
-   "curtidas": 1,
+   "views": 20,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -110,7 +110,7 @@
    "texto": "Quanto ganha um palestrante iniciante? 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
    "capa": "capa-C02.jpg",
-   "views": 11,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -283,8 +283,8 @@
  ],
  "totais": {
   "seguidores": 1,
-  "visualizacoes": 853,
-  "interacoes": 18,
+  "visualizacoes": 923,
+  "interacoes": 22,
   "posts": 15
  }
 }
