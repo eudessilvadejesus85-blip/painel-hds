@@ -1,536 +1,536 @@
 {
- "atualizado": "2026-12-01T09:30:00Z",
- "canais": [
-  {
-   "canal": "Instagram",
-   "perfil": "@cortes.thatideandhela",
-   "seguidores": 3,
-   "visualizacoes": 258,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compartilhamentos": 1,
-   "posts": 5
-  },
-  {
-   "canal": "TikTok",
-   "perfil": "@cortes.thatideandhela",
-   "seguidores": 3,
-   "visualizacoes": 493,
-   "curtidas": 21,
-   "comentarios": 0,
-   "compartilhamentos": 0,
-   "posts": 6
-  },
-  {
-   "canal": "YouTube",
-   "perfil": "@cortes.thatideandhela",
-   "seguidores": 0,
-   "visualizacoes": 763,
-   "curtidas": 10,
-   "comentarios": 0,
-   "compartilhamentos": 0,
-   "posts": 5
+  "atualizado": "2026-12-01T10:30:00Z",
+  "canais": [
+    {
+      "canal": "Instagram",
+      "perfil": "@cortes.thatideandhela",
+      "seguidores": 3,
+      "visualizacoes": 259,
+      "curtidas": 5,
+      "comentarios": 0,
+      "compartilhamentos": 1,
+      "posts": 5
+    },
+    {
+      "canal": "TikTok",
+      "perfil": "@cortes.thatideandhela",
+      "seguidores": 3,
+      "visualizacoes": 493,
+      "curtidas": 21,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "posts": 6
+    },
+    {
+      "canal": "YouTube",
+      "perfil": "@cortes.thatideandhela",
+      "seguidores": 0,
+      "visualizacoes": 763,
+      "curtidas": 10,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "posts": 5
+    }
+  ],
+  "cortes": [
+    {
+      "post": "teste-01",
+      "titulo": "Por dentro da Imersão Palcos Milionários",
+      "ig_views": 3,
+      "tt_views": 0,
+      "yt_views": 0
+    },
+    {
+      "post": "C02",
+      "titulo": "Seu medo não é de fracassar",
+      "ig_views": 76,
+      "tt_views": 0,
+      "yt_views": 171
+    }
+  ],
+  "feed": [
+    {
+      "rede": "Instagram",
+      "quando": "2026-11-30 19:15",
+      "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+      "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
+      "capa": "capa-C02.jpg",
+      "views": 10,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "Instagram",
+      "quando": "2026-11-29 23:17",
+      "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
+      "link": "https://www.instagram.com/reel/DgWT5Och6b-/",
+      "capa": "capa-C02.jpg",
+      "views": 72,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "Instagram",
+      "quando": "2026-11-29 22:22",
+      "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
+      "link": "https://www.instagram.com/reel/DgWNordvrTG/",
+      "capa": "capa-C02.jpg",
+      "views": 98,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 1
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-29 22:21",
+      "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+      "capa": "capa-C02.jpg",
+      "views": 129,
+      "curtidas": 7,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-29 22:21",
+      "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+      "capa": "capa-C02.jpg",
+      "views": 129,
+      "curtidas": 5,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-29 22:21",
+      "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+      "capa": "capa-C02.jpg",
+      "views": 117,
+      "curtidas": 4,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-29 22:21",
+      "texto": "Quanto ganha um palestrante iniciante? 💰",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+      "capa": "capa-C02.jpg",
+      "views": 118,
+      "curtidas": 5,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "YouTube",
+      "quando": "2026-11-29 20:00",
+      "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
+      "link": "https://youtube.com/shorts/05bDwi3T2Fo",
+      "capa": "capa-C02.jpg",
+      "views": 367,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "YouTube",
+      "quando": "2026-11-29 12:00",
+      "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
+      "link": "https://youtube.com/shorts/pDhUWrwC38Y",
+      "capa": "capa-C02.jpg",
+      "views": 47,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "YouTube",
+      "quando": "2026-11-28 20:00",
+      "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
+      "link": "https://youtube.com/shorts/yro-NOevD_k",
+      "capa": "capa-C02.jpg",
+      "views": 71,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "YouTube",
+      "quando": "2026-11-28 12:00",
+      "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
+      "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
+      "capa": "capa-C02.jpg",
+      "views": 107,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "YouTube",
+      "quando": "2026-11-27 21:05",
+      "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
+      "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
+      "capa": "capa-C02.jpg",
+      "views": 171,
+      "curtidas": 5,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-27 18:41",
+      "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
+      "capa": "capa-C02.jpg",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "Instagram",
+      "quando": "2026-11-27 16:00",
+      "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
+      "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
+      "capa": "capa-C02.jpg",
+      "views": 76,
+      "curtidas": 3,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "TikTok",
+      "quando": "2026-11-27 02:05",
+      "texto": "Por dentro da Imersão Palcos Milionários 🎤",
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712666515132222738",
+      "capa": "capa-teste-01.jpg",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0
+    },
+    {
+      "rede": "Instagram",
+      "quando": "2026-11-27 02:04",
+      "texto": "Isso é a Imersão Palcos Milionários. 🎤",
+      "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
+      "capa": "capa-teste-01.jpg",
+      "views": 3,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0
+    }
+  ],
+  "base": [],
+  "analise": [
+    {
+      "ordem": 1,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Abra na frase mais forte",
+      "texto": "Em todos os cortes a frase de impacto chega tarde: C02 aos 64 s, C06 aos 47 s, C07 aos 22 s, C08 aos 17 s, C04 aos 7 s. No TikTok as pessoas ficam em média de 4 a 8 s; no YouTube, de 15 a 19 s. A frase mais forte do corte tem que ser a primeira coisa que se ouve.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 2,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Sem plano aberto com faixa borrada",
+      "texto": "Trechos gravados na horizontal (plateia, palco de longe) entram como uma faixa pequena com fundo borrado em cima e embaixo, e a Thati fica minúscula no celular (C02, C07 e os 5 primeiros segundos do C08). Usar só plano médio ou fechado vertical, ou recortar o plano aberto.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 3,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Cortes de 25 a 40 segundos",
+      "texto": "C02 (72 s) e C07 (76 s) contam a ideia e depois um exemplo longo. A ideia cabe em 30–40 s: tirar repetições e encurtar histórias (ex.: o videogame no C02, a apresentação do aluno no C07).",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 4,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Começar limpo",
+      "texto": "Não abrir no meio da frase (C04 começa em “tudo é questão de técnica”) nem com imagem da plateia (C07 abre 1 s na plateia). O primeiro quadro já é a Thati falando a frase do gancho.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 5,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Título fixo no alto",
+      "texto": "Nenhum corte tem o tema escrito no alto da tela. Colocar o título curto (até 7 palavras) nos primeiros 3–5 s, ex.: “Ela cobra R$ 60 mil por palestra”.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Legenda maior",
+      "texto": "A legenda queimada está pequena (1 a 3 palavras, letra fina, no meio da tela). Aumentar o tamanho e o contraste para ler no celular sem som.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 7,
+      "grupo": "Regras para os próximos cortes (feedback 24h)",
+      "titulo": "Fechar pedindo comentário",
+      "texto": "Zero comentários em todos os posts. Terminar o vídeo e a legenda com uma pergunta simples (ex.: “Você cobraria quanto pela sua primeira palestra?”) em vez de mandar para o direct ou prometer algo que o corte não mostra (C08).",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "Leitura 24h · YouTube",
+      "texto": "Postado 29/11 20h (Brasília). Leitura com 26 h no ar: 361 views, 2 curtidas, 0 comentários. É o corte com mais views do canal no YouTube. Retenção ainda não liberada pelo YouTube."
+    },
+    {
+      "ordem": 2,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "Leitura 24h · TikTok",
+      "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 118 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,6 s dos 35 s; 5,3% assistiram até o fim (a melhor taxa entre os cortes no TikTok)."
+    },
+    {
+      "ordem": 3,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "O que o corte diz",
+      "texto": "35 s. Abre em plano aberto com faixa borrada (palco de longe, Thati pequena) nos primeiros 5 s, falando “geralmente o palestrante iniciante… não é experiente”. A frase mais forte, “eu recebo R$ 60 mil por hora de palestra”, só chega aos 17 s. Fecha com uma promessa (“vou mostrar pra vocês exatamente o que eu faço”) que o corte não cumpre. Sem título no alto; legenda pequena no meio da tela."
+    },
+    {
+      "ordem": 4,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "Melhoria: gancho",
+      "texto": "Abrir direto no plano fechado com: “Eu cobro R$ 60 mil por hora de palestra. Um iniciante cobra R$ 5 mil.” Depois a média do mercado (R$ 15 mil). Cortar o plano aberto do início.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 5,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "Melhoria: final",
+      "texto": "Trocar a promessa do fim (“vou mostrar pra vocês…”) por uma pergunta: “Quanto você cobraria pela sua primeira palestra?” Assim o corte fecha completo e puxa comentário.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+      "titulo": "O que funcionou",
+      "texto": "Tema dinheiro com números concretos (R$ 5 mil, R$ 15 mil, R$ 60 mil) no título e na fala, e duração curta. Melhor resultado no YouTube e melhor taxa de vídeo completo no TikTok. Vale repetir títulos com valor em reais.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+      "titulo": "Leitura 24h · YouTube",
+      "texto": "Postado 29/11 12h (Brasília). Leitura com 27 h no ar: 35 views, 2 curtidas, 0 comentários, 0 inscritos. Foi o corte mais fraco no YouTube. Retenção ainda não liberada pelo YouTube."
+    },
+    {
+      "ordem": 2,
+      "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+      "titulo": "Leitura 24h · TikTok",
+      "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 117 views, 4 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,8 s dos 76 s; só 1,8% assistiram até o fim."
+    },
+    {
+      "ordem": 3,
+      "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+      "titulo": "O que o corte diz",
+      "texto": "76 s. Abre com 1 s de plateia e a apresentação do aluno (“Leonardo Castelo… 300 franquias”). O ponto curioso (“quero palestrar de graça”) só chega aos 22 s e a lição (“a melhor forma de captar cliente e investidor é palestra”) fica para o fim, dos 64 aos 76 s."
+    },
+    {
+      "ordem": 4,
+      "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+      "titulo": "Melhoria: gancho",
+      "texto": "Abrir com: “Um bilionário me disse: Thati, quero palestrar de graça.” Depois o porquê (captar investidores) e fechar na lição. Cortar a apresentação longa do aluno.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 5,
+      "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+      "titulo": "Melhoria: duração e imagem",
+      "texto": "Dá para ficar em ~40 s. Tirar os dois trechos em plano aberto com faixa borrada.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "Leitura 24h · YouTube",
+      "texto": "Postado 28/11 20h (Brasília). Leitura com 43 h no ar: 71 views, 1 curtida, 0 comentários. Retenção ainda não liberada pelo YouTube."
+    },
+    {
+      "ordem": 2,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "Leitura 24h · TikTok",
+      "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 8,3 s dos 51 s; 3,8% assistiram até o fim."
+    },
+    {
+      "ordem": 3,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "Leitura 24h · Instagram",
+      "texto": "Postado 29/11 23h17 (Brasília). Leitura com 24 h no ar: 72 views, 0 curtidas, 0 comentários, 0 compartilhamentos. Views parecidas com o C04 no Instagram (98), mas ninguém curtiu: confirma que o gancho precisa vir logo no início."
+    },
+    {
+      "ordem": 4,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "O que o corte diz",
+      "texto": "51 s. Começa em “Vamos supor, se é um médico…”, uma introdução lenta. A frase que vende a ideia (“vender sem parecer que está vendendo”) só aparece aos 47 s, no último segundo."
+    },
+    {
+      "ordem": 5,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "Melhoria: gancho",
+      "texto": "Abrir com a pergunta: “Médico não pode fazer propaganda. Então como ele vende?” ou direto com “Ele vende sem parecer que está vendendo”. Depois a explicação do CRM em uma frase.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+      "titulo": "O que funcionou",
+      "texto": "Tema com curiosidade real e exemplo concreto (médico, CRM). No TikTok foi o corte que mais segurou (8 s em média). Vale repetir a fórmula “profissão X não pode… então faz palestra”.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "Leitura 24h · YouTube",
+      "texto": "Postado 28/11 12h (Brasília). Leitura com 51 h no ar: 107 views, 0 curtidas, 0 comentários. Retenção ainda não liberada pelo YouTube."
+    },
+    {
+      "ordem": 2,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "Leitura 24h · TikTok",
+      "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 7 curtidas, 0 comentários, 0 compartilhamentos, 1 salvamento. Tempo médio assistido 4 s dos 31 s, o menor entre os cortes; ninguém assistiu até o fim."
+    },
+    {
+      "ordem": 3,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "Leitura 24h · Instagram",
+      "texto": "Postado 29/11 22h22 (Brasília). Leitura com 24 h no ar: 98 views, 1 curtida, 0 comentários, 1 compartilhamento (o primeiro do perfil no Instagram)."
+    },
+    {
+      "ordem": 4,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "O que o corte diz",
+      "texto": "31 s, o mais curto. Abre no meio da frase (“tudo é questão de técnica”). A frase-título “treine até falarem que você tem talento” aparece aos 7 s e se repete aos 15 s, o que ajuda a memorizar."
+    },
+    {
+      "ordem": 5,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "Melhoria: gancho",
+      "texto": "Abrir com a objeção que ela ouve: “Muita gente me diz: eu queria ter o seu talento.” e responder na hora com a frase-título. Ficaria com ~25 s.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+      "titulo": "O que funcionou",
+      "texto": "Duração curta e frase de efeito repetida. No TikTok teve a melhor taxa de curtidas e o único salvamento. Manter esse tamanho como padrão.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "Leitura 24h · YouTube",
+      "texto": "Postado 27/11 18h05 (Brasília). Leitura com 66 h no ar: 171 views, 5 curtidas, 0 comentários. Em média as pessoas assistiram 19 s dos 73 s (23%); só 35% das views passaram dos primeiros segundos."
+    },
+    {
+      "ordem": 2,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "Leitura 24h · Instagram",
+      "texto": "Postado 27/11 16h (Brasília). Leitura com 3 dias no ar: 76 views, 3 curtidas, 0 comentários, 0 compartilhamentos."
+    },
+    {
+      "ordem": 3,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "Leitura 24h · TikTok",
+      "texto": "Postado 27/11 18h41 (Brasília). 0 views em 3 dias: o vídeo parece travado (em análise, privado ou com alcance restrito). Conferir o status no app do TikTok.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 4,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "O que o corte diz",
+      "texto": "72 s. Abre com uma pergunta boa (“a maior parte das pessoas que tem medo de falar em público tem medo do julgamento”), mas gasta 20 s no exemplo do videogame. O dado mais forte, “as pessoas têm mais medo de falar em público do que de morrer”, só chega aos 64 s, quando quase todo mundo já saiu."
+    },
+    {
+      "ordem": 5,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "Melhoria: gancho",
+      "texto": "Abrir com: “As pessoas têm mais medo de falar em público do que de morrer.” Em seguida: “E não é medo de errar, é medo do que vão falar.” Encurtar o videogame para uma frase e fechar em ~35 s.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
+      "titulo": "Melhoria: imagem",
+      "texto": "Tirar o trecho em plano aberto com faixa borrada (por volta dos 45 s) e o quadro com a nuca de alguém da plateia na frente.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 1,
+      "grupo": "Post de teste (26/11)",
+      "titulo": "O teste foi um teaser, não um corte",
+      "texto": "O primeiro post é o teaser de 58 s da Imersão Palcos Milionários. Ele mostra o evento, mas não entrega uma lição da Thati. Os próximos posts devem ser os cortes de palestra (uma ideia forte por corte), que é o formato que o canal promete.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 2,
+      "grupo": "Post de teste (26/11)",
+      "titulo": "Gancho nos 3 primeiros segundos",
+      "texto": "O teaser abre com imagens de plateia e cidade antes de a Thati aparecer falando. Regra da produtora: o corte abre na frase mais forte, curta (até ~3 s, 7–9 palavras) e provocativa.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 3,
+      "grupo": "Post de teste (26/11)",
+      "titulo": "Sem legenda queimada no vídeo",
+      "texto": "Boa parte das pessoas assiste sem som. Os cortes da agenda devem sair com a legenda da marca dentro do vídeo.",
+      "prioridade": "Alta"
+    },
+    {
+      "ordem": 4,
+      "grupo": "Post de teste (26/11)",
+      "titulo": "YouTube no ar",
+      "texto": "O C02 foi postado no YouTube Shorts (canal de cortes) em 27/11. Agora as três redes têm o mesmo corte para comparar.",
+      "prioridade": "Feito"
+    },
+    {
+      "ordem": 5,
+      "grupo": "Post de teste (26/11)",
+      "titulo": "Texto sem a frase dela",
+      "texto": "As legendas do teste não citam a Thati porque o áudio não foi transcrito. Nos cortes, a primeira linha da legenda repete a frase do gancho.",
+      "prioridade": "Média"
+    },
+    {
+      "ordem": 6,
+      "grupo": "Formatos para testar (base da produtora)",
+      "titulo": "Cinema / trailer (estilo Diary of a CEO)",
+      "texto": "Abertura fria no meio de uma frase forte, música que cresce no problema, silêncio antes da frase mais forte e aproximação lenta na tensão.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 7,
+      "grupo": "Formatos para testar (base da produtora)",
+      "titulo": "Cinético (ritmo Hormozi)",
+      "texto": "Corte a cada 1–3 s alternando plano médio e fechado, zero ar morto, efeito curto nas trocas. Bom para dicas rápidas de venda e preço de palestra.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 8,
+      "grupo": "Formatos para testar (base da produtora)",
+      "titulo": "Título fixo no alto",
+      "texto": "Vídeo em tela cheia com o tema escrito no alto por até 10 s (ex.: “Quer cobrar mais por palestra?”). Ajuda quem chega pelo feed a entender o assunto na hora.",
+      "prioridade": "Ideia"
+    },
+    {
+      "ordem": 9,
+      "grupo": "Concorrentes",
+      "titulo": "Pesquisa de concorrentes: próxima etapa",
+      "texto": "Ainda não foi feita. Vai listar os perfis de cortes e de mentoras de palestra/oratória que mais crescem, os vídeos que viralizaram e o que dá para adaptar ao estilo da Thati.",
+      "prioridade": "Pendente"
+    }
+  ],
+  "totais": {
+    "seguidores": 6,
+    "visualizacoes": 1501,
+    "interacoes": 37,
+    "posts": 16
   }
- ],
- "cortes": [
-  {
-   "post": "teste-01",
-   "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 3,
-   "tt_views": 0,
-   "yt_views": 0
-  },
-  {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 76,
-   "tt_views": 0,
-   "yt_views": 171
-  }
- ],
- "feed": [
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-30 19:15",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
-   "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
-   "capa": "capa-C02.jpg",
-   "views": 9,
-   "curtidas": 1,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-29 23:17",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
-   "link": "https://www.instagram.com/reel/DgWT5Och6b-/",
-   "capa": "capa-C02.jpg",
-   "views": 72,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-29 22:22",
-   "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
-   "link": "https://www.instagram.com/reel/DgWNordvrTG/",
-   "capa": "capa-C02.jpg",
-   "views": 98,
-   "curtidas": 1,
-   "comentarios": 0,
-   "compart": 1
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
-   "capa": "capa-C02.jpg",
-   "views": 129,
-   "curtidas": 7,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
-   "capa": "capa-C02.jpg",
-   "views": 129,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
-   "capa": "capa-C02.jpg",
-   "views": 117,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "Quanto ganha um palestrante iniciante? 💰",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
-   "capa": "capa-C02.jpg",
-   "views": 118,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-29 20:00",
-   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/05bDwi3T2Fo",
-   "capa": "capa-C02.jpg",
-   "views": 367,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-29 12:00",
-   "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/pDhUWrwC38Y",
-   "capa": "capa-C02.jpg",
-   "views": 47,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-28 20:00",
-   "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/yro-NOevD_k",
-   "capa": "capa-C02.jpg",
-   "views": 71,
-   "curtidas": 1,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-28 12:00",
-   "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
-   "capa": "capa-C02.jpg",
-   "views": 107,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-11-27 21:05",
-   "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
-   "capa": "capa-C02.jpg",
-   "views": 171,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-27 18:41",
-   "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
-   "capa": "capa-C02.jpg",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-27 16:00",
-   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤",
-   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
-   "capa": "capa-C02.jpg",
-   "views": 76,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-27 02:05",
-   "texto": "Por dentro da Imersão Palcos Milionários 🎤",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712666515132222738",
-   "capa": "capa-teste-01.jpg",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-27 02:04",
-   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
-   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
-   "capa": "capa-teste-01.jpg",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0
-  }
- ],
- "base": [],
- "analise": [
-  {
-   "ordem": 1,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Abra na frase mais forte",
-   "texto": "Em todos os cortes a frase de impacto chega tarde: C02 aos 64 s, C06 aos 47 s, C07 aos 22 s, C08 aos 17 s, C04 aos 7 s. No TikTok as pessoas ficam em média de 4 a 8 s; no YouTube, de 15 a 19 s. A frase mais forte do corte tem que ser a primeira coisa que se ouve.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 2,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Sem plano aberto com faixa borrada",
-   "texto": "Trechos gravados na horizontal (plateia, palco de longe) entram como uma faixa pequena com fundo borrado em cima e embaixo, e a Thati fica minúscula no celular (C02, C07 e os 5 primeiros segundos do C08). Usar só plano médio ou fechado vertical, ou recortar o plano aberto.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 3,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Cortes de 25 a 40 segundos",
-   "texto": "C02 (72 s) e C07 (76 s) contam a ideia e depois um exemplo longo. A ideia cabe em 30–40 s: tirar repetições e encurtar histórias (ex.: o videogame no C02, a apresentação do aluno no C07).",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 4,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Começar limpo",
-   "texto": "Não abrir no meio da frase (C04 começa em “tudo é questão de técnica”) nem com imagem da plateia (C07 abre 1 s na plateia). O primeiro quadro já é a Thati falando a frase do gancho.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 5,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Título fixo no alto",
-   "texto": "Nenhum corte tem o tema escrito no alto da tela. Colocar o título curto (até 7 palavras) nos primeiros 3–5 s, ex.: “Ela cobra R$ 60 mil por palestra”.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Legenda maior",
-   "texto": "A legenda queimada está pequena (1 a 3 palavras, letra fina, no meio da tela). Aumentar o tamanho e o contraste para ler no celular sem som.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 7,
-   "grupo": "Regras para os próximos cortes (feedback 24h)",
-   "titulo": "Fechar pedindo comentário",
-   "texto": "Zero comentários em todos os posts. Terminar o vídeo e a legenda com uma pergunta simples (ex.: “Você cobraria quanto pela sua primeira palestra?”) em vez de mandar para o direct ou prometer algo que o corte não mostra (C08).",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "Leitura 24h · YouTube",
-   "texto": "Postado 29/11 20h (Brasília). Leitura com 26 h no ar: 361 views, 2 curtidas, 0 comentários. É o corte com mais views do canal no YouTube. Retenção ainda não liberada pelo YouTube."
-  },
-  {
-   "ordem": 2,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "Leitura 24h · TikTok",
-   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 118 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,6 s dos 35 s; 5,3% assistiram até o fim (a melhor taxa entre os cortes no TikTok)."
-  },
-  {
-   "ordem": 3,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "O que o corte diz",
-   "texto": "35 s. Abre em plano aberto com faixa borrada (palco de longe, Thati pequena) nos primeiros 5 s, falando “geralmente o palestrante iniciante… não é experiente”. A frase mais forte, “eu recebo R$ 60 mil por hora de palestra”, só chega aos 17 s. Fecha com uma promessa (“vou mostrar pra vocês exatamente o que eu faço”) que o corte não cumpre. Sem título no alto; legenda pequena no meio da tela."
-  },
-  {
-   "ordem": 4,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "Melhoria: gancho",
-   "texto": "Abrir direto no plano fechado com: “Eu cobro R$ 60 mil por hora de palestra. Um iniciante cobra R$ 5 mil.” Depois a média do mercado (R$ 15 mil). Cortar o plano aberto do início.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 5,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "Melhoria: final",
-   "texto": "Trocar a promessa do fim (“vou mostrar pra vocês…”) por uma pergunta: “Quanto você cobraria pela sua primeira palestra?” Assim o corte fecha completo e puxa comentário.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
-   "titulo": "O que funcionou",
-   "texto": "Tema dinheiro com números concretos (R$ 5 mil, R$ 15 mil, R$ 60 mil) no título e na fala, e duração curta. Melhor resultado no YouTube e melhor taxa de vídeo completo no TikTok. Vale repetir títulos com valor em reais.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
-   "titulo": "Leitura 24h · YouTube",
-   "texto": "Postado 29/11 12h (Brasília). Leitura com 27 h no ar: 35 views, 2 curtidas, 0 comentários, 0 inscritos. Foi o corte mais fraco no YouTube. Retenção ainda não liberada pelo YouTube."
-  },
-  {
-   "ordem": 2,
-   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
-   "titulo": "Leitura 24h · TikTok",
-   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 117 views, 4 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,8 s dos 76 s; só 1,8% assistiram até o fim."
-  },
-  {
-   "ordem": 3,
-   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
-   "titulo": "O que o corte diz",
-   "texto": "76 s. Abre com 1 s de plateia e a apresentação do aluno (“Leonardo Castelo… 300 franquias”). O ponto curioso (“quero palestrar de graça”) só chega aos 22 s e a lição (“a melhor forma de captar cliente e investidor é palestra”) fica para o fim, dos 64 aos 76 s."
-  },
-  {
-   "ordem": 4,
-   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
-   "titulo": "Melhoria: gancho",
-   "texto": "Abrir com: “Um bilionário me disse: Thati, quero palestrar de graça.” Depois o porquê (captar investidores) e fechar na lição. Cortar a apresentação longa do aluno.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 5,
-   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
-   "titulo": "Melhoria: duração e imagem",
-   "texto": "Dá para ficar em ~40 s. Tirar os dois trechos em plano aberto com faixa borrada.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "Leitura 24h · YouTube",
-   "texto": "Postado 28/11 20h (Brasília). Leitura com 43 h no ar: 71 views, 1 curtida, 0 comentários. Retenção ainda não liberada pelo YouTube."
-  },
-  {
-   "ordem": 2,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "Leitura 24h · TikTok",
-   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 8,3 s dos 51 s; 3,8% assistiram até o fim."
-  },
-  {
-   "ordem": 3,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "Leitura 24h · Instagram",
-   "texto": "Postado 29/11 23h17 (Brasília). Leitura com 24 h no ar: 72 views, 0 curtidas, 0 comentários, 0 compartilhamentos. Views parecidas com o C04 no Instagram (98), mas ninguém curtiu: confirma que o gancho precisa vir logo no início."
-  },
-  {
-   "ordem": 4,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "O que o corte diz",
-   "texto": "51 s. Começa em “Vamos supor, se é um médico…”, uma introdução lenta. A frase que vende a ideia (“vender sem parecer que está vendendo”) só aparece aos 47 s, no último segundo."
-  },
-  {
-   "ordem": 5,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "Melhoria: gancho",
-   "texto": "Abrir com a pergunta: “Médico não pode fazer propaganda. Então como ele vende?” ou direto com “Ele vende sem parecer que está vendendo”. Depois a explicação do CRM em uma frase.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
-   "titulo": "O que funcionou",
-   "texto": "Tema com curiosidade real e exemplo concreto (médico, CRM). No TikTok foi o corte que mais segurou (8 s em média). Vale repetir a fórmula “profissão X não pode… então faz palestra”.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "Leitura 24h · YouTube",
-   "texto": "Postado 28/11 12h (Brasília). Leitura com 51 h no ar: 107 views, 0 curtidas, 0 comentários. Retenção ainda não liberada pelo YouTube."
-  },
-  {
-   "ordem": 2,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "Leitura 24h · TikTok",
-   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 7 curtidas, 0 comentários, 0 compartilhamentos, 1 salvamento. Tempo médio assistido 4 s dos 31 s, o menor entre os cortes; ninguém assistiu até o fim."
-  },
-  {
-   "ordem": 3,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "Leitura 24h · Instagram",
-   "texto": "Postado 29/11 22h22 (Brasília). Leitura com 24 h no ar: 98 views, 1 curtida, 0 comentários, 1 compartilhamento (o primeiro do perfil no Instagram)."
-  },
-  {
-   "ordem": 4,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "O que o corte diz",
-   "texto": "31 s, o mais curto. Abre no meio da frase (“tudo é questão de técnica”). A frase-título “treine até falarem que você tem talento” aparece aos 7 s e se repete aos 15 s, o que ajuda a memorizar."
-  },
-  {
-   "ordem": 5,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "Melhoria: gancho",
-   "texto": "Abrir com a objeção que ela ouve: “Muita gente me diz: eu queria ter o seu talento.” e responder na hora com a frase-título. Ficaria com ~25 s.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
-   "titulo": "O que funcionou",
-   "texto": "Duração curta e frase de efeito repetida. No TikTok teve a melhor taxa de curtidas e o único salvamento. Manter esse tamanho como padrão.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "Leitura 24h · YouTube",
-   "texto": "Postado 27/11 18h05 (Brasília). Leitura com 66 h no ar: 171 views, 5 curtidas, 0 comentários. Em média as pessoas assistiram 19 s dos 73 s (23%); só 35% das views passaram dos primeiros segundos."
-  },
-  {
-   "ordem": 2,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "Leitura 24h · Instagram",
-   "texto": "Postado 27/11 16h (Brasília). Leitura com 3 dias no ar: 76 views, 3 curtidas, 0 comentários, 0 compartilhamentos."
-  },
-  {
-   "ordem": 3,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "Leitura 24h · TikTok",
-   "texto": "Postado 27/11 18h41 (Brasília). 0 views em 3 dias: o vídeo parece travado (em análise, privado ou com alcance restrito). Conferir o status no app do TikTok.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 4,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "O que o corte diz",
-   "texto": "72 s. Abre com uma pergunta boa (“a maior parte das pessoas que tem medo de falar em público tem medo do julgamento”), mas gasta 20 s no exemplo do videogame. O dado mais forte, “as pessoas têm mais medo de falar em público do que de morrer”, só chega aos 64 s, quando quase todo mundo já saiu."
-  },
-  {
-   "ordem": 5,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "Melhoria: gancho",
-   "texto": "Abrir com: “As pessoas têm mais medo de falar em público do que de morrer.” Em seguida: “E não é medo de errar, é medo do que vão falar.” Encurtar o videogame para uma frase e fechar em ~35 s.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Feedback 24h · C02 — Seu medo não é de fracassar",
-   "titulo": "Melhoria: imagem",
-   "texto": "Tirar o trecho em plano aberto com faixa borrada (por volta dos 45 s) e o quadro com a nuca de alguém da plateia na frente.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 1,
-   "grupo": "Post de teste (26/11)",
-   "titulo": "O teste foi um teaser, não um corte",
-   "texto": "O primeiro post é o teaser de 58 s da Imersão Palcos Milionários. Ele mostra o evento, mas não entrega uma lição da Thati. Os próximos posts devem ser os cortes de palestra (uma ideia forte por corte), que é o formato que o canal promete.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 2,
-   "grupo": "Post de teste (26/11)",
-   "titulo": "Gancho nos 3 primeiros segundos",
-   "texto": "O teaser abre com imagens de plateia e cidade antes de a Thati aparecer falando. Regra da produtora: o corte abre na frase mais forte, curta (até ~3 s, 7–9 palavras) e provocativa.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 3,
-   "grupo": "Post de teste (26/11)",
-   "titulo": "Sem legenda queimada no vídeo",
-   "texto": "Boa parte das pessoas assiste sem som. Os cortes da agenda devem sair com a legenda da marca dentro do vídeo.",
-   "prioridade": "Alta"
-  },
-  {
-   "ordem": 4,
-   "grupo": "Post de teste (26/11)",
-   "titulo": "YouTube no ar",
-   "texto": "O C02 foi postado no YouTube Shorts (canal de cortes) em 27/11. Agora as três redes têm o mesmo corte para comparar.",
-   "prioridade": "Feito"
-  },
-  {
-   "ordem": 5,
-   "grupo": "Post de teste (26/11)",
-   "titulo": "Texto sem a frase dela",
-   "texto": "As legendas do teste não citam a Thati porque o áudio não foi transcrito. Nos cortes, a primeira linha da legenda repete a frase do gancho.",
-   "prioridade": "Média"
-  },
-  {
-   "ordem": 6,
-   "grupo": "Formatos para testar (base da produtora)",
-   "titulo": "Cinema / trailer (estilo Diary of a CEO)",
-   "texto": "Abertura fria no meio de uma frase forte, música que cresce no problema, silêncio antes da frase mais forte e aproximação lenta na tensão.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 7,
-   "grupo": "Formatos para testar (base da produtora)",
-   "titulo": "Cinético (ritmo Hormozi)",
-   "texto": "Corte a cada 1–3 s alternando plano médio e fechado, zero ar morto, efeito curto nas trocas. Bom para dicas rápidas de venda e preço de palestra.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 8,
-   "grupo": "Formatos para testar (base da produtora)",
-   "titulo": "Título fixo no alto",
-   "texto": "Vídeo em tela cheia com o tema escrito no alto por até 10 s (ex.: “Quer cobrar mais por palestra?”). Ajuda quem chega pelo feed a entender o assunto na hora.",
-   "prioridade": "Ideia"
-  },
-  {
-   "ordem": 9,
-   "grupo": "Concorrentes",
-   "titulo": "Pesquisa de concorrentes: próxima etapa",
-   "texto": "Ainda não foi feita. Vai listar os perfis de cortes e de mentoras de palestra/oratória que mais crescem, os vídeos que viralizaram e o que dá para adaptar ao estilo da Thati.",
-   "prioridade": "Pendente"
-  }
- ],
- "totais": {
-  "seguidores": 6,
-  "visualizacoes": 1501,
-  "interacoes": 37,
-  "posts": 16
- }
 }
