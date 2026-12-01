@@ -95,6 +95,17 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .item b { display:block; margin:8px 0 6px; font-size:14px; color:#fff; }
 .item p { margin:0; font-size:13px; line-height:1.45; color:#c9d6ec; }
 h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:uppercase; color: var(--ou); margin: 20px 0 10px; }
+.fichas { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap:12px; }
+.ficha { border:1px solid var(--ln); border-top:3px solid var(--ou); border-radius:12px; padding:14px; background: rgba(5,10,22,.8); display:flex; flex-direction:column; gap:10px; min-width:0; }
+.ficha .topo { display:flex; justify-content:space-between; gap:8px; font: 600 10.5px var(--mono); letter-spacing:.18em; text-transform:uppercase; color: var(--ou); }
+.ficha .topo span { color: var(--mu); letter-spacing:.06em; text-align:right; }
+.ficha h4 { margin:0; font-size:15px; color:#fff; line-height:1.3; }
+.ficha dl { margin:0; display:grid; gap:8px; }
+.ficha dt { font: 600 10px var(--mono); letter-spacing:.18em; text-transform:uppercase; color: var(--tt); }
+.ficha dd { margin:2px 0 0; font-size:13px; line-height:1.45; color:#c9d6ec; overflow-wrap:anywhere; }
+.ficha dd.leg { white-space:pre-wrap; font: 12px/1.5 var(--mono); background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
+.ficha ul { margin:0; padding-left:18px; font-size:12.5px; line-height:1.45; color:#c9d6ec; }
+.ficha .copiar { align-self:flex-start; font: 600 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; border-radius:999px; cursor:pointer; color:#04060d; background: var(--ou); border:0; }
 .vazio { color: var(--mu); text-align:center; padding:24px; font: 13px var(--mono); }
 .rodape { margin-top:16px; color: var(--mu); font: 11.5px var(--mono); }
 @media (prefers-reduced-motion: reduce) { .radar::after, .pulso, .fita span { animation:none; } }
@@ -120,6 +131,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <button class="aba" role="tab" aria-selected="false" data-aba="posts">Posts · 3 redes</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="base">Crescimento</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="analise">Análise · melhorias</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="proximos">Próximos cortes · ajustes</button>
   </div>
 
   <section class="painel" data-painel="geral">
@@ -154,6 +166,12 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   <section class="painel" data-painel="analise" hidden>
     <p class="lead">O que melhorar nos próximos cortes, formatos para testar e ideias de concorrentes. Atualizado pelo Claude a cada rodada de posts.</p>
     <div id="analise"></div>
+  </section>
+
+  <section class="painel" data-painel="proximos" hidden>
+    <p class="lead">Ficha de edição de cada próximo corte, com as regras do feedback 24h já aplicadas. Atualizada todo dia pelo Claude.</p>
+    <p class="rodape" id="aj-nota"></p>
+    <div class="fichas" id="fichas"><div class="vazio">Carregando as fichas…</div></div>
   </section>
 
   <p class="rodape">Números do Instagram e TikTok (Supermetrics) e do YouTube (Windsor.ai), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
@@ -276,6 +294,34 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     }
   }
 
+  let AJ = null, ajVersao = '';
+  function fichas() {
+    const el = $('#fichas'); el.replaceChildren();
+    const d = new Date(AJ.atualizado);
+    $('#aj-nota').textContent = (AJ.nota || '') + (isNaN(d) ? '' : ' Fichas de ' + d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) + '.');
+    const lista = [...(AJ.fichas || [])].sort((a, b) => (+a.ordem || 0) - (+b.ordem || 0));
+    if (!lista.length) { el.append(mk('div', 'vazio', 'Nenhuma ficha ainda.')); return; }
+    for (const f of lista) {
+      const c = mk('article', 'ficha');
+      const topo = mk('div', 'topo', f.id || ''); topo.append(mk('span', null, [f.status, f.video].filter(Boolean).join(' · '))); c.append(topo, mk('h4', null, f.titulo || ''));
+      const dl = mk('dl');
+      for (const [k, r, cls] of [['titulo_alto', 'Título fixo no alto'], ['gancho', 'Gancho (primeiros 3 s)'], ['duracao', 'Duração'], ['pergunta_final', 'Fechar com a pergunta'], ['legenda', 'Legenda pronta', 'leg'], ['base', 'Por quê']]) {
+        if (!f[k]) continue; dl.append(mk('dt', null, r), mk('dd', cls || null, f[k]));
+      }
+      c.append(dl);
+      if (Array.isArray(f.checklist) && f.checklist.length) { const ul = mk('ul'); for (const x of f.checklist) ul.append(mk('li', null, x)); c.append(ul); }
+      if (f.legenda && navigator.clipboard) { const b = mk('button', 'copiar', 'Copiar legenda'); b.type = 'button'; b.addEventListener('click', () => navigator.clipboard.writeText(f.legenda).then(() => { b.textContent = 'Copiada ✓'; setTimeout(() => (b.textContent = 'Copiar legenda'), 1800); }).catch(() => {})); c.append(b); }
+      el.append(c);
+    }
+  }
+  async function carregaAjustes() {
+    try {
+      const r = await fetch('ajustes.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status);
+      const novo = await r.json(); const v = JSON.stringify(novo);
+      if (v !== ajVersao) { ajVersao = v; AJ = novo; fichas(); }
+    } catch (e) { if (!AJ) $('#fichas').replaceChildren(mk('div', 'vazio', 'As fichas ainda não foram geradas.')); }
+  }
+
   function resumo() {
     const el = $('#resumo'); el.replaceChildren(); const t = D.totais || {};
     const b = (s) => mk('b', null, s);
@@ -312,6 +358,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   let w = innerWidth; addEventListener('resize', () => { if (D && Math.abs(innerWidth - w) > 40) { w = innerWidth; barras(); linhas(); } });
   setInterval(() => { if (!document.hidden) $('#relogio').textContent = 'agora ' + new Date().toLocaleTimeString('pt-BR'); }, 1000);
   carrega(); setInterval(() => { if (!document.hidden) carrega(); }, 60000);
+  carregaAjustes(); setInterval(() => { if (!document.hidden) carregaAjustes(); }, 300000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) carrega(); });
 })();
 </script>
