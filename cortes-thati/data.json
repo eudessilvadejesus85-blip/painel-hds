@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-01T01:33:06Z",
+ "atualizado": "2026-12-01T02:30:00Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
    "visualizacoes": 252,
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "compartilhamentos": 1,
    "posts": 5
@@ -56,7 +56,7 @@
    "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
    "capa": "capa-C02.jpg",
    "views": 3,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0
   },
@@ -363,18 +363,24 @@
   {
    "ordem": 3,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+   "titulo": "Leitura 24h · Instagram",
+   "texto": "Postado 29/11 23h17 (Brasília). Leitura com 24 h no ar: 72 views, 0 curtidas, 0 comentários, 0 compartilhamentos. Views parecidas com o C04 no Instagram (98), mas ninguém curtiu: confirma que o gancho precisa vir logo no início."
+  },
+  {
+   "ordem": 4,
+   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "O que o corte diz",
    "texto": "51 s. Começa em “Vamos supor, se é um médico…”, uma introdução lenta. A frase que vende a ideia (“vender sem parecer que está vendendo”) só aparece aos 47 s, no último segundo."
   },
   {
-   "ordem": 4,
+   "ordem": 5,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "Melhoria: gancho",
    "texto": "Abrir com a pergunta: “Médico não pode fazer propaganda. Então como ele vende?” ou direto com “Ele vende sem parecer que está vendendo”. Depois a explicação do CRM em uma frase.",
    "prioridade": "Alta"
   },
   {
-   "ordem": 5,
+   "ordem": 6,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "O que funcionou",
    "texto": "Tema com curiosidade real e exemplo concreto (médico, CRM). No TikTok foi o corte que mais segurou (8 s em média). Vale repetir a fórmula “profissão X não pode… então faz palestra”.",
