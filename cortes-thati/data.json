@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T00:29:25Z",
+ "atualizado": "2026-12-01T01:33:06Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,7 +25,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 750,
+   "visualizacoes": 751,
    "curtidas": 10,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -143,7 +143,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "capa-C02.jpg",
-   "views": 40,
+   "views": 41,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -232,7 +232,7 @@
    "ordem": 1,
    "grupo": "Regras para os próximos cortes (feedback 24h)",
    "titulo": "Abra na frase mais forte",
-   "texto": "Em todos os cortes a frase de impacto chega tarde: C02 aos 64 s, C06 aos 47 s, C07 aos 22 s, C04 aos 7 s. No TikTok as pessoas ficam em média de 4 a 8 s; no YouTube, 19 s. A frase mais forte do corte tem que ser a primeira coisa que se ouve.",
+   "texto": "Em todos os cortes a frase de impacto chega tarde: C02 aos 64 s, C06 aos 47 s, C07 aos 22 s, C08 aos 17 s, C04 aos 7 s. No TikTok as pessoas ficam em média de 4 a 8 s; no YouTube, de 15 a 19 s. A frase mais forte do corte tem que ser a primeira coisa que se ouve.",
    "prioridade": "Alta"
   },
   {
@@ -274,7 +274,46 @@
    "ordem": 7,
    "grupo": "Regras para os próximos cortes (feedback 24h)",
    "titulo": "Fechar pedindo comentário",
-   "texto": "Zero comentários em todos os posts. Terminar o vídeo e a legenda com uma pergunta simples (ex.: “Você cobraria quanto pela sua primeira palestra?”) em vez de mandar para o direct.",
+   "texto": "Zero comentários em todos os posts. Terminar o vídeo e a legenda com uma pergunta simples (ex.: “Você cobraria quanto pela sua primeira palestra?”) em vez de mandar para o direct ou prometer algo que o corte não mostra (C08).",
+   "prioridade": "Ideia"
+  },
+  {
+   "ordem": 1,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "Leitura 24h · YouTube",
+   "texto": "Postado 29/11 20h (Brasília). Leitura com 26 h no ar: 361 views, 2 curtidas, 0 comentários. É o corte com mais views do canal no YouTube. Retenção ainda não liberada pelo YouTube."
+  },
+  {
+   "ordem": 2,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "Leitura 24h · TikTok",
+   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 118 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,6 s dos 35 s; 5,3% assistiram até o fim (a melhor taxa entre os cortes no TikTok)."
+  },
+  {
+   "ordem": 3,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "O que o corte diz",
+   "texto": "35 s. Abre em plano aberto com faixa borrada (palco de longe, Thati pequena) nos primeiros 5 s, falando “geralmente o palestrante iniciante… não é experiente”. A frase mais forte, “eu recebo R$ 60 mil por hora de palestra”, só chega aos 17 s. Fecha com uma promessa (“vou mostrar pra vocês exatamente o que eu faço”) que o corte não cumpre. Sem título no alto; legenda pequena no meio da tela."
+  },
+  {
+   "ordem": 4,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "Melhoria: gancho",
+   "texto": "Abrir direto no plano fechado com: “Eu cobro R$ 60 mil por hora de palestra. Um iniciante cobra R$ 5 mil.” Depois a média do mercado (R$ 15 mil). Cortar o plano aberto do início.",
+   "prioridade": "Alta"
+  },
+  {
+   "ordem": 5,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "Melhoria: final",
+   "texto": "Trocar a promessa do fim (“vou mostrar pra vocês…”) por uma pergunta: “Quanto você cobraria pela sua primeira palestra?” Assim o corte fecha completo e puxa comentário.",
+   "prioridade": "Média"
+  },
+  {
+   "ordem": 6,
+   "grupo": "Feedback 24h · C08 — Quanto ganha um palestrante iniciante",
+   "titulo": "O que funcionou",
+   "texto": "Tema dinheiro com números concretos (R$ 5 mil, R$ 15 mil, R$ 60 mil) no título e na fala, e duração curta. Melhor resultado no YouTube e melhor taxa de vídeo completo no TikTok. Vale repetir títulos com valor em reais.",
    "prioridade": "Ideia"
   },
   {
@@ -286,18 +325,24 @@
   {
    "ordem": 2,
    "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
+   "titulo": "Leitura 24h · TikTok",
+   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 117 views, 4 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 7,8 s dos 76 s; só 1,8% assistiram até o fim."
+  },
+  {
+   "ordem": 3,
+   "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
    "titulo": "O que o corte diz",
    "texto": "76 s. Abre com 1 s de plateia e a apresentação do aluno (“Leonardo Castelo… 300 franquias”). O ponto curioso (“quero palestrar de graça”) só chega aos 22 s e a lição (“a melhor forma de captar cliente e investidor é palestra”) fica para o fim, dos 64 aos 76 s."
   },
   {
-   "ordem": 3,
+   "ordem": 4,
    "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
    "titulo": "Melhoria: gancho",
    "texto": "Abrir com: “Um bilionário me disse: Thati, quero palestrar de graça.” Depois o porquê (captar investidores) e fechar na lição. Cortar a apresentação longa do aluno.",
    "prioridade": "Alta"
   },
   {
-   "ordem": 4,
+   "ordem": 5,
    "grupo": "Feedback 24h · C07 — Bilionário que quer palestrar de graça",
    "titulo": "Melhoria: duração e imagem",
    "texto": "Dá para ficar em ~40 s. Tirar os dois trechos em plano aberto com faixa borrada.",
@@ -312,18 +357,24 @@
   {
    "ordem": 2,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
+   "titulo": "Leitura 24h · TikTok",
+   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 5 curtidas, 0 comentários, 0 compartilhamentos. Tempo médio assistido 8,3 s dos 51 s; 3,8% assistiram até o fim."
+  },
+  {
+   "ordem": 3,
+   "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "O que o corte diz",
    "texto": "51 s. Começa em “Vamos supor, se é um médico…”, uma introdução lenta. A frase que vende a ideia (“vender sem parecer que está vendendo”) só aparece aos 47 s, no último segundo."
   },
   {
-   "ordem": 3,
+   "ordem": 4,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "Melhoria: gancho",
    "texto": "Abrir com a pergunta: “Médico não pode fazer propaganda. Então como ele vende?” ou direto com “Ele vende sem parecer que está vendendo”. Depois a explicação do CRM em uma frase.",
    "prioridade": "Alta"
   },
   {
-   "ordem": 4,
+   "ordem": 5,
    "grupo": "Feedback 24h · C06 — Médico não pode fazer propaganda",
    "titulo": "O que funcionou",
    "texto": "Tema com curiosidade real e exemplo concreto (médico, CRM). No TikTok foi o corte que mais segurou (8 s em média). Vale repetir a fórmula “profissão X não pode… então faz palestra”.",
@@ -338,18 +389,30 @@
   {
    "ordem": 2,
    "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+   "titulo": "Leitura 24h · TikTok",
+   "texto": "Postado 29/11 22h21 (Brasília). Leitura com 24 h no ar: 129 views, 7 curtidas, 0 comentários, 0 compartilhamentos, 1 salvamento. Tempo médio assistido 4 s dos 31 s, o menor entre os cortes; ninguém assistiu até o fim."
+  },
+  {
+   "ordem": 3,
+   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
+   "titulo": "Leitura 24h · Instagram",
+   "texto": "Postado 29/11 22h22 (Brasília). Leitura com 24 h no ar: 98 views, 1 curtida, 0 comentários, 1 compartilhamento (o primeiro do perfil no Instagram)."
+  },
+  {
+   "ordem": 4,
+   "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
    "titulo": "O que o corte diz",
    "texto": "31 s, o mais curto. Abre no meio da frase (“tudo é questão de técnica”). A frase-título “treine até falarem que você tem talento” aparece aos 7 s e se repete aos 15 s, o que ajuda a memorizar."
   },
   {
-   "ordem": 3,
+   "ordem": 5,
    "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
    "titulo": "Melhoria: gancho",
    "texto": "Abrir com a objeção que ela ouve: “Muita gente me diz: eu queria ter o seu talento.” e responder na hora com a frase-título. Ficaria com ~25 s.",
    "prioridade": "Alta"
   },
   {
-   "ordem": 4,
+   "ordem": 6,
    "grupo": "Feedback 24h · C04 — Treine até falarem que você tem talento",
    "titulo": "O que funcionou",
    "texto": "Duração curta e frase de efeito repetida. No TikTok teve a melhor taxa de curtidas e o único salvamento. Manter esse tamanho como padrão.",
@@ -460,7 +523,7 @@
  ],
  "totais": {
   "seguidores": 6,
-  "visualizacoes": 1480,
+  "visualizacoes": 1496,
   "interacoes": 36,
   "posts": 16
  }
