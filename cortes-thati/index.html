@@ -57,6 +57,8 @@ h2 { font: 600 11.5px/1 var(--mono); letter-spacing:.3em; text-transform:upperca
 h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, rgba(231,194,125,.55), transparent); }
 .canal h3 { margin:0; display:flex; justify-content:space-between; align-items:center; font-size:15px; font-weight:600; }
 .canal h3 small { font: 500 11px var(--mono); color: var(--mu); }
+.canal h3 a.perfil { font: 500 11px var(--mono); color: var(--mu); text-decoration: none; border-bottom: 1px dotted currentColor; }
+.canal h3 a.perfil:hover, .canal h3 a.perfil:focus-visible { color: var(--c); }
 .mini { display:grid; grid-template-columns: repeat(3,1fr); gap:6px; margin-top:12px; }
 .mini div { background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
 .mini b { display:block; font: 600 16px var(--mono); color:#fff; font-variant-numeric: tabular-nums; }
@@ -182,7 +184,12 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
       for (const c of D.canais) {
         const cor = cores[c.canal];
         const card = mk('div', 'card canal'); card.style.setProperty('--c', cor); card.dataset.canal = c.canal;
-        const h = mk('h3', null, c.canal); h.append(mk('small', null, c.perfil || '')); card.append(h);
+        const h = mk('h3', null, c.canal);
+        const user = (c.perfil || '').replace(/^@/, '');
+        const url = c.url || (user && { Instagram: 'https://www.instagram.com/' + user + '/', TikTok: 'https://www.tiktok.com/@' + user, YouTube: 'https://www.youtube.com/@' + user }[c.canal]);
+        if (url) { const a = mk('a', 'perfil', c.perfil); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Abrir o perfil no ' + c.canal; h.append(a); }
+        else h.append(mk('small', null, c.perfil || ''));
+        card.append(h);
         const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos' : 'seguidores'));
         const mini = mk('div', 'mini');
         for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
