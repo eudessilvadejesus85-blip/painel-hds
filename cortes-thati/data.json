@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-01T18:28:00Z",
+ "atualizado": "2026-12-01T19:30:00Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 265,
+   "visualizacoes": 267,
    "curtidas": 5,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -55,7 +55,7 @@
    "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
    "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
    "capa": "capa-C02.jpg",
-   "views": 14,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -529,7 +529,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1520,
+  "visualizacoes": 1533,
   "interacoes": 37,
   "posts": 16
  }
