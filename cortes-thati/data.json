@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-02T18:05:19Z",
+ "atualizado": "2026-12-02T19:05:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 302,
+   "visualizacoes": 308,
    "curtidas": 9,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 571,
+   "visualizacoes": 583,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -43,7 +43,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 100,
+   "ig_views": 101,
    "tt_views": 129,
    "yt_views": 107
   },
@@ -72,14 +72,14 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 23,
-   "tt_views": 57,
+   "tt_views": 63,
    "yt_views": 0
   },
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 6,
-   "tt_views": 21,
+   "ig_views": 11,
+   "tt_views": 27,
    "yt_views": 0
   },
   {
@@ -97,7 +97,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 6,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -108,7 +108,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 21,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -130,7 +130,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 57,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -138,7 +138,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-02 06:00",
-   "texto": "Pobreza não é sobre dinheiro",
+   "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/YR_Qq1oE7bY",
    "capa": "thumbs/C34.jpg",
    "views": 0,
@@ -185,7 +185,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 100,
+   "views": 101,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1
@@ -237,7 +237,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
-   "texto": "Quanto ganha um palestrante iniciante",
+   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
    "views": 386,
@@ -248,7 +248,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 12:00",
-   "texto": "Por que esse bilionário palestra de graça",
+   "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
    "views": 50,
@@ -259,7 +259,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 20:00",
-   "texto": "A propaganda que não parece propaganda",
+   "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "thumbs/C06.jpg",
    "views": 72,
@@ -270,7 +270,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 12:00",
-   "texto": "Treine até falarem que você tem talento",
+   "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "thumbs/C04.jpg",
    "views": 107,
@@ -281,7 +281,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-27 20:31",
-   "texto": "Por que você tem medo de falar em público?",
+   "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "thumbs/C02.jpg",
    "views": 171,
@@ -626,7 +626,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1659,
+  "visualizacoes": 1677,
   "interacoes": 41,
   "posts": 21
  }
