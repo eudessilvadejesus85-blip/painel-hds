@@ -13,7 +13,7 @@
    "quando": "2026-12-02T06:00"
   },
   {
-   "id": "C32",
+   "id": "C35",
    "quando": "2026-12-02T12:00"
   },
   {
@@ -23,10 +23,6 @@
   {
    "id": "C03",
    "quando": "2026-12-03T06:00"
-  },
-  {
-   "id": "C35",
-   "quando": "2026-12-03T12:00"
   },
   {
    "id": "C01",
@@ -95,5 +91,11 @@
  ],
  "titulo_yt_especial": {
   "C05": "O medo de falar em público tem outra causa | Thati Deandhela #shorts"
- }
+ },
+ "em_ajuste": {
+  "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Thati) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00."
+ },
+ "vagas": [
+  "2026-12-03T12:00"
+ ]
 }
