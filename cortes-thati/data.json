@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:45:00Z",
+ "atualizado": "2026-12-02T14:10:18Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 515,
+   "visualizacoes": 516,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -72,7 +72,7 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 22,
-   "tt_views": 22,
+   "tt_views": 23,
    "yt_views": 0
   },
   {
@@ -87,7 +87,7 @@
   {
    "rede": "Instagram",
    "quando": "2026-12-02 06:06",
-   "texto": "Palestrante quebrado falando de prosperidade é falta de ética? 💰",
+   "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
    "link": "https://www.instagram.com/reel/DgcMUdAPEkT/",
    "capa": "thumbs/C34.jpg",
    "views": 22,
@@ -101,7 +101,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -164,22 +164,11 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "Quanto ganha um palestrante iniciante? 💰",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
-   "capa": "thumbs/C08.jpg",
-   "views": 118,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
-   "capa": "thumbs/C07.jpg",
-   "views": 117,
-   "curtidas": 4,
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+   "capa": "thumbs/C04.jpg",
+   "views": 129,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0
   },
@@ -197,11 +186,22 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
-   "capa": "thumbs/C04.jpg",
-   "views": 129,
-   "curtidas": 7,
+   "texto": "Quanto ganha um palestrante iniciante? 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+   "capa": "thumbs/C08.jpg",
+   "views": 118,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+   "capa": "thumbs/C07.jpg",
+   "views": 117,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0
   },
@@ -274,7 +274,7 @@
   {
    "rede": "Instagram",
    "quando": "2026-11-27 16:00",
-   "texto": "Você não tem medo de errar. Você tem medo do que vão falar. 🎤",
+   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤 Por que falar em público assusta mais do que morrer.",
    "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
    "capa": "thumbs/C02.jpg",
    "views": 76,
@@ -597,7 +597,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1596,
+  "visualizacoes": 1597,
   "interacoes": 40,
   "posts": 19
  }
