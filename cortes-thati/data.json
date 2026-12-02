@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-02T15:05:28Z",
+ "atualizado": "2026-12-02T16:05:19Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 295,
+   "visualizacoes": 296,
    "curtidas": 8,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "posts": 7
+   "posts": 8
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 528,
+   "visualizacoes": 541,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 6
+   "posts": 7
   },
   {
    "canal": "YouTube",
@@ -71,8 +71,15 @@
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
-   "ig_views": 22,
-   "tt_views": 35,
+   "ig_views": 23,
+   "tt_views": 41,
+   "yt_views": 0
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 0,
+   "tt_views": 7,
    "yt_views": 0
   },
   {
@@ -86,11 +93,33 @@
  "feed": [
   {
    "rede": "Instagram",
+   "quando": "2026-12-02 12:31",
+   "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
+   "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
+   "capa": "thumbs/C35.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 12:08",
+   "texto": "Ninguém te contrata? Olha sua bio 📲",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
+   "capa": "thumbs/C35.jpg",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-02 06:06",
    "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
    "link": "https://www.instagram.com/reel/DgcMUdAPEkT/",
    "capa": "thumbs/C34.jpg",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -101,7 +130,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 35,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -597,8 +626,8 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1609,
+  "visualizacoes": 1623,
   "interacoes": 40,
-  "posts": 19
+  "posts": 21
  }
 }
