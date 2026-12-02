@@ -123,6 +123,8 @@ let drives=[
   {nome:'HD 08',maq:'Mac mini',totalKB:5500000000,usadoKB:4900000000,livreKB:610000000,estado:'hist',papel:'Arquivo · 90% · 182 GB na lixeira (esperando ok)',sit:'warn'},
   {nome:'HD 04',maq:'Mac mini',totalKB:5500000000,usadoKB:4240000000,livreKB:1260000000,estado:'hist',papel:'Arquivo · 77% · lixeira esvaziada',sit:'ok'},
   {nome:'HD 09',maq:'Mac mini',totalKB:5500000000,usadoKB:3800000000,livreKB:1700000000,estado:'hist',papel:'Arquivo · 69% · tem cópia antiga de um SSD de gravação (conferir repetido)',sit:'ok'},
+  {nome:'HD 05',maq:'Mac mini',totalKB:5500000000,usadoKB:3800000000,livreKB:1800000000,estado:'hist',papel:'Arquivo · 69% · ~1 TB possivelmente repetido (a conferir)',sit:'pend'},
+  {nome:'HD 14',maq:'Mac mini',totalKB:7300000000,usadoKB:4600000000,livreKB:2800000000,estado:'hist',papel:'Arquivo · 63% · um projeto só, sem repetidos',sit:'ok'},
   {nome:'HD 01',maq:'PC Windows',totalKB:10900000000,usadoKB:9300000000,livreKB:1600000000,estado:'hist',papel:'Arquivo',sit:'ok'},
   {nome:'BCKSTG 10',maq:'PC Windows',totalKB:5450000000,usadoKB:2850000000,livreKB:2600000000,estado:'hist',papel:'Arquivo',sit:'ok'},
   {nome:'PINOTTI',maq:'PC Windows',totalKB:4540000000,usadoKB:4466000000,livreKB:74000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
@@ -144,6 +146,7 @@ const steps=[
   {b:'Painel ao vivo',s:'Agentes nas máquinas',c:''}
 ];
 const log=[
+  ['02/12 13:45','Mac mini: HD 05 (13.031 arq.) e HD 14 (1.894 arq.) lidos; HD 05 tem ~1 TB possivelmente repetido com HDs 03, 04 e 10'],
   ['02/12 13:35','HD 03: 1,21 TB repetidos apagados com ok do dono (cópia idêntica conferida no HD 10); HD 03 com ~2,4 TB livres'],
   ['02/12 13:25','HD 10 lido (20.345 arquivos) e comparado: ~1,2 TB repetido com o HD 03 (eventos de nov/26); HD 09 sem repetidos'],
   ['02/12 13:20','Mac mini: HD 09 lido — 20.002 arquivos; quase nada repetido com os HDs já lidos'],
