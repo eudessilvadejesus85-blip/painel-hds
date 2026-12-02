@@ -117,7 +117,7 @@ h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
 {
 const API='https://painel-hds.eudessilvadejesus85.workers.dev/status';
 let drives=[
-  {nome:'HD 10',maq:'Mac mini',totalKB:10000000000,usadoKB:6930000000,livreKB:3070000000,estado:'hist',papel:'Arquivo',sit:'ok'},
+  {nome:'HD 10',maq:'Mac mini',totalKB:10000000000,usadoKB:8856000000,livreKB:1144000000,estado:'hist',papel:'Arquivo · 89% cheio',sit:'ok'},
   {nome:'HD 12',maq:'Mac mini',totalKB:3700000000,usadoKB:3589000000,livreKB:111000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
   {nome:'HD 03',maq:'Mac principal',totalKB:8000000000,usadoKB:6810000000,livreKB:1190000000,estado:'hist',papel:'Arquivo · instável',sit:'warn'},
   {nome:'HD 01',maq:'PC Windows',totalKB:10900000000,usadoKB:9300000000,livreKB:1600000000,estado:'hist',papel:'Arquivo',sit:'ok'},
@@ -126,7 +126,8 @@ let drives=[
   {nome:'HD 07',maq:'PC Windows',estado:'hist',papel:'Arquivo',sit:'ok'},
   {nome:'Atem 2TB',maq:'Mac mini',totalKB:1900000000,usadoKB:1169000000,livreKB:731000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
   {nome:'CAM 2',maq:'Mac mini',totalKB:932000000,usadoKB:493000000,livreKB:439000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
-  {nome:'A003',maq:'Mac mini',totalKB:932000000,usadoKB:691000000,livreKB:241000000,estado:'hist',papel:'Gravação · arquivado',sit:'ok'},
+  {nome:'A003',maq:'Mac mini',totalKB:932000000,usadoKB:224000000,livreKB:708000000,estado:'hist',papel:'Gravação · evento 29/11 (222 GB) sem cópia',sit:'pend'},
+  {nome:'3001',maq:'Mac mini',totalKB:1900000000,usadoKB:481000000,livreKB:1419000000,estado:'hist',papel:'Evento nov/26 (394 GB) + clipes de câmera (88 GB) · sem cópia · em edição',sit:'pend'},
   {nome:'BCKSTG 2TB',maq:'PC Windows',totalKB:1900000000,usadoKB:1819999999,livreKB:80000000,estado:'hist',papel:'Gravação · falta 1 evento',sit:'pend'},
   {nome:'1002',maq:'desligado',totalKB:931000000,usadoKB:699000000,livreKB:232000000,estado:'hist',papel:'Gravação · cópia a conferir',sit:'pend'},
   {nome:'A002',maq:'PC Windows',estado:'hist',papel:'Gravação · liberado',sit:'ok'},
@@ -140,6 +141,8 @@ const steps=[
   {b:'Painel ao vivo',s:'Agentes nas máquinas',c:''}
 ];
 const log=[
+  ['02/12 12:45','Mac mini: 3001 e A003 lidos — 2 eventos de nov/26 ainda sem cópia em HD de arquivo'],
+  ['02/12 12:45','Organização começou: ler um HD por vez, uma cópia só de cada material, SSDs de gravação livres no fim'],
   ['27/11 10:00','Atem 2TB → HD 10: 301 arquivos, 886 GB, conferido sem diferença'],
   ['27/11 10:05','Windows: lixeira do HD 07 resgatada (276 GB), nada apagado'],
   ['26/11 22:11','Mac mini: cópia Atem 2TB → HD 10 iniciada'],
@@ -151,6 +154,8 @@ const log=[
   ['23/11','Mac principal: HD 03 — 774 GB de backup repetido separados para apagar']
 ];
 const todo=[
+  ['Ler cada HD conectado no Mac mini (um por vez) e atualizar o painel',0],
+  ['3001 e A003: arquivar os eventos de nov/26 num HD de arquivo',0],
   ['Conferir cópia do HD 1002 no BCKSTG 10',0],
   ['Terminar e conferir o evento que falta do BCKSTG 2TB',0],
   ['Copiar o cartão de câmera "Untitled" para um HD de arquivo',0],
