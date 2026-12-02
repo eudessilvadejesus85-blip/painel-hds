@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-02T20:05:15Z",
+ "atualizado": "2026-12-02T21:13:46Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 308,
+   "visualizacoes": 326,
    "curtidas": 9,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 614,
+   "visualizacoes": 625,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -36,56 +36,56 @@
   {
    "post": "C08",
    "titulo": "Quanto ganha um palestrante iniciante",
-   "ig_views": 5,
+   "ig_views": 7,
    "tt_views": 118,
    "yt_views": 386
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 101,
+   "ig_views": 103,
    "tt_views": 129,
    "yt_views": 107
   },
   {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
-   "ig_views": 72,
+   "ig_views": 75,
    "tt_views": 129,
    "yt_views": 72
   },
   {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
-   "ig_views": 76,
+   "ig_views": 78,
    "tt_views": 0,
    "yt_views": 171
   },
   {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
-   "ig_views": 17,
+   "ig_views": 20,
    "tt_views": 117,
    "yt_views": 50
   },
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
-   "ig_views": 23,
-   "tt_views": 74,
+   "ig_views": 26,
+   "tt_views": 76,
    "yt_views": 0
   },
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 11,
-   "tt_views": 47,
+   "ig_views": 13,
+   "tt_views": 56,
    "yt_views": 0
   },
   {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 3,
+   "ig_views": 4,
    "tt_views": 0,
    "yt_views": 0
   }
@@ -97,7 +97,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -108,7 +108,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 47,
+   "views": 56,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -119,7 +119,7 @@
    "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
    "link": "https://www.instagram.com/reel/DgcMUdAPEkT/",
    "capa": "thumbs/C34.jpg",
-   "views": 23,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -130,7 +130,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 74,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -152,7 +152,7 @@
    "texto": "Quanto ganha um palestrante iniciante? 💰",
    "link": "https://www.instagram.com/reel/Dga-Coxu1TN/",
    "capa": "thumbs/C08.jpg",
-   "views": 5,
+   "views": 7,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -163,7 +163,7 @@
    "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
    "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
    "capa": "thumbs/C07.jpg",
-   "views": 17,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -174,7 +174,7 @@
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
    "link": "https://www.instagram.com/reel/DgWT5Och6b-/",
    "capa": "thumbs/C06.jpg",
-   "views": 72,
+   "views": 75,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -185,7 +185,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 101,
+   "views": 103,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1
@@ -306,7 +306,7 @@
    "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤 Por que falar em público assusta mais do que morrer.",
    "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
    "capa": "thumbs/C02.jpg",
-   "views": 76,
+   "views": 78,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0
@@ -317,7 +317,7 @@
    "texto": "Isso é a Imersão Palcos Milionários. 🎤",
    "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
    "capa": "capa-teste-01.jpg",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -626,7 +626,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1708,
+  "visualizacoes": 1737,
   "interacoes": 41,
   "posts": 21
  }
