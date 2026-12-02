@@ -1,35 +1,35 @@
 {
- "atualizado": "2026-12-02T21:13:46Z",
+ "atualizado": "2026-12-02T22:05:49Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 326,
-   "curtidas": 9,
+   "visualizacoes": 327,
+   "curtidas": 10,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "posts": 8
+   "posts": 9
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 625,
-   "curtidas": 21,
+   "visualizacoes": 661,
+   "curtidas": 22,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 7
+   "posts": 8
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 786,
-   "curtidas": 10,
+   "visualizacoes": 858,
+   "curtidas": 12,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 6
+   "posts": 8
   }
  ],
  "cortes": [
@@ -38,48 +38,55 @@
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
    "tt_views": 118,
-   "yt_views": 386
+   "yt_views": 388
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 103,
    "tt_views": 129,
-   "yt_views": 107
+   "yt_views": 109
   },
   {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 75,
    "tt_views": 129,
-   "yt_views": 72
+   "yt_views": 73
   },
   {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 0,
-   "yt_views": 171
+   "yt_views": 177
   },
   {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
-   "yt_views": 50
-  },
-  {
-   "post": "C34",
-   "titulo": "Pobreza não é sobre dinheiro",
-   "ig_views": 26,
-   "tt_views": 76,
-   "yt_views": 0
+   "yt_views": 53
   },
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 13,
-   "tt_views": 56,
+   "tt_views": 70,
+   "yt_views": 58
+  },
+  {
+   "post": "C34",
+   "titulo": "Pobreza não é sobre dinheiro",
+   "ig_views": 26,
+   "tt_views": 85,
+   "yt_views": 0
+  },
+  {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 1,
+   "tt_views": 13,
    "yt_views": 0
   },
   {
@@ -91,6 +98,39 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-02 18:12",
+   "texto": "Como saber se a sua palestra tem pegada comercial? A Thati ensina o teste. ✅",
+   "link": "https://www.instagram.com/reel/DgdfaUpBysp/",
+   "capa": "thumbs/C33.jpg",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 18:10",
+   "texto": "O teste da palestra que vende ✅",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
+   "capa": "thumbs/C33.jpg",
+   "views": 13,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-02 18:00",
+   "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/K15sTmg9iVs",
+   "capa": "thumbs/C33.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-02 12:31",
@@ -108,8 +148,19 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 56,
+   "views": 70,
    "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-02 12:00",
+   "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/7yt8gZrCmng",
+   "capa": "thumbs/C35.jpg",
+   "views": 58,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -130,7 +181,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 76,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -240,7 +291,7 @@
    "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
-   "views": 386,
+   "views": 388,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -251,7 +302,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 50,
+   "views": 53,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -262,7 +313,7 @@
    "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "thumbs/C06.jpg",
-   "views": 72,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -273,7 +324,7 @@
    "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "thumbs/C04.jpg",
-   "views": 107,
+   "views": 109,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -284,7 +335,7 @@
    "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "thumbs/C02.jpg",
-   "views": 171,
+   "views": 177,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -626,8 +677,8 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1737,
-  "interacoes": 41,
-  "posts": 21
+  "visualizacoes": 1846,
+  "interacoes": 45,
+  "posts": 25
  }
 }
