@@ -119,7 +119,7 @@ const API='https://painel-hds.eudessilvadejesus85.workers.dev/status';
 let drives=[
   {nome:'HD 10',maq:'Mac mini',totalKB:10000000000,usadoKB:8856000000,livreKB:1144000000,estado:'hist',papel:'Arquivo · 89% cheio',sit:'ok'},
   {nome:'HD 12',maq:'Mac mini',totalKB:3700000000,usadoKB:3589000000,livreKB:111000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
-  {nome:'HD 03',maq:'Mac mini',totalKB:7300000000,usadoKB:6200000000,livreKB:1100000000,estado:'hist',papel:'Arquivo · 86% · 2,7 TB de eventos nov/26 para organizar · possíveis repetidos',sit:'warn'},
+  {nome:'HD 03',maq:'Mac mini',totalKB:8000000000,usadoKB:5600000000,livreKB:2400000000,estado:'hist',papel:'Arquivo · 70% · repetidos removidos (cópia no HD 10)',sit:'ok'},
   {nome:'HD 08',maq:'Mac mini',totalKB:5500000000,usadoKB:4900000000,livreKB:610000000,estado:'hist',papel:'Arquivo · 90% · 182 GB na lixeira (esperando ok)',sit:'warn'},
   {nome:'HD 04',maq:'Mac mini',totalKB:5500000000,usadoKB:4240000000,livreKB:1260000000,estado:'hist',papel:'Arquivo · 77% · lixeira esvaziada',sit:'ok'},
   {nome:'HD 09',maq:'Mac mini',totalKB:5500000000,usadoKB:3800000000,livreKB:1700000000,estado:'hist',papel:'Arquivo · 69% · tem cópia antiga de um SSD de gravação (conferir repetido)',sit:'ok'},
@@ -144,6 +144,7 @@ const steps=[
   {b:'Painel ao vivo',s:'Agentes nas máquinas',c:''}
 ];
 const log=[
+  ['02/12 13:35','HD 03: 1,21 TB repetidos apagados com ok do dono (cópia idêntica conferida no HD 10); HD 03 com ~2,4 TB livres'],
   ['02/12 13:25','HD 10 lido (20.345 arquivos) e comparado: ~1,2 TB repetido com o HD 03 (eventos de nov/26); HD 09 sem repetidos'],
   ['02/12 13:20','Mac mini: HD 09 lido — 20.002 arquivos; quase nada repetido com os HDs já lidos'],
   ['02/12 13:15','HD 04: lixeira esvaziada com ok do dono (164 GB); pasta do logo Backstage resgatada antes'],
@@ -164,7 +165,7 @@ const log=[
   ['23/11','Mac principal: HD 03 — 774 GB de backup repetido separados para apagar']
 ];
 const todo=[
-  ['Ligar HD 03 + HD 10 juntos: conferir byte a byte os ~1,2 TB repetidos e apagar a cópia extra (com ok)',0],
+  ['Ligar HD 03 + HD 10 juntos: conferir byte a byte os ~1,2 TB repetidos e apagar a cópia extra (com ok)',1],
   ['Ler cada HD conectado no Mac mini (um por vez) e atualizar o painel',0],
   ['3001 e A003: arquivar os eventos de nov/26 num HD de arquivo',0],
   ['Conferir cópia do HD 1002 no BCKSTG 10',0],
