@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-01T21:45:00Z",
- "nota": "Fichas revistas com o feedback 24h de C02, C04, C06, C07 e C08 e os números das 21h30 UTC de 01/12: a fila e as recomendações seguem as mesmas (C08 continua o melhor no YouTube, com 376 views), e hoje entrou no checklist a regra de duração de 25 a 40 s. O vídeo desses cortes ainda não está no repositório: a produtora confere no vídeo o segundo exato da frase do gancho.",
+ "atualizado": "2026-12-02T09:14:00Z",
+ "nota": "Fichas conferidas em 02/12 com o feedback 24h de C02, C04, C06, C07 e C08: o data.json segue com os números das 21h30 UTC de 01/12, então a fila (C01 a C15, sem os postados) e as recomendações não mudaram. Nenhum corte da fila tem vídeo no repositório: a produtora confere no vídeo o segundo exato da frase do gancho.",
  "fichas": [
   {
    "ordem": 1,
