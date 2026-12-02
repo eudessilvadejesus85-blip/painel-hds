@@ -118,7 +118,7 @@ h3{margin:0 0 12px;font-size:14px;font-weight:400;color:var(--acc)}
 const API='https://painel-hds.eudessilvadejesus85.workers.dev/status';
 let drives=[
   {nome:'HD 10',maq:'Mac mini',totalKB:10000000000,usadoKB:8856000000,livreKB:1144000000,estado:'hist',papel:'Arquivo · 89% cheio',sit:'ok'},
-  {nome:'HD 12',maq:'Mac mini',totalKB:3700000000,usadoKB:3589000000,livreKB:111000000,estado:'hist',papel:'Arquivo · 98% cheio',sit:'warn'},
+  {nome:'HD 12',maq:'Mac mini',totalKB:3700000000,usadoKB:3589000000,livreKB:111000000,estado:'hist',papel:'Arquivo · 98% cheio · ~1,5 TB possivelmente repetido (a conferir)',sit:'warn'},
   {nome:'HD 03',maq:'Mac mini',totalKB:8000000000,usadoKB:5600000000,livreKB:2400000000,estado:'hist',papel:'Arquivo · 70% · repetidos removidos (cópia no HD 10)',sit:'ok'},
   {nome:'HD 08',maq:'Mac mini',totalKB:5500000000,usadoKB:4900000000,livreKB:610000000,estado:'hist',papel:'Arquivo · 90% · 182 GB na lixeira (esperando ok)',sit:'warn'},
   {nome:'HD 04',maq:'Mac mini',totalKB:5500000000,usadoKB:4240000000,livreKB:1260000000,estado:'hist',papel:'Arquivo · 77% · lixeira esvaziada',sit:'ok'},
@@ -148,6 +148,7 @@ const steps=[
   {b:'Painel ao vivo',s:'Agentes nas máquinas',c:''}
 ];
 const log=[
+  ['02/12 14:35','Mac mini: HD 12 lido (8.250 arq.); ~1,5 TB possivelmente repetido com HD 03 e HD 14'],
   ['02/12 14:30','HD 11: material apagado pelo dono e lixeira esvaziada com ok — HD 11 vazio (9,1 TB livres)'],
   ['02/12 14:25','Mac mini: HD 02 (1.702 arq.) e HD 11 (8.872 arq.) lidos; HD 11 com 467 GB de zips antigos na lixeira'],
   ['02/12 13:45','Mac mini: HD 05 (13.031 arq.) e HD 14 (1.894 arq.) lidos; HD 05 tem ~1 TB possivelmente repetido com HDs 03, 04 e 10'],
