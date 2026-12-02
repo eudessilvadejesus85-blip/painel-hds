@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:10:18Z",
+ "atualizado": "2026-12-02T15:05:28Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 516,
+   "visualizacoes": 528,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -72,7 +72,7 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 22,
-   "tt_views": 23,
+   "tt_views": 35,
    "yt_views": 0
   },
   {
@@ -101,7 +101,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 23,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -597,7 +597,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1597,
+  "visualizacoes": 1609,
   "interacoes": 40,
   "posts": 19
  }
