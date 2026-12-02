@@ -1,0 +1,99 @@
+{
+ "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 12:00, 18:00 e 21:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley.",
+ "ja_postados_antes": [
+  "C02",
+  "C04",
+  "C06",
+  "C07",
+  "C08"
+ ],
+ "agendados": [
+  {
+   "id": "C32",
+   "quando": "2026-12-02T12:00"
+  },
+  {
+   "id": "C33",
+   "quando": "2026-12-02T18:00"
+  },
+  {
+   "id": "C34",
+   "quando": "2026-12-02T21:00"
+  },
+  {
+   "id": "C35",
+   "quando": "2026-12-03T12:00"
+  },
+  {
+   "id": "C01",
+   "quando": "2026-12-03T18:00"
+  },
+  {
+   "id": "C03",
+   "quando": "2026-12-03T21:00"
+  },
+  {
+   "id": "C11",
+   "quando": "2026-12-04T12:00"
+  },
+  {
+   "id": "C09",
+   "quando": "2026-12-04T18:00"
+  },
+  {
+   "id": "C10",
+   "quando": "2026-12-04T21:00"
+  }
+ ],
+ "proximos": [
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26",
+  "C27",
+  "C28",
+  "C29",
+  "C30",
+  "C31",
+  "C36",
+  "C37",
+  "C38",
+  "C39",
+  "C40",
+  "C41",
+  "C42",
+  "C43",
+  "C44",
+  "C45",
+  "C46",
+  "C47",
+  "C48",
+  "C49",
+  "C50",
+  "C51",
+  "C52",
+  "C53",
+  "C54",
+  "C55",
+  "C56",
+  "C57",
+  "C58",
+  "C59",
+  "C60",
+  "C05"
+ ],
+ "titulo_yt_especial": {
+  "C05": "O medo de falar em público tem outra causa | Thati Deandhela #shorts"
+ }
+}
