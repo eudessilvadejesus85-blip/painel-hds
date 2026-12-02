@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T19:05:24Z",
+ "atualizado": "2026-12-02T20:05:15Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 583,
+   "visualizacoes": 614,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -72,14 +72,14 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 23,
-   "tt_views": 63,
+   "tt_views": 74,
    "yt_views": 0
   },
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 11,
-   "tt_views": 27,
+   "tt_views": 47,
    "yt_views": 0
   },
   {
@@ -108,7 +108,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 27,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -130,7 +130,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 63,
+   "views": 74,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -626,7 +626,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1677,
+  "visualizacoes": 1708,
   "interacoes": 41,
   "posts": 21
  }
