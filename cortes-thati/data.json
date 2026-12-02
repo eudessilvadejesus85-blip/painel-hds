@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-02T16:05:19Z",
+ "atualizado": "2026-12-02T17:05:37Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 296,
+   "visualizacoes": 302,
    "curtidas": 8,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 541,
+   "visualizacoes": 554,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -72,14 +72,14 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 23,
-   "tt_views": 41,
+   "tt_views": 46,
    "yt_views": 0
   },
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 0,
-   "tt_views": 7,
+   "ig_views": 6,
+   "tt_views": 15,
    "yt_views": 0
   },
   {
@@ -97,7 +97,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 0,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -108,7 +108,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 7,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -130,7 +130,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 41,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -626,7 +626,7 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1623,
+  "visualizacoes": 1642,
   "interacoes": 40,
   "posts": 21
  }
