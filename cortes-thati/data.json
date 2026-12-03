@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T13:06:37Z",
+ "atualizado": "2026-12-03T14:06:03Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,8 +25,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1122,
-   "curtidas": 17,
+   "visualizacoes": 1160,
+   "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 9
@@ -59,7 +59,7 @@
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 1,
    "tt_views": 87,
-   "yt_views": 168
+   "yt_views": 169
   },
   {
    "post": "C02",
@@ -73,14 +73,14 @@
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 23,
    "tt_views": 152,
-   "yt_views": 77
+   "yt_views": 78
   },
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 31,
    "tt_views": 147,
-   "yt_views": 40
+   "yt_views": 66
   },
   {
    "post": "C07",
@@ -94,7 +94,7 @@
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 21,
    "tt_views": 37,
-   "yt_views": 38
+   "yt_views": 48
   },
   {
    "post": "teste-01",
@@ -133,7 +133,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 38,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -144,8 +144,8 @@
    "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 40,
-   "curtidas": 1,
+   "views": 66,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -177,7 +177,7 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 168,
+   "views": 169,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -210,7 +210,7 @@
    "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
-   "views": 77,
+   "views": 78,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -717,8 +717,8 @@
  ],
  "totais": {
   "seguidores": 8,
-  "visualizacoes": 2401,
-  "interacoes": 60,
+  "visualizacoes": 2439,
+  "interacoes": 64,
   "posts": 28
  }
 }
