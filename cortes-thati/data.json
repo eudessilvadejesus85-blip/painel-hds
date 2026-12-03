@@ -1,31 +1,31 @@
 {
- "atualizado": "2026-12-03T21:05:17Z",
+ "atualizado": "2026-12-03T22:06:20Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 376,
-   "curtidas": 11,
+   "visualizacoes": 381,
+   "curtidas": 12,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "posts": 10
+   "posts": 11
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 1003,
+   "visualizacoes": 1024,
    "curtidas": 34,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 9
+   "posts": 10
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1209,
+   "visualizacoes": 1220,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -51,8 +51,8 @@
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 111,
-   "yt_views": 171
+   "tt_views": 115,
+   "yt_views": 175
   },
   {
    "post": "C06",
@@ -83,6 +83,13 @@
    "yt_views": 177
   },
   {
+   "post": "C03",
+   "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+   "ig_views": 28,
+   "tt_views": 102,
+   "yt_views": 72
+  },
+  {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
@@ -90,11 +97,11 @@
    "yt_views": 54
   },
   {
-   "post": "C03",
-   "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 26,
-   "tt_views": 92,
-   "yt_views": 72
+   "post": "C01",
+   "titulo": "O segredo para ficar rico",
+   "ig_views": 3,
+   "tt_views": 7,
+   "yt_views": 7
   },
   {
    "post": "teste-01",
@@ -102,23 +109,38 @@
    "ig_views": 4,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "C01",
-   "titulo": "O segredo para ficar rico",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 21:10",
+   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
+   "capa": "thumbs/C01.jpg",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-03 18:18",
+   "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
+   "link": "https://www.instagram.com/reel/DggE4o9yijk/",
+   "capa": "thumbs/C01.jpg",
+   "views": 3,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-03 18:00",
    "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -129,7 +151,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 92,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -140,7 +162,7 @@
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
    "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
    "capa": "thumbs/C03.jpg",
-   "views": 26,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -173,7 +195,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 111,
+   "views": 115,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0
@@ -195,7 +217,7 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 171,
+   "views": 175,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -735,8 +757,8 @@
  ],
  "totais": {
   "seguidores": 9,
-  "visualizacoes": 2588,
-  "interacoes": 67,
-  "posts": 29
+  "visualizacoes": 2625,
+  "interacoes": 68,
+  "posts": 31
  }
 }
