@@ -1,35 +1,35 @@
 {
- "atualizado": "2026-12-03T02:05:08Z",
+ "atualizado": "2026-12-03T10:06:18Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 327,
-   "curtidas": 10,
+   "visualizacoes": 342,
+   "curtidas": 11,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "posts": 9
+   "posts": 10
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 3,
-   "visualizacoes": 778,
-   "curtidas": 27,
+   "seguidores": 4,
+   "visualizacoes": 854,
+   "curtidas": 31,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 8
+   "posts": 9
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 858,
-   "curtidas": 12,
+   "visualizacoes": 1065,
+   "curtidas": 14,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "posts": 8
+   "posts": 9
   }
  ],
  "cortes": [
@@ -38,7 +38,7 @@
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
    "tt_views": 118,
-   "yt_views": 388
+   "yt_views": 387
   },
   {
    "post": "C04",
@@ -62,6 +62,27 @@
    "yt_views": 177
   },
   {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 1,
+   "tt_views": 75,
+   "yt_views": 168
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 15,
+   "tt_views": 139,
+   "yt_views": 77
+  },
+  {
+   "post": "C34",
+   "titulo": "Pobreza não é sobre dinheiro",
+   "ig_views": 31,
+   "tt_views": 147,
+   "yt_views": 19
+  },
+  {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
@@ -69,25 +90,11 @@
    "yt_views": 53
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 13,
-   "tt_views": 115,
-   "yt_views": 58
-  },
-  {
-   "post": "C34",
-   "titulo": "Pobreza não é sobre dinheiro",
-   "ig_views": 26,
-   "tt_views": 129,
-   "yt_views": 0
-  },
-  {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 1,
-   "tt_views": 41,
-   "yt_views": 0
+   "post": "C03",
+   "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+   "ig_views": 8,
+   "tt_views": 0,
+   "yt_views": 2
   },
   {
    "post": "teste-01",
@@ -98,6 +105,50 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-03 06:12",
+   "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
+   "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
+   "capa": "thumbs/C03.jpg",
+   "views": 8,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 06:04",
+   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
+   "capa": "thumbs/C03.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-03 06:00",
+   "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/1ZDz95_YeMs",
+   "capa": "thumbs/C03.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-03 05:07",
+   "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/KSN4DYUYjrw",
+   "capa": "thumbs/C34.jpg",
+   "views": 19,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-02 18:12",
@@ -115,7 +166,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 41,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -126,8 +177,8 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 168,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -137,7 +188,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -148,8 +199,8 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 115,
-   "curtidas": 2,
+   "views": 139,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -159,7 +210,7 @@
    "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
-   "views": 58,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -170,7 +221,7 @@
    "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
    "link": "https://www.instagram.com/reel/DgcMUdAPEkT/",
    "capa": "thumbs/C34.jpg",
-   "views": 26,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -181,19 +232,8 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 129,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0
-  },
-  {
-   "rede": "YouTube",
-   "quando": "2026-12-02 06:00",
-   "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
-   "link": "https://youtube.com/shorts/YR_Qq1oE7bY",
-   "capa": "thumbs/C34.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 147,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0
   },
@@ -291,7 +331,7 @@
    "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
-   "views": 388,
+   "views": 387,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -676,9 +716,9 @@
   }
  ],
  "totais": {
-  "seguidores": 7,
-  "visualizacoes": 1963,
-  "interacoes": 50,
-  "posts": 25
+  "seguidores": 8,
+  "visualizacoes": 2261,
+  "interacoes": 57,
+  "posts": 28
  }
 }
