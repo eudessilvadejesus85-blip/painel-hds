@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T17:05:56Z",
+ "atualizado": "2026-12-03T18:06:02Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 954,
+   "visualizacoes": 981,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -25,7 +25,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1181,
+   "visualizacoes": 1190,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -45,7 +45,7 @@
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 103,
    "tt_views": 129,
-   "yt_views": 109
+   "yt_views": 110
   },
   {
    "post": "C06",
@@ -55,18 +55,18 @@
    "yt_views": 73
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 29,
-   "tt_views": 159,
-   "yt_views": 82
-  },
-  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 93,
+   "tt_views": 99,
    "yt_views": 171
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 29,
+   "tt_views": 160,
+   "yt_views": 82
   },
   {
    "post": "C34",
@@ -93,8 +93,8 @@
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 25,
-   "tt_views": 62,
-   "yt_views": 48
+   "tt_views": 82,
+   "yt_views": 56
   },
   {
    "post": "teste-01",
@@ -111,7 +111,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 62,
+   "views": 82,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -133,7 +133,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 48,
+   "views": 56,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -155,7 +155,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 93,
+   "views": 99,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -188,7 +188,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 159,
+   "views": 160,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -364,7 +364,7 @@
    "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "thumbs/C04.jpg",
-   "views": 109,
+   "views": 110,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -717,7 +717,7 @@
  ],
  "totais": {
   "seguidores": 9,
-  "visualizacoes": 2509,
+  "visualizacoes": 2545,
   "interacoes": 65,
   "posts": 28
  }
