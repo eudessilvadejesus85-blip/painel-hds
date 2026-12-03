@@ -273,7 +273,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     for (const p of lista) {
       const card = mk('article', 'post'); card.style.setProperty('--c', cores[p.rede] || '#25f4ee'); card.append(mk('div', 'faixa'));
       const capa = mk('div', 'capa');
-      if (p.capa && /^[\w.-]+\.(jpe?g|png|webp)$/i.test(p.capa)) { const img = new Image(); img.src = p.capa; img.alt = 'Capa do corte'; img.loading = 'lazy'; img.decoding = 'async'; img.width = 540; img.height = 960; capa.append(img); } else capa.append(mk('div', 'sem', p.rede));
+      if (p.capa && /^(thumbs\/)?[\w.-]+\.(jpe?g|png|webp)$/i.test(p.capa)) { const img = new Image(); img.src = p.capa; img.alt = 'Capa do corte'; img.loading = 'lazy'; img.decoding = 'async'; img.width = 540; img.height = 960; capa.append(img); } else capa.append(mk('div', 'sem', p.rede));
       card.append(capa);
       const corpo = mk('div', 'corpo'); const rd = mk('div', 'rede', p.rede); rd.append(mk('span', null, p.quando || '')); corpo.append(rd, mk('div', 'txt', p.texto || ''));
       const met = mk('div', 'met');

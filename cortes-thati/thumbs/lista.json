@@ -1,5 +1,5 @@
 {
- "atualizado": "27/11 23:00",
+ "atualizado": "03/12 11:46",
  "cortes": [
   {
    "id": "C01",
@@ -13,8 +13,8 @@
    "titulo": "SEU MEDO NÃO É DE FRACASSAR",
    "status": "Postado",
    "agenda": {
-    "tt": "27/11 18:41",
-    "yt": "27/11 21:05",
+    "tt": "27/11 21:40",
+    "yt": "27/11 20:31",
     "ig": "27/11 16:00"
    },
    "v": 2
@@ -22,18 +22,22 @@
   {
    "id": "C03",
    "titulo": "EU FIZ O TRABALHO. ELA LEVOU O EMPREGO",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "tt": "03/12 09:04",
+    "ig": "03/12 06:12",
+    "yt": "03/12 06:00"
+   },
    "v": 2
   },
   {
    "id": "C04",
    "titulo": "TREINE ATÉ FALAREM QUE VOCÊ TEM TALENTO",
-   "status": "Agendado",
+   "status": "Postado",
    "agenda": {
-    "tt": "sáb 28/11 12h (aguardando aprovação)",
-    "yt": "sáb 28/11 12h ✓",
-    "ig": "sáb 28/11 19h (aguardando aprovação)"
+    "tt": "30/11 01:21",
+    "ig": "29/11 22:22",
+    "yt": "28/11 12:00"
    },
    "v": 2
   },
@@ -47,33 +51,33 @@
   {
    "id": "C06",
    "titulo": "MÉDICO NÃO PODE FAZER PROPAGANDA. ENTÃO...",
-   "status": "Agendado",
+   "status": "Postado",
    "agenda": {
-    "tt": "sáb 28/11 19h (aguardando aprovação)",
-    "yt": "sáb 28/11 20h ✓",
-    "ig": "dom 29/11 19h (aguardando aprovação)"
+    "tt": "30/11 01:21",
+    "ig": "29/11 23:17",
+    "yt": "28/11 20:00"
    },
    "v": 2
   },
   {
    "id": "C07",
    "titulo": "BILIONÁRIO QUE QUER PALESTRAR DE GRAÇA",
-   "status": "Agendado",
+   "status": "Postado",
    "agenda": {
-    "tt": "dom 29/11 12h (aguardando aprovação)",
-    "yt": "dom 29/11 12h ✓",
-    "ig": "seg 30/11 19h (aguardando aprovação)"
+    "ig": "30/11 19:15",
+    "tt": "30/11 01:21",
+    "yt": "29/11 12:00"
    },
    "v": 2
   },
   {
    "id": "C08",
    "titulo": "QUANTO GANHA UM PALESTRANTE INICIANTE",
-   "status": "Agendado",
+   "status": "Postado",
    "agenda": {
-    "tt": "dom 29/11 19h (aguardando aprovação)",
-    "yt": "dom 29/11 20h ✓",
-    "ig": "ter 01/12 19h (aguardando aprovação)"
+    "ig": "01/12 18:42",
+    "tt": "30/11 01:21",
+    "yt": "29/11 20:00"
    },
    "v": 2
   },
@@ -248,22 +252,34 @@
   {
    "id": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "tt": "02/12 21:10",
+    "ig": "02/12 18:12",
+    "yt": "02/12 18:00"
+   },
    "v": 2
   },
   {
    "id": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "yt": "03/12 05:07",
+    "tt": "02/12 09:03",
+    "ig": "02/12 06:06"
+   },
    "v": 2
   },
   {
    "id": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "tt": "02/12 15:08",
+    "ig": "02/12 12:31",
+    "yt": "02/12 12:00"
+   },
    "v": 2
   },
   {
