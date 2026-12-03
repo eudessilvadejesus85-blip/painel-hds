@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T22:06:20Z",
+ "atualizado": "2026-12-03T23:05:28Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,8 +25,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1220,
-   "curtidas": 21,
+   "visualizacoes": 1243,
+   "curtidas": 22,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 10
@@ -101,7 +101,7 @@
    "titulo": "O segredo para ficar rico",
    "ig_views": 3,
    "tt_views": 7,
-   "yt_views": 7
+   "yt_views": 30
   },
   {
    "post": "teste-01",
@@ -140,8 +140,8 @@
    "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 7,
-   "curtidas": 0,
+   "views": 30,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0
   },
@@ -757,8 +757,8 @@
  ],
  "totais": {
   "seguidores": 9,
-  "visualizacoes": 2625,
-  "interacoes": 68,
+  "visualizacoes": 2648,
+  "interacoes": 69,
   "posts": 31
  }
 }
