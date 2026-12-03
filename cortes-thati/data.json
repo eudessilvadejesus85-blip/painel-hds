@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-03T15:06:13Z",
+ "atualizado": "2026-12-03T16:06:36Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 4,
-   "visualizacoes": 370,
+   "seguidores": 5,
+   "visualizacoes": 374,
    "curtidas": 11,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 937,
+   "visualizacoes": 954,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -25,7 +25,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1160,
+   "visualizacoes": 1167,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -57,16 +57,16 @@
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 28,
-   "tt_views": 158,
-   "yt_views": 78
+   "ig_views": 29,
+   "tt_views": 159,
+   "yt_views": 82
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 90,
-   "yt_views": 169
+   "tt_views": 93,
+   "yt_views": 171
   },
   {
    "post": "C02",
@@ -80,7 +80,7 @@
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 31,
    "tt_views": 147,
-   "yt_views": 66
+   "yt_views": 67
   },
   {
    "post": "C07",
@@ -92,8 +92,8 @@
   {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 22,
-   "tt_views": 49,
+   "ig_views": 25,
+   "tt_views": 62,
    "yt_views": 48
   },
   {
@@ -111,7 +111,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 49,
+   "views": 62,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -122,7 +122,7 @@
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
    "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
    "capa": "thumbs/C03.jpg",
-   "views": 22,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -144,7 +144,7 @@
    "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 66,
+   "views": 67,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -155,7 +155,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 90,
+   "views": 93,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -177,7 +177,7 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 169,
+   "views": 171,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -188,7 +188,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 158,
+   "views": 159,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -199,7 +199,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 28,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -210,7 +210,7 @@
    "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
-   "views": 78,
+   "views": 82,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -716,8 +716,8 @@
   }
  ],
  "totais": {
-  "seguidores": 8,
-  "visualizacoes": 2467,
+  "seguidores": 9,
+  "visualizacoes": 2495,
   "interacoes": 65,
   "posts": 28
  }
