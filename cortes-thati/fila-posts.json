@@ -1,5 +1,5 @@
 {
- "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley.",
+ "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica.",
  "ja_postados_antes": [
   "C02",
   "C04",
