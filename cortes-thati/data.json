@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T16:06:36Z",
+ "atualizado": "2026-12-03T17:05:56Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -25,7 +25,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1167,
+   "visualizacoes": 1181,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -69,18 +69,18 @@
    "yt_views": 171
   },
   {
+   "post": "C34",
+   "titulo": "Pobreza não é sobre dinheiro",
+   "ig_views": 31,
+   "tt_views": 147,
+   "yt_views": 81
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 0,
    "yt_views": 177
-  },
-  {
-   "post": "C34",
-   "titulo": "Pobreza não é sobre dinheiro",
-   "ig_views": 31,
-   "tt_views": 147,
-   "yt_views": 67
   },
   {
    "post": "C07",
@@ -144,7 +144,7 @@
    "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 67,
+   "views": 81,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -717,7 +717,7 @@
  ],
  "totais": {
   "seguidores": 9,
-  "visualizacoes": 2495,
+  "visualizacoes": 2509,
   "interacoes": 65,
   "posts": 28
  }
