@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-03T12:06:16Z",
+ "atualizado": "2026-12-03T13:06:37Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 352,
+   "visualizacoes": 363,
    "curtidas": 11,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,7 +15,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 904,
+   "visualizacoes": 916,
    "curtidas": 31,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -25,8 +25,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1120,
-   "curtidas": 16,
+   "visualizacoes": 1122,
+   "curtidas": 17,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 9
@@ -55,6 +55,13 @@
    "yt_views": 73
   },
   {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 1,
+   "tt_views": 87,
+   "yt_views": 168
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
@@ -62,17 +69,10 @@
    "yt_views": 177
   },
   {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 1,
-   "tt_views": 84,
-   "yt_views": 168
-  },
-  {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 15,
-   "tt_views": 149,
+   "ig_views": 23,
+   "tt_views": 152,
    "yt_views": 77
   },
   {
@@ -92,9 +92,9 @@
   {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 18,
-   "tt_views": 31,
-   "yt_views": 36
+   "ig_views": 21,
+   "tt_views": 37,
+   "yt_views": 38
   },
   {
    "post": "teste-01",
@@ -111,7 +111,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 31,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -122,7 +122,7 @@
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
    "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
    "capa": "thumbs/C03.jpg",
-   "views": 18,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -133,8 +133,8 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 36,
-   "curtidas": 1,
+   "views": 38,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -155,7 +155,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 84,
+   "views": 87,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -188,7 +188,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 149,
+   "views": 152,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0
@@ -199,7 +199,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 15,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -717,8 +717,8 @@
  ],
  "totais": {
   "seguidores": 8,
-  "visualizacoes": 2376,
-  "interacoes": 59,
+  "visualizacoes": 2401,
+  "interacoes": 60,
   "posts": 28
  }
 }
