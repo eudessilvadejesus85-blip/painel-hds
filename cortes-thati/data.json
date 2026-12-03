@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T01:05:19Z",
+ "atualizado": "2026-12-03T02:05:08Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,8 +15,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 3,
-   "visualizacoes": 762,
-   "curtidas": 24,
+   "visualizacoes": 778,
+   "curtidas": 27,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 8
@@ -72,21 +72,21 @@
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 13,
-   "tt_views": 112,
+   "tt_views": 115,
    "yt_views": 58
   },
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 26,
-   "tt_views": 121,
+   "tt_views": 129,
    "yt_views": 0
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 1,
-   "tt_views": 36,
+   "tt_views": 41,
    "yt_views": 0
   },
   {
@@ -115,8 +115,8 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 36,
-   "curtidas": 1,
+   "views": 41,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -148,8 +148,8 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 112,
-   "curtidas": 1,
+   "views": 115,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -181,8 +181,8 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 121,
-   "curtidas": 1,
+   "views": 129,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -677,8 +677,8 @@
  ],
  "totais": {
   "seguidores": 7,
-  "visualizacoes": 1947,
-  "interacoes": 47,
+  "visualizacoes": 1963,
+  "interacoes": 50,
   "posts": 25
  }
 }
