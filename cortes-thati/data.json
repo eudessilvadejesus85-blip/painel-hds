@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T01:49:08Z",
+ "atualizado": "2026-12-04T02:08:30Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1105,
+   "visualizacoes": 1136,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,10 +27,10 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1243,
-   "curtidas": 22,
+   "visualizacoes": 1309,
+   "curtidas": 25,
    "comentarios": 0,
-   "compartilhamentos": null,
+   "compartilhamentos": 0,
    "salvamentos": null,
    "posts": 10
   }
@@ -54,8 +54,15 @@
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 127,
-   "yt_views": 175
+   "tt_views": 133,
+   "yt_views": 182
+  },
+  {
+   "post": "C03",
+   "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+   "ig_views": 33,
+   "tt_views": 139,
+   "yt_views": 125
   },
   {
    "post": "C06",
@@ -76,7 +83,7 @@
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 31,
    "tt_views": 147,
-   "yt_views": 83
+   "yt_views": 89
   },
   {
    "post": "C02",
@@ -84,13 +91,6 @@
    "ig_views": 78,
    "tt_views": 1,
    "yt_views": 177
-  },
-  {
-   "post": "C03",
-   "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 33,
-   "tt_views": 128,
-   "yt_views": 72
   },
   {
    "post": "C07",
@@ -103,7 +103,7 @@
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 7,
-   "tt_views": 49,
+   "tt_views": 63,
    "yt_views": 30
   },
   {
@@ -121,7 +121,7 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 49,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -148,7 +148,7 @@
    "views": 30,
    "curtidas": 1,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -157,7 +157,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 128,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -181,10 +181,10 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 72,
-   "curtidas": 2,
+   "views": 125,
+   "curtidas": 4,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -193,10 +193,10 @@
    "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 83,
+   "views": 89,
    "curtidas": 5,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -205,7 +205,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 127,
+   "views": 133,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -229,10 +229,10 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 175,
+   "views": 182,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -268,7 +268,7 @@
    "views": 82,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -398,9 +398,9 @@
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
    "views": 387,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -412,7 +412,7 @@
    "views": 54,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -424,7 +424,7 @@
    "views": 73,
    "curtidas": 1,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -436,7 +436,7 @@
    "views": 110,
    "curtidas": 0,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -460,7 +460,7 @@
    "views": 177,
    "curtidas": 5,
    "comentarios": 0,
-   "compart": null,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -791,8 +791,8 @@
  ],
  "totais": {
   "seguidores": 10,
-  "visualizacoes": 2738,
-  "interacoes": 75,
+  "visualizacoes": 2835,
+  "interacoes": 78,
   "compartilhamentos": 1,
   "salvamentos": 2,
   "posts": 31
