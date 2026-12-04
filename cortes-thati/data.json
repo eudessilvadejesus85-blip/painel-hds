@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T00:05:34Z",
+ "atualizado": "2026-12-04T01:05:00Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -14,8 +14,8 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 4,
-   "visualizacoes": 1082,
+   "seguidores": 5,
+   "visualizacoes": 1105,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -51,7 +51,7 @@
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 126,
+   "tt_views": 127,
    "yt_views": 175
   },
   {
@@ -79,14 +79,14 @@
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
-   "tt_views": 0,
+   "tt_views": 1,
    "yt_views": 177
   },
   {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 28,
-   "tt_views": 118,
+   "tt_views": 128,
    "yt_views": 72
   },
   {
@@ -100,7 +100,7 @@
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 5,
-   "tt_views": 38,
+   "tt_views": 49,
    "yt_views": 30
   },
   {
@@ -118,7 +118,7 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 38,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -151,7 +151,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 118,
+   "views": 128,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -195,7 +195,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 126,
+   "views": 127,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0
@@ -415,7 +415,7 @@
    "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
    "capa": "thumbs/C02.jpg",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0
@@ -756,8 +756,8 @@
   }
  ],
  "totais": {
-  "seguidores": 9,
-  "visualizacoes": 2708,
+  "seguidores": 10,
+  "visualizacoes": 2731,
   "interacoes": 72,
   "posts": 31
  }
