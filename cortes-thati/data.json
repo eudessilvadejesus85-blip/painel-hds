@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T19:04:44Z",
+ "atualizado": "2026-12-04T20:04:45Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1295,
-   "curtidas": 40,
+   "visualizacoes": 1327,
+   "curtidas": 41,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 2,
@@ -47,14 +47,14 @@
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
-   "tt_views": 152,
+   "tt_views": 155,
    "yt_views": 172
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 157,
+   "tt_views": 162,
    "yt_views": 194
   },
   {
@@ -68,7 +68,7 @@
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 56,
-   "tt_views": 71,
+   "tt_views": 74,
    "yt_views": 169
   },
   {
@@ -93,18 +93,18 @@
    "yt_views": 73
   },
   {
+   "post": "C11",
+   "titulo": "Nunca é sobre você",
+   "ig_views": 114,
+   "tt_views": 40,
+   "yt_views": 102
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 1,
    "yt_views": 177
-  },
-  {
-   "post": "C11",
-   "titulo": "Nunca é sobre você",
-   "ig_views": 114,
-   "tt_views": 20,
-   "yt_views": 102
   },
   {
    "post": "C07",
@@ -117,7 +117,7 @@
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 10,
-   "tt_views": 86,
+   "tt_views": 87,
    "yt_views": 68
   },
   {
@@ -135,8 +135,8 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 20,
-   "curtidas": 2,
+   "views": 40,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -171,7 +171,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 71,
+   "views": 74,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -207,7 +207,7 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 86,
+   "views": 87,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -243,7 +243,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 152,
+   "views": 155,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -291,7 +291,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 157,
+   "views": 162,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -877,8 +877,8 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 3570,
-  "interacoes": 93,
+  "visualizacoes": 3602,
+  "interacoes": 94,
   "compartilhamentos": 1,
   "salvamentos": 3,
   "posts": 37
