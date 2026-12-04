@@ -59,7 +59,7 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .canal h3 small { font: 500 11px var(--mono); color: var(--mu); }
 .canal h3 a.perfil { font: 500 11px var(--mono); color: var(--mu); text-decoration: none; border-bottom: 1px dotted currentColor; }
 .canal h3 a.perfil:hover, .canal h3 a.perfil:focus-visible { color: var(--c); }
-.mini { display:grid; grid-template-columns: repeat(3,1fr); gap:6px; margin-top:12px; }
+.mini { display:grid; grid-template-columns: repeat(auto-fit,minmax(64px,1fr)); gap:6px; margin-top:12px; }
 .mini div { background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
 .mini b { display:block; font: 600 16px var(--mono); color:#fff; font-variant-numeric: tabular-nums; }
 .mini small { color: var(--mu); font-size: 10.5px; letter-spacing:.08em; text-transform: uppercase; }
@@ -85,9 +85,9 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .post .rede { font: 600 10.5px var(--mono); letter-spacing:.22em; text-transform:uppercase; color: var(--c); display:flex; justify-content:space-between; }
 .post .rede span { color: var(--mu); letter-spacing:.06em; }
 .post .txt { font-size:13px; line-height:1.35; color:#dfe9fb; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-.post .met { display:grid; grid-template-columns: repeat(4,1fr); gap:4px; text-align:center; }
+.post .met { display:grid; grid-template-columns: repeat(5,1fr); gap:4px; text-align:center; }
 .post .met b { display:block; font: 600 14px var(--mono); color:#fff; }
-.post .met small { font-size:10px; color: var(--mu); text-transform:uppercase; letter-spacing:.08em; }
+.post .met small { font-size:9px; color: var(--mu); text-transform:uppercase; letter-spacing:.08em; }
 .post a { color:#bfe9ff; font: 600 11px var(--mono); letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
 .itens { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap:10px; }
 .item { border:1px solid var(--ln); border-left:3px solid var(--c, var(--tt)); border-radius:10px; padding:12px 14px; background: rgba(5,10,22,.7); }
@@ -138,7 +138,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <div class="grid">
       <div class="card"><div class="rot">Seguidores somados</div><div class="num" data-k="totais.seguidores">0</div><div class="sub">Instagram + TikTok + YouTube</div></div>
       <div class="card" style="--c:var(--ig)"><div class="rot">Visualizações</div><div class="num" data-k="totais.visualizacoes">0</div><div class="sub">todos os cortes, nas três redes</div></div>
-      <div class="card" style="--c:var(--ou)"><div class="rot">Interações</div><div class="num" data-k="totais.interacoes">0</div><div class="sub">curtidas + comentários + compartilhamentos</div></div>
+      <div class="card" style="--c:var(--ou)"><div class="rot">Interações</div><div class="num" data-k="totais.interacoes">0</div><div class="sub">curtidas + comentários + compartilhamentos + salvamentos</div></div>
       <div class="card" style="--c:var(--yt)"><div class="rot">Posts publicados</div><div class="num" data-k="totais.posts">0</div><div class="sub">somando as três redes</div></div>
     </div>
     <h2>Canais</h2>
@@ -181,6 +181,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const fmt = (v) => Math.round(+v || 0).toLocaleString('pt-BR');
+  const fmtN = (v) => (v === null || v === undefined) ? '—' : fmt(v);
   const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
   const cores = { Instagram: '#ff3ea5', TikTok: '#25f4ee', YouTube: '#ff4b4b' };
   const move = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -210,14 +211,14 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
         card.append(h);
         const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos' : 'seguidores'));
         const mini = mk('div', 'mini');
-        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
+        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
         card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar); box.append(card);
       }
     }
     const tot = D.canais.reduce((s, c) => s + (+c.visualizacoes || 0), 0);
     for (const card of box.children) {
       const c = D.canais.find((x) => x.canal === card.dataset.canal) || {};
-      for (const el of card.querySelectorAll('[data-f]')) conta(el, +c[el.dataset.f] || 0);
+      for (const el of card.querySelectorAll('[data-f]')) { const v = c[el.dataset.f]; if (v === null || v === undefined) { el.textContent = '—'; el.title = 'O ' + c.canal + ' não informa essa métrica'; } else conta(el, +v || 0); }
       card.querySelector('.barra i').style.width = tot ? (100 * (+c.visualizacoes || 0) / tot).toFixed(1) + '%' : '0%';
     }
   }
@@ -277,7 +278,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
       card.append(capa);
       const corpo = mk('div', 'corpo'); const rd = mk('div', 'rede', p.rede); rd.append(mk('span', null, p.quando || '')); corpo.append(rd, mk('div', 'txt', p.texto || ''));
       const met = mk('div', 'met');
-      for (const [v, r] of [[p.views, 'views'], [p.curtidas, 'curtidas'], [p.comentarios, 'coment.'], [p.compart, 'compart.']]) { const d = mk('div'); d.append(mk('b', null, fmt(v)), mk('small', null, r)); met.append(d); }
+      for (const [v, r] of [[p.views, 'views'], [p.curtidas, 'curt.'], [p.comentarios, 'coment.'], [p.compart, 'compart.'], [p.salvos, 'salvam.']]) { const d = mk('div'); d.append(mk('b', null, fmtN(v)), mk('small', null, r)); met.append(d); }
       corpo.append(met);
       if (typeof p.link === 'string' && p.link.startsWith('https://')) { const a = mk('a', null, 'Abrir na rede ↗'); a.href = p.link; a.target = '_blank'; a.rel = 'noopener'; corpo.append(a); }
       card.append(corpo); el.append(card);
@@ -328,7 +329,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     const lider = [...D.canais].sort((a, b2) => (+b2.visualizacoes || 0) - (+a.visualizacoes || 0))[0];
     if (!+t.visualizacoes) el.append('Perfis no ar: ', b(fmt(t.posts)), ' posts publicados nas três redes. As primeiras visualizações chegam nas próximas horas.');
     else el.append('Os cortes somam ', b(fmt(t.visualizacoes)), ' visualizações. A rede que mais entrega agora é o ', b(lider.canal), ', com ', b(fmt(lider.visualizacoes)), '.');
-    const txt = (D.feed || []).slice(0, 12).map((p) => `● ${String(p.rede).toUpperCase()}  ${String(p.texto || '').split('\n')[0].slice(0, 48)}  ▸ ${fmt(p.views)} views  ♥ ${fmt(p.curtidas)}  ✎ ${fmt(p.comentarios)}`).join('        ');
+    const txt = (D.feed || []).slice(0, 12).map((p) => `● ${String(p.rede).toUpperCase()}  ${String(p.texto || '').split('\n')[0].slice(0, 48)}  ▸ ${fmt(p.views)} views  ♥ ${fmt(p.curtidas)}  ✎ ${fmt(p.comentarios)}  ↗ ${fmtN(p.compart)}  ⚑ ${fmtN(p.salvos)}`).join('        ');
     $('#fita').textContent = txt ? txt + '        ' + txt : '';
   }
 
