@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-03T23:05:28Z",
+ "atualizado": "2026-12-04T00:05:34Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 381,
+   "visualizacoes": 383,
    "curtidas": 12,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -15,8 +15,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 4,
-   "visualizacoes": 1024,
-   "curtidas": 34,
+   "visualizacoes": 1082,
+   "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 0,
    "posts": 10
@@ -51,7 +51,7 @@
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 115,
+   "tt_views": 126,
    "yt_views": 175
   },
   {
@@ -86,7 +86,7 @@
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 28,
-   "tt_views": 102,
+   "tt_views": 118,
    "yt_views": 72
   },
   {
@@ -99,8 +99,8 @@
   {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
-   "ig_views": 3,
-   "tt_views": 7,
+   "ig_views": 5,
+   "tt_views": 38,
    "yt_views": 30
   },
   {
@@ -118,8 +118,8 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 7,
-   "curtidas": 0,
+   "views": 38,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -129,7 +129,7 @@
    "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
    "link": "https://www.instagram.com/reel/DggE4o9yijk/",
    "capa": "thumbs/C01.jpg",
-   "views": 3,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0
@@ -151,7 +151,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 102,
+   "views": 118,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0
@@ -195,8 +195,8 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 115,
-   "curtidas": 3,
+   "views": 126,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0
   },
@@ -757,8 +757,8 @@
  ],
  "totais": {
   "seguidores": 9,
-  "visualizacoes": 2648,
-  "interacoes": 69,
+  "visualizacoes": 2708,
+  "interacoes": 72,
   "posts": 31
  }
 }
