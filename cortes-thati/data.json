@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T12:05:41Z",
+ "atualizado": "2026-12-04T13:05:35Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1199,
+   "visualizacoes": 1210,
    "curtidas": 38,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -51,18 +51,18 @@
    "yt_views": 164
   },
   {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 2,
+   "tt_views": 151,
+   "yt_views": 190
+  },
+  {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 104,
    "tt_views": 129,
    "yt_views": 109
-  },
-  {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
-   "tt_views": 146,
-   "yt_views": 190
   },
   {
    "post": "C06",
@@ -110,7 +110,7 @@
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 18,
-   "tt_views": 19,
+   "tt_views": 25,
    "yt_views": 12
   },
   {
@@ -140,7 +140,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 19,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -260,7 +260,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 146,
+   "views": 151,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -834,7 +834,7 @@
  ],
  "totais": {
   "seguidores": 10,
-  "visualizacoes": 3032,
+  "visualizacoes": 3043,
   "interacoes": 81,
   "compartilhamentos": 1,
   "salvamentos": 3,
