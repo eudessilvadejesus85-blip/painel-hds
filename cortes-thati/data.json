@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-04T20:04:45Z",
+ "atualizado": "2026-12-04T21:04:37Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 584,
+   "visualizacoes": 590,
    "curtidas": 15,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1327,
+   "visualizacoes": 1365,
    "curtidas": 41,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -47,14 +47,14 @@
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
-   "tt_views": 155,
+   "tt_views": 159,
    "yt_views": 172
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 162,
+   "tt_views": 165,
    "yt_views": 194
   },
   {
@@ -67,8 +67,8 @@
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
-   "ig_views": 56,
-   "tt_views": 74,
+   "ig_views": 62,
+   "tt_views": 80,
    "yt_views": 169
   },
   {
@@ -86,18 +86,18 @@
    "yt_views": 83
   },
   {
+   "post": "C11",
+   "titulo": "Nunca é sobre você",
+   "ig_views": 114,
+   "tt_views": 63,
+   "yt_views": 102
+  },
+  {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
    "tt_views": 129,
    "yt_views": 73
-  },
-  {
-   "post": "C11",
-   "titulo": "Nunca é sobre você",
-   "ig_views": 114,
-   "tt_views": 40,
-   "yt_views": 102
   },
   {
    "post": "C02",
@@ -117,7 +117,7 @@
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 10,
-   "tt_views": 87,
+   "tt_views": 89,
    "yt_views": 68
   },
   {
@@ -135,7 +135,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 40,
+   "views": 63,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -171,7 +171,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 74,
+   "views": 80,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -183,7 +183,7 @@
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
    "link": "https://www.instagram.com/reel/DghWQnBJsZs/",
    "capa": "thumbs/C10.jpg",
-   "views": 56,
+   "views": 62,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -207,7 +207,7 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 87,
+   "views": 89,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -243,7 +243,7 @@
    "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
-   "views": 155,
+   "views": 159,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -291,7 +291,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 162,
+   "views": 165,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -877,7 +877,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 3602,
+  "visualizacoes": 3646,
   "interacoes": 94,
   "compartilhamentos": 1,
   "salvamentos": 3,
