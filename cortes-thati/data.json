@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T23:04:39Z",
+ "atualizado": "2026-12-05T00:04:29Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1441,
+   "visualizacoes": 1486,
    "curtidas": 42,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -54,14 +54,14 @@
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 171,
+   "tt_views": 172,
    "yt_views": 194
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 77,
-   "tt_views": 98,
+   "tt_views": 111,
    "yt_views": 169
   },
   {
@@ -75,7 +75,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 115,
-   "tt_views": 95,
+   "tt_views": 114,
    "yt_views": 102
   },
   {
@@ -124,7 +124,7 @@
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 0,
-   "tt_views": 16,
+   "tt_views": 28,
    "yt_views": 0
   },
   {
@@ -142,7 +142,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 16,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -166,7 +166,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 95,
+   "views": 114,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -202,7 +202,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 98,
+   "views": 111,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -322,7 +322,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 171,
+   "views": 172,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -908,7 +908,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 3739,
+  "visualizacoes": 3784,
   "interacoes": 95,
   "compartilhamentos": 1,
   "salvamentos": 3,
