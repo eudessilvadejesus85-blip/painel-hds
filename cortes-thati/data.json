@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T19:05:22Z",
+ "atualizado": "2026-12-05T20:05:14Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 666,
+   "visualizacoes": 691,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1780,
-   "curtidas": 48,
+   "visualizacoes": 1794,
+   "curtidas": 51,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -39,7 +39,7 @@
   {
    "post": "C11",
    "titulo": "Nunca é sobre você",
-   "ig_views": 119,
+   "ig_views": 120,
    "tt_views": 217,
    "yt_views": 788
   },
@@ -53,8 +53,8 @@
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 11,
-   "tt_views": 90,
+   "ig_views": 13,
+   "tt_views": 91,
    "yt_views": 564
   },
   {
@@ -130,15 +130,15 @@
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 7,
-   "tt_views": 22,
+   "ig_views": 15,
+   "tt_views": 33,
    "yt_views": 0
   },
   {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 2,
-   "tt_views": 10,
+   "ig_views": 16,
+   "tt_views": 12,
    "yt_views": 0
   },
   {
@@ -156,7 +156,7 @@
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 2,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -168,8 +168,8 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 10,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -180,7 +180,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 7,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -192,8 +192,8 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 22,
-   "curtidas": 0,
+   "views": 33,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -204,7 +204,7 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -216,7 +216,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 90,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -252,7 +252,7 @@
    "texto": "Ter uma história linda não te dá o direito de falar só de você. 🎤 Nunca é sobre nós, é sobre a transformação que a gente gera.",
    "link": "https://www.instagram.com/reel/Dgh_Wx5pr8p/",
    "capa": "thumbs/C11.jpg",
-   "views": 119,
+   "views": 120,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1007,8 +1007,8 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5627,
-  "interacoes": 141,
+  "visualizacoes": 5666,
+  "interacoes": 144,
   "compartilhamentos": 1,
   "salvamentos": 4,
   "posts": 44
