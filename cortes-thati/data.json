@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T17:05:20Z",
+ "atualizado": "2026-12-05T18:05:29Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 657,
+   "visualizacoes": 664,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1758,
+   "visualizacoes": 1765,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -130,8 +130,8 @@
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 0,
-   "tt_views": 12,
+   "ig_views": 7,
+   "tt_views": 19,
    "yt_views": 0
   },
   {
@@ -149,7 +149,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -161,7 +161,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 12,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -976,7 +976,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5596,
+  "visualizacoes": 5610,
   "interacoes": 141,
   "compartilhamentos": 1,
   "salvamentos": 4,
