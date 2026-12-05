@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-05T02:04:33Z",
+ "atualizado": "2026-12-05T10:04:46Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 632,
-   "curtidas": 15,
+   "visualizacoes": 652,
+   "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
@@ -16,26 +16,47 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1563,
-   "curtidas": 45,
+   "visualizacoes": 1702,
+   "curtidas": 46,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 2,
+   "salvamentos": 3,
    "posts": 13
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 1691,
-   "curtidas": 33,
+   "visualizacoes": 2968,
+   "curtidas": 53,
    "comentarios": 1,
    "compartilhamentos": 0,
    "salvamentos": null,
-   "posts": 12
+   "posts": 13
   }
  ],
  "cortes": [
+  {
+   "post": "C11",
+   "titulo": "Nunca é sobre você",
+   "ig_views": 119,
+   "tt_views": 193,
+   "yt_views": 715
+  },
+  {
+   "post": "C10",
+   "titulo": "Ninguém dá carona estando a pé",
+   "ig_views": 112,
+   "tt_views": 195,
+   "yt_views": 331
+  },
+  {
+   "post": "C09",
+   "titulo": "Esqueça o \"vai com medo mesmo\"",
+   "ig_views": 6,
+   "tt_views": 77,
+   "yt_views": 453
+  },
   {
    "post": "C08",
    "titulo": "Quanto ganha um palestrante iniciante",
@@ -44,46 +65,32 @@
    "yt_views": 387
   },
   {
-   "post": "C10",
-   "titulo": "Ninguém dá carona estando a pé",
-   "ig_views": 94,
-   "tt_views": 137,
-   "yt_views": 169
-  },
-  {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 159,
-   "yt_views": 172
-  },
-  {
-   "post": "C11",
-   "titulo": "Nunca é sobre você",
-   "ig_views": 118,
-   "tt_views": 150,
-   "yt_views": 102
+   "yt_views": 196
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
-   "tt_views": 173,
-   "yt_views": 194
+   "tt_views": 175,
+   "yt_views": 195
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 105,
    "tt_views": 129,
-   "yt_views": 109
+   "yt_views": 110
   },
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 32,
    "tt_views": 147,
-   "yt_views": 104
+   "yt_views": 105
   },
   {
    "post": "C35",
@@ -104,28 +111,21 @@
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 1,
-   "yt_views": 177
-  },
-  {
-   "post": "C07",
-   "titulo": "O bilionário que quer palestrar de graça",
-   "ig_views": 20,
-   "tt_views": 117,
-   "yt_views": 53
+   "yt_views": 178
   },
   {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 10,
    "tt_views": 94,
-   "yt_views": 68
+   "yt_views": 88
   },
   {
-   "post": "C09",
-   "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 5,
-   "tt_views": 41,
-   "yt_views": 0
+   "post": "C07",
+   "titulo": "O bilionário que quer palestrar de graça",
+   "ig_views": 20,
+   "tt_views": 117,
+   "yt_views": 54
   },
   {
    "post": "teste-01",
@@ -142,11 +142,11 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 41,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "Instagram",
@@ -154,11 +154,23 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 5,
-   "curtidas": 0,
+   "views": 6,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-04 18:00",
+   "texto": "Esqueça o \"vai com medo mesmo\"",
+   "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
+   "capa": "thumbs/C09.jpg",
+   "views": 453,
+   "curtidas": 8,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
   },
   {
    "rede": "TikTok",
@@ -166,7 +178,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 150,
+   "views": 193,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -178,8 +190,8 @@
    "texto": "Ter uma história linda não te dá o direito de falar só de você. 🎤 Nunca é sobre nós, é sobre a transformação que a gente gera.",
    "link": "https://www.instagram.com/reel/Dgh_Wx5pr8p/",
    "capa": "thumbs/C11.jpg",
-   "views": 118,
-   "curtidas": 1,
+   "views": 119,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -187,11 +199,11 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-04 12:00",
-   "texto": "Nunca é sobre você | Thati Deandhela #shorts",
+   "texto": "Nunca é sobre você",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 102,
-   "curtidas": 3,
+   "views": 715,
+   "curtidas": 12,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -202,8 +214,8 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 137,
-   "curtidas": 1,
+   "views": 195,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -214,8 +226,8 @@
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
    "link": "https://www.instagram.com/reel/DghWQnBJsZs/",
    "capa": "thumbs/C10.jpg",
-   "views": 94,
-   "curtidas": 1,
+   "views": 112,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -223,11 +235,11 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-04 06:00",
-   "texto": "Ninguém dá carona estando a pé | Thati Deandhela #shorts",
+   "texto": "Ninguém dá carona estando a pé",
    "link": "https://youtube.com/shorts/jTRrPdtoqIM",
    "capa": "thumbs/C10.jpg",
-   "views": 169,
-   "curtidas": 4,
+   "views": 331,
+   "curtidas": 7,
    "comentarios": 1,
    "compart": 0,
    "salvos": null
@@ -259,10 +271,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 18:00",
-   "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
+   "texto": "O segredo para ficar rico",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 68,
+   "views": 88,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -295,10 +307,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 06:00",
-   "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
+   "texto": "Eu fiz o trabalho. Ela levou o emprego.",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 172,
+   "views": 196,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -307,10 +319,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 05:07",
-   "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
+   "texto": "Pobreza não é sobre dinheiro",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 104,
+   "views": 105,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -322,7 +334,7 @@
    "texto": "O teste da palestra que vende ✅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
-   "views": 173,
+   "views": 175,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -343,10 +355,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-02 18:00",
-   "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
+   "texto": "Sua palestra vende? Faça esse teste",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 194,
+   "views": 195,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -379,7 +391,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-02 12:00",
-   "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
+   "texto": "Ninguém te contrata? Olha a sua bio",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
    "views": 83,
@@ -511,7 +523,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
-   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
+   "texto": "Quanto ganha um palestrante iniciante",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
    "views": 387,
@@ -523,10 +535,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 12:00",
-   "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
+   "texto": "Por que esse bilionário palestra de graça",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 53,
+   "views": 54,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -535,7 +547,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 20:00",
-   "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
+   "texto": "A propaganda que não parece propaganda",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "thumbs/C06.jpg",
    "views": 73,
@@ -547,10 +559,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 12:00",
-   "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
+   "texto": "Treine até falarem que você tem talento",
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "thumbs/C04.jpg",
-   "views": 109,
+   "views": 110,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -571,10 +583,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-27 20:31",
-   "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
+   "texto": "Por que você tem medo de falar em público?",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "thumbs/C02.jpg",
-   "views": 177,
+   "views": 178,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -908,10 +920,10 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 3886,
-  "interacoes": 98,
+  "visualizacoes": 5322,
+  "interacoes": 126,
   "compartilhamentos": 1,
-  "salvamentos": 3,
-  "posts": 39
+  "salvamentos": 4,
+  "posts": 40
  }
 }
