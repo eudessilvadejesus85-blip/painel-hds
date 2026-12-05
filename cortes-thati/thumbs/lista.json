@@ -1,11 +1,15 @@
 {
- "atualizado": "03/12 11:46",
+ "atualizado": "05/12 13:49",
  "cortes": [
   {
    "id": "C01",
    "titulo": "O SEGREDO PARA FICAR RICO",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "ig": "03/12 18:18",
+    "tt": "03/12 18:10",
+    "yt": "03/12 18:00"
+   },
    "v": 2
   },
   {
@@ -13,7 +17,7 @@
    "titulo": "SEU MEDO NÃO É DE FRACASSAR",
    "status": "Postado",
    "agenda": {
-    "tt": "27/11 21:40",
+    "tt": "27/11 18:40",
     "yt": "27/11 20:31",
     "ig": "27/11 16:00"
    },
@@ -24,7 +28,7 @@
    "titulo": "EU FIZ O TRABALHO. ELA LEVOU O EMPREGO",
    "status": "Postado",
    "agenda": {
-    "tt": "03/12 09:04",
+    "tt": "03/12 06:04",
     "ig": "03/12 06:12",
     "yt": "03/12 06:00"
    },
@@ -35,7 +39,7 @@
    "titulo": "TREINE ATÉ FALAREM QUE VOCÊ TEM TALENTO",
    "status": "Postado",
    "agenda": {
-    "tt": "30/11 01:21",
+    "tt": "29/11 22:21",
     "ig": "29/11 22:22",
     "yt": "28/11 12:00"
    },
@@ -53,7 +57,7 @@
    "titulo": "MÉDICO NÃO PODE FAZER PROPAGANDA. ENTÃO...",
    "status": "Postado",
    "agenda": {
-    "tt": "30/11 01:21",
+    "tt": "29/11 22:21",
     "ig": "29/11 23:17",
     "yt": "28/11 20:00"
    },
@@ -65,7 +69,7 @@
    "status": "Postado",
    "agenda": {
     "ig": "30/11 19:15",
-    "tt": "30/11 01:21",
+    "tt": "29/11 22:21",
     "yt": "29/11 12:00"
    },
    "v": 2
@@ -76,7 +80,7 @@
    "status": "Postado",
    "agenda": {
     "ig": "01/12 18:42",
-    "tt": "30/11 01:21",
+    "tt": "29/11 22:21",
     "yt": "29/11 20:00"
    },
    "v": 2
@@ -84,57 +88,84 @@
   {
    "id": "C09",
    "titulo": "ESQUEÇA O “VAI COM MEDO MESMO”",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "ig": "04/12 18:15",
+    "tt": "04/12 18:13",
+    "yt": "04/12 18:00"
+   },
    "v": 2
   },
   {
    "id": "C10",
    "titulo": "NINGUÉM DÁ CARONA ESTANDO A PÉ",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "ig": "04/12 06:09",
+    "tt": "04/12 06:06",
+    "yt": "04/12 06:00"
+   },
    "v": 2
   },
   {
    "id": "C11",
    "titulo": "NUNCA É SOBRE VOCÊ. É SOBRE QUEM TE OUVE",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Postado",
+   "agenda": {
+    "tt": "04/12 12:37",
+    "ig": "04/12 12:08",
+    "yt": "04/12 12:00"
+   },
    "v": 2
   },
   {
    "id": "C12",
    "titulo": "SUA PIOR FASE PODE VIRAR SUA MELHOR PALESTRA",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Agendado",
+   "agenda": {
+    "ig": "05/12 18:00",
+    "tt": "05/12 18:00"
+   },
    "v": 2
   },
   {
    "id": "C13",
    "titulo": "TRAVOU? ENTRE EM MOVIMENTO",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Agendado",
+   "agenda": {
+    "ig": "06/12 06:00",
+    "tt": "06/12 06:00"
+   },
    "v": 2
   },
   {
    "id": "C14",
    "titulo": "TEM MERCADO PARA TANTO PALESTRANTE?",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Agendado",
+   "agenda": {
+    "ig": "06/12 18:00",
+    "tt": "06/12 18:00"
+   },
    "v": 2
   },
   {
    "id": "C15",
    "titulo": "A FAMA NÃO VEM ANTES. ELA VEM DEPOIS",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Agendado",
+   "agenda": {
+    "ig": "07/12 06:00",
+    "tt": "07/12 06:00"
+   },
    "v": 2
   },
   {
    "id": "C16",
    "titulo": "PALESTREI DEPOIS DE UMA CELEBRIDADE",
-   "status": "Para aprovar",
-   "agenda": {},
+   "status": "Agendado",
+   "agenda": {
+    "ig": "07/12 18:00",
+    "tt": "07/12 18:00"
+   },
    "v": 2
   },
   {
@@ -254,7 +285,7 @@
    "titulo": "Sua palestra vende? Faça esse teste",
    "status": "Postado",
    "agenda": {
-    "tt": "02/12 21:10",
+    "tt": "02/12 18:10",
     "ig": "02/12 18:12",
     "yt": "02/12 18:00"
    },
@@ -266,7 +297,7 @@
    "status": "Postado",
    "agenda": {
     "yt": "03/12 05:07",
-    "tt": "02/12 09:03",
+    "tt": "02/12 06:03",
     "ig": "02/12 06:06"
    },
    "v": 2
@@ -276,7 +307,7 @@
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "status": "Postado",
    "agenda": {
-    "tt": "02/12 15:08",
+    "tt": "02/12 12:08",
     "ig": "02/12 12:31",
     "yt": "02/12 12:00"
    },
@@ -456,6 +487,43 @@
    "status": "Para aprovar",
    "agenda": {},
    "v": 2
+  },
+  {
+   "id": "D03",
+   "titulo": "Depoimento · Paulo Costa: aos 82 anos, 3 palestras fechadas em menos de 1 mês",
+   "status": "Postado",
+   "agenda": {
+    "ig": "05/12 12:00",
+    "tt": "05/12 12:00"
+   },
+   "v": 1
+  },
+  {
+   "id": "D07",
+   "titulo": "Depoimento · José Rafael: meu brilho é muito maior",
+   "status": "Agendado",
+   "agenda": {
+    "ig": "06/12 12:00",
+    "tt": "06/12 12:00"
+   },
+   "v": 1
+  },
+  {
+   "id": "D08",
+   "titulo": "Depoimento: larguei o corporativo para transformar vidas",
+   "status": "Agendado",
+   "agenda": {
+    "ig": "07/12 12:00",
+    "tt": "07/12 12:00"
+   },
+   "v": 1
+  },
+  {
+   "id": "D11",
+   "titulo": "Depoimento · Thamy Kau: R$ 32 mil em 10 dias",
+   "status": "Aprovado",
+   "agenda": {},
+   "v": 1
   }
  ]
 }
