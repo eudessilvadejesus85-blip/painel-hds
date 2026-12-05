@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-05T18:05:29Z",
+ "atualizado": "2026-12-05T19:05:22Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 664,
+   "visualizacoes": 666,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
-   "posts": 15
+   "posts": 16
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1765,
+   "visualizacoes": 1780,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 14
+   "posts": 15
   },
   {
    "canal": "YouTube",
@@ -54,7 +54,7 @@
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 11,
-   "tt_views": 88,
+   "tt_views": 90,
    "yt_views": 564
   },
   {
@@ -131,7 +131,14 @@
    "post": "D03",
    "titulo": "D03",
    "ig_views": 7,
-   "tt_views": 19,
+   "tt_views": 22,
+   "yt_views": 0
+  },
+  {
+   "post": "C17",
+   "titulo": "Quer escrever um livro? Comece pelo palco",
+   "ig_views": 2,
+   "tt_views": 10,
    "yt_views": 0
   },
   {
@@ -143,6 +150,30 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-05 15:23",
+   "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
+   "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
+   "capa": "thumbs/C17.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-05 15:22",
+   "texto": "Primeiro o palco, depois o livro 📚",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
+   "capa": "thumbs/C17.jpg",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-05 12:15",
@@ -161,7 +192,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 19,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -185,7 +216,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 88,
+   "views": 90,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -976,10 +1007,10 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5610,
+  "visualizacoes": 5627,
   "interacoes": 141,
   "compartilhamentos": 1,
   "salvamentos": 4,
-  "posts": 42
+  "posts": 44
  }
 }
