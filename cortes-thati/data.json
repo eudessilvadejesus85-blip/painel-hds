@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T16:05:59Z",
+ "atualizado": "2026-12-05T17:05:20Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1751,
+   "visualizacoes": 1758,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 2968,
-   "curtidas": 53,
+   "visualizacoes": 3181,
+   "curtidas": 66,
    "comentarios": 1,
    "compartilhamentos": 0,
    "salvamentos": null,
@@ -40,22 +40,22 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 119,
-   "tt_views": 216,
-   "yt_views": 715
+   "tt_views": 217,
+   "yt_views": 788
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 112,
    "tt_views": 203,
-   "yt_views": 331
+   "yt_views": 355
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 11,
    "tt_views": 88,
-   "yt_views": 453
+   "yt_views": 564
   },
   {
    "post": "C08",
@@ -69,7 +69,7 @@
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 159,
-   "yt_views": 196
+   "yt_views": 199
   },
   {
    "post": "C33",
@@ -118,7 +118,7 @@
    "titulo": "O segredo para ficar rico",
    "ig_views": 10,
    "tt_views": 94,
-   "yt_views": 88
+   "yt_views": 90
   },
   {
    "post": "C07",
@@ -131,7 +131,7 @@
    "post": "D03",
    "titulo": "D03",
    "ig_views": 0,
-   "tt_views": 6,
+   "tt_views": 12,
    "yt_views": 0
   },
   {
@@ -161,7 +161,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 6,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -197,8 +197,8 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 453,
-   "curtidas": 8,
+   "views": 564,
+   "curtidas": 12,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -209,7 +209,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 216,
+   "views": 217,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -233,8 +233,8 @@
    "texto": "Nunca é sobre você | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 715,
-   "curtidas": 12,
+   "views": 788,
+   "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -269,8 +269,8 @@
    "texto": "Ninguém dá carona estando a pé | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/jTRrPdtoqIM",
    "capa": "thumbs/C10.jpg",
-   "views": 331,
-   "curtidas": 7,
+   "views": 355,
+   "curtidas": 10,
    "comentarios": 1,
    "compart": 0,
    "salvos": null
@@ -305,7 +305,7 @@
    "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 88,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -341,7 +341,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 196,
+   "views": 199,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -976,8 +976,8 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5376,
-  "interacoes": 128,
+  "visualizacoes": 5596,
+  "interacoes": 141,
   "compartilhamentos": 1,
   "salvamentos": 4,
   "posts": 42
