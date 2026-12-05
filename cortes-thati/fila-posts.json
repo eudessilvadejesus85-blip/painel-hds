@@ -1,5 +1,5 @@
 {
- "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música.",
+ "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música. YouTube COM trilha autorizado pelo Eudes em 05/12 15:22 (enquanto não houver versão sem música).",
  "ja_postados_antes": [
   "C02",
   "C04",
@@ -71,10 +71,14 @@
   {
    "id": "C16",
    "quando": "2026-12-07T18:00"
+  },
+  {
+   "id": "C17",
+   "quando": "2026-12-05T15:25",
+   "nota": "repõe o 06:00 que falhou"
   }
  ],
  "proximos": [
-  "C17",
   "C18",
   "C19",
   "C20",
@@ -143,11 +147,14 @@
  "sem_youtube_ainda": [
   "C12",
   "C13",
-  "C14",
   "C15",
-  "C16",
-  "D03",
-  "D07",
-  "D08"
- ]
+  "D08",
+  "C16"
+ ],
+ "youtube_postado": {
+  "D03": "U_zT6LZsD1M",
+  "C17": "UJV0NPmx8qI",
+  "D07": "ZyYtjeXs87U (06/12 12h)",
+  "C14": "ojxZgTEBSRM (06/12 18h)"
+ }
 }
