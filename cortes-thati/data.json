@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-05T21:05:04Z",
+ "atualizado": "2026-12-05T22:05:25Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 691,
-   "curtidas": 21,
+   "visualizacoes": 759,
+   "curtidas": 22,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
-   "posts": 16
+   "posts": 17
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1827,
+   "visualizacoes": 1864,
    "curtidas": 51,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 15
+   "posts": 16
   },
   {
    "canal": "YouTube",
@@ -44,18 +44,18 @@
    "yt_views": 788
   },
   {
+   "post": "C09",
+   "titulo": "Esqueça o \"vai com medo mesmo\"",
+   "ig_views": 15,
+   "tt_views": 94,
+   "yt_views": 564
+  },
+  {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 112,
    "tt_views": 203,
    "yt_views": 355
-  },
-  {
-   "post": "C09",
-   "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 13,
-   "tt_views": 93,
-   "yt_views": 564
   },
   {
    "post": "C08",
@@ -130,15 +130,22 @@
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 15,
-   "tt_views": 44,
+   "ig_views": 25,
+   "tt_views": 61,
    "yt_views": 0
   },
   {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 16,
-   "tt_views": 32,
+   "ig_views": 26,
+   "tt_views": 45,
+   "yt_views": 0
+  },
+  {
+   "post": "C12",
+   "titulo": "Sua pior fase pode virar sua melhor palestra",
+   "ig_views": 46,
+   "tt_views": 6,
    "yt_views": 0
   },
   {
@@ -152,11 +159,35 @@
  "feed": [
   {
    "rede": "Instagram",
+   "quando": "2026-12-05 18:12",
+   "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
+   "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
+   "capa": "thumbs/C12.jpg",
+   "views": 46,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-05 18:06",
+   "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
+   "capa": "thumbs/C12.jpg",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-05 15:23",
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 16,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -168,7 +199,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 32,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -180,7 +211,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 15,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -192,7 +223,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 44,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -204,7 +235,7 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -216,7 +247,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 93,
+   "views": 94,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1007,10 +1038,10 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5699,
-  "interacoes": 144,
+  "visualizacoes": 5804,
+  "interacoes": 145,
   "compartilhamentos": 1,
   "salvamentos": 4,
-  "posts": 44
+  "posts": 46
  }
 }
