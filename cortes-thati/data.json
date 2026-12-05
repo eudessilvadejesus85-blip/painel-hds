@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T00:04:29Z",
+ "atualizado": "2026-12-05T01:04:28Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 607,
+   "visualizacoes": 623,
    "curtidas": 15,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1486,
+   "visualizacoes": 1526,
    "curtidas": 42,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -51,6 +51,13 @@
    "yt_views": 172
   },
   {
+   "post": "C10",
+   "titulo": "Ninguém dá carona estando a pé",
+   "ig_views": 90,
+   "tt_views": 122,
+   "yt_views": 169
+  },
+  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
@@ -58,11 +65,11 @@
    "yt_views": 194
   },
   {
-   "post": "C10",
-   "titulo": "Ninguém dá carona estando a pé",
-   "ig_views": 77,
-   "tt_views": 111,
-   "yt_views": 169
+   "post": "C11",
+   "titulo": "Nunca é sobre você",
+   "ig_views": 118,
+   "tt_views": 133,
+   "yt_views": 102
   },
   {
    "post": "C04",
@@ -70,13 +77,6 @@
    "ig_views": 105,
    "tt_views": 129,
    "yt_views": 109
-  },
-  {
-   "post": "C11",
-   "titulo": "Nunca é sobre você",
-   "ig_views": 115,
-   "tt_views": 114,
-   "yt_views": 102
   },
   {
    "post": "C34",
@@ -117,14 +117,14 @@
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 10,
-   "tt_views": 93,
+   "tt_views": 94,
    "yt_views": 68
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 0,
-   "tt_views": 28,
+   "tt_views": 37,
    "yt_views": 0
   },
   {
@@ -142,7 +142,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 28,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -166,7 +166,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 114,
+   "views": 133,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -178,7 +178,7 @@
    "texto": "Ter uma história linda não te dá o direito de falar só de você. 🎤 Nunca é sobre nós, é sobre a transformação que a gente gera.",
    "link": "https://www.instagram.com/reel/Dgh_Wx5pr8p/",
    "capa": "thumbs/C11.jpg",
-   "views": 115,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -202,7 +202,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 111,
+   "views": 122,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -214,7 +214,7 @@
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
    "link": "https://www.instagram.com/reel/DghWQnBJsZs/",
    "capa": "thumbs/C10.jpg",
-   "views": 77,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -238,7 +238,7 @@
    "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
-   "views": 93,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -908,7 +908,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 3784,
+  "visualizacoes": 3840,
   "interacoes": 95,
   "compartilhamentos": 1,
   "salvamentos": 3,
