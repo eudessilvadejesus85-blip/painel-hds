@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-05T15:05:25Z",
+ "atualizado": "2026-12-05T16:05:59Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 655,
+   "visualizacoes": 657,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
-   "posts": 14
+   "posts": 15
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1739,
+   "visualizacoes": 1751,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 13
+   "posts": 14
   },
   {
    "canal": "YouTube",
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 119,
-   "tt_views": 211,
+   "tt_views": 216,
    "yt_views": 715
   },
   {
@@ -53,8 +53,8 @@
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 9,
-   "tt_views": 87,
+   "ig_views": 11,
+   "tt_views": 88,
    "yt_views": 453
   },
   {
@@ -128,6 +128,13 @@
    "yt_views": 54
   },
   {
+   "post": "D03",
+   "titulo": "D03",
+   "ig_views": 0,
+   "tt_views": 6,
+   "yt_views": 0
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 4,
@@ -138,11 +145,35 @@
  "feed": [
   {
    "rede": "Instagram",
+   "quando": "2026-12-05 12:15",
+   "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
+   "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
+   "capa": "thumbs/D03.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-05 12:05",
+   "texto": "82 anos e campeão entre 80 palestrantes 🪂",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
+   "capa": "thumbs/D03.jpg",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-04 18:15",
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 9,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -154,7 +185,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 87,
+   "views": 88,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -178,7 +209,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 211,
+   "views": 216,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -945,10 +976,10 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5362,
+  "visualizacoes": 5376,
   "interacoes": 128,
   "compartilhamentos": 1,
   "salvamentos": 4,
-  "posts": 40
+  "posts": 42
  }
 }
