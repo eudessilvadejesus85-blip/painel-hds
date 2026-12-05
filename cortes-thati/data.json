@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T10:04:46Z",
+ "atualizado": "2026-12-05T11:04:33Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1702,
-   "curtidas": 46,
+   "visualizacoes": 1715,
+   "curtidas": 47,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -40,21 +40,21 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 119,
-   "tt_views": 193,
+   "tt_views": 197,
    "yt_views": 715
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 112,
-   "tt_views": 195,
+   "tt_views": 202,
    "yt_views": 331
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 6,
-   "tt_views": 77,
+   "tt_views": 79,
    "yt_views": 453
   },
   {
@@ -142,7 +142,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 77,
+   "views": 79,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -178,8 +178,8 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 193,
-   "curtidas": 4,
+   "views": 197,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -214,7 +214,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 195,
+   "views": 202,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -920,8 +920,8 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5322,
-  "interacoes": 126,
+  "visualizacoes": 5335,
+  "interacoes": 127,
   "compartilhamentos": 1,
   "salvamentos": 4,
   "posts": 40
