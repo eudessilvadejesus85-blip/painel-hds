@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T13:05:24Z",
+ "atualizado": "2026-12-05T14:05:23Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 654,
+   "visualizacoes": 655,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1733,
+   "visualizacoes": 1735,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 119,
-   "tt_views": 208,
+   "tt_views": 209,
    "yt_views": 715
   },
   {
@@ -53,8 +53,8 @@
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 8,
-   "tt_views": 85,
+   "ig_views": 9,
+   "tt_views": 86,
    "yt_views": 453
   },
   {
@@ -142,7 +142,7 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -154,7 +154,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 85,
+   "views": 86,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -178,7 +178,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 208,
+   "views": 209,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -920,7 +920,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5355,
+  "visualizacoes": 5358,
   "interacoes": 128,
   "compartilhamentos": 1,
   "salvamentos": 4,
