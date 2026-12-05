@@ -617,7 +617,32 @@
    "salvos": 0
   }
  ],
- "base": [],
+ "base": [
+  {
+   "data": "2026-12-02",
+   "instagram": 4,
+   "tiktok": 3,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-03",
+   "instagram": 5,
+   "tiktok": 5,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-04",
+   "instagram": 7,
+   "tiktok": 5,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-05",
+   "instagram": 7,
+   "tiktok": 5,
+   "youtube": 0
+  }
+ ],
  "analise": [
   {
    "ordem": 1,

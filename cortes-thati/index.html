@@ -106,6 +106,14 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 .ficha dd.leg { white-space:pre-wrap; font: 12px/1.5 var(--mono); background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
 .ficha ul { margin:0; padding-left:18px; font-size:12.5px; line-height:1.45; color:#c9d6ec; }
 .ficha .copiar { align-self:flex-start; font: 600 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; border-radius:999px; cursor:pointer; color:#04060d; background: var(--ou); border:0; }
+.tabwrap { overflow-x:auto; border:1px solid var(--ln); border-radius:12px; }
+.tab { width:100%; border-collapse:collapse; font: 13px var(--mono); font-variant-numeric: tabular-nums; }
+.tab th, .tab td { padding:9px 12px; text-align:right; border-bottom:1px solid rgba(90,200,255,.1); white-space:nowrap; }
+.tab th:first-child, .tab td:first-child { text-align:left; }
+.tab th { font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color: var(--mu); font-weight:600; }
+.tab td b { color:#fff; font-weight:600; }
+.tab td small { color: var(--tt); margin-left:6px; }
+.tab td small.z { color: var(--mu); }
 .vazio { color: var(--mu); text-align:center; padding:24px; font: 13px var(--mono); }
 .rodape { margin-top:16px; color: var(--mu); font: 11.5px var(--mono); }
 @media (prefers-reduced-motion: reduce) { .radar::after, .pulso, .fita span { animation:none; } }
@@ -159,8 +167,13 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   </section>
 
   <section class="painel" data-painel="base" hidden>
-    <div class="box"><div class="leg"><span><i style="background:#ff3ea5"></i>Novos seguidores no Instagram</span><span><i style="background:#25f4ee"></i>Novos seguidores no TikTok</span></div>
+    <p class="lead">Seguidores de cada rede no fim de cada dia (hora de Brasília) e quantos entraram. O dia de hoje se atualiza a cada hora.</p>
+    <div class="grid" id="cresc-cards" style="margin-top:14px"></div>
+    <h2>Seguidores por dia</h2>
+    <div class="box"><div class="leg"><span><i style="background:#ff3ea5"></i>Instagram</span><span><i style="background:#25f4ee"></i>TikTok</span><span><i style="background:#ff4b4b"></i>YouTube (inscritos)</span></div>
       <div class="chart" id="linhas"></div></div>
+    <h2>Dia a dia</h2>
+    <div class="tabwrap"><table class="tab" id="cresc-tab"></table></div>
   </section>
 
   <section class="painel" data-painel="analise" hidden>
@@ -250,21 +263,71 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   }
 
   function linhas() {
-    const el = $('#linhas'); el.replaceChildren();
-    const rows = D.base || []; if (!rows.length) { el.append(mk('div', 'vazio', 'Os novos seguidores por dia aparecem aqui assim que as redes informarem.')); return; }
-    const W = Math.max(320, el.clientWidth), H = 240, m = { t: 12, r: 12, b: 28, l: 36 };
-    const max = Math.max(5, ...rows.map((r) => Math.max(+r.instagram || 0, +r.tiktok || 0)));
-    const x = (i) => m.l + (W - m.l - m.r) * (rows.length > 1 ? i / (rows.length - 1) : 0.5), y = (v) => H - m.b - (H - m.t - m.b) * (v / max);
-    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Novos seguidores por dia');
-    const add = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
-    for (let i = 0; i <= 4; i++) { const v = max * i / 4; add('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: 'rgba(90,200,255,.12)' }); add('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }).textContent = Math.round(v); }
-    const passo = Math.max(1, Math.ceil(rows.length / Math.floor(W / 80)));
-    rows.forEach((r, i) => { if (i % passo === 0) add('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }).textContent = String(r.data).slice(8, 10) + '/' + String(r.data).slice(5, 7); });
-    for (const [k, cor] of [['instagram', '#ff3ea5'], ['tiktok', '#25f4ee']]) {
-      const pts = rows.map((r, i) => [i, r[k]]).filter((p) => p[1] != null);
-      if (pts.length) add('polyline', { points: pts.map(([i, v]) => `${x(i)},${y(+v)}`).join(' '), fill: 'none', stroke: cor, 'stroke-width': 2 });
+    const el = $('#linhas'), cards = $('#cresc-cards'), tab = $('#cresc-tab');
+    el.replaceChildren(); cards.replaceChildren(); tab.replaceChildren();
+    const rows = (D.base || []).filter((r) => r && r.data).sort((a, b) => String(a.data).localeCompare(String(b.data)));
+    const redes = [['instagram', 'Instagram', '#ff3ea5'], ['tiktok', 'TikTok', '#25f4ee'], ['youtube', 'YouTube', '#ff4b4b']];
+    const dm = (d) => String(d).slice(8, 10) + '/' + String(d).slice(5, 7);
+    const vale = (v) => v !== null && v !== undefined && v !== '';
+    // cartões: total atual, ganho de hoje e desde o primeiro dia
+    for (const [k, nome, cor] of redes) {
+      const c = (D.canais || []).find((x) => x.canal === nome) || {};
+      const serie = rows.filter((r) => vale(r[k]));
+      const atualV = vale(c.seguidores) ? +c.seguidores : (serie.length ? +serie[serie.length - 1][k] : 0);
+      const card = mk('div', 'card'); card.style.setProperty('--c', cor);
+      card.append(mk('div', 'rot', nome), mk('div', 'num', fmt(atualV)));
+      let sub = nome === 'YouTube' ? 'inscritos' : 'seguidores';
+      if (serie.length) {
+        const ant = serie.length > 1 ? +serie[serie.length - 2][k] : null, ini = +serie[0][k];
+        const sinal = (n) => (n > 0 ? '+' : '') + fmt(n);
+        if (ant !== null) sub += ' · ' + sinal(atualV - ant) + ' hoje';
+        sub += ' · ' + sinal(atualV - ini) + ' desde ' + dm(serie[0].data);
+      }
+      card.append(mk('div', 'sub', sub)); cards.append(card);
     }
+    if (!rows.length) { el.append(mk('div', 'vazio', 'O histórico de seguidores aparece aqui a partir da próxima atualização.')); return; }
+    // gráfico: total de seguidores por dia, com o número em cada ponto
+    const W = Math.max(320, el.clientWidth), H = 260, m = { t: 22, r: 24, b: 28, l: 36 };
+    const max = Math.max(5, ...rows.flatMap((r) => redes.map(([k]) => +r[k] || 0)));
+    const topo = Math.ceil(max * 1.2 / 4) * 4;
+    const x = (i) => m.l + (W - m.l - m.r) * (rows.length > 1 ? i / (rows.length - 1) : 0.5), y = (v) => H - m.b - (H - m.t - m.b) * (v / topo);
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Seguidores por dia em cada rede');
+    const add = (tag, at) => { const e = document.createElementNS(ns, tag); for (const kk in at) e.setAttribute(kk, at[kk]); svg.append(e); return e; };
+    for (let i = 0; i <= 4; i++) { const v = topo * i / 4; add('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: 'rgba(90,200,255,.12)' }); add('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }).textContent = Math.round(v); }
+    const passo = Math.max(1, Math.ceil(rows.length / Math.floor(W / 70)));
+    rows.forEach((r, i) => { if (i % passo === 0 || i === rows.length - 1) add('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }).textContent = dm(r.data); });
+    const usados = {};
+    redes.forEach(([k, , cor], ri) => {
+      const pts = rows.map((r, i) => [i, r[k]]).filter((p) => vale(p[1]));
+      if (!pts.length) return;
+      add('polyline', { points: pts.map(([i, v]) => `${x(i)},${y(+v)}`).join(' '), fill: 'none', stroke: cor, 'stroke-width': 2.5, 'stroke-linejoin': 'round' });
+      for (const [i, v] of pts) {
+        add('circle', { cx: x(i), cy: y(+v), r: 4, fill: cor, stroke: '#04060d', 'stroke-width': 1.5 });
+        const key = i + ':' + v; const n = usados[key] = (usados[key] || 0) + 1; // evita números sobrepostos quando duas redes empatam
+        const t = add('text', { x: x(i) + (n - 1) * 14, y: y(+v) - 9, 'text-anchor': 'middle' }); t.textContent = fmt(v); t.setAttribute('style', 'fill:' + cor + ';font-weight:600');
+      }
+    });
     el.append(svg);
+    // tabela dia a dia, do mais recente para o mais antigo
+    const th = document.createElement('tr'); for (const h of ['Dia', 'Instagram', 'TikTok', 'YouTube', 'Total']) th.append(mk('th', null, h));
+    const thead = document.createElement('thead'); thead.append(th); tab.append(thead);
+    const tb = document.createElement('tbody');
+    rows.map((r, i) => [r, rows[i - 1]]).reverse().forEach(([r, ant]) => {
+      const tr = document.createElement('tr'); tr.append(mk('td', null, dm(r.data)));
+      let tot = 0, totAnt = 0, temAnt = !!ant;
+      for (const [k] of redes) {
+        const td = document.createElement('td');
+        if (vale(r[k])) {
+          tot += +r[k]; td.append(mk('b', null, fmt(r[k])));
+          if (ant && vale(ant[k])) { totAnt += +ant[k]; const dlt = +r[k] - +ant[k]; td.append(mk('small', dlt ? null : 'z', (dlt > 0 ? '+' : '') + fmt(dlt))); } else temAnt = false;
+        } else { td.textContent = '—'; temAnt = false; }
+        tr.append(td);
+      }
+      const tt = document.createElement('td'); tt.append(mk('b', null, fmt(tot)));
+      if (temAnt) { const dlt = tot - totAnt; tt.append(mk('small', dlt ? null : 'z', (dlt > 0 ? '+' : '') + fmt(dlt))); }
+      tr.append(tt); tb.append(tr);
+    });
+    tab.append(tb);
   }
 
   function feed() {

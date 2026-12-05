@@ -1,6 +1,6 @@
 import json,datetime,sys
 # uso: python3 atualiza_central.py numeros.json  (cada post: views, curtidas, comentarios, compart, salvos; use null quando a rede não informa)
-#  -> reescreve data.json (canais, feed, cortes, totais); mantém base/analise
+#  -> reescreve data.json (canais, feed, cortes, totais) e acrescenta/atualiza o dia de hoje em base (seguidores por dia); mantém analise
 d=json.load(open('data.json',encoding='utf-8'))
 N=json.load(open(sys.argv[1],encoding='utf-8'))
 meta=json.load(open('fila-meta.json',encoding='utf-8'))
@@ -23,5 +23,11 @@ feed.sort(key=lambda x:x['quando'],reverse=True)
 d['canais']=canais; d['feed']=feed; d['cortes']=sorted(cortes.values(),key=lambda c:-(c['ig_views']+c['tt_views']+c['yt_views']))
 d['totais']=dict(seguidores=sum(c['seguidores'] for c in canais),visualizacoes=sum(c['visualizacoes'] for c in canais),interacoes=sum(c['curtidas']+c['comentarios']+(c['compartilhamentos'] or 0)+(c['salvamentos'] or 0) for c in canais),compartilhamentos=sum(c['compartilhamentos'] or 0 for c in canais),salvamentos=sum(c['salvamentos'] or 0 for c in canais),posts=sum(c['posts'] for c in canais))
 d['atualizado']=N['atualizado']
+# Crescimento: guarda os seguidores de cada rede no fim do dia (hora de Brasília); a rodada mais recente do dia substitui a anterior
+hoje=(datetime.datetime.strptime(N['atualizado'][:19],'%Y-%m-%dT%H:%M:%S')-datetime.timedelta(hours=3)).strftime('%Y-%m-%d')
+seg={c['canal'].lower():c['seguidores'] for c in canais}
+base=[r for r in (d.get('base') or []) if isinstance(r,dict) and r.get('data')!=hoje]
+base.append(dict(data=hoje,instagram=seg.get('instagram'),tiktok=seg.get('tiktok'),youtube=seg.get('youtube')))
+d['base']=sorted(base,key=lambda r:r['data'])[-90:]
 json.dump(d,open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 print(d['totais'])
