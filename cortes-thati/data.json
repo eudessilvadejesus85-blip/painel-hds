@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T12:05:11Z",
+ "atualizado": "2026-12-05T13:05:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 653,
+   "visualizacoes": 654,
    "curtidas": 21,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 5,
-   "visualizacoes": 1724,
+   "visualizacoes": 1733,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 119,
-   "tt_views": 202,
+   "tt_views": 208,
    "yt_views": 715
   },
   {
@@ -53,8 +53,8 @@
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 7,
-   "tt_views": 82,
+   "ig_views": 8,
+   "tt_views": 85,
    "yt_views": 453
   },
   {
@@ -137,28 +137,28 @@
  ],
  "feed": [
   {
-   "rede": "TikTok",
-   "quando": "2026-12-04 21:13",
-   "texto": "Esqueça o \"vai com medo mesmo\" 💪",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
-   "capa": "thumbs/C09.jpg",
-   "views": 82,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-04 18:15",
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-04 18:13",
+   "texto": "Esqueça o \"vai com medo mesmo\" 💪",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
+   "capa": "thumbs/C09.jpg",
+   "views": 85,
+   "curtidas": 3,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -174,11 +174,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-04 15:37",
+   "quando": "2026-12-04 12:37",
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 202,
+   "views": 208,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -209,18 +209,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-04 09:06",
-   "texto": "Ninguém dá carona estando a pé 🚗",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
-   "capa": "thumbs/C10.jpg",
-   "views": 203,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-04 06:09",
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
@@ -228,6 +216,18 @@
    "capa": "thumbs/C10.jpg",
    "views": 112,
    "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-04 06:06",
+   "texto": "Ninguém dá carona estando a pé 🚗",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
+   "capa": "thumbs/C10.jpg",
+   "views": 203,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -245,18 +245,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-03 21:10",
-   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
-   "capa": "thumbs/C01.jpg",
-   "views": 94,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-03 18:18",
    "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
@@ -267,6 +255,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 18:10",
+   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
+   "capa": "thumbs/C01.jpg",
+   "views": 94,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -281,18 +281,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-03 09:04",
-   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
-   "capa": "thumbs/C03.jpg",
-   "views": 159,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-03 06:12",
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
@@ -300,6 +288,18 @@
    "capa": "thumbs/C03.jpg",
    "views": 51,
    "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 06:04",
+   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
+   "capa": "thumbs/C03.jpg",
+   "views": 159,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -329,18 +329,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 21:10",
-   "texto": "O teste da palestra que vende ✅",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
-   "capa": "thumbs/C33.jpg",
-   "views": 175,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 18:12",
    "texto": "Como saber se a sua palestra tem pegada comercial? A Thati ensina o teste. ✅",
@@ -348,6 +336,18 @@
    "capa": "thumbs/C33.jpg",
    "views": 2,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 18:10",
+   "texto": "O teste da palestra que vende ✅",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
+   "capa": "thumbs/C33.jpg",
+   "views": 175,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -365,18 +365,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 15:08",
-   "texto": "Ninguém te contrata? Olha sua bio 📲",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
-   "capa": "thumbs/C35.jpg",
-   "views": 168,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 12:31",
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
@@ -384,6 +372,18 @@
    "capa": "thumbs/C35.jpg",
    "views": 30,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 12:08",
+   "texto": "Ninguém te contrata? Olha sua bio 📲",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
+   "capa": "thumbs/C35.jpg",
+   "views": 168,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -401,18 +401,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 09:03",
-   "texto": "Pobreza não é sobre dinheiro 💰",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
-   "capa": "thumbs/C34.jpg",
-   "views": 147,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 06:06",
    "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
@@ -420,6 +408,18 @@
    "capa": "thumbs/C34.jpg",
    "views": 32,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 06:03",
+   "texto": "Pobreza não é sobre dinheiro 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
+   "capa": "thumbs/C34.jpg",
+   "views": 147,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -449,54 +449,6 @@
    "salvos": 0
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
-   "capa": "thumbs/C04.jpg",
-   "views": 129,
-   "curtidas": 7,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
-   "capa": "thumbs/C06.jpg",
-   "views": 129,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Quanto ganha um palestrante iniciante? 💰",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
-   "capa": "thumbs/C08.jpg",
-   "views": 118,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
-   "capa": "thumbs/C07.jpg",
-   "views": 117,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-11-29 23:17",
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
@@ -519,6 +471,54 @@
    "comentarios": 0,
    "compart": 1,
    "salvos": 1
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+   "capa": "thumbs/C04.jpg",
+   "views": 129,
+   "curtidas": 7,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+   "capa": "thumbs/C06.jpg",
+   "views": 129,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Quanto ganha um palestrante iniciante? 💰",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+   "capa": "thumbs/C08.jpg",
+   "views": 118,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+   "capa": "thumbs/C07.jpg",
+   "views": 117,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -569,18 +569,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-11-27 21:40",
-   "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
-   "capa": "thumbs/C02.jpg",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "YouTube",
    "quando": "2026-11-27 20:31",
    "texto": "Por que você tem medo de falar em público?",
@@ -591,6 +579,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": null
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-27 18:40",
+   "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
+   "capa": "thumbs/C02.jpg",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   },
   {
    "rede": "Instagram",
@@ -920,7 +920,7 @@
  ],
  "totais": {
   "seguidores": 12,
-  "visualizacoes": 5345,
+  "visualizacoes": 5355,
   "interacoes": 128,
   "compartilhamentos": 1,
   "salvamentos": 4,
