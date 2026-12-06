@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-06T20:04:45Z",
+ "atualizado": "2026-12-06T21:04:48Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 954,
+   "visualizacoes": 959,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 6,
-   "visualizacoes": 2240,
-   "curtidas": 58,
+   "visualizacoes": 2277,
+   "curtidas": 59,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -68,14 +68,14 @@
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 113,
-   "tt_views": 120,
+   "tt_views": 128,
    "yt_views": 246
   },
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 42,
-   "tt_views": 77,
+   "ig_views": 47,
+   "tt_views": 81,
    "yt_views": 315
   },
   {
@@ -159,7 +159,7 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 2,
-   "tt_views": 40,
+   "tt_views": 65,
    "yt_views": 0
   },
   {
@@ -177,7 +177,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 40,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -213,8 +213,8 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 77,
-   "curtidas": 2,
+   "views": 81,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -225,7 +225,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 42,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -261,7 +261,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 120,
+   "views": 128,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1166,8 +1166,8 @@
  ],
  "totais": {
   "seguidores": 14,
-  "visualizacoes": 8024,
-  "interacoes": 196,
+  "visualizacoes": 8066,
+  "interacoes": 197,
   "compartilhamentos": 2,
   "salvamentos": 4,
   "posts": 55
