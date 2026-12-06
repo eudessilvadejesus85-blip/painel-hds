@@ -144,17 +144,36 @@
  "falhas": [
   "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00"
  ],
- "sem_youtube_ainda": [
-  "C12",
-  "C13",
-  "C15",
-  "D08",
-  "C16"
- ],
+ "sem_youtube_ainda": [],
  "youtube_postado": {
   "D03": "U_zT6LZsD1M",
   "C17": "UJV0NPmx8qI",
   "D07": "ZyYtjeXs87U (06/12 12h)",
-  "C14": "ojxZgTEBSRM (06/12 18h)"
+  "C14": "ojxZgTEBSRM (06/12 18h)",
+  "C13": {
+   "video": "dzrTHeEO6dw",
+   "quando": "2026-12-06T06:00-03:00",
+   "com_trilha": true
+  },
+  "C12": {
+   "video": "lT3bK3HRatw",
+   "quando": "2026-12-06T05:10-03:00 (publico, atrasado de 05/12 18h)",
+   "com_trilha": true
+  },
+  "C15": {
+   "video": "owCa4lk7dzU",
+   "quando": "2026-12-07T06:00-03:00",
+   "com_trilha": true
+  },
+  "D08": {
+   "video": "ZhunFkFZics",
+   "quando": "2026-12-07T12:00-03:00",
+   "com_trilha": true
+  },
+  "C16": {
+   "video": "_2Ff0iHy6Yk",
+   "quando": "2026-12-07T18:00-03:00",
+   "com_trilha": true
+  }
  }
 }
