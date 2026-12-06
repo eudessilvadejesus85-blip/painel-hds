@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-06T15:05:22Z",
+ "atualizado": "2026-12-06T16:05:35Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 924,
+   "visualizacoes": 927,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
-   "posts": 18
+   "posts": 19
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 6,
-   "visualizacoes": 2134,
+   "visualizacoes": 2159,
    "curtidas": 56,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 17
+   "posts": 18
   },
   {
    "canal": "YouTube",
@@ -89,7 +89,7 @@
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 113,
-   "tt_views": 100,
+   "tt_views": 107,
    "yt_views": 103
   },
   {
@@ -131,7 +131,7 @@
    "post": "D03",
    "titulo": "D03",
    "ig_views": 63,
-   "tt_views": 111,
+   "tt_views": 114,
    "yt_views": 53
   },
   {
@@ -151,8 +151,8 @@
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 19,
-   "tt_views": 40,
+   "ig_views": 22,
+   "tt_views": 52,
    "yt_views": 2
   },
   {
@@ -161,16 +161,47 @@
    "ig_views": 4,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "D07",
+   "titulo": "D07",
+   "ig_views": 0,
+   "tt_views": 3,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-06 15:18",
+   "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
+   "capa": "thumbs/D07.jpg",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-06 12:24",
+   "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
+   "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
+   "capa": "thumbs/D07.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "TikTok",
    "quando": "2026-12-06 09:04",
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 40,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -182,7 +213,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 19,
+   "views": 22,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -218,7 +249,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 100,
+   "views": 107,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -290,7 +321,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 111,
+   "views": 114,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1123,10 +1154,10 @@
  ],
  "totais": {
   "seguidores": 14,
-  "visualizacoes": 7354,
+  "visualizacoes": 7382,
   "interacoes": 173,
   "compartilhamentos": 2,
   "salvamentos": 4,
-  "posts": 52
+  "posts": 54
  }
 }
