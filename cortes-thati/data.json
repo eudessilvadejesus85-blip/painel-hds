@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-06T16:05:35Z",
+ "atualizado": "2026-12-06T17:05:43Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 927,
+   "visualizacoes": 932,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 6,
-   "visualizacoes": 2159,
+   "visualizacoes": 2174,
    "curtidas": 56,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 4296,
-   "curtidas": 78,
+   "visualizacoes": 4830,
+   "curtidas": 99,
    "comentarios": 1,
    "compartilhamentos": 1,
    "salvamentos": null,
-   "posts": 17
+   "posts": 18
   }
  ],
  "cortes": [
@@ -41,21 +41,21 @@
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
    "tt_views": 217,
-   "yt_views": 1084
+   "yt_views": 1117
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 16,
    "tt_views": 100,
-   "yt_views": 1065
+   "yt_views": 1100
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 112,
    "tt_views": 203,
-   "yt_views": 420
+   "yt_views": 421
   },
   {
    "post": "C08",
@@ -65,11 +65,25 @@
    "yt_views": 387
   },
   {
+   "post": "C12",
+   "titulo": "Sua pior fase pode virar sua melhor palestra",
+   "ig_views": 113,
+   "tt_views": 108,
+   "yt_views": 246
+  },
+  {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 159,
    "yt_views": 200
+  },
+  {
+   "post": "C13",
+   "titulo": "Travou? Entre em movimento",
+   "ig_views": 24,
+   "tt_views": 61,
+   "yt_views": 315
   },
   {
    "post": "C33",
@@ -86,11 +100,11 @@
    "yt_views": 110
   },
   {
-   "post": "C12",
-   "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 113,
-   "tt_views": 107,
-   "yt_views": 103
+   "post": "C17",
+   "titulo": "Quer escrever um livro? Comece pelo palco",
+   "ig_views": 62,
+   "tt_views": 127,
+   "yt_views": 99
   },
   {
    "post": "C34",
@@ -114,13 +128,6 @@
    "yt_views": 74
   },
   {
-   "post": "C17",
-   "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 62,
-   "tt_views": 125,
-   "yt_views": 92
-  },
-  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
@@ -131,13 +138,13 @@
    "post": "D03",
    "titulo": "D03",
    "ig_views": 63,
-   "tt_views": 114,
-   "yt_views": 53
+   "tt_views": 115,
+   "yt_views": 55
   },
   {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
-   "ig_views": 10,
+   "ig_views": 11,
    "tt_views": 94,
    "yt_views": 91
   },
@@ -149,24 +156,17 @@
    "yt_views": 54
   },
   {
-   "post": "C13",
-   "titulo": "Travou? Entre em movimento",
-   "ig_views": 22,
-   "tt_views": 52,
-   "yt_views": 2
+   "post": "D07",
+   "titulo": "D07",
+   "ig_views": 1,
+   "tt_views": 5,
+   "yt_views": 0
   },
   {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 4,
+   "ig_views": 5,
    "tt_views": 0,
-   "yt_views": 0
-  },
-  {
-   "post": "D07",
-   "titulo": "D07",
-   "ig_views": 0,
-   "tt_views": 3,
    "yt_views": 0
   }
  ],
@@ -177,7 +177,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -189,11 +189,23 @@
    "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-06 12:00",
+   "texto": "Nem começou a palestrar e já mudou a palestra de alguém | Depoimento #shorts",
+   "link": "https://youtube.com/shorts/ZyYtjeXs87U",
+   "capa": "thumbs/D07.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
   },
   {
    "rede": "TikTok",
@@ -201,7 +213,7 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 52,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -213,7 +225,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 22,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -225,8 +237,8 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 2,
-   "curtidas": 0,
+   "views": 315,
+   "curtidas": 17,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -237,8 +249,8 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 103,
-   "curtidas": 3,
+   "views": 246,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -249,7 +261,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 107,
+   "views": 108,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -261,7 +273,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 125,
+   "views": 127,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -285,7 +297,7 @@
    "texto": "Quer escrever um livro? Comece pelo palco | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/UJV0NPmx8qI",
    "capa": "thumbs/C17.jpg",
-   "views": 92,
+   "views": 99,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -297,7 +309,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes | Depoimento #shorts",
    "link": "https://youtube.com/shorts/U_zT6LZsD1M",
    "capa": "thumbs/D03.jpg",
-   "views": 53,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -321,7 +333,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 114,
+   "views": 115,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -369,7 +381,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1065,
+   "views": 1100,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -405,7 +417,7 @@
    "texto": "Nunca é sobre você | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 1084,
+   "views": 1117,
    "curtidas": 19,
    "comentarios": 0,
    "compart": 0,
@@ -441,7 +453,7 @@
    "texto": "Ninguém dá carona estando a pé | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/jTRrPdtoqIM",
    "capa": "thumbs/C10.jpg",
-   "views": 420,
+   "views": 421,
    "curtidas": 10,
    "comentarios": 1,
    "compart": 0,
@@ -465,7 +477,7 @@
    "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
    "link": "https://www.instagram.com/reel/DggE4o9yijk/",
    "capa": "thumbs/C01.jpg",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -813,7 +825,7 @@
    "texto": "Isso é a Imersão Palcos Milionários. 🎤",
    "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
    "capa": "capa-teste-01.jpg",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1154,10 +1166,10 @@
  ],
  "totais": {
   "seguidores": 14,
-  "visualizacoes": 7382,
-  "interacoes": 173,
+  "visualizacoes": 7936,
+  "interacoes": 194,
   "compartilhamentos": 2,
   "salvamentos": 4,
-  "posts": 54
+  "posts": 55
  }
 }
