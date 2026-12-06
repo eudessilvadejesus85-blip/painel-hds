@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-06T22:04:47Z",
+ "atualizado": "2026-12-06T23:04:51Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 973,
+   "visualizacoes": 1002,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 2326,
-   "curtidas": 61,
+   "visualizacoes": 2362,
+   "curtidas": 65,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -68,14 +68,14 @@
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 113,
-   "tt_views": 144,
+   "tt_views": 147,
    "yt_views": 246
   },
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 47,
-   "tt_views": 93,
+   "ig_views": 64,
+   "tt_views": 102,
    "yt_views": 315
   },
   {
@@ -103,7 +103,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 65,
-   "tt_views": 130,
+   "tt_views": 133,
    "yt_views": 99
   },
   {
@@ -159,14 +159,14 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 2,
-   "tt_views": 75,
+   "tt_views": 80,
    "yt_views": 0
   },
   {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 14,
-   "tt_views": 11,
+   "ig_views": 26,
+   "tt_views": 27,
    "yt_views": 0
   },
   {
@@ -184,7 +184,7 @@
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 14,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -196,8 +196,8 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 11,
-   "curtidas": 1,
+   "views": 27,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -220,7 +220,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 75,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -244,7 +244,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 47,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -256,8 +256,8 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 93,
-   "curtidas": 3,
+   "views": 102,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -304,7 +304,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 144,
+   "views": 147,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -352,7 +352,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 130,
+   "views": 133,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1197,8 +1197,8 @@
  ],
  "totais": {
   "seguidores": 15,
-  "visualizacoes": 8129,
-  "interacoes": 199,
+  "visualizacoes": 8194,
+  "interacoes": 203,
   "compartilhamentos": 2,
   "salvamentos": 4,
   "posts": 57
