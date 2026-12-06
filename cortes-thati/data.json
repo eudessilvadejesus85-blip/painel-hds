@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-06T12:05:21Z",
+ "atualizado": "2026-12-06T13:05:27Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 903,
-   "curtidas": 31,
+   "visualizacoes": 918,
+   "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 6,
-   "visualizacoes": 2104,
-   "curtidas": 53,
+   "visualizacoes": 2115,
+   "curtidas": 54,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -89,7 +89,7 @@
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 113,
-   "tt_views": 91,
+   "tt_views": 94,
    "yt_views": 103
   },
   {
@@ -102,7 +102,7 @@
   {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 30,
+   "ig_views": 32,
    "tt_views": 168,
    "yt_views": 83
   },
@@ -116,8 +116,8 @@
   {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 60,
-   "tt_views": 122,
+   "ig_views": 62,
+   "tt_views": 124,
    "yt_views": 92
   },
   {
@@ -130,8 +130,8 @@
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 58,
-   "tt_views": 109,
+   "ig_views": 60,
+   "tt_views": 110,
    "yt_views": 53
   },
   {
@@ -151,8 +151,8 @@
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 7,
-   "tt_views": 24,
+   "ig_views": 16,
+   "tt_views": 29,
    "yt_views": 2
   },
   {
@@ -170,8 +170,8 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 24,
-   "curtidas": 0,
+   "views": 29,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -182,8 +182,8 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 7,
-   "curtidas": 1,
+   "views": 16,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -218,7 +218,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 91,
+   "views": 94,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -230,7 +230,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 122,
+   "views": 124,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -278,7 +278,7 @@
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 60,
+   "views": 62,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -290,7 +290,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes 🪂",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
-   "views": 109,
+   "views": 110,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -302,7 +302,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 58,
+   "views": 60,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -554,7 +554,7 @@
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
    "link": "https://www.instagram.com/reel/Dgc4YRklezE/",
    "capa": "thumbs/C35.jpg",
-   "views": 30,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1123,8 +1123,8 @@
  ],
  "totais": {
   "seguidores": 14,
-  "visualizacoes": 7303,
-  "interacoes": 169,
+  "visualizacoes": 7329,
+  "interacoes": 171,
   "compartilhamentos": 2,
   "salvamentos": 4,
   "posts": 52
