@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-07T19:05:08Z",
+ "atualizado": "2026-12-07T20:04:28Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 9,
+   "seguidores": 10,
    "visualizacoes": 1257,
    "curtidas": 36,
    "comentarios": 0,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2684,
+   "visualizacoes": 2696,
    "curtidas": 74,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 160,
-   "tt_views": 167,
+   "tt_views": 168,
    "yt_views": 224
   },
   {
@@ -117,7 +117,7 @@
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
    "ig_views": 48,
-   "tt_views": 65,
+   "tt_views": 66,
    "yt_views": 224
   },
   {
@@ -180,7 +180,7 @@
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 24,
+   "tt_views": 34,
    "yt_views": 10
   },
   {
@@ -198,7 +198,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 24,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -222,7 +222,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 65,
+   "views": 66,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -258,7 +258,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 167,
+   "views": 168,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -982,7 +982,7 @@
   },
   {
    "data": "2026-12-07",
-   "instagram": 9,
+   "instagram": 10,
    "tiktok": 8,
    "youtube": 0
   }
@@ -1288,8 +1288,8 @@
   }
  ],
  "totais": {
-  "seguidores": 17,
-  "visualizacoes": 10378,
+  "seguidores": 18,
+  "visualizacoes": 10390,
   "interacoes": 255,
   "compartilhamentos": 3,
   "salvamentos": 4,
