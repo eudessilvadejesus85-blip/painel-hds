@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-07T02:04:34Z",
+ "atualizado": "2026-12-07T10:05:04Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 1090,
-   "curtidas": 34,
+   "visualizacoes": 1225,
+   "curtidas": 35,
    "comentarios": 0,
-   "compartilhamentos": 1,
+   "compartilhamentos": 2,
    "salvamentos": 1,
-   "posts": 20
+   "posts": 21
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 2449,
-   "curtidas": 67,
+   "visualizacoes": 2552,
+   "curtidas": 70,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 19
+   "posts": 20
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 4830,
-   "curtidas": 99,
-   "comentarios": 1,
+   "visualizacoes": 6079,
+   "curtidas": 130,
+   "comentarios": 2,
    "compartilhamentos": 1,
    "salvamentos": null,
-   "posts": 18
+   "posts": 20
   }
  ],
  "cortes": [
@@ -41,28 +41,42 @@
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
    "tt_views": 217,
-   "yt_views": 1117
+   "yt_views": 1146
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 18,
    "tt_views": 101,
-   "yt_views": 1100
+   "yt_views": 1158
+  },
+  {
+   "post": "C13",
+   "titulo": "Travou? Entre em movimento",
+   "ig_views": 120,
+   "tt_views": 152,
+   "yt_views": 977
+  },
+  {
+   "post": "C12",
+   "titulo": "Sua pior fase pode virar sua melhor palestra",
+   "ig_views": 114,
+   "tt_views": 147,
+   "yt_views": 485
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 112,
    "tt_views": 203,
-   "yt_views": 421
+   "yt_views": 422
   },
   {
-   "post": "C13",
-   "titulo": "Travou? Entre em movimento",
-   "ig_views": 96,
-   "tt_views": 128,
-   "yt_views": 315
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 158,
+   "tt_views": 135,
+   "yt_views": 222
   },
   {
    "post": "C08",
@@ -72,46 +86,39 @@
    "yt_views": 387
   },
   {
-   "post": "C12",
-   "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 113,
-   "tt_views": 147,
-   "yt_views": 246
-  },
-  {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 159,
-   "yt_views": 200
+   "yt_views": 204
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
    "tt_views": 175,
-   "yt_views": 195
+   "yt_views": 194
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 105,
+   "ig_views": 107,
    "tt_views": 129,
    "yt_views": 110
   },
   {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 65,
-   "tt_views": 140,
-   "yt_views": 99
+   "ig_views": 66,
+   "tt_views": 150,
+   "yt_views": 119
   },
   {
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 32,
    "tt_views": 147,
-   "yt_views": 105
+   "yt_views": 106
   },
   {
    "post": "C35",
@@ -132,21 +139,21 @@
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 2,
-   "yt_views": 178
+   "yt_views": 180
   },
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 63,
+   "ig_views": 64,
    "tt_views": 115,
-   "yt_views": 55
+   "yt_views": 60
   },
   {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
-   "yt_views": 91
+   "yt_views": 93
   },
   {
    "post": "C07",
@@ -156,18 +163,18 @@
    "yt_views": 54
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 80,
-   "tt_views": 74,
+   "post": "D07",
+   "titulo": "D07",
+   "ig_views": 8,
+   "tt_views": 88,
    "yt_views": 0
   },
   {
-   "post": "D07",
-   "titulo": "D07",
-   "ig_views": 2,
-   "tt_views": 86,
-   "yt_views": 0
+   "post": "C15",
+   "titulo": "A fama não vem antes. Ela vem depois",
+   "ig_views": 22,
+   "tt_views": 6,
+   "yt_views": 5
   },
   {
    "post": "teste-01",
@@ -180,14 +187,50 @@
  "feed": [
   {
    "rede": "Instagram",
+   "quando": "2026-12-07 06:11",
+   "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
+   "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
+   "capa": "thumbs/C15.jpg",
+   "views": 22,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-07 06:03",
+   "texto": "A fama vem depois, não antes 💊",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
+   "capa": "thumbs/C15.jpg",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-07 06:00",
+   "texto": "A fama não vem antes. Ela vem depois | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/owCa4lk7dzU",
+   "capa": "thumbs/C15.jpg",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-06 18:12",
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 80,
+   "views": 158,
    "curtidas": 1,
    "comentarios": 0,
-   "compart": 0,
+   "compart": 1,
    "salvos": 0
   },
   {
@@ -196,11 +239,23 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 74,
-   "curtidas": 6,
+   "views": 135,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-06 18:00",
+   "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/ojxZgTEBSRM",
+   "capa": "thumbs/C14.jpg",
+   "views": 222,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
   },
   {
    "rede": "Instagram",
@@ -208,7 +263,7 @@
    "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
-   "views": 2,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -220,7 +275,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 86,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -244,8 +299,8 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 96,
-   "curtidas": 2,
+   "views": 120,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -256,7 +311,7 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 128,
+   "views": 152,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -268,9 +323,9 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 315,
-   "curtidas": 17,
-   "comentarios": 0,
+   "views": 977,
+   "curtidas": 37,
+   "comentarios": 1,
    "compart": 0,
    "salvos": null
   },
@@ -280,8 +335,8 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 246,
-   "curtidas": 7,
+   "views": 485,
+   "curtidas": 12,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -292,7 +347,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 113,
+   "views": 114,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -316,7 +371,7 @@
    "texto": "Quer escrever um livro? Comece pelo palco | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/UJV0NPmx8qI",
    "capa": "thumbs/C17.jpg",
-   "views": 99,
+   "views": 119,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -328,7 +383,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes | Depoimento #shorts",
    "link": "https://youtube.com/shorts/U_zT6LZsD1M",
    "capa": "thumbs/D03.jpg",
-   "views": 55,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -340,7 +395,7 @@
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 65,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -352,8 +407,8 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 140,
-   "curtidas": 2,
+   "views": 150,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -364,7 +419,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 63,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -412,7 +467,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1100,
+   "views": 1158,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -448,7 +503,7 @@
    "texto": "Nunca é sobre você | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 1117,
+   "views": 1146,
    "curtidas": 19,
    "comentarios": 0,
    "compart": 0,
@@ -484,7 +539,7 @@
    "texto": "Ninguém dá carona estando a pé | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/jTRrPdtoqIM",
    "capa": "thumbs/C10.jpg",
-   "views": 421,
+   "views": 422,
    "curtidas": 10,
    "comentarios": 1,
    "compart": 0,
@@ -520,7 +575,7 @@
    "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 91,
+   "views": 93,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -556,7 +611,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 200,
+   "views": 204,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -568,7 +623,7 @@
    "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
-   "views": 105,
+   "views": 106,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -604,7 +659,7 @@
    "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
-   "views": 195,
+   "views": 194,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -712,7 +767,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 105,
+   "views": 107,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -820,8 +875,8 @@
    "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "thumbs/C02.jpg",
-   "views": 178,
-   "curtidas": 5,
+   "views": 180,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -890,6 +945,12 @@
   },
   {
    "data": "2026-12-06",
+   "instagram": 9,
+   "tiktok": 7,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-07",
    "instagram": 9,
    "tiktok": 7,
    "youtube": 0
@@ -1197,10 +1258,10 @@
  ],
  "totais": {
   "seguidores": 16,
-  "visualizacoes": 8369,
-  "interacoes": 207,
-  "compartilhamentos": 2,
+  "visualizacoes": 9856,
+  "interacoes": 244,
+  "compartilhamentos": 3,
   "salvamentos": 4,
-  "posts": 57
+  "posts": 61
  }
 }
