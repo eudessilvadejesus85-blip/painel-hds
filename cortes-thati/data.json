@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-07T01:04:41Z",
+ "atualizado": "2026-12-07T02:04:34Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
    "visualizacoes": 1090,
-   "curtidas": 32,
+   "curtidas": 34,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 1,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 2413,
-   "curtidas": 66,
+   "visualizacoes": 2449,
+   "curtidas": 67,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -47,7 +47,7 @@
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 18,
-   "tt_views": 100,
+   "tt_views": 101,
    "yt_views": 1100
   },
   {
@@ -61,7 +61,7 @@
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
    "ig_views": 96,
-   "tt_views": 122,
+   "tt_views": 128,
    "yt_views": 315
   },
   {
@@ -103,7 +103,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 65,
-   "tt_views": 136,
+   "tt_views": 140,
    "yt_views": 99
   },
   {
@@ -159,7 +159,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 80,
-   "tt_views": 49,
+   "tt_views": 74,
    "yt_views": 0
   },
   {
@@ -185,7 +185,7 @@
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
    "views": 80,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -196,8 +196,8 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 49,
-   "curtidas": 5,
+   "views": 74,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -209,7 +209,7 @@
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
    "views": 2,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -256,7 +256,7 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 122,
+   "views": 128,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -352,7 +352,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 136,
+   "views": 140,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -400,7 +400,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 100,
+   "views": 101,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1197,8 +1197,8 @@
  ],
  "totais": {
   "seguidores": 16,
-  "visualizacoes": 8333,
-  "interacoes": 204,
+  "visualizacoes": 8369,
+  "interacoes": 207,
   "compartilhamentos": 2,
   "salvamentos": 4,
   "posts": 57
