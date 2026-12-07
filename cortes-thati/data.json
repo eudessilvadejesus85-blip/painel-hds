@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-07T16:05:09Z",
+ "atualizado": "2026-12-07T17:04:47Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 1247,
+   "visualizacoes": 1252,
    "curtidas": 36,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2647,
+   "visualizacoes": 2672,
    "curtidas": 74,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 159,
-   "tt_views": 157,
+   "tt_views": 165,
    "yt_views": 222
   },
   {
@@ -165,8 +165,8 @@
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 40,
-   "tt_views": 58,
+   "ig_views": 45,
+   "tt_views": 63,
    "yt_views": 5
   },
   {
@@ -177,17 +177,17 @@
    "yt_views": 0
   },
   {
+   "post": "D08",
+   "titulo": "D08",
+   "ig_views": 0,
+   "tt_views": 16,
+   "yt_views": 0
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
    "tt_views": 0,
-   "yt_views": 0
-  },
-  {
-   "post": "D08",
-   "titulo": "D08",
-   "ig_views": 0,
-   "tt_views": 4,
    "yt_views": 0
   }
  ],
@@ -198,7 +198,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 4,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -210,7 +210,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 40,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -222,7 +222,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 58,
+   "views": 63,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -258,7 +258,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 157,
+   "views": 165,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -1277,7 +1277,7 @@
  ],
  "totais": {
   "seguidores": 17,
-  "visualizacoes": 9973,
+  "visualizacoes": 10003,
   "interacoes": 249,
   "compartilhamentos": 3,
   "salvamentos": 4,
