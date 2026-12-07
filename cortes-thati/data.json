@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-07T20:04:28Z",
+ "atualizado": "2026-12-07T21:06:13Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 10,
-   "visualizacoes": 1257,
+   "visualizacoes": 1259,
    "curtidas": 36,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2696,
+   "visualizacoes": 2730,
    "curtidas": 74,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 160,
-   "tt_views": 168,
+   "tt_views": 183,
    "yt_views": 224
   },
   {
@@ -103,21 +103,21 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 160,
+   "tt_views": 162,
    "yt_views": 124
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 107,
+   "ig_views": 108,
    "tt_views": 129,
    "yt_views": 110
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 48,
-   "tt_views": 66,
+   "ig_views": 49,
+   "tt_views": 69,
    "yt_views": 224
   },
   {
@@ -180,7 +180,7 @@
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 34,
+   "tt_views": 48,
    "yt_views": 10
   },
   {
@@ -198,7 +198,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 34,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -222,7 +222,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 66,
+   "views": 69,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -234,7 +234,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 48,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -258,7 +258,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 168,
+   "views": 183,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -390,7 +390,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 160,
+   "views": 162,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -846,7 +846,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 107,
+   "views": 108,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1289,7 +1289,7 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 10390,
+  "visualizacoes": 10426,
   "interacoes": 255,
   "compartilhamentos": 3,
   "salvamentos": 4,
