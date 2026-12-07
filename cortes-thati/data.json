@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-07T14:04:40Z",
+ "atualizado": "2026-12-07T15:04:53Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 1241,
+   "visualizacoes": 1247,
    "curtidas": 36,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2611,
-   "curtidas": 72,
+   "visualizacoes": 2621,
+   "curtidas": 73,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -67,15 +67,15 @@
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
-   "ig_views": 112,
+   "ig_views": 113,
    "tt_views": 203,
    "yt_views": 422
   },
   {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 158,
-   "tt_views": 153,
+   "ig_views": 159,
+   "tt_views": 154,
    "yt_views": 222
   },
   {
@@ -110,7 +110,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 158,
+   "tt_views": 159,
    "yt_views": 119
   },
   {
@@ -165,15 +165,15 @@
   {
    "post": "D07",
    "titulo": "D07",
-   "ig_views": 9,
+   "ig_views": 10,
    "tt_views": 91,
    "yt_views": 0
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 37,
-   "tt_views": 33,
+   "ig_views": 40,
+   "tt_views": 41,
    "yt_views": 5
   },
   {
@@ -191,7 +191,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 37,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -203,8 +203,8 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 33,
-   "curtidas": 1,
+   "views": 41,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -227,7 +227,7 @@
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 158,
+   "views": 159,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -239,7 +239,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 153,
+   "views": 154,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -263,7 +263,7 @@
    "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -407,7 +407,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 158,
+   "views": 159,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -515,7 +515,7 @@
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
    "link": "https://www.instagram.com/reel/DghWQnBJsZs/",
    "capa": "thumbs/C10.jpg",
-   "views": 112,
+   "views": 113,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1258,8 +1258,8 @@
  ],
  "totais": {
   "seguidores": 17,
-  "visualizacoes": 9931,
-  "interacoes": 247,
+  "visualizacoes": 9947,
+  "interacoes": 248,
   "compartilhamentos": 3,
   "salvamentos": 4,
   "posts": 61
