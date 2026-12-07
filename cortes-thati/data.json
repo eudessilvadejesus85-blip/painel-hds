@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-07T21:39:20Z",
+ "atualizado": "2026-12-07T22:04:37Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 10,
-   "visualizacoes": 1259,
-   "curtidas": 36,
+   "visualizacoes": 1280,
+   "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 1,
-   "posts": 21
+   "posts": 22
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2730,
-   "curtidas": 74,
+   "visualizacoes": 2770,
+   "curtidas": 76,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 21
+   "posts": 22
   },
   {
    "canal": "YouTube",
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 160,
-   "tt_views": 183,
+   "tt_views": 194,
    "yt_views": 224
   },
   {
@@ -103,7 +103,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 162,
+   "tt_views": 163,
    "yt_views": 124
   },
   {
@@ -117,7 +117,7 @@
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
    "ig_views": 49,
-   "tt_views": 69,
+   "tt_views": 74,
    "yt_views": 224
   },
   {
@@ -173,15 +173,22 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
-   "tt_views": 91,
+   "tt_views": 92,
    "yt_views": 0
   },
   {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 48,
+   "tt_views": 63,
    "yt_views": 10
+  },
+  {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 21,
+   "tt_views": 7,
+   "yt_views": 0
   },
   {
    "post": "teste-01",
@@ -194,11 +201,35 @@
  "feed": [
   {
    "rede": "TikTok",
+   "quando": "2026-12-07 21:07",
+   "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
+   "capa": "thumbs/C16.jpg",
+   "views": 7,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-07 18:07",
+   "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
+   "link": "https://www.instagram.com/reel/DgqWwWbBmEy/",
+   "capa": "thumbs/C16.jpg",
+   "views": 21,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
    "quando": "2026-12-07 15:06",
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 48,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -222,7 +253,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 69,
+   "views": 74,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -258,8 +289,8 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 183,
-   "curtidas": 8,
+   "views": 194,
+   "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -294,7 +325,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 91,
+   "views": 92,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -390,7 +421,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 162,
+   "views": 163,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1289,10 +1320,10 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 10426,
-  "interacoes": 255,
+  "visualizacoes": 10487,
+  "interacoes": 258,
   "compartilhamentos": 3,
   "salvamentos": 4,
-  "posts": 63
+  "posts": 65
  }
 }
