@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-07T12:04:56Z",
+ "atualizado": "2026-12-07T13:04:36Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 1237,
+   "visualizacoes": 1241,
    "curtidas": 36,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2583,
+   "visualizacoes": 2598,
    "curtidas": 72,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 158,
-   "tt_views": 141,
+   "tt_views": 147,
    "yt_views": 222
   },
   {
@@ -110,7 +110,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 154,
+   "tt_views": 157,
    "yt_views": 119
   },
   {
@@ -166,14 +166,14 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 9,
-   "tt_views": 89,
+   "tt_views": 91,
    "yt_views": 0
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 33,
-   "tt_views": 23,
+   "ig_views": 37,
+   "tt_views": 27,
    "yt_views": 5
   },
   {
@@ -191,7 +191,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 33,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -203,7 +203,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 23,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -239,7 +239,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 141,
+   "views": 147,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -275,7 +275,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 89,
+   "views": 91,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -407,7 +407,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 154,
+   "views": 157,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1258,7 +1258,7 @@
  ],
  "totais": {
   "seguidores": 17,
-  "visualizacoes": 9899,
+  "visualizacoes": 9918,
   "interacoes": 247,
   "compartilhamentos": 3,
   "salvamentos": 4,
