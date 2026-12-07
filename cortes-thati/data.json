@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-07T00:04:59Z",
+ "atualizado": "2026-12-07T01:04:41Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 1002,
+   "visualizacoes": 1090,
    "curtidas": 32,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 7,
-   "visualizacoes": 2390,
+   "visualizacoes": 2413,
    "curtidas": 66,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -46,7 +46,7 @@
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 16,
+   "ig_views": 18,
    "tt_views": 100,
    "yt_views": 1100
   },
@@ -56,6 +56,13 @@
    "ig_views": 112,
    "tt_views": 203,
    "yt_views": 421
+  },
+  {
+   "post": "C13",
+   "titulo": "Travou? Entre em movimento",
+   "ig_views": 96,
+   "tt_views": 122,
+   "yt_views": 315
   },
   {
    "post": "C08",
@@ -70,13 +77,6 @@
    "ig_views": 113,
    "tt_views": 147,
    "yt_views": 246
-  },
-  {
-   "post": "C13",
-   "titulo": "Travou? Entre em movimento",
-   "ig_views": 64,
-   "tt_views": 110,
-   "yt_views": 315
   },
   {
    "post": "C03",
@@ -156,17 +156,17 @@
    "yt_views": 54
   },
   {
-   "post": "D07",
-   "titulo": "D07",
-   "ig_views": 2,
-   "tt_views": 84,
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 80,
+   "tt_views": 49,
    "yt_views": 0
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 26,
-   "tt_views": 40,
+   "post": "D07",
+   "titulo": "D07",
+   "ig_views": 2,
+   "tt_views": 86,
    "yt_views": 0
   },
   {
@@ -184,7 +184,7 @@
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 26,
+   "views": 80,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -196,7 +196,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 40,
+   "views": 49,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -220,7 +220,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 84,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -244,7 +244,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 64,
+   "views": 96,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -256,7 +256,7 @@
    "texto": "Travou? Entre em movimento 🚀",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
-   "views": 110,
+   "views": 122,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -388,7 +388,7 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 16,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1197,7 +1197,7 @@
  ],
  "totais": {
   "seguidores": 16,
-  "visualizacoes": 8222,
+  "visualizacoes": 8333,
   "interacoes": 204,
   "compartilhamentos": 2,
   "salvamentos": 4,
