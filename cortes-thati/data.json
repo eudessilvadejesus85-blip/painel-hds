@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T20:04:47Z",
+ "atualizado": "2026-12-08T21:05:02Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,10 +27,10 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 6969,
+   "visualizacoes": 7015,
    "curtidas": 148,
    "comentarios": 2,
-   "compartilhamentos": 1,
+   "compartilhamentos": 2,
    "salvamentos": null,
    "posts": 22
   }
@@ -48,21 +48,21 @@
    "titulo": "Travou? Entre em movimento",
    "ig_views": 121,
    "tt_views": 155,
-   "yt_views": 1203
+   "yt_views": 1205
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 18,
    "tt_views": 101,
-   "yt_views": 1155
+   "yt_views": 1156
   },
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 114,
    "tt_views": 148,
-   "yt_views": 614
+   "yt_views": 615
   },
   {
    "post": "C10",
@@ -72,18 +72,18 @@
    "yt_views": 426
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 161,
-   "tt_views": 200,
-   "yt_views": 232
-  },
-  {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
    "ig_views": 56,
    "tt_views": 141,
-   "yt_views": 386
+   "yt_views": 412
+  },
+  {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 161,
+   "tt_views": 200,
+   "yt_views": 235
   },
   {
    "post": "C08",
@@ -146,7 +146,7 @@
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 66,
    "tt_views": 118,
-   "yt_views": 86
+   "yt_views": 91
   },
   {
    "post": "C02",
@@ -181,7 +181,7 @@
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 87,
-   "yt_views": 41
+   "yt_views": 49
   },
   {
    "post": "D07",
@@ -229,7 +229,7 @@
    "texto": "Palestrei depois de uma celebridade | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/_2Ff0iHy6Yk",
    "capa": "thumbs/C16.jpg",
-   "views": 86,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -253,7 +253,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 41,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -289,7 +289,7 @@
    "texto": "A fama não vem antes. Ela vem depois | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/owCa4lk7dzU",
    "capa": "thumbs/C15.jpg",
-   "views": 386,
+   "views": 412,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -325,7 +325,7 @@
    "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/ojxZgTEBSRM",
    "capa": "thumbs/C14.jpg",
-   "views": 232,
+   "views": 235,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -397,10 +397,10 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 1203,
+   "views": 1205,
    "curtidas": 41,
    "comentarios": 1,
-   "compart": 0,
+   "compart": 1,
    "salvos": null
   },
   {
@@ -409,7 +409,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 614,
+   "views": 615,
    "curtidas": 15,
    "comentarios": 0,
    "compart": 0,
@@ -541,7 +541,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1155,
+   "views": 1156,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -1338,9 +1338,9 @@
  ],
  "totais": {
   "seguidores": 19,
-  "visualizacoes": 11370,
-  "interacoes": 280,
-  "compartilhamentos": 3,
+  "visualizacoes": 11416,
+  "interacoes": 281,
+  "compartilhamentos": 4,
   "salvamentos": 4,
   "posts": 66
  }
