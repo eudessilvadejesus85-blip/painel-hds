@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:05:01Z",
+ "atualizado": "2026-12-08T00:04:52Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,11 +16,11 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2814,
-   "curtidas": 78,
+   "visualizacoes": 2847,
+   "curtidas": 80,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 2,
+   "salvamentos": 3,
    "posts": 22
   },
   {
@@ -61,7 +61,7 @@
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 114,
-   "tt_views": 147,
+   "tt_views": 148,
    "yt_views": 511
   },
   {
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 160,
-   "tt_views": 199,
+   "tt_views": 200,
    "yt_views": 224
   },
   {
@@ -93,6 +93,13 @@
    "yt_views": 204
   },
   {
+   "post": "C15",
+   "titulo": "A fama não vem antes. Ela vem depois",
+   "ig_views": 50,
+   "tt_views": 100,
+   "yt_views": 224
+  },
+  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
@@ -100,17 +107,10 @@
    "yt_views": 194
   },
   {
-   "post": "C15",
-   "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 50,
-   "tt_views": 87,
-   "yt_views": 224
-  },
-  {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 164,
+   "tt_views": 166,
    "yt_views": 124
   },
   {
@@ -180,14 +180,14 @@
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 73,
+   "tt_views": 77,
    "yt_views": 10
   },
   {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 25,
-   "tt_views": 21,
+   "tt_views": 33,
    "yt_views": 0
   },
   {
@@ -205,8 +205,8 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 21,
-   "curtidas": 2,
+   "views": 33,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -229,7 +229,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 73,
+   "views": 77,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -253,8 +253,8 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 87,
-   "curtidas": 3,
+   "views": 100,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -289,7 +289,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 199,
+   "views": 200,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -409,7 +409,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 147,
+   "views": 148,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -421,7 +421,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 164,
+   "views": 166,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -821,7 +821,7 @@
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": null
+   "salvos": 1
   },
   {
    "rede": "TikTok",
@@ -1320,10 +1320,10 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 10536,
-  "interacoes": 259,
+  "visualizacoes": 10569,
+  "interacoes": 262,
   "compartilhamentos": 3,
-  "salvamentos": 3,
+  "salvamentos": 4,
   "posts": 65
  }
 }
