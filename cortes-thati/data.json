@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-08T19:04:51Z",
+ "atualizado": "2026-12-08T20:04:47Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 1330,
+   "visualizacoes": 1335,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3064,
+   "visualizacoes": 3066,
    "curtidas": 86,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -74,14 +74,14 @@
   {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 160,
+   "ig_views": 161,
    "tt_views": 200,
    "yt_views": 232
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 55,
+   "ig_views": 56,
    "tt_views": 141,
    "yt_views": 386
   },
@@ -102,7 +102,7 @@
   {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 66,
+   "ig_views": 67,
    "tt_views": 172,
    "yt_views": 133
   },
@@ -124,7 +124,7 @@
    "post": "C34",
    "titulo": "Pobreza não é sobre dinheiro",
    "ig_views": 32,
-   "tt_views": 147,
+   "tt_views": 148,
    "yt_views": 106
   },
   {
@@ -144,8 +144,8 @@
   {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 64,
-   "tt_views": 117,
+   "ig_views": 66,
+   "tt_views": 118,
    "yt_views": 86
   },
   {
@@ -205,7 +205,7 @@
    "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
    "link": "https://www.instagram.com/reel/DgqWwWbBmEy/",
    "capa": "thumbs/C16.jpg",
-   "views": 64,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -217,7 +217,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 117,
+   "views": 118,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -265,7 +265,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 55,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -301,7 +301,7 @@
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 160,
+   "views": 161,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -469,7 +469,7 @@
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 66,
+   "views": 67,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -793,7 +793,7 @@
    "texto": "Pobreza não é sobre dinheiro 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
-   "views": 147,
+   "views": 148,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1338,7 +1338,7 @@
  ],
  "totais": {
   "seguidores": 19,
-  "visualizacoes": 11363,
+  "visualizacoes": 11370,
   "interacoes": 280,
   "compartilhamentos": 3,
   "salvamentos": 4,
