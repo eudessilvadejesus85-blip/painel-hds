@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T14:05:01Z",
+ "atualizado": "2026-12-08T15:04:54Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3051,
-   "curtidas": 85,
+   "visualizacoes": 3058,
+   "curtidas": 86,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
-   "tt_views": 280,
+   "tt_views": 283,
    "yt_views": 1146
   },
   {
@@ -142,18 +142,18 @@
    "yt_views": 75
   },
   {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 64,
+   "tt_views": 112,
+   "yt_views": 86
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 2,
    "yt_views": 180
-  },
-  {
-   "post": "C16",
-   "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 64,
-   "tt_views": 109,
-   "yt_views": 86
   },
   {
    "post": "D03",
@@ -187,7 +187,7 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
-   "tt_views": 101,
+   "tt_views": 102,
    "yt_views": 0
   },
   {
@@ -217,7 +217,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 109,
+   "views": 112,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -349,7 +349,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 101,
+   "views": 102,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -553,8 +553,8 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 280,
-   "curtidas": 7,
+   "views": 283,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1338,8 +1338,8 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 11350,
-  "interacoes": 279,
+  "visualizacoes": 11357,
+  "interacoes": 280,
   "compartilhamentos": 3,
   "salvamentos": 4,
   "posts": 66
