@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T13:04:51Z",
+ "atualizado": "2026-12-08T14:05:01Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3034,
+   "visualizacoes": 3051,
    "curtidas": 85,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
-   "tt_views": 269,
+   "tt_views": 280,
    "yt_views": 1146
   },
   {
@@ -100,18 +100,18 @@
    "yt_views": 204
   },
   {
+   "post": "C17",
+   "titulo": "Quer escrever um livro? Comece pelo palco",
+   "ig_views": 66,
+   "tt_views": 172,
+   "yt_views": 133
+  },
+  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
    "tt_views": 175,
    "yt_views": 194
-  },
-  {
-   "post": "C17",
-   "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 66,
-   "tt_views": 170,
-   "yt_views": 133
   },
   {
    "post": "C04",
@@ -152,7 +152,7 @@
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 64,
-   "tt_views": 106,
+   "tt_views": 109,
    "yt_views": 86
   },
   {
@@ -187,7 +187,7 @@
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
-   "tt_views": 100,
+   "tt_views": 101,
    "yt_views": 0
   },
   {
@@ -217,7 +217,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 106,
+   "views": 109,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -349,7 +349,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 100,
+   "views": 101,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -481,7 +481,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 170,
+   "views": 172,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -553,7 +553,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 269,
+   "views": 280,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -1338,7 +1338,7 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 11333,
+  "visualizacoes": 11350,
   "interacoes": 279,
   "compartilhamentos": 3,
   "salvamentos": 4,
