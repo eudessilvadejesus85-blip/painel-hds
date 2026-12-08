@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-08T02:04:56Z",
+ "atualizado": "2026-12-08T10:05:08Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 10,
-   "visualizacoes": 1295,
+   "visualizacoes": 1329,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2900,
-   "curtidas": 80,
+   "visualizacoes": 2969,
+   "curtidas": 83,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 6697,
-   "curtidas": 144,
+   "visualizacoes": 6969,
+   "curtidas": 148,
    "comentarios": 2,
    "compartilhamentos": 1,
    "salvamentos": null,
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
-   "tt_views": 217,
+   "tt_views": 220,
    "yt_views": 1146
   },
   {
@@ -48,21 +48,21 @@
    "titulo": "Travou? Entre em movimento",
    "ig_views": 121,
    "tt_views": 155,
-   "yt_views": 1149
+   "yt_views": 1203
   },
   {
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 18,
    "tt_views": 101,
-   "yt_views": 1157
+   "yt_views": 1155
   },
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 114,
    "tt_views": 148,
-   "yt_views": 565
+   "yt_views": 614
   },
   {
    "post": "C10",
@@ -76,7 +76,14 @@
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 160,
    "tt_views": 200,
-   "yt_views": 230
+   "yt_views": 232
+  },
+  {
+   "post": "C15",
+   "titulo": "A fama não vem antes. Ela vem depois",
+   "ig_views": 55,
+   "tt_views": 140,
+   "yt_views": 386
   },
   {
    "post": "C08",
@@ -84,13 +91,6 @@
    "ig_views": 7,
    "tt_views": 118,
    "yt_views": 387
-  },
-  {
-   "post": "C15",
-   "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 50,
-   "tt_views": 116,
-   "yt_views": 264
   },
   {
    "post": "C03",
@@ -110,7 +110,7 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 168,
+   "tt_views": 170,
    "yt_views": 133
   },
   {
@@ -149,6 +149,13 @@
    "yt_views": 180
   },
   {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 63,
+   "tt_views": 92,
+   "yt_views": 86
+  },
+  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
@@ -170,24 +177,17 @@
    "yt_views": 54
   },
   {
-   "post": "C16",
-   "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 34,
-   "tt_views": 60,
-   "yt_views": 48
-  },
-  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 82,
-   "yt_views": 32
+   "tt_views": 87,
+   "yt_views": 41
   },
   {
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
-   "tt_views": 96,
+   "tt_views": 99,
    "yt_views": 0
   },
   {
@@ -205,7 +205,7 @@
    "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
    "link": "https://www.instagram.com/reel/DgqWwWbBmEy/",
    "capa": "thumbs/C16.jpg",
-   "views": 34,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -217,8 +217,8 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 60,
-   "curtidas": 3,
+   "views": 92,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -229,8 +229,8 @@
    "texto": "Palestrei depois de uma celebridade | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/_2Ff0iHy6Yk",
    "capa": "thumbs/C16.jpg",
-   "views": 48,
-   "curtidas": 2,
+   "views": 86,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -241,7 +241,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 82,
+   "views": 87,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -253,7 +253,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 32,
+   "views": 41,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -265,7 +265,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 50,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -277,8 +277,8 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 116,
-   "curtidas": 4,
+   "views": 140,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -289,8 +289,8 @@
    "texto": "A fama não vem antes. Ela vem depois | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/owCa4lk7dzU",
    "capa": "thumbs/C15.jpg",
-   "views": 264,
-   "curtidas": 4,
+   "views": 386,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -325,7 +325,7 @@
    "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/ojxZgTEBSRM",
    "capa": "thumbs/C14.jpg",
-   "views": 230,
+   "views": 232,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -349,7 +349,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 96,
+   "views": 99,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -397,8 +397,8 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 1149,
-   "curtidas": 40,
+   "views": 1203,
+   "curtidas": 41,
    "comentarios": 1,
    "compart": 0,
    "salvos": null
@@ -409,8 +409,8 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 565,
-   "curtidas": 14,
+   "views": 614,
+   "curtidas": 15,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -481,7 +481,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 168,
+   "views": 170,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -541,7 +541,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1157,
+   "views": 1155,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -553,7 +553,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 217,
+   "views": 220,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1028,6 +1028,12 @@
    "instagram": 10,
    "tiktok": 8,
    "youtube": 0
+  },
+  {
+   "data": "2026-12-08",
+   "instagram": 10,
+   "tiktok": 8,
+   "youtube": 0
   }
  ],
  "analise": [
@@ -1332,8 +1338,8 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 10892,
-  "interacoes": 270,
+  "visualizacoes": 11267,
+  "interacoes": 277,
   "compartilhamentos": 3,
   "salvamentos": 4,
   "posts": 66
