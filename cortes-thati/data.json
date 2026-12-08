@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-08T00:04:52Z",
+ "atualizado": "2026-12-08T01:04:45Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 10,
-   "visualizacoes": 1285,
+   "visualizacoes": 1295,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 2847,
+   "visualizacoes": 2882,
    "curtidas": 80,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -96,7 +96,7 @@
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
    "ig_views": 50,
-   "tt_views": 100,
+   "tt_views": 114,
    "yt_views": 224
   },
   {
@@ -110,13 +110,13 @@
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 66,
-   "tt_views": 166,
+   "tt_views": 167,
    "yt_views": 124
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 108,
+   "ig_views": 109,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -180,14 +180,14 @@
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 77,
+   "tt_views": 80,
    "yt_views": 10
   },
   {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 25,
-   "tt_views": 33,
+   "ig_views": 34,
+   "tt_views": 50,
    "yt_views": 0
   },
   {
@@ -205,7 +205,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 33,
+   "views": 50,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -217,7 +217,7 @@
    "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
    "link": "https://www.instagram.com/reel/DgqWwWbBmEy/",
    "capa": "thumbs/C16.jpg",
-   "views": 25,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -229,7 +229,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 77,
+   "views": 80,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -253,7 +253,7 @@
    "texto": "A fama vem depois, não antes 💊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
-   "views": 100,
+   "views": 114,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -421,7 +421,7 @@
    "texto": "Primeiro o palco, depois o livro 📚",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
-   "views": 166,
+   "views": 167,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -877,7 +877,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 108,
+   "views": 109,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1320,7 +1320,7 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 10569,
+  "visualizacoes": 10614,
   "interacoes": 262,
   "compartilhamentos": 3,
   "salvamentos": 4,
