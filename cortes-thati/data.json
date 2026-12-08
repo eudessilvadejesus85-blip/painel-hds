@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:04:32Z",
+ "atualizado": "2026-12-08T17:05:03Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,11 +16,11 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3060,
+   "visualizacoes": 3063,
    "curtidas": 86,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 3,
+   "salvamentos": 2,
    "posts": 22
   },
   {
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
-   "tt_views": 283,
+   "tt_views": 284,
    "yt_views": 1146
   },
   {
@@ -145,7 +145,7 @@
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 64,
-   "tt_views": 114,
+   "tt_views": 116,
    "yt_views": 86
   },
   {
@@ -217,7 +217,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 114,
+   "views": 116,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -553,7 +553,7 @@
    "texto": "Palestra nunca é sobre você 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 283,
+   "views": 284,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -641,7 +641,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": null
   },
   {
    "rede": "YouTube",
@@ -761,7 +761,7 @@
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": null
   },
   {
    "rede": "YouTube",
@@ -1338,10 +1338,10 @@
  ],
  "totais": {
   "seguidores": 18,
-  "visualizacoes": 11359,
-  "interacoes": 280,
+  "visualizacoes": 11362,
+  "interacoes": 279,
   "compartilhamentos": 3,
-  "salvamentos": 4,
+  "salvamentos": 3,
   "posts": 66
  }
 }
