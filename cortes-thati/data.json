@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T10:04:43Z",
+ "atualizado": "2026-12-09T11:04:46Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3081,
+   "visualizacoes": 3107,
    "curtidas": 86,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -72,18 +72,18 @@
    "yt_views": 426
   },
   {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 161,
+   "tt_views": 231,
+   "yt_views": 235
+  },
+  {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
    "ig_views": 56,
    "tt_views": 141,
    "yt_views": 420
-  },
-  {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 161,
-   "tt_views": 205,
-   "yt_views": 235
   },
   {
    "post": "C08",
@@ -313,7 +313,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 205,
+   "views": 231,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -1344,7 +1344,7 @@
  ],
  "totais": {
   "seguidores": 19,
-  "visualizacoes": 11447,
+  "visualizacoes": 11473,
   "interacoes": 282,
   "compartilhamentos": 4,
   "salvamentos": 4,
