@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T11:04:46Z",
+ "atualizado": "2026-12-09T12:04:27Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3107,
+   "visualizacoes": 3143,
    "curtidas": 86,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7030,
+   "visualizacoes": 7031,
    "curtidas": 149,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -48,7 +48,7 @@
    "titulo": "Travou? Entre em movimento",
    "ig_views": 121,
    "tt_views": 155,
-   "yt_views": 1204
+   "yt_views": 1205
   },
   {
    "post": "C09",
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 161,
-   "tt_views": 231,
+   "tt_views": 267,
    "yt_views": 235
   },
   {
@@ -313,7 +313,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 231,
+   "views": 267,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -397,7 +397,7 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 1204,
+   "views": 1205,
    "curtidas": 41,
    "comentarios": 1,
    "compart": 1,
@@ -1344,7 +1344,7 @@
  ],
  "totais": {
   "seguidores": 19,
-  "visualizacoes": 11473,
+  "visualizacoes": 11510,
   "interacoes": 282,
   "compartilhamentos": 4,
   "salvamentos": 4,
