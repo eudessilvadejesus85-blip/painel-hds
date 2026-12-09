@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:04:27Z",
+ "atualizado": "2026-12-09T13:04:56Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 8,
-   "visualizacoes": 3143,
-   "curtidas": 86,
+   "visualizacoes": 3165,
+   "curtidas": 88,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7031,
+   "visualizacoes": 7030,
    "curtidas": 149,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -48,7 +48,7 @@
    "titulo": "Travou? Entre em movimento",
    "ig_views": 121,
    "tt_views": 155,
-   "yt_views": 1205
+   "yt_views": 1204
   },
   {
    "post": "C09",
@@ -75,7 +75,7 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 161,
-   "tt_views": 267,
+   "tt_views": 288,
    "yt_views": 235
   },
   {
@@ -135,18 +135,18 @@
    "yt_views": 83
   },
   {
+   "post": "C06",
+   "titulo": "O médico que não pode fazer propaganda",
+   "ig_views": 76,
+   "tt_views": 130,
+   "yt_views": 75
+  },
+  {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 66,
    "tt_views": 118,
    "yt_views": 97
-  },
-  {
-   "post": "C06",
-   "titulo": "O médico que não pode fazer propaganda",
-   "ig_views": 76,
-   "tt_views": 129,
-   "yt_views": 75
   },
   {
    "post": "C02",
@@ -313,8 +313,8 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 267,
-   "curtidas": 10,
+   "views": 288,
+   "curtidas": 12,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -397,7 +397,7 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 1205,
+   "views": 1204,
    "curtidas": 41,
    "comentarios": 1,
    "compart": 1,
@@ -850,6 +850,18 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+   "capa": "thumbs/C06.jpg",
+   "views": 130,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
    "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
    "capa": "thumbs/C04.jpg",
@@ -858,18 +870,6 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 1
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-29 22:21",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
-   "capa": "thumbs/C06.jpg",
-   "views": 129,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
   },
   {
    "rede": "TikTok",
@@ -1344,8 +1344,8 @@
  ],
  "totais": {
   "seguidores": 19,
-  "visualizacoes": 11510,
-  "interacoes": 282,
+  "visualizacoes": 11531,
+  "interacoes": 284,
   "compartilhamentos": 4,
   "salvamentos": 4,
   "posts": 66
