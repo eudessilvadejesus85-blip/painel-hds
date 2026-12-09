@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-09T21:04:26Z",
+ "atualizado": "2026-12-09T22:05:33Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 1336,
+   "visualizacoes": 1337,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -116,7 +116,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 110,
+   "ig_views": 111,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -841,7 +841,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 110,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1344,7 +1344,7 @@
  ],
  "totais": {
   "seguidores": 20,
-  "visualizacoes": 11564,
+  "visualizacoes": 11565,
   "interacoes": 286,
   "compartilhamentos": 4,
   "salvamentos": 4,
