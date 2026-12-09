@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:04:36Z",
+ "atualizado": "2026-12-09T19:04:55Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3189,
+   "visualizacoes": 3190,
    "curtidas": 90,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7030,
+   "visualizacoes": 7037,
    "curtidas": 149,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -41,14 +41,14 @@
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
    "tt_views": 284,
-   "yt_views": 1147
+   "yt_views": 1148
   },
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
    "ig_views": 121,
    "tt_views": 155,
-   "yt_views": 1204
+   "yt_views": 1206
   },
   {
    "post": "C09",
@@ -62,7 +62,7 @@
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 114,
    "tt_views": 148,
-   "yt_views": 616
+   "yt_views": 615
   },
   {
    "post": "C10",
@@ -75,8 +75,8 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 161,
-   "tt_views": 311,
-   "yt_views": 235
+   "tt_views": 312,
+   "yt_views": 236
   },
   {
    "post": "C15",
@@ -135,18 +135,18 @@
    "yt_views": 83
   },
   {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 66,
+   "tt_views": 118,
+   "yt_views": 98
+  },
+  {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
    "tt_views": 130,
    "yt_views": 75
-  },
-  {
-   "post": "C16",
-   "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 66,
-   "tt_views": 118,
-   "yt_views": 97
   },
   {
    "post": "C02",
@@ -181,7 +181,7 @@
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 88,
-   "yt_views": 50
+   "yt_views": 53
   },
   {
    "post": "D07",
@@ -229,7 +229,7 @@
    "texto": "Palestrei depois de uma celebridade | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/_2Ff0iHy6Yk",
    "capa": "thumbs/C16.jpg",
-   "views": 97,
+   "views": 98,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -253,7 +253,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 50,
+   "views": 53,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -313,7 +313,7 @@
    "texto": "O mercado de palestras está saturado? 📊",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 311,
+   "views": 312,
    "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
@@ -325,7 +325,7 @@
    "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/ojxZgTEBSRM",
    "capa": "thumbs/C14.jpg",
-   "views": 235,
+   "views": 236,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -397,7 +397,7 @@
    "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
-   "views": 1204,
+   "views": 1206,
    "curtidas": 41,
    "comentarios": 1,
    "compart": 1,
@@ -409,7 +409,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 616,
+   "views": 615,
    "curtidas": 15,
    "comentarios": 0,
    "compart": 0,
@@ -577,7 +577,7 @@
    "texto": "Nunca é sobre você | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 1147,
+   "views": 1148,
    "curtidas": 19,
    "comentarios": 0,
    "compart": 0,
@@ -1344,7 +1344,7 @@
  ],
  "totais": {
   "seguidores": 20,
-  "visualizacoes": 11555,
+  "visualizacoes": 11563,
   "interacoes": 286,
   "compartilhamentos": 4,
   "salvamentos": 4,
