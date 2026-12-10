@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vídeos hospedados — Cortes Thati</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0d16;--card:#121828;--ln:#24304a;--tx:#eef3ff;--mu:#8a9bbb;--ou:#e7c27d;--ok:#5fd394;--tt:#25f4ee;--aj:#f1c063;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 Poppins,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
+a.volta{color:var(--mu);text-decoration:none;font-size:13px}
+h1{font:400 34px/1.05 Anton,Impact,sans-serif;margin:8px 0 4px;letter-spacing:.02em}h1 span{color:var(--ou)}
+.sub{color:var(--mu);margin:0 0 14px;max-width:70ch}
+.res{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.res b{background:var(--card);border:1px solid var(--ln);border-radius:999px;padding:6px 13px;font-weight:600;font-size:12.5px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.t{background:var(--card);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.t video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.b{padding:9px 10px;display:flex;flex-direction:column;gap:6px}
+.id{font:400 18px Anton;color:var(--ou)}.tit{font-weight:600;font-size:12.5px}
+.st{font-size:11px;border-radius:999px;padding:2px 8px;align-self:flex-start;border:1px solid var(--ln);color:var(--mu)}
+.st.post{color:var(--tt);border-color:var(--tt)}.st.fila{color:var(--ok);border-color:var(--ok)}.st.aj{color:var(--aj);border-color:var(--aj)}
+.acoes{display:flex;gap:6px}.acoes a,.acoes button{flex:1;text-align:center;border:1px solid var(--ln);background:transparent;color:var(--tx);border-radius:8px;padding:6px 4px;font:600 11.5px Poppins;text-decoration:none;cursor:pointer}
+</style></head><body><main>
+<a class="volta" href="../../">← Central ao vivo</a>
+<h1>VÍDEOS HOSPEDADOS · <span>CORTES THATI</span></h1>
+<p class="sub">Arquivos leves usados para postar (pasta videos/web). Toque em ▶ para assistir; “Copiar link” pega o endereço do vídeo para postar à mão.</p>
+<div class="res" id="res"></div>
+<div class="grade" id="g"><p class="sub">Carregando…</p></div>
+</main>
+<script>
+const REPO="eudessilvadejesus85-blip/painel-hds";
+const RESERVA=["C12","C13","C14","C15","C16","C17","C18","C19","C20","C21","C22","C23","C24","C25","D03","D07","D08","D11","D12","D13","D14"];
+const j=u=>fetch(u+(u.includes("?")?"&":"?")+"t="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()});
+function el(t,a,...k){const e=document.createElement(t);for(const x in a||{}){if(x==="text")e.textContent=a[x];else e.setAttribute(x,a[x])}k.forEach(c=>c&&e.append(c));return e}
+const fmt=q=>{const m=/(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(q||"");return m?`${m[3]}/${m[2]} ${m[4]}`:q};
+(async()=>{
+ let ids=RESERVA;
+ try{const l=await fetch(`https://api.github.com/repos/${REPO}/contents/cortes-thati/videos/web`).then(r=>r.json());const v=l.filter(f=>/\.mp4$/i.test(f.name)).map(f=>f.name.replace(/\.mp4$/i,""));if(v.length)ids=v}catch(e){}
+ let meta={},fila={};
+ try{meta=await j("../../fila-meta.json")}catch(e){}
+ try{fila=await j("../../fila-posts.json")}catch(e){}
+ const ag={};(fila.agendados||[]).forEach(a=>ag[a.id]=a.quando);
+ const tb={};(fila.tiktok_buffer||[]).forEach(a=>tb[a.id]=a.quando);
+ const prox=[...(fila.proximos||[]),...(fila.depoimentos||[])];
+ const aj=Object.assign({},fila.em_ajuste||{},fila.depoimentos_ajuste||{});
+ ids.sort((a,b)=>{const s=x=>ag[x]?0:1;return s(a)-s(b)||(ag[a]&&ag[b]?ag[b].localeCompare(ag[a]):0)||((prox.indexOf(a)+1||999)-(prox.indexOf(b)+1||999))||a.localeCompare(b)});
+ let nP=0,nF=0;const g=document.getElementById("g");g.replaceChildren();
+ for(const id of ids){
+  const url=new URL(id+".mp4",location.href).href;
+  let s,c;
+  if(ag[id]){s="Postado "+fmt(ag[id]);c="post";nP++}
+  else if(aj[id]){s="Em ajuste";c="aj"}
+  else if(prox.includes(id)){s="Na fila"+(tb[id]?" · TikTok "+fmt(tb[id]):"");c="fila";nF++}
+  else{s="Fora da fila";c=""}
+  const v=el("video",{src:url+"#t=0.5",controls:"",preload:"metadata",playsinline:""});
+  const cp=el("button",{text:"Copiar link"});cp.onclick=async()=>{try{await navigator.clipboard.writeText(url);cp.textContent="Copiado ✓"}catch(e){prompt("Link do vídeo:",url)}};
+  g.append(el("div",{class:"t"},v,el("div",{class:"b"},el("span",{class:"id",text:id}),el("span",{class:"tit",text:(meta[id]||{}).titulo||""}),el("span",{class:"st "+c,text:s}),el("div",{class:"acoes"},el("a",{href:url,download:id+".mp4",text:"Baixar"}),cp))))}
+ document.getElementById("res").append(el("b",{text:ids.length+" vídeos hospedados"}),el("b",{text:nP+" já postados"}),el("b",{text:nF+" prontos na fila"}));
+})();
+</script>
+</body></html>
