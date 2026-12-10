@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-10T02:04:45Z",
+ "atualizado": "2026-12-10T10:04:42Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 12,
-   "visualizacoes": 1339,
+   "seguidores": 13,
+   "visualizacoes": 1340,
    "curtidas": 37,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3190,
+   "visualizacoes": 3191,
    "curtidas": 90,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7039,
+   "visualizacoes": 7041,
    "curtidas": 149,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -46,7 +46,7 @@
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 121,
+   "ig_views": 122,
    "tt_views": 155,
    "yt_views": 1206
   },
@@ -181,13 +181,13 @@
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 88,
-   "yt_views": 55
+   "yt_views": 57
   },
   {
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
-   "tt_views": 110,
+   "tt_views": 111,
    "yt_views": 0
   },
   {
@@ -253,7 +253,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 55,
+   "views": 57,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -349,7 +349,7 @@
    "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
-   "views": 110,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -373,7 +373,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 121,
+   "views": 122,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1040,6 +1040,12 @@
    "instagram": 12,
    "tiktok": 9,
    "youtube": 0
+  },
+  {
+   "data": "2026-12-10",
+   "instagram": 13,
+   "tiktok": 9,
+   "youtube": 0
   }
  ],
  "analise": [
@@ -1343,8 +1349,8 @@
   }
  ],
  "totais": {
-  "seguidores": 21,
-  "visualizacoes": 11568,
+  "seguidores": 22,
+  "visualizacoes": 11572,
   "interacoes": 286,
   "compartilhamentos": 4,
   "salvamentos": 4,
