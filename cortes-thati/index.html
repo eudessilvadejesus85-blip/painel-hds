@@ -191,6 +191,14 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 </main>
 
 <script>
+// Compatibilidade com navegadores antigos (iPhone/Android desatualizados) e erro visível na tela
+(function () {
+  if (!Element.prototype.replaceChildren) Element.prototype.replaceChildren = function () { while (this.firstChild) this.removeChild(this.firstChild); for (var i = 0; i < arguments.length; i++) { var a = arguments[i]; this.appendChild(typeof a === 'string' ? document.createTextNode(a) : a); } };
+  if (!Array.prototype.flatMap) Array.prototype.flatMap = function (f, t) { return this.reduce(function (acc, x, i, arr) { return acc.concat(f.call(t, x, i, arr)); }, []); };
+  window.addEventListener('error', function (e) { var r = document.getElementById('resumo'); if (r && /Carregando/.test(r.textContent)) r.textContent = 'Erro ao montar a página: ' + (e.message || e) + '. Atualize o navegador ou abra no Chrome.'; });
+})();
+</script>
+<script>
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const fmt = (v) => Math.round(+v || 0).toLocaleString('pt-BR');
@@ -202,7 +210,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   const atual = new WeakMap();
 
   function conta(el, alvo) {
-    const de = atual.get(el) ?? 0; atual.set(el, alvo);
+    const de = atual.has(el) ? atual.get(el) : 0; atual.set(el, alvo);
     if (!move || de === alvo) { el.textContent = fmt(alvo); return; }
     const t0 = performance.now(), dur = 1500;
     const passo = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(de + (alvo - de) * e); if (k < 1) requestAnimationFrame(passo); };
@@ -398,7 +406,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 
   function desenha() {
     for (const el of document.querySelectorAll('[data-k]')) conta(el, +pega(D, el.dataset.k) || 0);
-    canais(); resumo(); barras(); linhas(); feed(); analise();
+    for (const f of [canais, resumo, barras, linhas, feed, analise]) { try { f(); } catch (e) { console.error(f.name, e); } }
     const d = new Date(D.atualizado); $('#dados').textContent = 'dados de ' + (isNaN(d) ? '—' : d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }));
   }
 
