@@ -1,22 +1,22 @@
 {
- "atualizado": "2026-12-10T20:06:56Z",
+ "atualizado": "2026-12-10T21:06:12Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 14,
-   "visualizacoes": 1375,
+   "visualizacoes": 1381,
    "curtidas": 40,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 1,
-   "posts": 24
+   "posts": 25
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3270,
+   "visualizacoes": 3314,
    "curtidas": 90,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -179,8 +179,8 @@
   {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
-   "ig_views": 21,
-   "tt_views": 42,
+   "ig_views": 26,
+   "tt_views": 68,
    "yt_views": 93
   },
   {
@@ -200,8 +200,8 @@
   {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 4,
-   "tt_views": 36,
+   "ig_views": 5,
+   "tt_views": 54,
    "yt_views": 2
   },
   {
@@ -210,16 +210,35 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "C19",
+   "titulo": "O maior inimigo está na sua cabeça",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-10 18:05",
+   "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
+   "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
+   "capa": "thumbs/C19.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-10 12:11",
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
    "link": "https://www.instagram.com/reel/DgxcXLTBfEh/",
    "capa": "thumbs/D11.jpg",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -231,7 +250,7 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 36,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -255,7 +274,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 21,
+   "views": 26,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -267,7 +286,7 @@
    "texto": "O truque dos 7 minutos ⏱️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 42,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1436,10 +1455,10 @@
  ],
  "totais": {
   "seguidores": 23,
-  "visualizacoes": 11782,
+  "visualizacoes": 11832,
   "interacoes": 290,
   "compartilhamentos": 4,
   "salvamentos": 4,
-  "posts": 72
+  "posts": 73
  }
 }
