@@ -1,20 +1,21 @@
 {
- "atualizado": "2026-12-11T18:30:00Z",
+ "atualizado": "2026-12-11T18:48:00Z",
  "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
  "videos": [
   {
    "id": "L01",
    "titulo": "Nunca é sobre você: o que faz alguém pagar para te ouvir | Tathi Deândhela",
    "thumb": "yt-longo/L01.jpg",
-   "status": "pronto",
-   "quando": "2026-12-11 19:00",
+   "status": "publicado",
+   "quando": "2026-12-11 15:47",
    "dur": "9:56",
    "fonte": "Live jan/2025 (dias 2, 3 e 4)",
-   "link": null,
+   "link": "https://youtu.be/CaqU9GgpTuY",
    "views": null,
    "curtidas": null,
    "comentarios": null,
-   "arquivo": "https://eudessilvadejesus85-blip.github.io/painel-hds/cortes-thati/yt-longo/L01.mp4"
+   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L01.mp4",
+   "video_id": "CaqU9GgpTuY"
   },
   {
    "id": "L02",
