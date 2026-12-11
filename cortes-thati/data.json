@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-11T10:04:42Z",
+ "atualizado": "2026-12-11T11:04:45Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 15,
-   "visualizacoes": 1451,
+   "visualizacoes": 1461,
    "curtidas": 42,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -116,14 +116,14 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 113,
+   "ig_views": 114,
    "tt_views": 129,
    "yt_views": 110
   },
   {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
-   "ig_views": 62,
+   "ig_views": 69,
    "tt_views": 135,
    "yt_views": 129
   },
@@ -207,7 +207,7 @@
   {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 23,
+   "ig_views": 25,
    "tt_views": 85,
    "yt_views": 3
   },
@@ -281,7 +281,7 @@
    "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
    "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
    "capa": "thumbs/C19.jpg",
-   "views": 23,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -341,7 +341,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 62,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1013,7 +1013,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 113,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1528,7 +1528,7 @@
  ],
  "totais": {
   "seguidores": 24,
-  "visualizacoes": 12178,
+  "visualizacoes": 12188,
   "interacoes": 299,
   "compartilhamentos": 4,
   "salvamentos": 5,
