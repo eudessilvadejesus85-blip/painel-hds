@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-11T15:04:53Z",
+ "atualizado": "2026-12-11T16:04:46Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 15,
-   "visualizacoes": 1461,
-   "curtidas": 42,
+   "visualizacoes": 1480,
+   "curtidas": 43,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
-   "posts": 26
+   "posts": 27
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3535,
-   "curtidas": 96,
+   "visualizacoes": 3633,
+   "curtidas": 97,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 3,
-   "posts": 26
+   "salvamentos": 2,
+   "posts": 27
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7192,
-   "curtidas": 150,
+   "visualizacoes": 7281,
+   "curtidas": 151,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 26
+   "posts": 27
   }
  ],
  "cortes": [
@@ -116,16 +116,16 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 114,
+   "ig_views": 113,
    "tt_views": 129,
    "yt_views": 110
   },
   {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
-   "ig_views": 69,
-   "tt_views": 135,
-   "yt_views": 129
+   "ig_views": 74,
+   "tt_views": 136,
+   "yt_views": 134
   },
   {
    "post": "C34",
@@ -184,18 +184,32 @@
    "yt_views": 54
   },
   {
+   "post": "D11",
+   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
+   "ig_views": 16,
+   "tt_views": 134,
+   "yt_views": 2
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 3,
+   "tt_views": 57,
+   "yt_views": 92
+  },
+  {
+   "post": "C19",
+   "titulo": "O maior inimigo está na sua cabeça",
+   "ig_views": 37,
+   "tt_views": 109,
+   "yt_views": 3
+  },
+  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 88,
    "yt_views": 59
-  },
-  {
-   "post": "D11",
-   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 15,
-   "tt_views": 122,
-   "yt_views": 2
   },
   {
    "post": "D07",
@@ -205,36 +219,65 @@
    "yt_views": 0
   },
   {
-   "post": "C19",
-   "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 25,
-   "tt_views": 85,
-   "yt_views": 3
-  },
-  {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 1,
-   "tt_views": 1,
-   "yt_views": 8
-  },
-  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 0,
+   "tt_views": 5,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-11 12:05",
+   "texto": "15 milhões de dívida não me definiram | Depoimento #shorts",
+   "link": "https://youtube.com/shorts/t2bp6sKB_Wg",
+   "capa": "thumbs/D12.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-11 12:04",
+   "texto": "15 milhões de dívida não definiram quem ela é 🎤 O depoimento de Tatiana Valentim.",
+   "link": "https://www.instagram.com/reel/Dg0AaV6Nm_6/",
+   "capa": "thumbs/D12.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-11 12:03",
+   "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
+   "capa": "thumbs/D12.jpg",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-11 06:04",
    "texto": "Você acha que está ajudando quando faz palestra de graça? A Thati explica por que está atrapalhando. 💸",
    "link": "https://www.instagram.com/reel/DgzXOe2zHoL/",
    "capa": "thumbs/C20.jpg",
-   "views": 1,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -245,8 +288,8 @@
    "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
-   "views": 8,
-   "curtidas": 0,
+   "views": 92,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -257,7 +300,7 @@
    "texto": "Pare de fazer palestra de graça 💸",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717968939740925190",
    "capa": "thumbs/C20.jpg",
-   "views": 1,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -269,7 +312,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
-   "views": 85,
+   "views": 109,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -281,7 +324,7 @@
    "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
    "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
    "capa": "thumbs/C19.jpg",
-   "views": 25,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -305,7 +348,7 @@
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
    "link": "https://www.instagram.com/reel/DgxcXLTBfEh/",
    "capa": "thumbs/D11.jpg",
-   "views": 15,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -317,8 +360,8 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 122,
-   "curtidas": 3,
+   "views": 134,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -341,7 +384,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 69,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -353,7 +396,7 @@
    "texto": "O truque dos 7 minutos ⏱️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 135,
+   "views": 136,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -365,7 +408,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 129,
+   "views": 134,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1013,7 +1056,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 114,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1065,7 +1108,7 @@
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -1528,10 +1571,10 @@
  ],
  "totais": {
   "seguidores": 24,
-  "visualizacoes": 12188,
-  "interacoes": 299,
+  "visualizacoes": 12394,
+  "interacoes": 301,
   "compartilhamentos": 4,
-  "salvamentos": 5,
-  "posts": 78
+  "salvamentos": 4,
+  "posts": 81
  }
 }
