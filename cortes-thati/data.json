@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-11T21:05:38Z",
+ "atualizado": "2026-12-11T22:05:58Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1480,
-   "curtidas": 43,
+   "visualizacoes": 1492,
+   "curtidas": 44,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
-   "posts": 27
+   "posts": 28
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3633,
-   "curtidas": 97,
+   "visualizacoes": 3757,
+   "curtidas": 99,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 2,
-   "posts": 27
+   "salvamentos": 3,
+   "posts": 28
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7281,
+   "visualizacoes": 7307,
    "curtidas": 151,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 27
+   "posts": 28
   }
  ],
  "cortes": [
@@ -40,7 +40,7 @@
    "post": "C11",
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
-   "tt_views": 284,
+   "tt_views": 285,
    "yt_views": 1149
   },
   {
@@ -55,7 +55,7 @@
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 20,
    "tt_views": 101,
-   "yt_views": 1155
+   "yt_views": 1156
   },
   {
    "post": "C12",
@@ -97,7 +97,7 @@
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 160,
-   "yt_views": 208
+   "yt_views": 209
   },
   {
    "post": "C17",
@@ -116,7 +116,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 113,
+   "ig_views": 114,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -125,7 +125,7 @@
    "titulo": "O truque dos 7 minutos",
    "ig_views": 74,
    "tt_views": 136,
-   "yt_views": 134
+   "yt_views": 137
   },
   {
    "post": "C34",
@@ -181,27 +181,27 @@
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
-   "yt_views": 54
+   "yt_views": 55
   },
   {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
-   "ig_views": 3,
-   "tt_views": 57,
+   "ig_views": 6,
+   "tt_views": 85,
    "yt_views": 92
-  },
-  {
-   "post": "D11",
-   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 16,
-   "tt_views": 134,
-   "yt_views": 2
   },
   {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 37,
-   "tt_views": 109,
+   "ig_views": 43,
+   "tt_views": 130,
+   "yt_views": 3
+  },
+  {
+   "post": "D11",
+   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
+   "ig_views": 17,
+   "tt_views": 136,
    "yt_views": 3
   },
   {
@@ -221,9 +221,16 @@
   {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 1,
+   "tt_views": 68,
+   "yt_views": 7
+  },
+  {
+   "post": "C21",
+   "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 0,
-   "tt_views": 5,
-   "yt_views": 0
+   "tt_views": 9,
+   "yt_views": 12
   },
   {
    "post": "teste-01",
@@ -236,11 +243,47 @@
  "feed": [
   {
    "rede": "YouTube",
+   "quando": "2026-12-11 18:05",
+   "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/bBdvErry2_A",
+   "capa": "thumbs/C21.jpg",
+   "views": 12,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-11 18:04",
+   "texto": "Por que tanta gente que ganha na loteria volta a ficar pobre em menos de um ano? 💰",
+   "link": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
+   "capa": "thumbs/C21.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-11 18:02",
+   "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
+   "capa": "thumbs/C21.jpg",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
    "quando": "2026-12-11 12:05",
    "texto": "15 milhões de dívida não me definiram | Depoimento #shorts",
    "link": "https://youtube.com/shorts/t2bp6sKB_Wg",
    "capa": "thumbs/D12.jpg",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -252,8 +295,8 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 O depoimento de Tatiana Valentim.",
    "link": "https://www.instagram.com/reel/Dg0AaV6Nm_6/",
    "capa": "thumbs/D12.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 1,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -264,8 +307,8 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
    "capa": "thumbs/D12.jpg",
-   "views": 5,
-   "curtidas": 0,
+   "views": 68,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -276,7 +319,7 @@
    "texto": "Você acha que está ajudando quando faz palestra de graça? A Thati explica por que está atrapalhando. 💸",
    "link": "https://www.instagram.com/reel/DgzXOe2zHoL/",
    "capa": "thumbs/C20.jpg",
-   "views": 3,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -297,11 +340,11 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-11 06:01",
-   "texto": "Pare de fazer palestra de graça 💸",
+   "texto": "Pare de fazer palestra de graça 💸 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717968939740925190",
    "capa": "thumbs/C20.jpg",
-   "views": 57,
-   "curtidas": 0,
+   "views": 85,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -309,10 +352,10 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-10 18:06",
-   "texto": "Qualquer um pode desistir de você, menos você 🔥",
+   "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
-   "views": 109,
+   "views": 130,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -324,7 +367,7 @@
    "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
    "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
    "capa": "thumbs/C19.jpg",
-   "views": 37,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -348,7 +391,7 @@
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
    "link": "https://www.instagram.com/reel/DgxcXLTBfEh/",
    "capa": "thumbs/D11.jpg",
-   "views": 16,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -357,10 +400,10 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-10 12:07",
-   "texto": "32 mil em 10 dias só com o próprio conhecimento 💰",
+   "texto": "32 mil em 10 dias só com o próprio conhecimento 💰 Depoimento · Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 134,
+   "views": 136,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -372,7 +415,7 @@
    "texto": "Em 10 dias, 32 mil só com o meu conhecimento | Depoimento #shorts",
    "link": "https://youtube.com/shorts/POEWvcWfTfY",
    "capa": "thumbs/D11.jpg",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -393,7 +436,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-10 10:45",
-   "texto": "O truque dos 7 minutos ⏱️",
+   "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
    "views": 136,
@@ -408,7 +451,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 134,
+   "views": 137,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -429,7 +472,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-07 18:07",
-   "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟",
+   "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
    "views": 118,
@@ -453,7 +496,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-07 12:06",
-   "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦",
+   "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
    "views": 88,
@@ -489,7 +532,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-07 06:03",
-   "texto": "A fama vem depois, não antes 💊",
+   "texto": "A fama vem depois, não antes 💊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
    "capa": "thumbs/C15.jpg",
    "views": 141,
@@ -525,7 +568,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-06 18:11",
-   "texto": "O mercado de palestras está saturado? 📊",
+   "texto": "O mercado de palestras está saturado? 📊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
    "views": 312,
@@ -561,7 +604,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-06 12:18",
-   "texto": "Nem palestrava e já mudou a palestra de alguém 🎤",
+   "texto": "Nem palestrava e já mudou a palestra de alguém 🎤 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
    "capa": "thumbs/D07.jpg",
    "views": 112,
@@ -597,7 +640,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-06 06:04",
-   "texto": "Travou? Entre em movimento 🚀",
+   "texto": "Travou? Entre em movimento 🚀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
    "capa": "thumbs/C13.jpg",
    "views": 155,
@@ -645,7 +688,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-05 18:06",
-   "texto": "Sua pior fase pode virar sua melhor palestra ✍️",
+   "texto": "Sua pior fase pode virar sua melhor palestra ✍️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
    "views": 148,
@@ -693,7 +736,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-05 15:22",
-   "texto": "Primeiro o palco, depois o livro 📚",
+   "texto": "Primeiro o palco, depois o livro 📚 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
    "capa": "thumbs/C17.jpg",
    "views": 174,
@@ -717,7 +760,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-05 12:05",
-   "texto": "82 anos e campeão entre 80 palestrantes 🪂",
+   "texto": "82 anos e campeão entre 80 palestrantes 🪂 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
    "capa": "thumbs/D03.jpg",
    "views": 115,
@@ -741,7 +784,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-04 18:13",
-   "texto": "Esqueça o \"vai com medo mesmo\" 💪",
+   "texto": "Esqueça o \"vai com medo mesmo\" 💪 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
    "views": 101,
@@ -756,7 +799,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1155,
+   "views": 1156,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -765,10 +808,10 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-04 12:37",
-   "texto": "Palestra nunca é sobre você 🎤",
+   "texto": "Palestra nunca é sobre você 🎤 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
-   "views": 284,
+   "views": 285,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -813,7 +856,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-04 06:06",
-   "texto": "Ninguém dá carona estando a pé 🚗",
+   "texto": "Ninguém dá carona estando a pé 🚗 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
    "views": 203,
@@ -849,7 +892,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-03 18:10",
-   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰",
+   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
    "capa": "thumbs/C01.jpg",
    "views": 94,
@@ -885,7 +928,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-03 06:04",
-   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆",
+   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
    "capa": "thumbs/C03.jpg",
    "views": 160,
@@ -900,7 +943,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 208,
+   "views": 209,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -933,7 +976,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-02 18:10",
-   "texto": "O teste da palestra que vende ✅",
+   "texto": "O teste da palestra que vende ✅ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
    "capa": "thumbs/C33.jpg",
    "views": 175,
@@ -969,7 +1012,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-02 12:08",
-   "texto": "Ninguém te contrata? Olha sua bio 📲",
+   "texto": "Ninguém te contrata? Olha sua bio 📲 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
    "views": 168,
@@ -1005,7 +1048,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-12-02 06:03",
-   "texto": "Pobreza não é sobre dinheiro 💰",
+   "texto": "Pobreza não é sobre dinheiro 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
    "capa": "thumbs/C34.jpg",
    "views": 148,
@@ -1056,7 +1099,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 113,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1065,7 +1108,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "Quanto ganha um palestrante iniciante? 💰",
+   "texto": "Quanto ganha um palestrante iniciante? 💰 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
    "capa": "thumbs/C08.jpg",
    "views": 118,
@@ -1077,7 +1120,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
    "capa": "thumbs/C07.jpg",
    "views": 117,
@@ -1089,7 +1132,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #marketing #palestrante #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
    "capa": "thumbs/C06.jpg",
    "views": 130,
@@ -1101,14 +1144,14 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-29 22:21",
-   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤",
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #oratoria #palestrante #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
    "capa": "thumbs/C04.jpg",
    "views": 129,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -1128,7 +1171,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 54,
+   "views": 55,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1173,7 +1216,7 @@
   {
    "rede": "TikTok",
    "quando": "2026-11-27 18:40",
-   "texto": "Seu medo não é de fracassar… é do que vão falar 👀",
+   "texto": "Seu medo não é de fracassar… é do que vão falar 👀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #cortes #oratoria #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
    "capa": "thumbs/C02.jpg",
    "views": 2,
@@ -1571,10 +1614,10 @@
  ],
  "totais": {
   "seguidores": 25,
-  "visualizacoes": 12394,
-  "interacoes": 301,
+  "visualizacoes": 12556,
+  "interacoes": 305,
   "compartilhamentos": 4,
-  "salvamentos": 4,
-  "posts": 81
+  "salvamentos": 5,
+  "posts": 84
  }
 }
