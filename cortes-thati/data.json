@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-11T00:05:09Z",
+ "atualizado": "2026-12-11T01:04:43Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 14,
-   "visualizacoes": 1401,
+   "visualizacoes": 1402,
    "curtidas": 42,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3410,
-   "curtidas": 90,
+   "visualizacoes": 3444,
+   "curtidas": 92,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -116,7 +116,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 114,
+   "ig_views": 113,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -159,7 +159,7 @@
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 30,
-   "tt_views": 92,
+   "tt_views": 98,
    "yt_views": 119
   },
   {
@@ -201,14 +201,14 @@
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 10,
-   "tt_views": 85,
+   "tt_views": 97,
    "yt_views": 2
   },
   {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 10,
-   "tt_views": 41,
+   "ig_views": 12,
+   "tt_views": 57,
    "yt_views": 2
   },
   {
@@ -226,8 +226,8 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
-   "views": 41,
-   "curtidas": 0,
+   "views": 57,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -238,7 +238,7 @@
    "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
    "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
    "capa": "thumbs/C19.jpg",
-   "views": 10,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -274,8 +274,8 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 85,
-   "curtidas": 0,
+   "views": 97,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -310,7 +310,7 @@
    "texto": "O truque dos 7 minutos ⏱️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 92,
+   "views": 98,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -970,7 +970,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 114,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1479,8 +1479,8 @@
  ],
  "totais": {
   "seguidores": 23,
-  "visualizacoes": 11980,
-  "interacoes": 292,
+  "visualizacoes": 12015,
+  "interacoes": 294,
   "compartilhamentos": 4,
   "salvamentos": 4,
   "posts": 75
