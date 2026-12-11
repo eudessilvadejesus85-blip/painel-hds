@@ -89,10 +89,14 @@
     {
       "id": "C19",
       "quando": "2026-12-10T18:00"
+    },
+    {
+      "id": "C20",
+      "quando": "2026-12-11T06:00",
+      "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
     }
   ],
   "proximos": [
-    "C20",
     "C21",
     "C22",
     "C23",
@@ -184,6 +188,11 @@
     "C16": {
       "video": "_2Ff0iHy6Yk",
       "quando": "2026-12-07T18:00-03:00",
+      "com_trilha": true
+    },
+    "C20": {
+      "video": "yO0cIPn79BI",
+      "quando": "2026-12-11T06:04-03:00",
       "com_trilha": true
     }
   },
