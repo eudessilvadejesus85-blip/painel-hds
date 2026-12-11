@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:05:29Z",
+ "atualizado": "2026-12-11T21:05:38Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -184,18 +184,18 @@
    "yt_views": 54
   },
   {
-   "post": "D11",
-   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 16,
-   "tt_views": 134,
-   "yt_views": 2
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 3,
    "tt_views": 57,
    "yt_views": 92
+  },
+  {
+   "post": "D11",
+   "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
+   "ig_views": 16,
+   "tt_views": 134,
+   "yt_views": 2
   },
   {
    "post": "C19",
@@ -219,17 +219,17 @@
    "yt_views": 0
   },
   {
-   "post": "teste-01",
-   "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 5,
-   "tt_views": 0,
-   "yt_views": 0
-  },
-  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 0,
    "tt_views": 5,
+   "yt_views": 0
+  },
+  {
+   "post": "teste-01",
+   "titulo": "Por dentro da Imersão Palcos Milionários",
+   "ig_views": 5,
+   "tt_views": 0,
    "yt_views": 0
   }
  ],
