@@ -1,0 +1,58 @@
+{
+ "atualizado": "2026-12-11T18:30:00Z",
+ "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
+ "videos": [
+  {
+   "id": "L01",
+   "titulo": "Nunca é sobre você: o que faz alguém pagar para te ouvir | Tathi Deândhela",
+   "thumb": "yt-longo/L01.jpg",
+   "status": "publicando",
+   "quando": "2026-12-11 19:00",
+   "dur": "9:46",
+   "fonte": "Live jan/2025 (dias 2, 3 e 4)",
+   "link": null,
+   "views": null,
+   "curtidas": null,
+   "comentarios": null
+  },
+  {
+   "id": "L02",
+   "titulo": "Entre em movimento",
+   "thumb": null,
+   "status": "editando",
+   "quando": "2026-12-14 19:00",
+   "dur": null,
+   "fonte": "Live jan/2025",
+   "link": null,
+   "views": null,
+   "curtidas": null,
+   "comentarios": null
+  },
+  {
+   "id": "L03",
+   "titulo": "Como ser lembrada",
+   "thumb": null,
+   "status": "planejado",
+   "quando": "2026-12-16 19:00",
+   "dur": null,
+   "fonte": "a definir",
+   "link": null,
+   "views": null,
+   "curtidas": null,
+   "comentarios": null
+  },
+  {
+   "id": "L04",
+   "titulo": "Cobre o seu valor",
+   "thumb": null,
+   "status": "planejado",
+   "quando": "2026-12-18 19:00",
+   "dur": null,
+   "fonte": "a definir",
+   "link": null,
+   "views": null,
+   "curtidas": null,
+   "comentarios": null
+  }
+ ]
+}

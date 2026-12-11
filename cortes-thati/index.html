@@ -106,6 +106,16 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 .ficha dd.leg { white-space:pre-wrap; font: 12px/1.5 var(--mono); background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
 .ficha ul { margin:0; padding-left:18px; font-size:12.5px; line-height:1.45; color:#c9d6ec; }
 .ficha .copiar { align-self:flex-start; font: 600 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; border-radius:999px; cursor:pointer; color:#04060d; background: var(--ou); border:0; }
+.longos { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap:14px; margin-top:14px; }
+.lv { border:1px solid var(--ln); border-radius:14px; overflow:hidden; background: rgba(255,255,255,.02); }
+.lv .th { aspect-ratio:16/9; background:#0b0f14 center/cover no-repeat; display:flex; align-items:center; justify-content:center; color:var(--mu); font: 600 12px var(--mono); letter-spacing:.14em; text-transform:uppercase; }
+.lv .cx { padding:12px 14px 14px; }
+.lv h3 { margin:0 0 6px; font-size:15px; line-height:1.3; color:#fff; }
+.lv .st { display:inline-block; font: 600 10.5px var(--mono); letter-spacing:.14em; text-transform:uppercase; padding:4px 8px; border-radius:6px; background: rgba(255,75,75,.14); color:#ff8a8a; margin-right:8px; }
+.lv .st.ok { background: rgba(80,220,140,.14); color:#7ce3a8; } .lv .st.ed { background: rgba(214,178,106,.16); color:#e6c98e; } .lv .st.pl { background: rgba(255,255,255,.06); color: var(--mu); }
+.lv .meta { font: 12px var(--mono); color: var(--mu); margin-top:6px; }
+.lv .nums { display:flex; gap:16px; margin-top:10px; font: 600 14px var(--mono); color:#fff; } .lv .nums span small { display:block; font: 500 10px var(--mono); color:var(--mu); letter-spacing:.12em; text-transform:uppercase; }
+.lv a { color: var(--tt); }
 .tabwrap { overflow-x:auto; border:1px solid var(--ln); border-radius:12px; }
 .tab { width:100%; border-collapse:collapse; font: 13px var(--mono); font-variant-numeric: tabular-nums; }
 .tab th, .tab td { padding:9px 12px; text-align:right; border-bottom:1px solid rgba(90,200,255,.1); white-space:nowrap; }
@@ -140,6 +150,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <button class="aba" role="tab" aria-selected="false" data-aba="base">Crescimento</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="analise">Análise · melhorias</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="proximos">Próximos cortes · ajustes</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="longos">YouTube · vídeos longos</button>
   </div>
 
   <section class="painel" data-painel="geral">
@@ -185,6 +196,12 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <p class="lead">Ficha de edição de cada próximo corte, com as regras do feedback 24h já aplicadas. Atualizada todo dia pelo Claude.</p>
     <p class="rodape" id="aj-nota"></p>
     <div class="fichas" id="fichas"><div class="vazio">Carregando as fichas…</div></div>
+  </section>
+
+  <section class="painel" data-painel="longos" hidden>
+    <p class="lead" id="lg-regra">Vídeos longos na horizontal para o YouTube.</p>
+    <div class="grid" id="lg-cards" style="margin-top:14px"></div>
+    <div class="longos" id="longos"><div class="vazio">Carregando…</div></div>
   </section>
 
   <p class="rodape">Números do Instagram e TikTok (Supermetrics) e do YouTube (Windsor.ai), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
@@ -418,6 +435,30 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     } catch (e) { if (!D) $('#resumo').textContent = 'Não consegui ler os números agora. Tento de novo em 1 minuto.'; }
   }
 
+  async function carregaLongos() {
+    try {
+      const r = await fetch('yt-longo.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status);
+      const L = await r.json(); const el = $('#longos'); el.replaceChildren();
+      if (L.regra) $('#lg-regra').textContent = L.regra;
+      const pub = (L.videos || []).filter((v) => v.link);
+      const soma = (k) => pub.reduce((a, v) => a + (+v[k] || 0), 0);
+      const cards = $('#lg-cards'); cards.replaceChildren();
+      for (const [rot, val, sub] of [['Publicados', pub.length, 'de ' + (L.videos || []).length + ' na grade'], ['Visualizações', soma('views'), 'somando os vídeos longos'], ['Curtidas', soma('curtidas'), 'somando os vídeos longos'], ['Comentários', soma('comentarios'), 'somando os vídeos longos']]) {
+        const c = mk('div', 'card'); c.style.setProperty('--c', 'var(--yt)'); c.append(mk('div', 'rot', rot), mk('div', 'num', fmt(val)), mk('div', 'sub', sub)); cards.append(c);
+      }
+      const nomes = { publicado: ['Publicado', 'ok'], publicando: ['Publicando', ''], agendado: ['Agendado', ''], editando: ['Em edição', 'ed'], planejado: ['Planejado', 'pl'] };
+      for (const v of (L.videos || [])) {
+        const c = mk('div', 'lv'); const th = mk('div', 'th', v.thumb ? '' : 'thumb em produção'); if (v.thumb) th.style.backgroundImage = `url(${v.thumb}?t=${Date.now() / 600000 | 0})`;
+        const cx = mk('div', 'cx'); const [nm, cl] = nomes[v.status] || [v.status, 'pl'];
+        cx.append(mk('h3', null, v.titulo));
+        const m = mk('div', 'meta'); m.append(mk('span', 'st ' + cl, nm), (v.quando ? v.quando.split(' ')[0].split('-').reverse().join('/') + ' ' + (v.quando.split(' ')[1] || '') : '') + (v.dur ? ' · ' + v.dur : '')); cx.append(m);
+        if (v.fonte) cx.append(mk('div', 'meta', 'Material: ' + v.fonte));
+        if (v.link) { const n = mk('div', 'nums'); for (const [k, r] of [['views', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.']]) { const sp = mk('span', null, fmtN(v[k])); sp.append(mk('small', null, r)); n.append(sp); } cx.append(n); const a = mk('a', null, 'Abrir no YouTube ↗'); a.href = v.link; a.target = '_blank'; a.rel = 'noopener'; const p = mk('div', 'meta'); p.append(a); cx.append(p); }
+        c.append(th, cx); el.append(c);
+      }
+    } catch (e) { $('#longos').replaceChildren(mk('div', 'vazio', 'Não consegui ler a grade dos vídeos longos agora.')); }
+  }
+
   for (const b of document.querySelectorAll('.aba')) b.addEventListener('click', () => {
     for (const x of document.querySelectorAll('.aba')) x.setAttribute('aria-selected', String(x === b));
     for (const s of document.querySelectorAll('[data-painel]')) s.hidden = s.dataset.painel !== b.dataset.aba;
@@ -431,6 +472,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   setInterval(() => { if (!document.hidden) $('#relogio').textContent = 'agora ' + new Date().toLocaleTimeString('pt-BR'); }, 1000);
   carrega(); setInterval(() => { if (!document.hidden) carrega(); }, 60000);
   carregaAjustes(); setInterval(() => { if (!document.hidden) carregaAjustes(); }, 300000);
+  carregaLongos(); setInterval(() => { if (!document.hidden) carregaLongos(); }, 300000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) carrega(); });
 })();
 </script>
