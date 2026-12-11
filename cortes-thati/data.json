@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-10T21:06:12Z",
+ "atualizado": "2026-12-11T00:05:09Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 14,
-   "visualizacoes": 1381,
-   "curtidas": 40,
+   "visualizacoes": 1401,
+   "curtidas": 42,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 1,
@@ -16,23 +16,23 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 9,
-   "visualizacoes": 3314,
+   "visualizacoes": 3410,
    "curtidas": 90,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 24
+   "posts": 25
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7137,
+   "visualizacoes": 7169,
    "curtidas": 150,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 24
+   "posts": 25
   }
  ],
  "cortes": [
@@ -97,7 +97,7 @@
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
    "tt_views": 160,
-   "yt_views": 204
+   "yt_views": 208
   },
   {
    "post": "C17",
@@ -116,7 +116,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 113,
+   "ig_views": 114,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -156,6 +156,13 @@
    "yt_views": 180
   },
   {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 30,
+   "tt_views": 92,
+   "yt_views": 119
+  },
+  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
@@ -177,13 +184,6 @@
    "yt_views": 54
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 26,
-   "tt_views": 68,
-   "yt_views": 93
-  },
-  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -200,8 +200,15 @@
   {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 5,
-   "tt_views": 54,
+   "ig_views": 10,
+   "tt_views": 85,
+   "yt_views": 2
+  },
+  {
+   "post": "C19",
+   "titulo": "O maior inimigo está na sua cabeça",
+   "ig_views": 10,
+   "tt_views": 41,
    "yt_views": 2
   },
   {
@@ -210,23 +217,16 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "C19",
-   "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 0
   }
  ],
  "feed": [
   {
-   "rede": "Instagram",
-   "quando": "2026-12-10 18:05",
-   "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
-   "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
+   "rede": "TikTok",
+   "quando": "2026-12-10 18:06",
+   "texto": "Qualquer um pode desistir de você, menos você 🔥",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
-   "views": 0,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -234,12 +234,36 @@
   },
   {
    "rede": "Instagram",
+   "quando": "2026-12-10 18:05",
+   "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
+   "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
+   "capa": "thumbs/C19.jpg",
+   "views": 10,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-10 18:00",
+   "texto": "Nunca desista de você | Thati Deandhela #shorts",
+   "link": "https://youtube.com/shorts/AddoCGGJh5g",
+   "capa": "thumbs/C19.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-10 12:11",
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
    "link": "https://www.instagram.com/reel/DgxcXLTBfEh/",
    "capa": "thumbs/D11.jpg",
-   "views": 5,
-   "curtidas": 0,
+   "views": 10,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -250,7 +274,7 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 54,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -274,7 +298,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 26,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -286,7 +310,7 @@
    "texto": "O truque dos 7 minutos ⏱️",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 68,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -298,7 +322,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 93,
+   "views": 119,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -790,7 +814,7 @@
    "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
-   "views": 204,
+   "views": 208,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -946,7 +970,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 113,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1455,10 +1479,10 @@
  ],
  "totais": {
   "seguidores": 23,
-  "visualizacoes": 11832,
-  "interacoes": 290,
+  "visualizacoes": 11980,
+  "interacoes": 292,
   "compartilhamentos": 4,
   "salvamentos": 4,
-  "posts": 73
+  "posts": 75
  }
 }
