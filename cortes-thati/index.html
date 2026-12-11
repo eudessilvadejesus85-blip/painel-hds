@@ -453,6 +453,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
         cx.append(mk('h3', null, v.titulo));
         const m = mk('div', 'meta'); m.append(mk('span', 'st ' + cl, nm), (v.quando ? v.quando.split(' ')[0].split('-').reverse().join('/') + ' ' + (v.quando.split(' ')[1] || '') : '') + (v.dur ? ' · ' + v.dur : '')); cx.append(m);
         if (v.fonte) cx.append(mk('div', 'meta', 'Material: ' + v.fonte));
+        if (v.direcao) cx.append(mk('div', 'meta', 'Direção: ' + v.direcao));
         if (v.link) { const n = mk('div', 'nums'); for (const [k, r] of [['views', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.']]) { const sp = mk('span', null, fmtN(v[k])); sp.append(mk('small', null, r)); n.append(sp); } cx.append(n); const a = mk('a', null, 'Abrir no YouTube ↗'); a.href = v.link; a.target = '_blank'; a.rel = 'noopener'; const p = mk('div', 'meta'); p.append(a); cx.append(p); }
         c.append(th, cx); el.append(c);
       }
