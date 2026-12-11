@@ -94,6 +94,11 @@
       "id": "C20",
       "quando": "2026-12-11T06:00",
       "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
+    },
+    {
+      "id": "D12",
+      "quando": "2026-12-11T12:00",
+      "ig": "https://www.instagram.com/reel/Dg0AaV6Nm_6/"
     }
   ],
   "proximos": [
@@ -145,7 +150,6 @@
     "2026-12-03T12:00"
   ],
   "depoimentos": [
-    "D12",
     "D13",
     "D14",
     "D15",
@@ -193,6 +197,11 @@
     "C20": {
       "video": "yO0cIPn79BI",
       "quando": "2026-12-11T06:04-03:00",
+      "com_trilha": true
+    },
+    "D12": {
+      "video": "t2bp6sKB_Wg",
+      "quando": "2026-12-11T12:00-03:00",
       "com_trilha": true
     }
   },
