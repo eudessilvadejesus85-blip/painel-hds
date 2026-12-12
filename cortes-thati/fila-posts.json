@@ -228,6 +228,62 @@
       "quando": "2026-12-12T06:00",
       "buffer_post": "6b1d3a26669944ad5fd083d9",
       "obs": "postado na hora às 09:12 a pedido do Eudes (não estava agendado no Buffer)"
+    },
+    {
+      "id": "C38",
+      "quando": "2026-12-12T12:00",
+      "buffer_post": "6b1d3c976424bceeb215f206"
+    },
+    {
+      "id": "C44",
+      "quando": "2026-12-12T18:00",
+      "buffer_post": "6b1d3c97e4127730e15ce13c"
+    },
+    {
+      "id": "C50",
+      "quando": "2026-12-13T06:00",
+      "buffer_post": "6b1d3c986424bceeb215f207"
+    },
+    {
+      "id": "C30",
+      "quando": "2026-12-13T12:00",
+      "buffer_post": "6b1d3c986424bceeb215f209"
+    },
+    {
+      "id": "C37",
+      "quando": "2026-12-13T18:00",
+      "buffer_post": "6b1d3c99e4127730e15ce14c"
+    },
+    {
+      "id": "C42",
+      "quando": "2026-12-14T06:00",
+      "buffer_post": "6b1d3c996424bceeb215f20b"
+    },
+    {
+      "id": "C47",
+      "quando": "2026-12-14T12:00",
+      "buffer_post": "6b1d3c9abc9ba00e32651318"
+    },
+    {
+      "id": "C28",
+      "quando": "2026-12-14T18:00",
+      "buffer_post": "6b1d3c9a669944ad5fd14bcb"
+    },
+    {
+      "id": "C31",
+      "quando": "2026-12-15T06:00",
+      "buffer_post": "6b1d3c9b6424bceeb215f223"
+    },
+    {
+      "id": "C43",
+      "quando": "2026-12-15T12:00",
+      "buffer_post": "6b1d3c9ce4127730e15ce153"
+    },
+    {
+      "id": "C19",
+      "quando": "2026-12-12T09:21",
+      "buffer_post": "6b1d3c546424bceeb215e3d9",
+      "obs": "atrasado: saiu no IG/YT em 10/12 18:00 e faltava no TikTok"
     }
   ],
   "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
@@ -256,5 +312,6 @@
       "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
     }
   ],
-  "regra_padrao_v3": "Desde 11/12: cortes no padrão novo (pasta videos/v3, cópia em videos/web): legenda + lente leve + fala da Tathi no final, SEM trilha — não colocar crédito de música (Scott Buckley) na legenda desses posts."
+  "regra_padrao_v3": "Desde 11/12: cortes no padrão novo (pasta videos/v3, cópia em videos/web): legenda + lente leve + fala da Tathi no final, SEM trilha — não colocar crédito de música (Scott Buckley) na legenda desses posts.",
+  "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora."
 }
