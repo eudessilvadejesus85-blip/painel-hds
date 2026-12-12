@@ -68,16 +68,32 @@
   {
    "id": "L04",
    "titulo": "Cobre o seu valor",
-   "thumb": null,
-   "status": "planejado",
+   "thumb": "yt-longo/L04.jpg",
+   "status": "aguardando_aprovacao",
    "quando": "2026-12-18 19:00",
-   "dur": null,
+   "dur": "11:23",
    "fonte": "Live jan/2025 (dia 3)",
    "link": null,
    "views": null,
    "curtidas": null,
    "comentarios": null,
-   "direcao": "Cobre o seu valor: quanto ganha um palestrante, palestra de graça atrapalha, R$ 15 mil por palestra, mentalidade de escassez. Material: Live jan/2025 dia 3."
+   "direcao": "Cobre o seu valor: quanto ganha um palestrante, palestra de graça atrapalha, R$ 15 mil por palestra, mentalidade de escassez. Material: Live jan/2025 dia 3.",
+   "titulo_yt": "Cobre o seu valor: por que palestra de graça atrapalha | Tathi Deândhela",
+   "descricao": "Propósito sem dinheiro não se sustenta. Nesta aula, Tathi Deândhela explica por que fazer palestra de graça atrapalha você e quem te assiste, quantas palestras gratuitas fazer no máximo, a diferença entre mentalidade de escassez e de abundância e a escada de valores do palestrante: do primeiro cachê de R$ 500 até os R$ 15 mil que o mercado paga por hora. E conta a história do aluno que cobrou 5 mil na primeira palestra e voltou pra casa com remorso de não ter cobrado mais.\n\n00:00 Quem vai me pagar 15 mil reais por uma hora?\n00:11 Propósito sem dinheiro não se sustenta\n03:19 Mentalidade de escassez x abundância\n05:28 No máximo 5 palestras de graça\n06:40 O aluno que cobrou 5 mil e se arrependeu\n07:38 A escada de valores: de R$ 500 a R$ 15 mil\n09:41 Cobre o que você vale\n\n#TathiDeandhela #Palestrante #Palestras #Precificacao #Mentalidade",
+   "tags": [
+    "Tathi Deândhela",
+    "palestrante",
+    "quanto ganha um palestrante",
+    "quanto cobrar por palestra",
+    "palestra de graça",
+    "cobrar o seu valor",
+    "mentalidade de escassez",
+    "mentalidade de abundância",
+    "precificação",
+    "carreira de palestrante",
+    "15 mil por palestra"
+   ],
+   "arquivo": "yt-longo/L04.mp4"
   }
  ]
 }
