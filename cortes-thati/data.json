@@ -1,23 +1,23 @@
 {
- "atualizado": "2026-12-12T02:06:18Z",
+ "atualizado": "2026-12-12T10:06:31Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1501,
+   "visualizacoes": 1503,
    "curtidas": 45,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
-   "posts": 28
+   "posts": 29
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 3757,
-   "curtidas": 99,
+   "visualizacoes": 4041,
+   "curtidas": 105,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7307,
-   "curtidas": 151,
+   "visualizacoes": 7569,
+   "curtidas": 156,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 28
+   "posts": 29
   }
  ],
  "cortes": [
@@ -55,7 +55,7 @@
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 20,
    "tt_views": 101,
-   "yt_views": 1156
+   "yt_views": 1157
   },
   {
    "post": "C12",
@@ -81,7 +81,7 @@
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 63,
+   "ig_views": 58,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -89,7 +89,7 @@
    "post": "C08",
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
-   "tt_views": 118,
+   "tt_views": 119,
    "yt_views": 387
   },
   {
@@ -114,18 +114,25 @@
    "yt_views": 195
   },
   {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 145,
+   "yt_views": 142
+  },
+  {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 113,
+   "ig_views": 114,
    "tt_views": 129,
    "yt_views": 110
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 136,
-   "yt_views": 137
+   "post": "C21",
+   "titulo": "Por que quem ganha na loteria fica pobre",
+   "ig_views": 2,
+   "tt_views": 72,
+   "yt_views": 263
   },
   {
    "post": "C34",
@@ -138,7 +145,7 @@
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 68,
-   "tt_views": 118,
+   "tt_views": 119,
    "yt_views": 98
   },
   {
@@ -159,7 +166,7 @@
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
-   "tt_views": 2,
+   "tt_views": 3,
    "yt_views": 180
   },
   {
@@ -167,7 +174,21 @@
    "titulo": "D03",
    "ig_views": 64,
    "tt_views": 115,
-   "yt_views": 62
+   "yt_views": 63
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 13,
+   "tt_views": 132,
+   "yt_views": 93
+  },
+  {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 2,
+   "tt_views": 209,
+   "yt_views": 7
   },
   {
    "post": "C01",
@@ -184,31 +205,24 @@
    "yt_views": 55
   },
   {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 8,
-   "tt_views": 85,
-   "yt_views": 92
-  },
-  {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 43,
-   "tt_views": 130,
+   "tt_views": 133,
    "yt_views": 3
   },
   {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
-   "tt_views": 136,
+   "tt_views": 153,
    "yt_views": 3
   },
   {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
-   "tt_views": 88,
+   "tt_views": 89,
    "yt_views": 59
   },
   {
@@ -219,36 +233,53 @@
    "yt_views": 0
   },
   {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 2,
-   "tt_views": 68,
-   "yt_views": 7
-  },
-  {
-   "post": "C21",
-   "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 1,
-   "tt_views": 9,
-   "yt_views": 12
-  },
-  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "C26",
+   "titulo": "O que você está fazendo diferente?",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 3
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-12 06:06",
+   "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/vRq1JJ-DB_s",
+   "capa": "thumbs/C26.jpg",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-12 06:05",
+   "texto": "Quer um ano diferente fazendo as mesmas coisas? Einstein chamava isso de insanidade. 🔄",
+   "link": "https://www.instagram.com/reel/Dg18HnuTH_b/",
+   "capa": "thumbs/C26.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-11 18:05",
    "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/bBdvErry2_A",
    "capa": "thumbs/C21.jpg",
-   "views": 12,
-   "curtidas": 0,
+   "views": 263,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -259,7 +290,7 @@
    "texto": "Por que tanta gente que ganha na loteria volta a ficar pobre em menos de um ano? 💰",
    "link": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
    "capa": "thumbs/C21.jpg",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -271,8 +302,8 @@
    "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
    "capa": "thumbs/C21.jpg",
-   "views": 9,
-   "curtidas": 0,
+   "views": 72,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -307,8 +338,8 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
    "capa": "thumbs/D12.jpg",
-   "views": 68,
-   "curtidas": 1,
+   "views": 209,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -319,7 +350,7 @@
    "texto": "Você acha que está ajudando quando faz palestra de graça? A Thati explica por que está atrapalhando. 💸",
    "link": "https://www.instagram.com/reel/DgzXOe2zHoL/",
    "capa": "thumbs/C20.jpg",
-   "views": 8,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -331,7 +362,7 @@
    "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
-   "views": 92,
+   "views": 93,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -343,8 +374,8 @@
    "texto": "Pare de fazer palestra de graça 💸 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717968939740925190",
    "capa": "thumbs/C20.jpg",
-   "views": 85,
-   "curtidas": 1,
+   "views": 132,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -355,7 +386,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
-   "views": 130,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -403,7 +434,7 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰 Depoimento · Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 136,
+   "views": 153,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -439,7 +470,7 @@
    "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 136,
+   "views": 145,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -451,7 +482,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 137,
+   "views": 142,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -475,7 +506,7 @@
    "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
    "capa": "thumbs/C16.jpg",
-   "views": 118,
+   "views": 119,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -499,7 +530,7 @@
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
-   "views": 88,
+   "views": 89,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -523,7 +554,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 63,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -715,7 +746,7 @@
    "texto": "82 anos e campeão entre 80 palestrantes | Depoimento #shorts",
    "link": "https://youtube.com/shorts/U_zT6LZsD1M",
    "capa": "thumbs/D03.jpg",
-   "views": 62,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -799,7 +830,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
-   "views": 1156,
+   "views": 1157,
    "curtidas": 18,
    "comentarios": 0,
    "compart": 0,
@@ -1099,7 +1130,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 113,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1111,7 +1142,7 @@
    "texto": "Quanto ganha um palestrante iniciante? 💰 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
    "capa": "thumbs/C08.jpg",
-   "views": 118,
+   "views": 119,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1219,7 +1250,7 @@
    "texto": "Seu medo não é de fracassar… é do que vão falar 👀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #cortes #oratoria #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
    "capa": "thumbs/C02.jpg",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1307,6 +1338,12 @@
   },
   {
    "data": "2026-12-11",
+   "instagram": 16,
+   "tiktok": 11,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-12",
    "instagram": 16,
    "tiktok": 11,
    "youtube": 0
@@ -1614,10 +1651,10 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 12565,
-  "interacoes": 306,
+  "visualizacoes": 13113,
+  "interacoes": 317,
   "compartilhamentos": 4,
   "salvamentos": 5,
-  "posts": 84
+  "posts": 86
  }
 }
