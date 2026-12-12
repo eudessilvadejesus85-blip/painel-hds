@@ -111,10 +111,16 @@
       "quando": "2026-12-12T06:00",
       "ig": "https://www.instagram.com/reel/Dg18HnuTH_b/",
       "yt": "https://www.youtube.com/watch?v=vRq1JJ-DB_s"
+    },
+    {
+      "id": "C38",
+      "quando": "2026-12-12T12:00",
+      "ig": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
+      "yt": "https://www.youtube.com/watch?v=mP7XJHFVFIc",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718432675731655943"
     }
   ],
   "proximos": [
-    "C38",
     "C44",
     "C50",
     "C30",
@@ -203,6 +209,11 @@
     "C26": {
       "video": "vRq1JJ-DB_s",
       "quando": "2026-12-12T06:05-03:00",
+      "com_trilha": false
+    },
+    "C38": {
+      "video": "mP7XJHFVFIc",
+      "quando": "2026-12-12T12:00-03:00",
       "com_trilha": false
     }
   },
