@@ -4,7 +4,10 @@ import json,datetime,sys
 d=json.load(open('data.json',encoding='utf-8'))
 N=json.load(open(sys.argv[1],encoding='utf-8'))
 meta=json.load(open('fila-meta.json',encoding='utf-8'))
+try: longos={v.get('id'):v for v in json.load(open('yt-longo.json',encoding='utf-8')).get('videos',[])}
+except Exception: longos={}
 def tit(c):
+    if c in longos: return 'Vídeo longo · '+longos[c].get('titulo','').split(' | ')[0]
     m=meta.get(c) if isinstance(meta,dict) else None
     return (m or {}).get('titulo') or c
 canais=[];feed=[];cortes={}

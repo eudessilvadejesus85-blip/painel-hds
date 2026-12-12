@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7569,
-   "curtidas": 156,
+   "visualizacoes": 7578,
+   "curtidas": 158,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 29
+   "posts": 30
   }
  ],
  "cortes": [
@@ -233,6 +233,13 @@
    "yt_views": 0
   },
   {
+   "post": "L01",
+   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 9
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
@@ -307,6 +314,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-11 15:44",
+   "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "link": "https://youtu.be/CaqU9GgpTuY",
+   "capa": "thumbs/L01.jpg",
+   "views": 9,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
   },
   {
    "rede": "YouTube",
@@ -1651,10 +1670,10 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 13112,
-  "interacoes": 317,
+  "visualizacoes": 13121,
+  "interacoes": 319,
   "compartilhamentos": 4,
   "salvamentos": 5,
-  "posts": 86
+  "posts": 87
  }
 }
