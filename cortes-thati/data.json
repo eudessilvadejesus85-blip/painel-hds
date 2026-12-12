@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-12T22:06:33Z",
+ "atualizado": "2026-12-12T23:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 1533,
-   "curtidas": 47,
+   "visualizacoes": 1571,
+   "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7875,
+   "visualizacoes": 7877,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -118,19 +118,19 @@
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 151,
-   "yt_views": 142
+   "yt_views": 143
   },
   {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 5,
    "tt_views": 102,
-   "yt_views": 258
+   "yt_views": 259
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 114,
+   "ig_views": 116,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -191,6 +191,13 @@
    "yt_views": 3
   },
   {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 13,
+   "tt_views": 133,
+   "yt_views": 96
+  },
+  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
@@ -198,11 +205,11 @@
    "yt_views": 63
   },
   {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 13,
-   "tt_views": 133,
-   "yt_views": 96
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 39,
+   "tt_views": 67,
+   "yt_views": 100
   },
   {
    "post": "C01",
@@ -226,13 +233,6 @@
    "yt_views": 3
   },
   {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 16,
-   "tt_views": 67,
-   "yt_views": 100
-  },
-  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -249,7 +249,7 @@
   {
    "post": "C44",
    "titulo": "15 mil reais por hora?",
-   "ig_views": 0,
+   "ig_views": 13,
    "tt_views": 5,
    "yt_views": 9
   },
@@ -275,7 +275,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 0,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -311,8 +311,8 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 16,
-   "curtidas": 1,
+   "views": 39,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -395,7 +395,7 @@
    "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/bBdvErry2_A",
    "capa": "thumbs/C21.jpg",
-   "views": 258,
+   "views": 259,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -611,7 +611,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 142,
+   "views": 143,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1259,7 +1259,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 114,
+   "views": 116,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1780,8 +1780,8 @@
  ],
  "totais": {
   "seguidores": 29,
-  "visualizacoes": 13765,
-  "interacoes": 332,
+  "visualizacoes": 13805,
+  "interacoes": 333,
   "compartilhamentos": 4,
   "salvamentos": 5,
   "posts": 95
