@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-12T00:04:41Z",
+ "atualizado": "2026-12-12T01:07:04Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1492,
-   "curtidas": 44,
+   "visualizacoes": 1501,
+   "curtidas": 45,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
@@ -81,7 +81,7 @@
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 58,
+   "ig_views": 63,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -116,14 +116,14 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 114,
+   "ig_views": 113,
    "tt_views": 129,
    "yt_views": 110
   },
   {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
-   "ig_views": 74,
+   "ig_views": 75,
    "tt_views": 136,
    "yt_views": 137
   },
@@ -186,7 +186,7 @@
   {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
-   "ig_views": 6,
+   "ig_views": 8,
    "tt_views": 85,
    "yt_views": 92
   },
@@ -221,14 +221,14 @@
   {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 1,
+   "ig_views": 2,
    "tt_views": 68,
    "yt_views": 7
   },
   {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 0,
+   "ig_views": 1,
    "tt_views": 9,
    "yt_views": 12
   },
@@ -259,8 +259,8 @@
    "texto": "Por que tanta gente que ganha na loteria volta a ficar pobre em menos de um ano? 💰",
    "link": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
    "capa": "thumbs/C21.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 1,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -295,7 +295,7 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 O depoimento de Tatiana Valentim.",
    "link": "https://www.instagram.com/reel/Dg0AaV6Nm_6/",
    "capa": "thumbs/D12.jpg",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -319,7 +319,7 @@
    "texto": "Você acha que está ajudando quando faz palestra de graça? A Thati explica por que está atrapalhando. 💸",
    "link": "https://www.instagram.com/reel/DgzXOe2zHoL/",
    "capa": "thumbs/C20.jpg",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -427,7 +427,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 74,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -523,7 +523,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 58,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1099,7 +1099,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 114,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1614,8 +1614,8 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 12556,
-  "interacoes": 305,
+  "visualizacoes": 12565,
+  "interacoes": 306,
   "compartilhamentos": 4,
   "salvamentos": 5,
   "posts": 84
