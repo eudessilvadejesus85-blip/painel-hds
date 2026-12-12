@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-12T16:05:58Z",
+ "atualizado": "2026-12-12T17:05:58Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1514,
+   "visualizacoes": 1516,
    "curtidas": 46,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,12 +16,12 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 4078,
-   "curtidas": 106,
+   "visualizacoes": 4181,
+   "curtidas": 107,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 30
+   "posts": 31
   },
   {
    "canal": "YouTube",
@@ -117,13 +117,13 @@
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
-   "tt_views": 145,
+   "tt_views": 149,
    "yt_views": 142
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 114,
+   "ig_views": 116,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -131,7 +131,7 @@
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 3,
-   "tt_views": 75,
+   "tt_views": 81,
    "yt_views": 263
   },
   {
@@ -177,6 +177,13 @@
    "yt_views": 63
   },
   {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 2,
+   "tt_views": 230,
+   "yt_views": 7
+  },
+  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 13,
@@ -184,17 +191,17 @@
    "yt_views": 93
   },
   {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 2,
-   "tt_views": 222,
-   "yt_views": 7
+   "post": "C19",
+   "titulo": "O maior inimigo está na sua cabeça",
+   "ig_views": 43,
+   "tt_views": 183,
+   "yt_views": 3
   },
   {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 5,
-   "tt_views": 17,
+   "tt_views": 38,
    "yt_views": 182
   },
   {
@@ -212,17 +219,10 @@
    "yt_views": 55
   },
   {
-   "post": "C19",
-   "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 43,
-   "tt_views": 133,
-   "yt_views": 3
-  },
-  {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
-   "tt_views": 156,
+   "tt_views": 161,
    "yt_views": 3
   },
   {
@@ -240,6 +240,13 @@
    "yt_views": 0
   },
   {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 0,
+   "tt_views": 9,
+   "yt_views": 5
+  },
+  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
@@ -252,13 +259,6 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 5
   }
  ],
  "feed": [
@@ -288,11 +288,23 @@
   },
   {
    "rede": "TikTok",
+   "quando": "2026-12-12 12:00",
+   "texto": "Perdi 1,3 milhão em um ano 💔 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943",
+   "capa": "thumbs/C38.jpg",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
    "quando": "2026-12-12 09:21",
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
    "capa": "thumbs/C19.jpg",
-   "views": 0,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -304,8 +316,8 @@
    "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 17,
-   "curtidas": 0,
+   "views": 38,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -364,7 +376,7 @@
    "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
    "capa": "thumbs/C21.jpg",
-   "views": 75,
+   "views": 81,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -412,7 +424,7 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
    "capa": "thumbs/D12.jpg",
-   "views": 222,
+   "views": 230,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -508,7 +520,7 @@
    "texto": "32 mil em 10 dias só com o próprio conhecimento 💰 Depoimento · Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
    "capa": "thumbs/D11.jpg",
-   "views": 156,
+   "views": 161,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -544,7 +556,7 @@
    "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 145,
+   "views": 149,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1204,7 +1216,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 114,
+   "views": 116,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1725,10 +1737,10 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 13357,
-  "interacoes": 326,
+  "visualizacoes": 13462,
+  "interacoes": 327,
   "compartilhamentos": 4,
   "salvamentos": 5,
-  "posts": 91
+  "posts": 92
  }
 }
