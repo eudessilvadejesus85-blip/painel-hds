@@ -1,27 +1,16 @@
 {
- "atualizado": "2026-12-12T19:05:06Z",
+ "atualizado": "2026-12-12T20:05:08Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1516,
+   "visualizacoes": 1508,
    "curtidas": 46,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
    "posts": 30
-  },
-  {
-   "canal": "TikTok",
-   "perfil": "@cortes.thatideandhela",
-   "seguidores": 11,
-   "visualizacoes": 4181,
-   "curtidas": 107,
-   "comentarios": 0,
-   "compartilhamentos": 0,
-   "salvamentos": 3,
-   "posts": 31
   },
   {
    "canal": "YouTube",
@@ -32,6 +21,17 @@
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
+   "posts": 31
+  },
+  {
+   "canal": "TikTok",
+   "perfil": "@cortes.thatideandhela",
+   "seguidores": 11,
+   "visualizacoes": 4181,
+   "curtidas": 107,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 3,
    "posts": 31
   }
  ],
@@ -81,7 +81,7 @@
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 63,
+   "ig_views": 58,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -123,7 +123,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 116,
+   "ig_views": 113,
    "tt_views": 129,
    "yt_views": 110
   },
@@ -551,18 +551,6 @@
    "salvos": 1
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-10 10:45",
-   "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
-   "capa": "thumbs/C18.jpg",
-   "views": 149,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "YouTube",
    "quando": "2026-12-10 10:45",
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
@@ -573,6 +561,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": null
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-10 10:45",
+   "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
+   "capa": "thumbs/C18.jpg",
+   "views": 149,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   },
   {
    "rede": "Instagram",
@@ -640,7 +640,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 63,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1216,7 +1216,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 116,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1737,7 +1737,7 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 13462,
+  "visualizacoes": 13454,
   "interacoes": 327,
   "compartilhamentos": 4,
   "salvamentos": 5,
