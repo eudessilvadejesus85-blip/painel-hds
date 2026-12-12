@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-12T15:05:45Z",
+ "atualizado": "2026-12-12T16:05:58Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 1513,
+   "visualizacoes": 1514,
    "curtidas": 46,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 2,
-   "posts": 29
+   "posts": 30
   },
   {
    "canal": "TikTok",
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7745,
+   "visualizacoes": 7765,
    "curtidas": 163,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 30
+   "posts": 31
   }
  ],
  "cortes": [
@@ -191,6 +191,13 @@
    "yt_views": 7
   },
   {
+   "post": "C26",
+   "titulo": "O que você está fazendo diferente?",
+   "ig_views": 5,
+   "tt_views": 17,
+   "yt_views": 182
+  },
+  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
@@ -203,13 +210,6 @@
    "ig_views": 20,
    "tt_views": 117,
    "yt_views": 55
-  },
-  {
-   "post": "C26",
-   "titulo": "O que você está fazendo diferente?",
-   "ig_views": 4,
-   "tt_views": 17,
-   "yt_views": 167
   },
   {
    "post": "C19",
@@ -252,9 +252,40 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 5
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-12 12:08",
+   "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
+   "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
+   "capa": "thumbs/C38.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-12 12:08",
+   "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/mP7XJHFVFIc",
+   "capa": "thumbs/C38.jpg",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "TikTok",
    "quando": "2026-12-12 09:21",
@@ -285,7 +316,7 @@
    "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vRq1JJ-DB_s",
    "capa": "thumbs/C26.jpg",
-   "views": 167,
+   "views": 182,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -297,7 +328,7 @@
    "texto": "Quer um ano diferente fazendo as mesmas coisas? Einstein chamava isso de insanidade. 🔄",
    "link": "https://www.instagram.com/reel/Dg18HnuTH_b/",
    "capa": "thumbs/C26.jpg",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1694,10 +1725,10 @@
  ],
  "totais": {
   "seguidores": 27,
-  "visualizacoes": 13336,
+  "visualizacoes": 13357,
   "interacoes": 326,
   "compartilhamentos": 4,
   "salvamentos": 5,
-  "posts": 89
+  "posts": 91
  }
 }
