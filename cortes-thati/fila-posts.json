@@ -1,260 +1,260 @@
 {
- "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música. YouTube COM trilha autorizado pelo Eudes em 05/12 15:22 (enquanto não houver versão sem música). ROTINA (10/12): tarefa agendada 'Postar cortes Thati' roda às 06:00, 12:00 e 18:00 e posta o próximo da fila; o arquivo leve precisa estar em cortes-thati/videos/web/ (deixar sempre 3 dias de folga hospedados). TikTok: Windsor recusa URL do github.io; usar Supermetrics TIKBA enquanto houver acesso, senão registrar em sem_tiktok.",
- "ja_postados_antes": [
-  "C02",
-  "C04",
-  "C06",
-  "C07",
-  "C08"
- ],
- "agendados": [
-  {
-   "id": "C34",
-   "quando": "2026-12-02T06:00"
+  "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música. YouTube COM trilha autorizado pelo Eudes em 05/12 15:22 (enquanto não houver versão sem música). ROTINA (10/12): tarefa agendada 'Postar cortes Thati' roda às 06:00, 12:00 e 18:00 e posta o próximo da fila; o arquivo leve precisa estar em cortes-thati/videos/web/ (deixar sempre 3 dias de folga hospedados). TikTok: Windsor recusa URL do github.io; usar Supermetrics TIKBA enquanto houver acesso, senão registrar em sem_tiktok.",
+  "ja_postados_antes": [
+    "C02",
+    "C04",
+    "C06",
+    "C07",
+    "C08"
+  ],
+  "agendados": [
+    {
+      "id": "C34",
+      "quando": "2026-12-02T06:00"
+    },
+    {
+      "id": "C35",
+      "quando": "2026-12-02T12:00"
+    },
+    {
+      "id": "C33",
+      "quando": "2026-12-02T18:00"
+    },
+    {
+      "id": "C03",
+      "quando": "2026-12-03T06:00"
+    },
+    {
+      "id": "C01",
+      "quando": "2026-12-03T18:00"
+    },
+    {
+      "id": "C10",
+      "quando": "2026-12-04T06:00"
+    },
+    {
+      "id": "C11",
+      "quando": "2026-12-04T12:00"
+    },
+    {
+      "id": "C09",
+      "quando": "2026-12-04T18:00"
+    },
+    {
+      "id": "C12",
+      "quando": "2026-12-05T18:00"
+    },
+    {
+      "id": "D03",
+      "quando": "2026-12-05T12:00"
+    },
+    {
+      "id": "C13",
+      "quando": "2026-12-06T06:00"
+    },
+    {
+      "id": "D07",
+      "quando": "2026-12-06T12:00"
+    },
+    {
+      "id": "C14",
+      "quando": "2026-12-06T18:00"
+    },
+    {
+      "id": "C15",
+      "quando": "2026-12-07T06:00"
+    },
+    {
+      "id": "D08",
+      "quando": "2026-12-07T12:00"
+    },
+    {
+      "id": "C16",
+      "quando": "2026-12-07T18:00"
+    },
+    {
+      "id": "C17",
+      "quando": "2026-12-05T15:25",
+      "nota": "repõe o 06:00 que falhou"
+    },
+    {
+      "id": "C18",
+      "quando": "2026-12-10T10:45",
+      "nota": "repõe o 06:00 de 10/12"
+    },
+    {
+      "id": "D11",
+      "quando": "2026-12-10T12:00"
+    },
+    {
+      "id": "C19",
+      "quando": "2026-12-10T18:00"
+    },
+    {
+      "id": "C20",
+      "quando": "2026-12-11T06:00",
+      "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
+    },
+    {
+      "id": "D12",
+      "quando": "2026-12-11T12:00",
+      "ig": "https://www.instagram.com/reel/Dg0AaV6Nm_6/"
+    },
+    {
+      "id": "C21",
+      "quando": "2026-12-11T18:00",
+      "ig": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
+      "yt": "https://www.youtube.com/watch?v=bBdvErry2_A"
+    }
+  ],
+  "proximos": [
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C30",
+    "C37",
+    "C42",
+    "C47",
+    "C28",
+    "C31",
+    "C43",
+    "C45",
+    "C48",
+    "C52",
+    "C55"
+  ],
+  "titulo_yt_especial": {
+    "C05": "O medo de falar em público tem outra causa | Tathi Deândhela #shorts"
   },
-  {
-   "id": "C35",
-   "quando": "2026-12-02T12:00"
+  "em_ajuste": {
+    "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00."
   },
-  {
-   "id": "C33",
-   "quando": "2026-12-02T18:00"
+  "vagas": [
+    "2026-12-03T12:00"
+  ],
+  "depoimentos": [],
+  "depoimentos_ajuste": {
+    "D09": "exposição da pele (corrigido 05/12, aguardando o Eudes)",
+    "D10": "começar pelo gancho (corrigido 05/12, aguardando o Eudes)",
+    "D13": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
+    "D14": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
+    "D15": "idem: legenda com \"Thati\"",
+    "D01": "idem: legenda com \"Thati\""
   },
-  {
-   "id": "C03",
-   "quando": "2026-12-03T06:00"
+  "falhas": [
+    "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
+    "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45."
+  ],
+  "sem_youtube_ainda": [],
+  "youtube_postado": {
+    "D03": "U_zT6LZsD1M",
+    "C17": "UJV0NPmx8qI",
+    "D07": "ZyYtjeXs87U (06/12 12h)",
+    "C14": "ojxZgTEBSRM (06/12 18h)",
+    "C13": {
+      "video": "dzrTHeEO6dw",
+      "quando": "2026-12-06T06:00-03:00",
+      "com_trilha": true
+    },
+    "C12": {
+      "video": "lT3bK3HRatw",
+      "quando": "2026-12-06T05:10-03:00 (publico, atrasado de 05/12 18h)",
+      "com_trilha": true
+    },
+    "C15": {
+      "video": "owCa4lk7dzU",
+      "quando": "2026-12-07T06:00-03:00",
+      "com_trilha": true
+    },
+    "D08": {
+      "video": "ZhunFkFZics",
+      "quando": "2026-12-07T12:00-03:00",
+      "com_trilha": true
+    },
+    "C16": {
+      "video": "_2Ff0iHy6Yk",
+      "quando": "2026-12-07T18:00-03:00",
+      "com_trilha": true
+    },
+    "C20": {
+      "video": "yO0cIPn79BI",
+      "quando": "2026-12-11T06:04-03:00",
+      "com_trilha": true
+    },
+    "D12": {
+      "video": "t2bp6sKB_Wg",
+      "quando": "2026-12-11T12:00-03:00",
+      "com_trilha": true
+    },
+    "C21": {
+      "video": "bBdvErry2_A",
+      "quando": "2026-12-11T18:04-03:00",
+      "com_trilha": true
+    }
   },
-  {
-   "id": "C01",
-   "quando": "2026-12-03T18:00"
-  },
-  {
-   "id": "C10",
-   "quando": "2026-12-04T06:00"
-  },
-  {
-   "id": "C11",
-   "quando": "2026-12-04T12:00"
-  },
-  {
-   "id": "C09",
-   "quando": "2026-12-04T18:00"
-  },
-  {
-   "id": "C12",
-   "quando": "2026-12-05T18:00"
-  },
-  {
-   "id": "D03",
-   "quando": "2026-12-05T12:00"
-  },
-  {
-   "id": "C13",
-   "quando": "2026-12-06T06:00"
-  },
-  {
-   "id": "D07",
-   "quando": "2026-12-06T12:00"
-  },
-  {
-   "id": "C14",
-   "quando": "2026-12-06T18:00"
-  },
-  {
-   "id": "C15",
-   "quando": "2026-12-07T06:00"
-  },
-  {
-   "id": "D08",
-   "quando": "2026-12-07T12:00"
-  },
-  {
-   "id": "C16",
-   "quando": "2026-12-07T18:00"
-  },
-  {
-   "id": "C17",
-   "quando": "2026-12-05T15:25",
-   "nota": "repõe o 06:00 que falhou"
-  },
-  {
-   "id": "C18",
-   "quando": "2026-12-10T10:45",
-   "nota": "repõe o 06:00 de 10/12"
-  },
-  {
-   "id": "D11",
-   "quando": "2026-12-10T12:00"
-  },
-  {
-   "id": "C19",
-   "quando": "2026-12-10T18:00"
-  },
-  {
-   "id": "C20",
-   "quando": "2026-12-11T06:00",
-   "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
-  },
-  {
-   "id": "D12",
-   "quando": "2026-12-11T12:00",
-   "ig": "https://www.instagram.com/reel/Dg0AaV6Nm_6/"
-  },
-  {
-   "id": "C21",
-   "quando": "2026-12-11T18:00",
-   "ig": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
-   "yt": "https://www.youtube.com/watch?v=bBdvErry2_A"
-  }
- ],
- "proximos": [
-  "C22",
-  "C23",
-  "C24",
-  "C25"
- ],
- "titulo_yt_especial": {
-  "C05": "O medo de falar em público tem outra causa | Tathi Deândhela #shorts"
- },
- "em_ajuste": {
-  "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00."
- },
- "vagas": [
-  "2026-12-03T12:00"
- ],
- "depoimentos": [],
- "depoimentos_ajuste": {
-  "D09": "exposição da pele (corrigido 05/12, aguardando o Eudes)",
-  "D10": "começar pelo gancho (corrigido 05/12, aguardando o Eudes)",
-  "D13": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
-  "D14": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
-  "D15": "idem: legenda com \"Thati\"",
-  "D01": "idem: legenda com \"Thati\""
- },
- "falhas": [
-  "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
-  "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45."
- ],
- "sem_youtube_ainda": [],
- "youtube_postado": {
-  "D03": "U_zT6LZsD1M",
-  "C17": "UJV0NPmx8qI",
-  "D07": "ZyYtjeXs87U (06/12 12h)",
-  "C14": "ojxZgTEBSRM (06/12 18h)",
-  "C13": {
-   "video": "dzrTHeEO6dw",
-   "quando": "2026-12-06T06:00-03:00",
-   "com_trilha": true
-  },
-  "C12": {
-   "video": "lT3bK3HRatw",
-   "quando": "2026-12-06T05:10-03:00 (publico, atrasado de 05/12 18h)",
-   "com_trilha": true
-  },
-  "C15": {
-   "video": "owCa4lk7dzU",
-   "quando": "2026-12-07T06:00-03:00",
-   "com_trilha": true
-  },
-  "D08": {
-   "video": "ZhunFkFZics",
-   "quando": "2026-12-07T12:00-03:00",
-   "com_trilha": true
-  },
-  "C16": {
-   "video": "_2Ff0iHy6Yk",
-   "quando": "2026-12-07T18:00-03:00",
-   "com_trilha": true
-  },
-  "C20": {
-   "video": "yO0cIPn79BI",
-   "quando": "2026-12-11T06:04-03:00",
-   "com_trilha": true
-  },
-  "D12": {
-   "video": "t2bp6sKB_Wg",
-   "quando": "2026-12-11T12:00-03:00",
-   "com_trilha": true
-  },
-  "C21": {
-   "video": "bBdvErry2_A",
-   "quando": "2026-12-11T18:04-03:00",
-   "com_trilha": true
-  }
- },
- "sem_tiktok": [],
- "tiktok_buffer": [
-  {
-   "id": "C20",
-   "quando": "2026-12-11T06:00",
-   "buffer_post": "6b1ac53aa40cefe7b8d6a220"
-  },
-  {
-   "id": "D12",
-   "quando": "2026-12-11T12:00",
-   "buffer_post": "6b1ac53ab7365a90c6c132f6"
-  },
-  {
-   "id": "C21",
-   "quando": "2026-12-11T18:00",
-   "buffer_post": "6b1ac53ba001f2f92d7eaeb1"
-  },
-  {
-   "id": "C22",
-   "quando": "2026-12-12T06:00",
-   "buffer_post": "6b1b37fc530e41ba4fe23149"
-  },
-  {
-   "id": "C23",
-   "quando": "2026-12-12T18:00",
-   "buffer_post": "6b1b37fd03cb1d9c11a6b2f2"
-  },
-  {
-   "id": "C24",
-   "quando": "2026-12-13T06:00",
-   "buffer_post": "6b1b37fd5731822981847ce0"
-  },
-  {
-   "id": "C25",
-   "quando": "2026-12-13T18:00",
-   "buffer_post": "6b1b37fe530e41ba4fe2314c"
-  }
- ],
- "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
- "regra_12h_temporaria": "Até os depoimentos serem refeitos com o nome certo, às 12:00 posta o próximo de \"proximos\" (corte), não depoimento.",
- "aguardando_aprovacao": [
-  "C26",
-  "C27",
-  "C28",
-  "C29",
-  "C30",
-  "C31",
-  "C36",
-  "C37",
-  "C38",
-  "C39",
-  "C40",
-  "C41",
-  "C42",
-  "C43",
-  "C44",
-  "C45",
-  "C46",
-  "C47",
-  "C48",
-  "C49",
-  "C50",
-  "C51",
-  "C52",
-  "C53",
-  "C54",
-  "C55",
-  "C56",
-  "C57",
-  "C58",
-  "C59",
-  "C60",
-  "C05"
- ],
- "regra_aprovacao": "Desde 11/12: só entra em proximos/depoimentos o que o Eudes aprovar na página de aprovação (artifact ffba80bc-60bb-4f33-a9b1-a9b404215eb8, coleção videos). A tarefa \"Agendar aprovados Tathi\" move os aprovados para cá."
+  "sem_tiktok": [],
+  "tiktok_buffer": [
+    {
+      "id": "C20",
+      "quando": "2026-12-11T06:00",
+      "buffer_post": "6b1ac53aa40cefe7b8d6a220"
+    },
+    {
+      "id": "D12",
+      "quando": "2026-12-11T12:00",
+      "buffer_post": "6b1ac53ab7365a90c6c132f6"
+    },
+    {
+      "id": "C21",
+      "quando": "2026-12-11T18:00",
+      "buffer_post": "6b1ac53ba001f2f92d7eaeb1"
+    },
+    {
+      "id": "C22",
+      "quando": "2026-12-12T06:00",
+      "buffer_post": "6b1b37fc530e41ba4fe23149"
+    },
+    {
+      "id": "C23",
+      "quando": "2026-12-12T18:00",
+      "buffer_post": "6b1b37fd03cb1d9c11a6b2f2"
+    },
+    {
+      "id": "C24",
+      "quando": "2026-12-13T06:00",
+      "buffer_post": "6b1b37fd5731822981847ce0"
+    },
+    {
+      "id": "C25",
+      "quando": "2026-12-13T18:00",
+      "buffer_post": "6b1b37fe530e41ba4fe2314c"
+    }
+  ],
+  "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
+  "regra_12h_temporaria": "Até os depoimentos serem refeitos com o nome certo, às 12:00 posta o próximo de \"proximos\" (corte), não depoimento.",
+  "aguardando_aprovacao": [
+    "C26",
+    "C27",
+    "C29",
+    "C36",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C44",
+    "C46",
+    "C49",
+    "C50",
+    "C51",
+    "C53",
+    "C54",
+    "C56",
+    "C57",
+    "C58",
+    "C59",
+    "C60",
+    "C05"
+  ],
+  "regra_aprovacao": "Desde 11/12: só entra em proximos/depoimentos o que o Eudes aprovar na página de aprovação (artifact ffba80bc-60bb-4f33-a9b1-a9b404215eb8, coleção videos). A tarefa \"Agendar aprovados Tathi\" move os aprovados para cá."
 }
