@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-13T15:06:13Z",
+ "atualizado": "2026-12-13T16:07:19Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 20,
-   "visualizacoes": 1955,
+   "visualizacoes": 1959,
    "curtidas": 49,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 32
+   "posts": 33
   },
   {
    "canal": "TikTok",
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 8181,
+   "visualizacoes": 8245,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 33
+   "posts": 34
   }
  ],
  "cortes": [
@@ -107,6 +107,13 @@
    "yt_views": 106
   },
   {
+   "post": "C50",
+   "titulo": "83 anos e começando a palestrar",
+   "ig_views": 34,
+   "tt_views": 60,
+   "yt_views": 306
+  },
+  {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
@@ -147,13 +154,6 @@
    "ig_views": 118,
    "tt_views": 130,
    "yt_views": 110
-  },
-  {
-   "post": "C50",
-   "titulo": "83 anos e começando a palestrar",
-   "ig_views": 32,
-   "tt_views": 60,
-   "yt_views": 242
   },
   {
    "post": "D12",
@@ -277,12 +277,36 @@
   {
    "post": "C30",
    "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 0,
+   "ig_views": 2,
    "tt_views": 0,
    "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-13 12:07",
+   "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
+   "link": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
+   "capa": "thumbs/C30.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-13 12:07",
+   "texto": "O tema que as empresas compram",
+   "link": "https://youtube.com/shorts/4tSOav35iRI",
+   "capa": "thumbs/C30.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "TikTok",
    "quando": "2026-12-13 12:02",
@@ -301,7 +325,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 32,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -313,7 +337,7 @@
    "texto": "83 anos e começando | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/_Li4JOEDfTE",
    "capa": "thumbs/C50.jpg",
-   "views": 242,
+   "views": 306,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1848,10 +1872,10 @@
  ],
  "totais": {
   "seguidores": 31,
-  "visualizacoes": 14795,
+  "visualizacoes": 14863,
   "interacoes": 341,
   "compartilhamentos": 4,
   "salvamentos": 6,
-  "posts": 99
+  "posts": 101
  }
 }
