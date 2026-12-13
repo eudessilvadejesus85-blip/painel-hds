@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-12T23:05:30Z",
+ "atualizado": "2026-12-13T00:05:28Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 18,
+   "seguidores": 19,
    "visualizacoes": 1571,
    "curtidas": 48,
    "comentarios": 0,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7877,
+   "visualizacoes": 7905,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -191,18 +191,18 @@
    "yt_views": 3
   },
   {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 13,
-   "tt_views": 133,
-   "yt_views": 96
-  },
-  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
    "tt_views": 115,
    "yt_views": 63
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 13,
+   "tt_views": 133,
+   "yt_views": 96
   },
   {
    "post": "C38",
@@ -251,7 +251,7 @@
    "titulo": "15 mil reais por hora?",
    "ig_views": 13,
    "tt_views": 5,
-   "yt_views": 9
+   "yt_views": 37
   },
   {
    "post": "L01",
@@ -287,7 +287,7 @@
    "texto": "15 mil reais por hora? #shorts",
    "link": "https://youtube.com/shorts/lHAiUKHGU14",
    "capa": "thumbs/C44.jpg",
-   "views": 9,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1473,7 +1473,7 @@
   },
   {
    "data": "2026-12-12",
-   "instagram": 18,
+   "instagram": 19,
    "tiktok": 11,
    "youtube": 0
   }
@@ -1779,8 +1779,8 @@
   }
  ],
  "totais": {
-  "seguidores": 29,
-  "visualizacoes": 13805,
+  "seguidores": 30,
+  "visualizacoes": 13833,
   "interacoes": 333,
   "compartilhamentos": 4,
   "salvamentos": 5,
