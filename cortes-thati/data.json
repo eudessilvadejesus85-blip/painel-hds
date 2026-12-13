@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-13T13:05:22Z",
+ "atualizado": "2026-12-13T14:05:46Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 20,
-   "visualizacoes": 1938,
+   "visualizacoes": 1944,
    "curtidas": 49,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7938,
+   "visualizacoes": 8180,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -41,7 +41,7 @@
    "titulo": "Nunca é sobre você",
    "ig_views": 122,
    "tt_views": 285,
-   "yt_views": 1149
+   "yt_views": 1150
   },
   {
    "post": "C13",
@@ -102,9 +102,9 @@
   {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 179,
+   "ig_views": 184,
    "tt_views": 118,
-   "yt_views": 103
+   "yt_views": 105
   },
   {
    "post": "C26",
@@ -147,6 +147,13 @@
    "ig_views": 118,
    "tt_views": 130,
    "yt_views": 110
+  },
+  {
+   "post": "C50",
+   "titulo": "83 anos e começando a palestrar",
+   "ig_views": 27,
+   "tt_views": 32,
+   "yt_views": 242
   },
   {
    "post": "D12",
@@ -223,7 +230,7 @@
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
-   "yt_views": 93
+   "yt_views": 94
   },
   {
    "post": "C07",
@@ -254,13 +261,6 @@
    "yt_views": 0
   },
   {
-   "post": "C50",
-   "titulo": "83 anos e começando a palestrar",
-   "ig_views": 26,
-   "tt_views": 32,
-   "yt_views": 4
-  },
-  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
@@ -282,7 +282,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -294,7 +294,7 @@
    "texto": "83 anos e começando | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/_Li4JOEDfTE",
    "capa": "thumbs/C50.jpg",
-   "views": 4,
+   "views": 242,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -354,7 +354,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 179,
+   "views": 184,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -366,7 +366,7 @@
    "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
-   "views": 103,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1038,7 +1038,7 @@
    "texto": "Nunca é sobre você | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
-   "views": 1149,
+   "views": 1150,
    "curtidas": 20,
    "comentarios": 0,
    "compart": 0,
@@ -1110,7 +1110,7 @@
    "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
-   "views": 93,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -1829,7 +1829,7 @@
  ],
  "totais": {
   "seguidores": 31,
-  "visualizacoes": 14492,
+  "visualizacoes": 14740,
   "interacoes": 340,
   "compartilhamentos": 4,
   "salvamentos": 6,
