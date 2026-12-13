@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-13T02:05:10Z",
+ "atualizado": "2026-12-13T10:05:51Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 1571,
+   "visualizacoes": 1889,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 2,
-   "salvamentos": 2,
-   "posts": 31
+   "salvamentos": 3,
+   "posts": 32
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 4357,
-   "curtidas": 109,
+   "visualizacoes": 4565,
+   "curtidas": 112,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 32
+   "posts": 33
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7905,
+   "visualizacoes": 7937,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
    "salvamentos": null,
-   "posts": 32
+   "posts": 33
   }
  ],
  "cortes": [
@@ -54,14 +54,14 @@
    "post": "C09",
    "titulo": "Esqueça o \"vai com medo mesmo\"",
    "ig_views": 20,
-   "tt_views": 101,
+   "tt_views": 102,
    "yt_views": 1157
   },
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 115,
-   "tt_views": 148,
+   "tt_views": 149,
    "yt_views": 615
   },
   {
@@ -75,13 +75,13 @@
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 163,
-   "tt_views": 312,
+   "tt_views": 313,
    "yt_views": 237
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 58,
+   "ig_views": 63,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -100,6 +100,13 @@
    "yt_views": 209
   },
   {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 158,
+   "tt_views": 116,
+   "yt_views": 103
+  },
+  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
@@ -114,25 +121,39 @@
    "yt_views": 132
   },
   {
+   "post": "C26",
+   "titulo": "O que você está fazendo diferente?",
+   "ig_views": 83,
+   "tt_views": 100,
+   "yt_views": 191
+  },
+  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
-   "tt_views": 151,
-   "yt_views": 143
+   "tt_views": 152,
+   "yt_views": 145
   },
   {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 5,
-   "tt_views": 102,
-   "yt_views": 259
+   "tt_views": 106,
+   "yt_views": 260
   },
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 116,
-   "tt_views": 129,
+   "tt_views": 130,
    "yt_views": 110
+  },
+  {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 2,
+   "tt_views": 276,
+   "yt_views": 10
   },
   {
    "post": "C34",
@@ -163,18 +184,11 @@
    "yt_views": 75
   },
   {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 2,
-   "tt_views": 267,
-   "yt_views": 7
-  },
-  {
-   "post": "C26",
-   "titulo": "O que você está fazendo diferente?",
-   "ig_views": 11,
-   "tt_views": 65,
-   "yt_views": 187
+   "post": "C19",
+   "titulo": "O maior inimigo está na sua cabeça",
+   "ig_views": 43,
+   "tt_views": 231,
+   "yt_views": 3
   },
   {
    "post": "C02",
@@ -184,11 +198,18 @@
    "yt_views": 180
   },
   {
-   "post": "C19",
-   "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 43,
-   "tt_views": 206,
-   "yt_views": 3
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 126,
+   "tt_views": 85,
+   "yt_views": 48
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 13,
+   "tt_views": 133,
+   "yt_views": 97
   },
   {
    "post": "D03",
@@ -196,20 +217,6 @@
    "ig_views": 64,
    "tt_views": 115,
    "yt_views": 63
-  },
-  {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 13,
-   "tt_views": 133,
-   "yt_views": 96
-  },
-  {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 39,
-   "tt_views": 67,
-   "yt_views": 100
   },
   {
    "post": "C01",
@@ -223,7 +230,7 @@
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
-   "yt_views": 55
+   "yt_views": 57
   },
   {
    "post": "D11",
@@ -237,7 +244,7 @@
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 89,
-   "yt_views": 59
+   "yt_views": 60
   },
   {
    "post": "D07",
@@ -247,18 +254,18 @@
    "yt_views": 0
   },
   {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 13,
-   "tt_views": 5,
-   "yt_views": 37
+   "post": "C50",
+   "titulo": "83 anos e começando a palestrar",
+   "ig_views": 9,
+   "tt_views": 1,
+   "yt_views": 3
   },
   {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 12
+   "yt_views": 13
   },
   {
    "post": "teste-01",
@@ -271,11 +278,47 @@
  "feed": [
   {
    "rede": "Instagram",
+   "quando": "2026-12-13 06:06",
+   "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
+   "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
+   "capa": "thumbs/C50.jpg",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-13 06:06",
+   "texto": "83 anos e começando | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/_Li4JOEDfTE",
+   "capa": "thumbs/C50.jpg",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-13 06:01",
+   "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
+   "capa": "thumbs/C50.jpg",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-12 18:07",
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 13,
+   "views": 126,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -287,7 +330,7 @@
    "texto": "15 mil reais por hora? #shorts",
    "link": "https://youtube.com/shorts/lHAiUKHGU14",
    "capa": "thumbs/C44.jpg",
-   "views": 37,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -299,8 +342,8 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 5,
-   "curtidas": 0,
+   "views": 85,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -311,7 +354,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 39,
+   "views": 158,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -323,7 +366,7 @@
    "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
-   "views": 100,
+   "views": 103,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -335,7 +378,7 @@
    "texto": "Perdi 1,3 milhão em um ano 💔 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943",
    "capa": "thumbs/C38.jpg",
-   "views": 67,
+   "views": 116,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -347,7 +390,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
    "capa": "thumbs/C19.jpg",
-   "views": 73,
+   "views": 98,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -359,8 +402,8 @@
    "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 65,
-   "curtidas": 1,
+   "views": 100,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -371,7 +414,7 @@
    "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vRq1JJ-DB_s",
    "capa": "thumbs/C26.jpg",
-   "views": 187,
+   "views": 191,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -383,11 +426,11 @@
    "texto": "Quer um ano diferente fazendo as mesmas coisas? Einstein chamava isso de insanidade. 🔄",
    "link": "https://www.instagram.com/reel/Dg18HnuTH_b/",
    "capa": "thumbs/C26.jpg",
-   "views": 11,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -395,7 +438,7 @@
    "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/bBdvErry2_A",
    "capa": "thumbs/C21.jpg",
-   "views": 259,
+   "views": 260,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -419,7 +462,7 @@
    "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
    "capa": "thumbs/C21.jpg",
-   "views": 102,
+   "views": 106,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -431,7 +474,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 12,
+   "views": 13,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -443,7 +486,7 @@
    "texto": "15 milhões de dívida não me definiram | Depoimento #shorts",
    "link": "https://youtube.com/shorts/t2bp6sKB_Wg",
    "capa": "thumbs/D12.jpg",
-   "views": 7,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -467,7 +510,7 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
    "capa": "thumbs/D12.jpg",
-   "views": 267,
+   "views": 276,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -491,7 +534,7 @@
    "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
-   "views": 96,
+   "views": 97,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -599,7 +642,7 @@
    "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
    "capa": "thumbs/C18.jpg",
-   "views": 151,
+   "views": 152,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -611,7 +654,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 143,
+   "views": 145,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -671,7 +714,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 59,
+   "views": 60,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -683,7 +726,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 58,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -731,7 +774,7 @@
    "texto": "O mercado de palestras está saturado? 📊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
    "capa": "thumbs/C14.jpg",
-   "views": 312,
+   "views": 313,
    "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
@@ -851,7 +894,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra ✍️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
    "capa": "thumbs/C12.jpg",
-   "views": 148,
+   "views": 149,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -947,7 +990,7 @@
    "texto": "Esqueça o \"vai com medo mesmo\" 💪 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
    "capa": "thumbs/C09.jpg",
-   "views": 101,
+   "views": 102,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1307,7 +1350,7 @@
    "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #oratoria #palestrante #fyp",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
    "capa": "thumbs/C04.jpg",
-   "views": 129,
+   "views": 130,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -1331,7 +1374,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 55,
+   "views": 57,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1473,6 +1516,12 @@
   },
   {
    "data": "2026-12-12",
+   "instagram": 19,
+   "tiktok": 11,
+   "youtube": 0
+  },
+  {
+   "data": "2026-12-13",
    "instagram": 19,
    "tiktok": 11,
    "youtube": 0
@@ -1780,10 +1829,10 @@
  ],
  "totais": {
   "seguidores": 30,
-  "visualizacoes": 13833,
-  "interacoes": 333,
+  "visualizacoes": 14391,
+  "interacoes": 337,
   "compartilhamentos": 4,
-  "salvamentos": 5,
-  "posts": 95
+  "salvamentos": 6,
+  "posts": 98
  }
 }
