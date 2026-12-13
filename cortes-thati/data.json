@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-13T16:07:19Z",
+ "atualizado": "2026-12-13T17:05:42Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 20,
+   "seguidores": 21,
    "visualizacoes": 1959,
    "curtidas": 49,
    "comentarios": 0,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 4659,
-   "curtidas": 115,
+   "visualizacoes": 4704,
+   "curtidas": 117,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -110,14 +110,14 @@
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
    "ig_views": 34,
-   "tt_views": 60,
+   "tt_views": 69,
    "yt_views": 306
   },
   {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
-   "tt_views": 105,
+   "tt_views": 107,
    "yt_views": 191
   },
   {
@@ -156,18 +156,18 @@
    "yt_views": 110
   },
   {
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 127,
+   "tt_views": 123,
+   "yt_views": 48
+  },
+  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 10
-  },
-  {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 127,
-   "tt_views": 112,
-   "yt_views": 48
   },
   {
    "post": "C34",
@@ -261,6 +261,13 @@
    "yt_views": 0
   },
   {
+   "post": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "ig_views": 2,
+   "tt_views": 23,
+   "yt_views": 0
+  },
+  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
@@ -271,13 +278,6 @@
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
-   "tt_views": 0,
-   "yt_views": 0
-  },
-  {
-   "post": "C30",
-   "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 2,
    "tt_views": 0,
    "yt_views": 0
   }
@@ -313,7 +313,7 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
    "capa": "thumbs/C30.jpg",
-   "views": 0,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -349,7 +349,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
    "capa": "thumbs/C50.jpg",
-   "views": 60,
+   "views": 69,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -385,8 +385,8 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 112,
-   "curtidas": 4,
+   "views": 123,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -445,7 +445,7 @@
    "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 105,
+   "views": 107,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1565,7 +1565,7 @@
   },
   {
    "data": "2026-12-13",
-   "instagram": 20,
+   "instagram": 21,
    "tiktok": 11,
    "youtube": 0
   }
@@ -1871,9 +1871,9 @@
   }
  ],
  "totais": {
-  "seguidores": 31,
-  "visualizacoes": 14863,
-  "interacoes": 341,
+  "seguidores": 32,
+  "visualizacoes": 14908,
+  "interacoes": 343,
   "compartilhamentos": 4,
   "salvamentos": 6,
   "posts": 101
