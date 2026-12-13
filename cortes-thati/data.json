@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:05:03Z",
+ "atualizado": "2026-12-13T02:05:10Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -191,18 +191,18 @@
    "yt_views": 3
   },
   {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 13,
-   "tt_views": 133,
-   "yt_views": 96
-  },
-  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
    "tt_views": 115,
    "yt_views": 63
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 13,
+   "tt_views": 133,
+   "yt_views": 96
   },
   {
    "post": "C38",
