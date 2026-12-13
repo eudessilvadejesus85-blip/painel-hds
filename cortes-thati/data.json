@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-13T22:05:14Z",
+ "atualizado": "2026-12-13T23:05:56Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 21,
-   "visualizacoes": 1955,
+   "visualizacoes": 2003,
    "curtidas": 49,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 33
+   "posts": 34
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 11,
-   "visualizacoes": 4733,
-   "curtidas": 118,
+   "seguidores": 12,
+   "visualizacoes": 4950,
+   "curtidas": 124,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 34
+   "posts": 35
   },
   {
    "canal": "YouTube",
@@ -93,6 +93,20 @@
    "yt_views": 387
   },
   {
+   "post": "C50",
+   "titulo": "83 anos e começando a palestrar",
+   "ig_views": 43,
+   "tt_views": 121,
+   "yt_views": 309
+  },
+  {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 192,
+   "tt_views": 143,
+   "yt_views": 105
+  },
+  {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 51,
@@ -100,25 +114,25 @@
    "yt_views": 209
   },
   {
-   "post": "C50",
-   "titulo": "83 anos e começando a palestrar",
-   "ig_views": 34,
-   "tt_views": 76,
-   "yt_views": 309
-  },
-  {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 190,
-   "tt_views": 121,
-   "yt_views": 105
-  },
-  {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
-   "tt_views": 107,
+   "tt_views": 111,
    "yt_views": 189
+  },
+  {
+   "post": "C21",
+   "titulo": "Por que quem ganha na loteria fica pobre",
+   "ig_views": 6,
+   "tt_views": 115,
+   "yt_views": 260
+  },
+  {
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 129,
+   "tt_views": 202,
+   "yt_views": 46
   },
   {
    "post": "C33",
@@ -135,13 +149,6 @@
    "yt_views": 132
   },
   {
-   "post": "C21",
-   "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 6,
-   "tt_views": 106,
-   "yt_views": 260
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
@@ -154,13 +161,6 @@
    "ig_views": 116,
    "tt_views": 130,
    "yt_views": 110
-  },
-  {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 127,
-   "tt_views": 138,
-   "yt_views": 46
   },
   {
    "post": "D12",
@@ -201,7 +201,7 @@
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
-   "tt_views": 232,
+   "tt_views": 234,
    "yt_views": 3
   },
   {
@@ -247,6 +247,13 @@
    "yt_views": 3
   },
   {
+   "post": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "ig_views": 33,
+   "tt_views": 80,
+   "yt_views": 37
+  },
+  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -261,17 +268,10 @@
    "yt_views": 0
   },
   {
-   "post": "C30",
-   "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 2,
-   "tt_views": 27,
-   "yt_views": 37
-  },
-  {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 0,
-   "tt_views": 0,
+   "ig_views": 4,
+   "tt_views": 18,
    "yt_views": 28
   },
   {
@@ -304,11 +304,35 @@
   },
   {
    "rede": "Instagram",
+   "quando": "2026-12-13 18:08",
+   "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
+   "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
+   "capa": "thumbs/C37.jpg",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-13 18:01",
+   "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
+   "capa": "thumbs/C37.jpg",
+   "views": 18,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
    "quando": "2026-12-13 12:07",
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
    "capa": "thumbs/C30.jpg",
-   "views": 2,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -332,8 +356,8 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
    "capa": "thumbs/C30.jpg",
-   "views": 27,
-   "curtidas": 0,
+   "views": 80,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -344,7 +368,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 34,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -368,7 +392,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
    "capa": "thumbs/C50.jpg",
-   "views": 76,
+   "views": 121,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -380,7 +404,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 127,
+   "views": 129,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -404,8 +428,8 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 138,
-   "curtidas": 6,
+   "views": 202,
+   "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -416,7 +440,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 190,
+   "views": 192,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -440,7 +464,7 @@
    "texto": "Perdi 1,3 milhão em um ano 💔 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943",
    "capa": "thumbs/C38.jpg",
-   "views": 121,
+   "views": 143,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -452,7 +476,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
    "capa": "thumbs/C19.jpg",
-   "views": 99,
+   "views": 101,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -464,7 +488,7 @@
    "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 107,
+   "views": 111,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -524,7 +548,7 @@
    "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
    "capa": "thumbs/C21.jpg",
-   "views": 106,
+   "views": 115,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1585,7 +1609,7 @@
   {
    "data": "2026-12-13",
    "instagram": 21,
-   "tiktok": 11,
+   "tiktok": 12,
    "youtube": 0
   }
  ],
@@ -1890,11 +1914,11 @@
   }
  ],
  "totais": {
-  "seguidores": 32,
-  "visualizacoes": 14996,
-  "interacoes": 347,
+  "seguidores": 33,
+  "visualizacoes": 15261,
+  "interacoes": 353,
   "compartilhamentos": 5,
   "salvamentos": 6,
-  "posts": 102
+  "posts": 104
  }
 }
