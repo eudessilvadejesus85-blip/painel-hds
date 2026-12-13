@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-13T18:05:23Z",
+ "atualizado": "2026-12-13T19:06:00Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 19,
+   "seguidores": 20,
    "visualizacoes": 1955,
    "curtidas": 49,
    "comentarios": 0,
@@ -135,18 +135,18 @@
    "yt_views": 132
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 145
-  },
-  {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 6,
    "tt_views": 106,
    "yt_views": 260
+  },
+  {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 145
   },
   {
    "post": "C04",
@@ -1565,7 +1565,7 @@
   },
   {
    "data": "2026-12-13",
-   "instagram": 19,
+   "instagram": 20,
    "tiktok": 11,
    "youtube": 0
   }
@@ -1871,7 +1871,7 @@
   }
  ],
  "totais": {
-  "seguidores": 30,
+  "seguidores": 31,
   "visualizacoes": 14933,
   "interacoes": 344,
   "compartilhamentos": 4,
