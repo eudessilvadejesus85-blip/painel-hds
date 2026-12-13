@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-13T14:05:46Z",
+ "atualizado": "2026-12-13T15:06:13Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 20,
-   "visualizacoes": 1944,
+   "visualizacoes": 1955,
    "curtidas": 49,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,18 +16,18 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 4616,
-   "curtidas": 114,
+   "visualizacoes": 4659,
+   "curtidas": 115,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
-   "posts": 33
+   "posts": 34
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 8180,
+   "visualizacoes": 8181,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -102,9 +102,9 @@
   {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 184,
+   "ig_views": 190,
    "tt_views": 118,
-   "yt_views": 105
+   "yt_views": 106
   },
   {
    "post": "C26",
@@ -128,18 +128,18 @@
    "yt_views": 132
   },
   {
-   "post": "C21",
-   "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 6,
-   "tt_views": 106,
-   "yt_views": 260
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 152,
    "yt_views": 145
+  },
+  {
+   "post": "C21",
+   "titulo": "Por que quem ganha na loteria fica pobre",
+   "ig_views": 6,
+   "tt_views": 106,
+   "yt_views": 260
   },
   {
    "post": "C04",
@@ -151,8 +151,8 @@
   {
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
-   "ig_views": 27,
-   "tt_views": 32,
+   "ig_views": 32,
+   "tt_views": 60,
    "yt_views": 242
   },
   {
@@ -161,6 +161,13 @@
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 10
+  },
+  {
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 127,
+   "tt_views": 112,
+   "yt_views": 48
   },
   {
    "post": "C34",
@@ -194,15 +201,8 @@
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
-   "tt_views": 231,
+   "tt_views": 232,
    "yt_views": 3
-  },
-  {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 127,
-   "tt_views": 98,
-   "yt_views": 48
   },
   {
    "post": "C02",
@@ -273,16 +273,35 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-13 12:02",
+   "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
+   "capa": "thumbs/C30.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-13 06:06",
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 27,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -306,8 +325,8 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
    "capa": "thumbs/C50.jpg",
-   "views": 32,
-   "curtidas": 0,
+   "views": 60,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -342,7 +361,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 98,
+   "views": 112,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -354,7 +373,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 184,
+   "views": 190,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -366,7 +385,7 @@
    "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
-   "views": 105,
+   "views": 106,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -390,7 +409,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
    "capa": "thumbs/C19.jpg",
-   "views": 98,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1829,10 +1848,10 @@
  ],
  "totais": {
   "seguidores": 31,
-  "visualizacoes": 14740,
-  "interacoes": 340,
+  "visualizacoes": 14795,
+  "interacoes": 341,
   "compartilhamentos": 4,
   "salvamentos": 6,
-  "posts": 98
+  "posts": 99
  }
 }
