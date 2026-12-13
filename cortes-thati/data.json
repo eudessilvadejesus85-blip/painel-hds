@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-13T10:05:51Z",
+ "atualizado": "2026-12-13T11:05:28Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 1889,
+   "visualizacoes": 1907,
    "curtidas": 48,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 11,
-   "visualizacoes": 4565,
-   "curtidas": 112,
+   "visualizacoes": 4580,
+   "curtidas": 113,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 3,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 7937,
+   "visualizacoes": 7938,
    "curtidas": 165,
    "comentarios": 2,
    "compartilhamentos": 2,
@@ -60,7 +60,7 @@
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 115,
+   "ig_views": 117,
    "tt_views": 149,
    "yt_views": 615
   },
@@ -102,9 +102,16 @@
   {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 158,
+   "ig_views": 164,
    "tt_views": 116,
    "yt_views": 103
+  },
+  {
+   "post": "C26",
+   "titulo": "O que você está fazendo diferente?",
+   "ig_views": 84,
+   "tt_views": 101,
+   "yt_views": 191
   },
   {
    "post": "C33",
@@ -119,13 +126,6 @@
    "ig_views": 68,
    "tt_views": 174,
    "yt_views": 132
-  },
-  {
-   "post": "C26",
-   "titulo": "O que você está fazendo diferente?",
-   "ig_views": 83,
-   "tt_views": 100,
-   "yt_views": 191
   },
   {
    "post": "C18",
@@ -144,7 +144,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 116,
+   "ig_views": 118,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -191,18 +191,18 @@
    "yt_views": 3
   },
   {
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 126,
+   "tt_views": 90,
+   "yt_views": 48
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 3,
    "yt_views": 180
-  },
-  {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 126,
-   "tt_views": 85,
-   "yt_views": 48
   },
   {
    "post": "C20",
@@ -256,9 +256,9 @@
   {
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
-   "ig_views": 9,
-   "tt_views": 1,
-   "yt_views": 3
+   "ig_views": 16,
+   "tt_views": 10,
+   "yt_views": 4
   },
   {
    "post": "L01",
@@ -282,7 +282,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 9,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -294,7 +294,7 @@
    "texto": "83 anos e começando | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/_Li4JOEDfTE",
    "capa": "thumbs/C50.jpg",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -306,7 +306,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
    "capa": "thumbs/C50.jpg",
-   "views": 1,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -342,8 +342,8 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 85,
-   "curtidas": 2,
+   "views": 90,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -354,7 +354,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 158,
+   "views": 164,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -402,7 +402,7 @@
    "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 100,
+   "views": 101,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -426,7 +426,7 @@
    "texto": "Quer um ano diferente fazendo as mesmas coisas? Einstein chamava isso de insanidade. 🔄",
    "link": "https://www.instagram.com/reel/Dg18HnuTH_b/",
    "capa": "thumbs/C26.jpg",
-   "views": 83,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -882,7 +882,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 115,
+   "views": 117,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1302,7 +1302,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 116,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1829,8 +1829,8 @@
  ],
  "totais": {
   "seguidores": 30,
-  "visualizacoes": 14391,
-  "interacoes": 337,
+  "visualizacoes": 14425,
+  "interacoes": 338,
   "compartilhamentos": 4,
   "salvamentos": 6,
   "posts": 98
