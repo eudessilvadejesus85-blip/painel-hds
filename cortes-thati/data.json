@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-13T21:04:59Z",
+ "atualizado": "2026-12-13T22:05:14Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 20,
+   "seguidores": 21,
    "visualizacoes": 1955,
    "curtidas": 49,
    "comentarios": 0,
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 8245,
-   "curtidas": 165,
+   "visualizacoes": 8308,
+   "curtidas": 167,
    "comentarios": 2,
-   "compartilhamentos": 2,
+   "compartilhamentos": 3,
    "salvamentos": null,
-   "posts": 34
+   "posts": 35
   }
  ],
  "cortes": [
@@ -100,25 +100,25 @@
    "yt_views": 209
   },
   {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 190,
-   "tt_views": 121,
-   "yt_views": 106
-  },
-  {
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
    "ig_views": 34,
    "tt_views": 76,
-   "yt_views": 306
+   "yt_views": 309
+  },
+  {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 190,
+   "tt_views": 121,
+   "yt_views": 105
   },
   {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
    "tt_views": 107,
-   "yt_views": 191
+   "yt_views": 189
   },
   {
    "post": "C33",
@@ -160,7 +160,7 @@
    "titulo": "15 mil reais por hora?",
    "ig_views": 127,
    "tt_views": 138,
-   "yt_views": 48
+   "yt_views": 46
   },
   {
    "post": "D12",
@@ -265,7 +265,14 @@
    "titulo": "A palestra que eu mais vendo para empresas",
    "ig_views": 2,
    "tt_views": 27,
-   "yt_views": 0
+   "yt_views": 37
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 28
   },
   {
    "post": "L01",
@@ -284,6 +291,18 @@
  ],
  "feed": [
   {
+   "rede": "YouTube",
+   "quando": "2026-12-13 18:09",
+   "texto": "Do Celtinha ao milhão",
+   "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
+   "capa": "thumbs/C37.jpg",
+   "views": 28,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
    "rede": "Instagram",
    "quando": "2026-12-13 12:07",
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
@@ -301,8 +320,8 @@
    "texto": "O tema que as empresas compram",
    "link": "https://youtube.com/shorts/4tSOav35iRI",
    "capa": "thumbs/C30.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 37,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -337,7 +356,7 @@
    "texto": "83 anos e começando | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/_Li4JOEDfTE",
    "capa": "thumbs/C50.jpg",
-   "views": 306,
+   "views": 309,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -373,7 +392,7 @@
    "texto": "15 mil reais por hora? #shorts",
    "link": "https://youtube.com/shorts/lHAiUKHGU14",
    "capa": "thumbs/C44.jpg",
-   "views": 48,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -409,7 +428,7 @@
    "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
-   "views": 106,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -457,7 +476,7 @@
    "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vRq1JJ-DB_s",
    "capa": "thumbs/C26.jpg",
-   "views": 191,
+   "views": 189,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -520,7 +539,7 @@
    "views": 13,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": 0,
+   "compart": 1,
    "salvos": null
   },
   {
@@ -1565,7 +1584,7 @@
   },
   {
    "data": "2026-12-13",
-   "instagram": 20,
+   "instagram": 21,
    "tiktok": 11,
    "youtube": 0
   }
@@ -1871,11 +1890,11 @@
   }
  ],
  "totais": {
-  "seguidores": 31,
-  "visualizacoes": 14933,
-  "interacoes": 344,
-  "compartilhamentos": 4,
+  "seguidores": 32,
+  "visualizacoes": 14996,
+  "interacoes": 347,
+  "compartilhamentos": 5,
   "salvamentos": 6,
-  "posts": 101
+  "posts": 102
  }
 }
