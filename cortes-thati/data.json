@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-14T19:04:45Z",
+ "atualizado": "2026-12-14T20:04:33Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 21,
-   "visualizacoes": 2189,
+   "visualizacoes": 2168,
    "curtidas": 55,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -60,7 +60,7 @@
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 117,
+   "ig_views": 115,
    "tt_views": 149,
    "yt_views": 615
   },
@@ -102,7 +102,7 @@
   {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 84,
+   "ig_views": 68,
    "tt_views": 96,
    "yt_views": 312
   },
@@ -165,7 +165,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 118,
+   "ig_views": 116,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -221,7 +221,7 @@
   {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 7,
+   "ig_views": 6,
    "tt_views": 64,
    "yt_views": 201
   },
@@ -358,7 +358,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 7,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -394,7 +394,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 84,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1054,7 +1054,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 117,
+   "views": 115,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1474,7 +1474,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 118,
+   "views": 116,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2007,7 +2007,7 @@
  ],
  "totais": {
   "seguidores": 34,
-  "visualizacoes": 16409,
+  "visualizacoes": 16388,
   "interacoes": 383,
   "compartilhamentos": 5,
   "salvamentos": 7,
