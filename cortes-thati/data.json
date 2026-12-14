@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-14T16:05:41Z",
+ "atualizado": "2026-12-14T17:05:05Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 22,
-   "visualizacoes": 2173,
+   "seguidores": 21,
+   "visualizacoes": 2189,
    "curtidas": 55,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 13,
-   "visualizacoes": 5375,
+   "visualizacoes": 5394,
    "curtidas": 140,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 8815,
-   "curtidas": 173,
+   "visualizacoes": 8826,
+   "curtidas": 174,
    "comentarios": 2,
    "compartilhamentos": 3,
    "salvamentos": null,
@@ -102,8 +102,8 @@
   {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 68,
-   "tt_views": 94,
+   "ig_views": 84,
+   "tt_views": 96,
    "yt_views": 312
   },
   {
@@ -138,7 +138,7 @@
    "post": "C44",
    "titulo": "15 mil reais por hora?",
    "ig_views": 130,
-   "tt_views": 202,
+   "tt_views": 203,
    "yt_views": 54
   },
   {
@@ -165,7 +165,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 119,
+   "ig_views": 118,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -180,7 +180,7 @@
    "post": "C30",
    "titulo": "A palestra que eu mais vendo para empresas",
    "ig_views": 117,
-   "tt_views": 135,
+   "tt_views": 138,
    "yt_views": 39
   },
   {
@@ -221,9 +221,9 @@
   {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 6,
+   "ig_views": 7,
    "tt_views": 64,
-   "yt_views": 197
+   "yt_views": 201
   },
   {
    "post": "C02",
@@ -282,18 +282,18 @@
    "yt_views": 0
   },
   {
+   "post": "C47",
+   "titulo": "O gênio que não conseguia ensinar",
+   "ig_views": 0,
+   "tt_views": 18,
+   "yt_views": 10
+  },
+  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 17
-  },
-  {
-   "post": "C47",
-   "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 0,
-   "tt_views": 5,
-   "yt_views": 3
   },
   {
    "post": "teste-01",
@@ -310,8 +310,8 @@
    "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xvMNQ5w2m_Y",
    "capa": "thumbs/C47.jpg",
-   "views": 3,
-   "curtidas": 1,
+   "views": 10,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -334,7 +334,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
    "capa": "thumbs/C47.jpg",
-   "views": 5,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -346,7 +346,7 @@
    "texto": "Existe história mal contada | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
-   "views": 197,
+   "views": 201,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -358,7 +358,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -394,7 +394,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 68,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -406,7 +406,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
    "capa": "thumbs/C37.jpg",
-   "views": 94,
+   "views": 96,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -442,7 +442,7 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
    "capa": "thumbs/C30.jpg",
-   "views": 135,
+   "views": 138,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -514,7 +514,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
    "capa": "thumbs/C44.jpg",
-   "views": 202,
+   "views": 203,
    "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
@@ -1474,7 +1474,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 119,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1700,7 +1700,7 @@
   },
   {
    "data": "2026-12-14",
-   "instagram": 22,
+   "instagram": 21,
    "tiktok": 13,
    "youtube": 0
   }
@@ -2006,9 +2006,9 @@
   }
  ],
  "totais": {
-  "seguidores": 35,
-  "visualizacoes": 16363,
-  "interacoes": 382,
+  "seguidores": 34,
+  "visualizacoes": 16409,
+  "interacoes": 383,
   "compartilhamentos": 5,
   "salvamentos": 7,
   "posts": 110
