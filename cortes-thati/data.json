@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-14T13:05:18Z",
+ "atualizado": "2026-12-14T15:06:40Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 21,
-   "visualizacoes": 2151,
+   "visualizacoes": 2167,
    "curtidas": 55,
    "comentarios": 0,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 13,
-   "visualizacoes": 5324,
-   "curtidas": 138,
+   "visualizacoes": 5357,
+   "curtidas": 139,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 4,
@@ -100,6 +100,13 @@
    "yt_views": 387
   },
   {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 64,
+   "tt_views": 91,
+   "yt_views": 312
+  },
+  {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 192,
@@ -112,13 +119,6 @@
    "ig_views": 6,
    "tt_views": 182,
    "yt_views": 260
-  },
-  {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 50,
-   "tt_views": 81,
-   "yt_views": 312
   },
   {
    "post": "C26",
@@ -177,18 +177,18 @@
    "yt_views": 3
   },
   {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 3,
-   "tt_views": 276,
-   "yt_views": 10
-  },
-  {
    "post": "C30",
    "titulo": "A palestra que eu mais vendo para empresas",
    "ig_views": 117,
    "tt_views": 134,
    "yt_views": 38
+  },
+  {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 3,
+   "tt_views": 276,
+   "yt_views": 10
   },
   {
    "post": "C34",
@@ -240,18 +240,18 @@
    "yt_views": 63
   },
   {
+   "post": "C42",
+   "titulo": "Não existe história ruim. Existe história mal contada",
+   "ig_views": 5,
+   "tt_views": 55,
+   "yt_views": 161
+  },
+  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
-  },
-  {
-   "post": "C42",
-   "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 3,
-   "tt_views": 32,
-   "yt_views": 161
   },
   {
    "post": "C07",
@@ -315,7 +315,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 3,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -327,7 +327,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
    "capa": "thumbs/C42.jpg",
-   "views": 32,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -351,7 +351,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 50,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -363,8 +363,8 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
    "capa": "thumbs/C37.jpg",
-   "views": 81,
-   "curtidas": 3,
+   "views": 91,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1964,8 +1964,8 @@
  ],
  "totais": {
   "seguidores": 34,
-  "visualizacoes": 16245,
-  "interacoes": 379,
+  "visualizacoes": 16294,
+  "interacoes": 380,
   "compartilhamentos": 5,
   "salvamentos": 7,
   "posts": 107
