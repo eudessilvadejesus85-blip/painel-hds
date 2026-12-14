@@ -5,8 +5,8 @@
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 21,
-   "visualizacoes": 2087,
-   "curtidas": 53,
+   "visualizacoes": 2189,
+   "curtidas": 55,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 3,
@@ -60,7 +60,7 @@
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 115,
+   "ig_views": 117,
    "tt_views": 149,
    "yt_views": 615
   },
@@ -100,6 +100,13 @@
    "yt_views": 387
   },
   {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 84,
+   "tt_views": 96,
+   "yt_views": 312
+  },
+  {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 192,
@@ -112,13 +119,6 @@
    "ig_views": 6,
    "tt_views": 182,
    "yt_views": 260
-  },
-  {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 39,
-   "tt_views": 96,
-   "yt_views": 312
   },
   {
    "post": "C26",
@@ -165,7 +165,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 116,
+   "ig_views": 118,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -175,6 +175,13 @@
    "ig_views": 44,
    "tt_views": 257,
    "yt_views": 3
+  },
+  {
+   "post": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "ig_views": 117,
+   "tt_views": 138,
+   "yt_views": 39
   },
   {
    "post": "D12",
@@ -214,7 +221,7 @@
   {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 0,
+   "ig_views": 7,
    "tt_views": 64,
    "yt_views": 201
   },
@@ -224,13 +231,6 @@
    "ig_views": 78,
    "tt_views": 3,
    "yt_views": 180
-  },
-  {
-   "post": "C30",
-   "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 71,
-   "tt_views": 138,
-   "yt_views": 39
   },
   {
    "post": "C20",
@@ -358,8 +358,8 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -394,7 +394,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 39,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -418,8 +418,8 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
    "capa": "thumbs/C30.jpg",
-   "views": 71,
-   "curtidas": 1,
+   "views": 117,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1054,7 +1054,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 115,
+   "views": 117,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1474,7 +1474,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 116,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2007,8 +2007,8 @@
  ],
  "totais": {
   "seguidores": 34,
-  "visualizacoes": 16307,
-  "interacoes": 381,
+  "visualizacoes": 16409,
+  "interacoes": 383,
   "compartilhamentos": 5,
   "salvamentos": 7,
   "posts": 110
