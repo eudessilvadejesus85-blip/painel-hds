@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T23:04:59Z",
+ "atualizado": "2026-12-15T00:05:34Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,12 +16,12 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 13,
-   "visualizacoes": 5394,
-   "curtidas": 140,
+   "visualizacoes": 5691,
+   "curtidas": 145,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 4,
-   "posts": 37
+   "posts": 38
   },
   {
    "canal": "YouTube",
@@ -89,7 +89,14 @@
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
    "ig_views": 53,
-   "tt_views": 195,
+   "tt_views": 196,
+   "yt_views": 312
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 68,
+   "tt_views": 155,
    "yt_views": 312
   },
   {
@@ -98,13 +105,6 @@
    "ig_views": 7,
    "tt_views": 119,
    "yt_views": 387
-  },
-  {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 68,
-   "tt_views": 96,
-   "yt_views": 312
   },
   {
    "post": "C38",
@@ -124,7 +124,7 @@
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
-   "tt_views": 164,
+   "tt_views": 165,
    "yt_views": 189
   },
   {
@@ -163,6 +163,13 @@
    "yt_views": 145
   },
   {
+   "post": "C30",
+   "titulo": "A palestra que eu mais vendo para empresas",
+   "ig_views": 117,
+   "tt_views": 205,
+   "yt_views": 39
+  },
+  {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 116,
@@ -173,15 +180,15 @@
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
-   "tt_views": 257,
+   "tt_views": 286,
    "yt_views": 3
   },
   {
-   "post": "C30",
-   "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 117,
-   "tt_views": 138,
-   "yt_views": 39
+   "post": "C42",
+   "titulo": "Não existe história ruim. Existe história mal contada",
+   "ig_views": 6,
+   "tt_views": 90,
+   "yt_views": 201
   },
   {
    "post": "D12",
@@ -217,13 +224,6 @@
    "ig_views": 76,
    "tt_views": 130,
    "yt_views": 75
-  },
-  {
-   "post": "C42",
-   "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 6,
-   "tt_views": 64,
-   "yt_views": 201
   },
   {
    "post": "C02",
@@ -285,8 +285,15 @@
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
    "ig_views": 0,
-   "tt_views": 18,
+   "tt_views": 94,
    "yt_views": 10
+  },
+  {
+   "post": "C28",
+   "titulo": "Nem Jesus agradou todo mundo",
+   "ig_views": 0,
+   "tt_views": 38,
+   "yt_views": 0
   },
   {
    "post": "L01",
@@ -324,6 +331,18 @@
    "salvos": null
   },
   {
+   "rede": "TikTok",
+   "quando": "2026-12-14 18:03",
+   "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
+   "capa": "thumbs/C28.jpg",
+   "views": 38,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-14 12:07",
    "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
@@ -353,8 +372,8 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
    "capa": "thumbs/C47.jpg",
-   "views": 18,
-   "curtidas": 0,
+   "views": 94,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -389,7 +408,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
    "capa": "thumbs/C42.jpg",
-   "views": 64,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -425,8 +444,8 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
    "capa": "thumbs/C37.jpg",
-   "views": 96,
-   "curtidas": 4,
+   "views": 155,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -461,8 +480,8 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
    "capa": "thumbs/C30.jpg",
-   "views": 138,
-   "curtidas": 5,
+   "views": 205,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -497,7 +516,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
    "capa": "thumbs/C50.jpg",
-   "views": 195,
+   "views": 196,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -581,7 +600,7 @@
    "texto": "Qualquer um pode desistir de você, menos você 🔥",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
    "capa": "thumbs/C19.jpg",
-   "views": 124,
+   "views": 153,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -593,7 +612,7 @@
    "texto": "Resultado diferente pede atitude diferente 🔄",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
    "capa": "thumbs/C26.jpg",
-   "views": 164,
+   "views": 165,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -2026,10 +2045,10 @@
  ],
  "totais": {
   "seguidores": 35,
-  "visualizacoes": 16388,
-  "interacoes": 383,
+  "visualizacoes": 16685,
+  "interacoes": 388,
   "compartilhamentos": 5,
   "salvamentos": 7,
-  "posts": 111
+  "posts": 112
  }
 }
