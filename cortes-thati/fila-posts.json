@@ -167,10 +167,16 @@
       "ig": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
       "yt": "https://www.youtube.com/watch?v=mJSqck-PseI",
       "tt_buffer": "6b1d3c9a669944ad5fd14bcb"
+    },
+    {
+      "id": "C31",
+      "quando": "2026-12-15T06:00",
+      "ig": "https://www.instagram.com/reel/Dg9qoEKNz__/",
+      "yt": "https://www.youtube.com/watch?v=ep1NnanOyAU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719453700627909908"
     }
   ],
   "proximos": [
-    "C31",
     "C43",
     "C45",
     "C48",
@@ -291,6 +297,11 @@
     "C28": {
       "video": "mJSqck-PseI",
       "quando": "2026-12-14T18:06-03:00",
+      "com_trilha": false
+    },
+    "C31": {
+      "video": "ep1NnanOyAU",
+      "quando": "2026-12-15T06:06-03:00",
       "com_trilha": false
     }
   },
