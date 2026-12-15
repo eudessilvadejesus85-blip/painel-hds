@@ -272,12 +272,25 @@
     "D30"
   ],
   "depoimentos_ajuste": {
-    "D09": "exposição da pele (corrigido 05/12, aguardando o Eudes)",
+    "D09": "Eudes 15/12 (lista única): esta aparecendo a voz da entrevistadora e nao foi revisado o audio deles",
     "D10": "começar pelo gancho (corrigido 05/12, aguardando o Eudes)",
-    "D13": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
-    "D14": "legenda escreve \"Thati\": refazer com Tathi + cor por trecho (11/12)",
+    "D13": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D14": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo; o audio esta com problema revise",
     "D15": "idem: legenda com \"Thati\"",
-    "D01": "idem: legenda com \"Thati\""
+    "D01": "idem: legenda com \"Thati\"",
+    "D02": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D05": "Eudes 15/12 (lista única): o audio com problema e com muito ruido de fundo",
+    "D06": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D16": "Eudes 15/12 (lista única): a cor esta errada e o rosto esta estourado",
+    "D18": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D20": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D24": "Eudes 15/12 (lista única): revise o audio se esta com problema ou se é porque o video esta em baixa qualidade",
+    "D26": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D28": "Eudes 15/12 (lista única): precisa corrigir o audio",
+    "D29": "Eudes 15/12 (lista única): a fala esta picotada",
+    "D31": "Eudes 15/12 (lista única): esta aparecendo ela falando com a entrevistadora, revise o audio",
+    "D32": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D36": "Eudes 15/12 (lista única): o audio esta com problema"
   },
   "falhas": [
     "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
