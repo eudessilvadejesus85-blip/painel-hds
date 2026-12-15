@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-15T00:05:34Z",
+ "atualizado": "2026-12-15T01:05:08Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2168,
-   "curtidas": 55,
+   "visualizacoes": 2220,
+   "curtidas": 58,
    "comentarios": 0,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 36
+   "posts": 37
   },
   {
    "canal": "TikTok",
@@ -60,7 +60,7 @@
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 115,
+   "ig_views": 117,
    "tt_views": 149,
    "yt_views": 615
   },
@@ -86,17 +86,17 @@
    "yt_views": 420
   },
   {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 98,
+   "tt_views": 155,
+   "yt_views": 312
+  },
+  {
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
    "ig_views": 53,
    "tt_views": 196,
-   "yt_views": 312
-  },
-  {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 68,
-   "tt_views": 155,
    "yt_views": 312
   },
   {
@@ -172,7 +172,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 116,
+   "ig_views": 119,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -186,7 +186,7 @@
   {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 6,
+   "ig_views": 9,
    "tt_views": 90,
    "yt_views": 201
   },
@@ -284,14 +284,14 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 0,
+   "ig_views": 7,
    "tt_views": 94,
    "yt_views": 10
   },
   {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
-   "ig_views": 0,
+   "ig_views": 7,
    "tt_views": 38,
    "yt_views": 0
   },
@@ -331,6 +331,18 @@
    "salvos": null
   },
   {
+   "rede": "Instagram",
+   "quando": "2026-12-14 18:05",
+   "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
+   "link": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
+   "capa": "thumbs/C28.jpg",
+   "views": 7,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "TikTok",
    "quando": "2026-12-14 18:03",
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
@@ -360,8 +372,8 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -396,7 +408,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 6,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -432,7 +444,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 68,
+   "views": 98,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1092,7 +1104,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 115,
+   "views": 117,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1512,7 +1524,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 116,
+   "views": 119,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2045,10 +2057,10 @@
  ],
  "totais": {
   "seguidores": 35,
-  "visualizacoes": 16685,
-  "interacoes": 388,
+  "visualizacoes": 16737,
+  "interacoes": 391,
   "compartilhamentos": 5,
   "salvamentos": 7,
-  "posts": 112
+  "posts": 113
  }
 }
