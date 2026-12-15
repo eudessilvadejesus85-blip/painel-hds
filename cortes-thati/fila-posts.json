@@ -439,7 +439,7 @@
   "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora.",
   "regra_texto_igual": "Pedido do Eudes 12/12/2026: todo post sai IGUAL em todas as redes (mesmo vídeo e mesmo texto). Usar o campo 'texto' de fila-meta.json como legenda do Instagram, legenda do TikTok e descrição do YouTube; o título do YouTube é o campo 'yt'. Modelo do texto: frase de abertura do corte + '✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct.' + '#tathideandhela #palestrante #oratoria #cortes'. Aplicado em 12/12 aos posts C44, C50, C30, C37, C42, C47, C28, C31, C43 (TikTok já editado no Buffer). Cortes novos já entram assim.",
   "aprovados_sem_arquivo": {
-    "atualizado": "2026-12-14T20:20",
+    "atualizado": "2026-12-14T23:20",
     "cortes": [
       "V01",
       "V02",
