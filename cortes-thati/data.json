@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-15T19:07:43Z",
+ "atualizado": "2026-12-15T20:07:46Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2398,
-   "curtidas": 60,
+   "visualizacoes": 2404,
+   "curtidas": 61,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
@@ -15,8 +15,8 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 16,
-   "visualizacoes": 6229,
+   "seguidores": 15,
+   "visualizacoes": 6318,
    "curtidas": 163,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 9138,
-   "curtidas": 186,
+   "visualizacoes": 9187,
+   "curtidas": 188,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": null,
@@ -111,7 +111,7 @@
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 193,
    "tt_views": 150,
-   "yt_views": 111
+   "yt_views": 113
   },
   {
    "post": "C21",
@@ -119,6 +119,13 @@
    "ig_views": 6,
    "tt_views": 183,
    "yt_views": 259
+  },
+  {
+   "post": "C47",
+   "titulo": "O gênio que não conseguia ensinar",
+   "ig_views": 143,
+   "tt_views": 195,
+   "yt_views": 106
   },
   {
    "post": "C26",
@@ -133,13 +140,6 @@
    "ig_views": 117,
    "tt_views": 278,
    "yt_views": 41
-  },
-  {
-   "post": "C47",
-   "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 143,
-   "tt_views": 174,
-   "yt_views": 107
   },
   {
    "post": "C03",
@@ -163,18 +163,18 @@
    "yt_views": 198
   },
   {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 148
+  },
+  {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 68,
    "tt_views": 174,
    "yt_views": 132
-  },
-  {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 146
   },
   {
    "post": "C04",
@@ -194,8 +194,8 @@
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
    "ig_views": 11,
-   "tt_views": 104,
-   "yt_views": 203
+   "tt_views": 109,
+   "yt_views": 204
   },
   {
    "post": "D12",
@@ -240,6 +240,13 @@
    "yt_views": 180
   },
   {
+   "post": "C28",
+   "titulo": "Nem Jesus agradou todo mundo",
+   "ig_views": 39,
+   "tt_views": 135,
+   "yt_views": 71
+  },
+  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
@@ -254,18 +261,18 @@
    "yt_views": 63
   },
   {
-   "post": "C28",
-   "titulo": "Nem Jesus agradou todo mundo",
-   "ig_views": 37,
-   "tt_views": 116,
-   "yt_views": 71
-  },
-  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
+  },
+  {
+   "post": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "ig_views": 11,
+   "tt_views": 65,
+   "yt_views": 122
   },
   {
    "post": "C07",
@@ -280,13 +287,6 @@
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 3
-  },
-  {
-   "post": "C31",
-   "titulo": "15 anos com a mesma palestra",
-   "ig_views": 9,
-   "tt_views": 62,
-   "yt_views": 113
   },
   {
    "post": "D08",
@@ -305,23 +305,23 @@
   {
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
-   "ig_views": 0,
-   "tt_views": 19,
-   "yt_views": 1
-  },
-  {
-   "post": "L01",
-   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 17
+   "ig_views": 2,
+   "tt_views": 60,
+   "yt_views": 30
   },
   {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 15
+   "yt_views": 21
+  },
+  {
+   "post": "L01",
+   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 18
   },
   {
    "post": "teste-01",
@@ -338,8 +338,8 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
    "capa": "thumbs/C43.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -350,8 +350,8 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 1,
-   "curtidas": 0,
+   "views": 30,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -362,7 +362,7 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719547243568762133",
    "capa": "thumbs/C43.jpg",
-   "views": 19,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -374,7 +374,7 @@
    "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤",
    "link": "https://www.instagram.com/reel/Dg9qoEKNz__/",
    "capa": "thumbs/C31.jpg",
-   "views": 9,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -386,7 +386,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 113,
+   "views": 122,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -398,7 +398,7 @@
    "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719453700627909908",
    "capa": "thumbs/C31.jpg",
-   "views": 62,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -410,8 +410,8 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 15,
-   "curtidas": 0,
+   "views": 21,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -434,7 +434,7 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
    "capa": "thumbs/C28.jpg",
-   "views": 37,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -446,7 +446,7 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
    "capa": "thumbs/C28.jpg",
-   "views": 116,
+   "views": 135,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -458,7 +458,7 @@
    "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xvMNQ5w2m_Y",
    "capa": "thumbs/C47.jpg",
-   "views": 107,
+   "views": 106,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -482,7 +482,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
    "capa": "thumbs/C47.jpg",
-   "views": 174,
+   "views": 195,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -494,7 +494,7 @@
    "texto": "Existe história mal contada | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
-   "views": 203,
+   "views": 204,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -518,7 +518,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
    "capa": "thumbs/C42.jpg",
-   "views": 104,
+   "views": 109,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -686,7 +686,7 @@
    "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
-   "views": 111,
+   "views": 113,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -794,7 +794,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 17,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -974,7 +974,7 @@
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
-   "views": 146,
+   "views": 148,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1855,7 +1855,7 @@
   {
    "data": "2026-12-15",
    "instagram": 22,
-   "tiktok": 16,
+   "tiktok": 15,
    "youtube": 0
   }
  ],
@@ -2160,9 +2160,9 @@
   }
  ],
  "totais": {
-  "seguidores": 38,
-  "visualizacoes": 17765,
-  "interacoes": 425,
+  "seguidores": 37,
+  "visualizacoes": 17909,
+  "interacoes": 428,
   "compartilhamentos": 6,
   "salvamentos": 7,
   "posts": 120
