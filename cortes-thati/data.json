@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-15T21:05:15Z",
+ "atualizado": "2026-12-15T22:05:20Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2404,
-   "curtidas": 61,
+   "visualizacoes": 2407,
+   "curtidas": 62,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 39
+   "posts": 40
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 6318,
-   "curtidas": 163,
+   "visualizacoes": 6392,
+   "curtidas": 165,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 4,
-   "posts": 40
+   "posts": 41
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 9187,
+   "visualizacoes": 9204,
    "curtidas": 188,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": null,
-   "posts": 41
+   "posts": 42
   }
  ],
  "cortes": [
@@ -107,6 +107,13 @@
    "yt_views": 388
   },
   {
+   "post": "C47",
+   "titulo": "O gênio que não conseguia ensinar",
+   "ig_views": 143,
+   "tt_views": 209,
+   "yt_views": 106
+  },
+  {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 193,
@@ -119,13 +126,6 @@
    "ig_views": 6,
    "tt_views": 183,
    "yt_views": 259
-  },
-  {
-   "post": "C47",
-   "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 143,
-   "tt_views": 195,
-   "yt_views": 106
   },
   {
    "post": "C26",
@@ -156,18 +156,18 @@
    "yt_views": 56
   },
   {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
-   "tt_views": 175,
-   "yt_views": 198
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 152,
    "yt_views": 148
+  },
+  {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 2,
+   "tt_views": 175,
+   "yt_views": 198
   },
   {
    "post": "C17",
@@ -184,18 +184,18 @@
    "yt_views": 110
   },
   {
+   "post": "C42",
+   "titulo": "Não existe história ruim. Existe história mal contada",
+   "ig_views": 11,
+   "tt_views": 123,
+   "yt_views": 205
+  },
+  {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
    "tt_views": 286,
    "yt_views": 3
-  },
-  {
-   "post": "C42",
-   "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 11,
-   "tt_views": 109,
-   "yt_views": 204
   },
   {
    "post": "D12",
@@ -242,8 +242,8 @@
   {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
-   "ig_views": 39,
-   "tt_views": 135,
+   "ig_views": 40,
+   "tt_views": 149,
    "yt_views": 71
   },
   {
@@ -261,18 +261,18 @@
    "yt_views": 63
   },
   {
+   "post": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "ig_views": 12,
+   "tt_views": 65,
+   "yt_views": 122
+  },
+  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
-  },
-  {
-   "post": "C31",
-   "titulo": "15 anos com a mesma palestra",
-   "ig_views": 11,
-   "tt_views": 65,
-   "yt_views": 122
   },
   {
    "post": "C07",
@@ -306,22 +306,29 @@
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
    "ig_views": 2,
-   "tt_views": 60,
-   "yt_views": 30
+   "tt_views": 76,
+   "yt_views": 31
   },
   {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 21
+   "yt_views": 27
+  },
+  {
+   "post": "C45",
+   "titulo": "10 anos de medicina ou 1 hora de palestra?",
+   "ig_views": 1,
+   "tt_views": 16,
+   "yt_views": 8
   },
   {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 18
+   "yt_views": 19
   },
   {
    "post": "teste-01",
@@ -332,6 +339,42 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-15 18:06",
+   "texto": "10 anos de estudo para ganhar R$ 20 mil por mês... ou R$ 15 mil por hora de palestra? 🩺",
+   "link": "https://www.instagram.com/reel/Dg-9AHetqvI/",
+   "capa": "thumbs/C45.jpg",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-15 18:06",
+   "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/Slx8I00YzS4",
+   "capa": "thumbs/C45.jpg",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-15 18:02",
+   "texto": "Medicina ou palestra? 🩺",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
+   "capa": "thumbs/C45.jpg",
+   "views": 16,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-15 12:08",
@@ -350,7 +393,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -362,7 +405,7 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719547243568762133",
    "capa": "thumbs/C43.jpg",
-   "views": 60,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -374,7 +417,7 @@
    "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤",
    "link": "https://www.instagram.com/reel/Dg9qoEKNz__/",
    "capa": "thumbs/C31.jpg",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -410,7 +453,7 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 21,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -434,7 +477,7 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
    "capa": "thumbs/C28.jpg",
-   "views": 39,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -446,8 +489,8 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
    "capa": "thumbs/C28.jpg",
-   "views": 135,
-   "curtidas": 1,
+   "views": 149,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -482,7 +525,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
    "capa": "thumbs/C47.jpg",
-   "views": 195,
+   "views": 209,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -494,7 +537,7 @@
    "texto": "Existe história mal contada | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
-   "views": 204,
+   "views": 205,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -518,7 +561,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
    "capa": "thumbs/C42.jpg",
-   "views": 109,
+   "views": 123,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -794,7 +837,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 18,
+   "views": 19,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -2161,10 +2204,10 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 17909,
-  "interacoes": 428,
+  "visualizacoes": 18003,
+  "interacoes": 431,
   "compartilhamentos": 6,
   "salvamentos": 7,
-  "posts": 120
+  "posts": 123
  }
 }
