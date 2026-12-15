@@ -530,14 +530,8 @@
   "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora.",
   "regra_texto_igual": "Pedido do Eudes 12/12/2026: todo post sai IGUAL em todas as redes (mesmo vídeo e mesmo texto). Usar o campo 'texto' de fila-meta.json como legenda do Instagram, legenda do TikTok e descrição do YouTube; o título do YouTube é o campo 'yt'. Modelo do texto: frase de abertura do corte + '✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct.' + '#tathideandhela #palestrante #oratoria #cortes'. Aplicado em 12/12 aos posts C44, C50, C30, C37, C42, C47, C28, C31, C43 (TikTok já editado no Buffer). Cortes novos já entram assim.",
   "aprovados_sem_arquivo": {
-    "atualizado": "2026-12-15T13:25",
+    "atualizado": "2026-12-15T14:05",
     "cortes": [
-      "V28",
-      "V29",
-      "V31",
-      "V36",
-      "V39",
-      "V43",
       "V44",
       "V45",
       "V46",
@@ -571,13 +565,7 @@
       "V78",
       "V79"
     ],
-    "depoimentos": [
-      "D21",
-      "D22",
-      "D23",
-      "D25",
-      "D30"
-    ],
+    "depoimentos": [],
     "motivo": "Aprovados e já na fila; arquivo leve sendo hospedado aos poucos (I:\\SOCIAL MEDIA THATI\\web). Ordem da fila conta."
   },
   "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q."
