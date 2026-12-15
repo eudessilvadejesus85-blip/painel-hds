@@ -289,7 +289,7 @@
     "D01": "idem: legenda com \"Thati\"",
     "D02": "Eudes 15/12 (lista única): o audio esta com problema revise",
     "D05": "Eudes 15/12 (lista única): o audio com problema e com muito ruido de fundo",
-    "D06": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D06": "Eudes 15/12 (lista única): Pode excluir esse vídeo",
     "D16": "Eudes 15/12 (lista única): a cor esta errada e o rosto esta estourado",
     "D18": "Eudes 15/12 (lista única): o audio esta com problema revise",
     "D20": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
@@ -299,7 +299,8 @@
     "D29": "Eudes 15/12 (lista única): a fala esta picotada",
     "D31": "Eudes 15/12 (lista única): esta aparecendo ela falando com a entrevistadora, revise o audio",
     "D32": "Eudes 15/12 (lista única): o audio esta com problema revise",
-    "D36": "Eudes 15/12 (lista única): o audio esta com problema"
+    "D36": "Eudes 15/12 (lista única): o audio esta com problema",
+    "D37": "Eudes 15/12 (lista única): A cor desse vídeo está errado"
   },
   "falhas": [
     "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
