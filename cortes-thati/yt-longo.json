@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T18:05:10Z",
+  "atualizado": "2026-12-16T21:56:08Z",
   "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
   "videos": [
     {
@@ -11,7 +11,7 @@
       "dur": "9:56",
       "fonte": "Live jan/2025 (dias 2, 3 e 4)",
       "link": "https://youtu.be/CaqU9GgpTuY",
-      "views": 21,
+      "views": 22,
       "curtidas": 2,
       "comentarios": 0,
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L01.mp4",
@@ -27,7 +27,7 @@
       "dur": "11:39",
       "fonte": "Live jan/2025 (dias 2, 3 e 4)",
       "link": "https://youtu.be/Ocgzgj0sNTI",
-      "views": 28,
+      "views": 29,
       "curtidas": 1,
       "comentarios": 0,
       "direcao": "Gancho: 'Tati, tô travado' → quebra-cabeça (desespero e primeira vitória) → convite para professora substituta por estar em movimento → contrato fechado no restaurante → 12 editoras recusaram Harry Potter → 'aconteça o que acontecer, continue em movimento' → chamada final. Thumb: ENTRE EM / MOVIMENTO (dourado).",
@@ -39,14 +39,14 @@
       "id": "L03",
       "titulo": "Como ser lembrada",
       "thumb": "yt-longo/L03.jpg",
-      "status": "pronto",
-      "quando": "2026-12-16 19:00",
+      "status": "publicado",
+      "quando": "2026-12-16 18:56",
       "dur": "11:32",
       "fonte": "Live jan/2025 (dia 1)",
-      "link": null,
-      "views": null,
-      "curtidas": null,
-      "comentarios": null,
+      "link": "https://youtu.be/Rnam22jrihA",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
       "direcao": "Como ser lembrada: presença de palco, quem não é visto não é lembrado, a dinâmica da vela, marcas que você deixa nas pessoas. Material: Live jan/2025 dia 1 e dia 4.",
       "titulo_yt": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
       "descricao": "Você pode ter o melhor conteúdo do mundo, mas se ninguém souber disso, não adianta. Nesta aula, Tathi Deândhela conta a história do professor que, depois de um ano dando aula para ela, não lembrava do nome dela, e mostra por que Steve Jobs, Henry Ford e Thomas Edison são lembrados, enquanto Steve Wozniak e Nikola Tesla ficaram na sombra. No fim, a dinâmica da vela: quanto mais você compartilha a sua chama, mais forte ela fica.\n\n00:00 Quem não é visto não é lembrado\n00:07 O professor que não lembrava de mim\n02:11 Falta o principal: exposição\n02:42 Por que o sanduíche melhor não é o mais famoso\n03:36 Steve Jobs x Steve Wozniak\n05:32 Henry Ford, Thomas Edison e Nikola Tesla\n08:00 Quem não é visto não é lembrado: exposição com estratégia\n09:16 A vela: um acende a chama do outro\n\n#TathiDeandhela #Palestrante #Oratoria #Comunicacao #Exposicao",
@@ -66,7 +66,8 @@
       ],
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L03.mp4",
       "aprovado": "13/12 (Eudes, página de aprovação)",
-      "aviso": "Na página consta emenda corrigida (versão nova no PC); o arquivo no repositório é de 12/12. Trocar pelo arquivo corrigido antes da postagem."
+      "aviso": "Na página consta emenda corrigida (versão nova no PC); o arquivo no repositório é de 12/12. Trocar pelo arquivo corrigido antes da postagem.",
+      "video_id": "Rnam22jrihA"
     },
     {
       "id": "L04",
