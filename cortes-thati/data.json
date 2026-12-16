@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-16T18:05:10Z",
+ "atualizado": "2026-12-16T19:05:16Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2430,
-   "curtidas": 63,
+   "visualizacoes": 2434,
+   "curtidas": 64,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
@@ -102,7 +102,7 @@
   {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 4,
+   "ig_views": 5,
    "tt_views": 79,
    "yt_views": 502
   },
@@ -170,18 +170,18 @@
    "yt_views": 56
   },
   {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
-   "tt_views": 175,
-   "yt_views": 198
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 152,
    "yt_views": 148
+  },
+  {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 2,
+   "tt_views": 175,
+   "yt_views": 198
   },
   {
    "post": "C17",
@@ -312,7 +312,7 @@
   {
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
-   "ig_views": 9,
+   "ig_views": 10,
    "tt_views": 91,
    "yt_views": 37
   },
@@ -331,18 +331,18 @@
    "yt_views": 28
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 3,
+   "tt_views": 18,
+   "yt_views": 0
+  },
+  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 21
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 1,
-   "tt_views": 18,
-   "yt_views": 0
   },
   {
    "post": "teste-01",
@@ -371,8 +371,8 @@
    "texto": "Sete temas de palestra e nenhuma venda. O erro que a Tathi cometeu. 🎯",
    "link": "https://www.instagram.com/reel/DhA44ODPojj/",
    "capa": "thumbs/C52.jpg",
-   "views": 1,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -407,7 +407,7 @@
    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
    "link": "https://www.instagram.com/reel/DhAPgXsxt5l/",
    "capa": "thumbs/C48.jpg",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -467,7 +467,7 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
    "capa": "thumbs/C43.jpg",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2296,8 +2296,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19206,
-  "interacoes": 455,
+  "visualizacoes": 19210,
+  "interacoes": 456,
   "compartilhamentos": 6,
   "salvamentos": 7,
   "posts": 129
