@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-16T00:05:16Z",
+ "atualizado": "2026-12-16T01:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2407,
+   "visualizacoes": 2411,
    "curtidas": 62,
    "comentarios": 1,
    "compartilhamentos": 2,
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 6392,
-   "curtidas": 165,
+   "visualizacoes": 6521,
+   "curtidas": 173,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 4,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 9204,
-   "curtidas": 188,
+   "visualizacoes": 9437,
+   "curtidas": 192,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": null,
@@ -90,7 +90,7 @@
    "titulo": "Do Celtinha ao primeiro milhão",
    "ig_views": 98,
    "tt_views": 249,
-   "yt_views": 316
+   "yt_views": 317
   },
   {
    "post": "C15",
@@ -104,14 +104,14 @@
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
    "tt_views": 119,
-   "yt_views": 388
+   "yt_views": 389
   },
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
    "ig_views": 143,
-   "tt_views": 209,
-   "yt_views": 106
+   "tt_views": 224,
+   "yt_views": 108
   },
   {
    "post": "C38",
@@ -187,8 +187,8 @@
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
    "ig_views": 11,
-   "tt_views": 123,
-   "yt_views": 205
+   "tt_views": 135,
+   "yt_views": 209
   },
   {
    "post": "C19",
@@ -196,6 +196,13 @@
    "ig_views": 44,
    "tt_views": 286,
    "yt_views": 3
+  },
+  {
+   "post": "C28",
+   "titulo": "Nem Jesus agradou todo mundo",
+   "ig_views": 40,
+   "tt_views": 198,
+   "yt_views": 72
   },
   {
    "post": "D12",
@@ -233,6 +240,13 @@
    "yt_views": 75
   },
   {
+   "post": "C45",
+   "titulo": "10 anos de medicina ou 1 hora de palestra?",
+   "ig_views": 1,
+   "tt_views": 48,
+   "yt_views": 224
+  },
+  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
@@ -240,18 +254,11 @@
    "yt_views": 180
   },
   {
-   "post": "C28",
-   "titulo": "Nem Jesus agradou todo mundo",
-   "ig_views": 40,
-   "tt_views": 149,
-   "yt_views": 71
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
    "tt_views": 133,
-   "yt_views": 97
+   "yt_views": 99
   },
   {
    "post": "D03",
@@ -261,18 +268,18 @@
    "yt_views": 63
   },
   {
+   "post": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "ig_views": 14,
+   "tt_views": 80,
+   "yt_views": 126
+  },
+  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
-  },
-  {
-   "post": "C31",
-   "titulo": "15 anos com a mesma palestra",
-   "ig_views": 12,
-   "tt_views": 65,
-   "yt_views": 122
   },
   {
    "post": "C07",
@@ -305,9 +312,9 @@
   {
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
-   "ig_views": 2,
-   "tt_views": 76,
-   "yt_views": 31
+   "ig_views": 4,
+   "tt_views": 82,
+   "yt_views": 33
   },
   {
    "post": "L02",
@@ -315,13 +322,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 27
-  },
-  {
-   "post": "C45",
-   "titulo": "10 anos de medicina ou 1 hora de palestra?",
-   "ig_views": 1,
-   "tt_views": 16,
-   "yt_views": 8
   },
   {
    "post": "L01",
@@ -357,8 +357,8 @@
    "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
-   "views": 8,
-   "curtidas": 0,
+   "views": 224,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -369,7 +369,7 @@
    "texto": "Medicina ou palestra? 🩺",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
    "capa": "thumbs/C45.jpg",
-   "views": 16,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -381,7 +381,7 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
    "capa": "thumbs/C43.jpg",
-   "views": 2,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -393,8 +393,8 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 31,
-   "curtidas": 1,
+   "views": 33,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -405,8 +405,8 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719547243568762133",
    "capa": "thumbs/C43.jpg",
-   "views": 76,
-   "curtidas": 1,
+   "views": 82,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -417,7 +417,7 @@
    "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤",
    "link": "https://www.instagram.com/reel/Dg9qoEKNz__/",
    "capa": "thumbs/C31.jpg",
-   "views": 12,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -429,7 +429,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 122,
+   "views": 126,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -441,8 +441,8 @@
    "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719453700627909908",
    "capa": "thumbs/C31.jpg",
-   "views": 65,
-   "curtidas": 0,
+   "views": 80,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -465,7 +465,7 @@
    "texto": "Você não vai agradar todo mundo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mJSqck-PseI",
    "capa": "thumbs/C28.jpg",
-   "views": 71,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -489,8 +489,8 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
    "capa": "thumbs/C28.jpg",
-   "views": 149,
-   "curtidas": 2,
+   "views": 198,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -501,7 +501,7 @@
    "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xvMNQ5w2m_Y",
    "capa": "thumbs/C47.jpg",
-   "views": 106,
+   "views": 108,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -525,8 +525,8 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
    "capa": "thumbs/C47.jpg",
-   "views": 209,
-   "curtidas": 3,
+   "views": 224,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -537,7 +537,7 @@
    "texto": "Existe história mal contada | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
-   "views": 205,
+   "views": 209,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -561,7 +561,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
    "capa": "thumbs/C42.jpg",
-   "views": 123,
+   "views": 135,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -573,7 +573,7 @@
    "texto": "Do Celtinha ao milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
    "capa": "thumbs/C37.jpg",
-   "views": 316,
+   "views": 317,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -897,7 +897,7 @@
    "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
-   "views": 97,
+   "views": 99,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1725,7 +1725,7 @@
    "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
-   "views": 388,
+   "views": 389,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -2204,8 +2204,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 18003,
-  "interacoes": 431,
+  "visualizacoes": 18369,
+  "interacoes": 443,
   "compartilhamentos": 6,
   "salvamentos": 7,
   "posts": 123
