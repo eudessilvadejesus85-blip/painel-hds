@@ -637,5 +637,6 @@
     "depoimentos": [],
     "motivo": "Aprovados e já na fila; arquivo leve sendo hospedado aos poucos (I:\\SOCIAL MEDIA THATI\\web). Ordem da fila conta."
   },
-  "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q."
+  "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q.",
+  "regra_capa": "Ordem do Eudes 16/12/2026: todo post sai com capa. Capa = cortes-thati/thumbs/<ID>.jpg (cópia das capas do Drive; quadro do vídeo em cortes-thati/capas-proximos.json e no capas-proximos.json do Drive). Instagram: cover_url = raw thumbs/<ID>.jpg. YouTube: depois do upload, youtube_update_video_thumbnail com a mesma imagem. TikTok (Buffer): assets [{video:{id, metadata:{thumbnailOffset: ms}}}]. Sem capa na lista: posta sem e avisa 'Falta capa: <ID>'."
 }
