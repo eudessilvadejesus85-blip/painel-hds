@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T13:05:18Z",
+ "atualizado": "2026-12-16T14:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 9505,
-   "curtidas": 192,
+   "visualizacoes": 9928,
+   "curtidas": 197,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": null,
@@ -90,7 +90,7 @@
    "titulo": "Do Celtinha ao primeiro milhão",
    "ig_views": 98,
    "tt_views": 249,
-   "yt_views": 317
+   "yt_views": 318
   },
   {
    "post": "C15",
@@ -111,7 +111,7 @@
    "titulo": "O gênio que não conseguia ensinar",
    "ig_views": 143,
    "tt_views": 224,
-   "yt_views": 110
+   "yt_views": 112
   },
   {
    "post": "C38",
@@ -139,7 +139,14 @@
    "titulo": "A palestra que eu mais vendo para empresas",
    "ig_views": 117,
    "tt_views": 279,
-   "yt_views": 42
+   "yt_views": 44
+  },
+  {
+   "post": "C48",
+   "titulo": "Eu invisto 1 milhão por ano em mim",
+   "ig_views": 3,
+   "tt_views": 10,
+   "yt_views": 409
   },
   {
    "post": "C03",
@@ -160,7 +167,7 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
    "ig_views": 7,
    "tt_views": 92,
-   "yt_views": 280
+   "yt_views": 284
   },
   {
    "post": "C33",
@@ -209,7 +216,7 @@
    "titulo": "Nem Jesus agradou todo mundo",
    "ig_views": 40,
    "tt_views": 217,
-   "yt_views": 72
+   "yt_views": 75
   },
   {
    "post": "D12",
@@ -321,21 +328,14 @@
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 27
+   "yt_views": 28
   },
   {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 19
-  },
-  {
-   "post": "C48",
-   "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 3,
-   "tt_views": 10,
-   "yt_views": 1
+   "yt_views": 21
   },
   {
    "post": "teste-01",
@@ -352,8 +352,8 @@
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 1,
-   "curtidas": 0,
+   "views": 409,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -400,7 +400,7 @@
    "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
-   "views": 280,
+   "views": 284,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -496,7 +496,7 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -508,7 +508,7 @@
    "texto": "Você não vai agradar todo mundo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mJSqck-PseI",
    "capa": "thumbs/C28.jpg",
-   "views": 72,
+   "views": 75,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -544,7 +544,7 @@
    "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xvMNQ5w2m_Y",
    "capa": "thumbs/C47.jpg",
-   "views": 110,
+   "views": 112,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -616,7 +616,7 @@
    "texto": "Do Celtinha ao milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
    "capa": "thumbs/C37.jpg",
-   "views": 317,
+   "views": 318,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -664,7 +664,7 @@
    "texto": "O tema que as empresas compram | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/4tSOav35iRI",
    "capa": "thumbs/C30.jpg",
-   "views": 42,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -880,7 +880,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 19,
+   "views": 21,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -2253,8 +2253,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 18562,
-  "interacoes": 448,
+  "visualizacoes": 18985,
+  "interacoes": 453,
   "compartilhamentos": 6,
   "salvamentos": 7,
   "posts": 126
