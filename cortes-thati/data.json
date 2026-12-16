@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-16T22:05:47Z",
+ "atualizado": "2026-12-16T23:05:33Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2448,
+   "visualizacoes": 2450,
    "curtidas": 64,
    "comentarios": 1,
    "compartilhamentos": 2,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 10131,
-   "curtidas": 200,
+   "visualizacoes": 10278,
+   "curtidas": 209,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
@@ -97,7 +97,7 @@
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 7,
    "tt_views": 96,
-   "yt_views": 538
+   "yt_views": 553
   },
   {
    "post": "C15",
@@ -170,18 +170,18 @@
    "yt_views": 56
   },
   {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
-   "tt_views": 175,
-   "yt_views": 198
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 152,
    "yt_views": 148
+  },
+  {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 2,
+   "tt_views": 175,
+   "yt_views": 198
   },
   {
    "post": "C17",
@@ -303,6 +303,13 @@
    "yt_views": 3
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 5,
+   "tt_views": 79,
+   "yt_views": 85
+  },
+  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -314,14 +321,7 @@
    "titulo": "Riram de mim até eu ter resultado",
    "ig_views": 10,
    "tt_views": 91,
-   "yt_views": 43
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 5,
-   "tt_views": 79,
-   "yt_views": 51
+   "yt_views": 44
   },
   {
    "post": "D07",
@@ -329,6 +329,13 @@
    "ig_views": 10,
    "tt_views": 112,
    "yt_views": 0
+  },
+  {
+   "post": "C55",
+   "titulo": "Perdi os dois pais e decidi dar certo",
+   "ig_views": 2,
+   "tt_views": 8,
+   "yt_views": 100
   },
   {
    "post": "L02",
@@ -343,13 +350,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 22
-  },
-  {
-   "post": "C55",
-   "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 0,
-   "tt_views": 8,
-   "yt_views": 3
   },
   {
    "post": "teste-01",
@@ -385,8 +385,8 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 3,
-   "curtidas": 0,
+   "views": 100,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -397,7 +397,7 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -421,8 +421,8 @@
    "texto": "Foque em um tema | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/zfRL0yqhAM4",
    "capa": "thumbs/C52.jpg",
-   "views": 51,
-   "curtidas": 2,
+   "views": 85,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -457,8 +457,8 @@
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 538,
-   "curtidas": 6,
+   "views": 553,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -541,7 +541,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 43,
+   "views": 44,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -2358,8 +2358,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19455,
-  "interacoes": 460,
+  "visualizacoes": 19604,
+  "interacoes": 469,
   "compartilhamentos": 7,
   "salvamentos": 7,
   "posts": 133
