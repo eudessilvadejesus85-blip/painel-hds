@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-16T15:05:09Z",
+ "atualizado": "2026-12-16T16:05:56Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2423,
+   "visualizacoes": 2430,
    "curtidas": 63,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 41
+   "posts": 42
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 6710,
-   "curtidas": 177,
+   "visualizacoes": 6741,
+   "curtidas": 178,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 4,
-   "posts": 42
+   "posts": 43
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 9928,
+   "visualizacoes": 10023,
    "curtidas": 197,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": null,
-   "posts": 43
+   "posts": 44
   }
  ],
  "cortes": [
@@ -100,6 +100,13 @@
    "yt_views": 420
   },
   {
+   "post": "C48",
+   "titulo": "Eu invisto 1 milhão por ano em mim",
+   "ig_views": 4,
+   "tt_views": 73,
+   "yt_views": 502
+  },
+  {
    "post": "C08",
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
@@ -112,13 +119,6 @@
    "ig_views": 143,
    "tt_views": 224,
    "yt_views": 112
-  },
-  {
-   "post": "C48",
-   "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 3,
-   "tt_views": 63,
-   "yt_views": 409
   },
   {
    "post": "C38",
@@ -158,9 +158,9 @@
   {
    "post": "C45",
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-   "ig_views": 7,
-   "tt_views": 109,
-   "yt_views": 284
+   "ig_views": 8,
+   "tt_views": 114,
+   "yt_views": 285
   },
   {
    "post": "C44",
@@ -170,18 +170,18 @@
    "yt_views": 56
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 148
-  },
-  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
    "tt_views": 175,
    "yt_views": 198
+  },
+  {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 148
   },
   {
    "post": "C17",
@@ -312,9 +312,9 @@
   {
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
-   "ig_views": 5,
+   "ig_views": 9,
    "tt_views": 91,
-   "yt_views": 36
+   "yt_views": 37
   },
   {
    "post": "D07",
@@ -338,6 +338,13 @@
    "yt_views": 21
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 1,
+   "tt_views": 16,
+   "yt_views": 0
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
@@ -348,11 +355,47 @@
  "feed": [
   {
    "rede": "YouTube",
+   "quando": "2026-12-16 12:09",
+   "texto": "Foque em um tema | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/zfRL0yqhAM4",
+   "capa": "thumbs/C52.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-16 12:08",
+   "texto": "Sete temas de palestra e nenhuma venda. O erro que a Tathi cometeu. 🎯",
+   "link": "https://www.instagram.com/reel/DhA44ODPojj/",
+   "capa": "thumbs/C52.jpg",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-16 12:06",
+   "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
+   "capa": "thumbs/C52.jpg",
+   "views": 16,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
    "quando": "2026-12-16 06:07",
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 409,
+   "views": 502,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -364,7 +407,7 @@
    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
    "link": "https://www.instagram.com/reel/DhAPgXsxt5l/",
    "capa": "thumbs/C48.jpg",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -376,7 +419,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 63,
+   "views": 73,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -388,7 +431,7 @@
    "texto": "10 anos de estudo para ganhar R$ 20 mil por mês... ou R$ 15 mil por hora de palestra? 🩺",
    "link": "https://www.instagram.com/reel/Dg-9AHetqvI/",
    "capa": "thumbs/C45.jpg",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -400,7 +443,7 @@
    "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
-   "views": 284,
+   "views": 285,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -412,7 +455,7 @@
    "texto": "Medicina ou palestra? 🩺",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
    "capa": "thumbs/C45.jpg",
-   "views": 109,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -424,7 +467,7 @@
    "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏",
    "link": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
    "capa": "thumbs/C43.jpg",
-   "views": 5,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -436,7 +479,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 36,
+   "views": 37,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -2253,10 +2296,10 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19061,
-  "interacoes": 453,
+  "visualizacoes": 19194,
+  "interacoes": 454,
   "compartilhamentos": 6,
   "salvamentos": 7,
-  "posts": 126
+  "posts": 129
  }
 }
