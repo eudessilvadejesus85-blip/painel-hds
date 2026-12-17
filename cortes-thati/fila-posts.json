@@ -213,10 +213,18 @@
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
       "tt_buffer": "6b1f2d47bee0e9daae0e1146",
       "capa": true
+    },
+    {
+      "id": "C51",
+      "quando": "2026-12-17T06:00",
+      "ig": "https://www.instagram.com/reel/DhC0TiKxhVp/",
+      "yt": "https://www.youtube.com/watch?v=kN-j6W6W9zg",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
+      "tt_buffer": "6b207dfede170f7913b961fe",
+      "capa": true
     }
   ],
   "proximos": [
-    "C51",
     "C53",
     "C60",
     "V01",
@@ -446,6 +454,11 @@
     "C55": {
       "video": "1jg0Sqe1Jcg",
       "quando": "2026-12-16T18:06-03:00",
+      "com_trilha": false
+    },
+    "C51": {
+      "video": "kN-j6W6W9zg",
+      "quando": "2026-12-17T06:10-03:00",
       "com_trilha": false
     }
   },
