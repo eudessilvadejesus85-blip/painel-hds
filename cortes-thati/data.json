@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-17T02:05:11Z",
+ "atualizado": "2026-12-17T10:05:32Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2481,
-   "curtidas": 64,
+   "visualizacoes": 2607,
+   "curtidas": 66,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 43
+   "posts": 44
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7005,
-   "curtidas": 180,
+   "visualizacoes": 7089,
+   "curtidas": 182,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
-   "posts": 44
+   "posts": 45
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 10457,
-   "curtidas": 210,
+   "visualizacoes": 11298,
+   "curtidas": 225,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
-   "posts": 46
+   "posts": 47
   }
  ],
  "cortes": [
@@ -58,11 +58,25 @@
    "yt_views": 1157
   },
   {
+   "post": "C55",
+   "titulo": "Perdi os dois pais e decidi dar certo",
+   "ig_views": 38,
+   "tt_views": 87,
+   "yt_views": 1000
+  },
+  {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 118,
    "tt_views": 149,
    "yt_views": 615
+  },
+  {
+   "post": "C48",
+   "titulo": "Eu invisto 1 milhão por ano em mim",
+   "ig_views": 119,
+   "tt_views": 157,
+   "yt_views": 606
   },
   {
    "post": "C10",
@@ -76,7 +90,7 @@
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 163,
    "tt_views": 313,
-   "yt_views": 237
+   "yt_views": 239
   },
   {
    "post": "C50",
@@ -84,13 +98,6 @@
    "ig_views": 53,
    "tt_views": 334,
    "yt_views": 314
-  },
-  {
-   "post": "C48",
-   "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 16,
-   "tt_views": 134,
-   "yt_views": 538
   },
   {
    "post": "C37",
@@ -125,7 +132,7 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
    "ig_views": 10,
    "tt_views": 168,
-   "yt_views": 287
+   "yt_views": 293
   },
   {
    "post": "C38",
@@ -139,7 +146,7 @@
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 6,
    "tt_views": 183,
-   "yt_views": 259
+   "yt_views": 260
   },
   {
    "post": "C30",
@@ -198,25 +205,18 @@
    "yt_views": 110
   },
   {
-   "post": "C55",
-   "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 23,
-   "tt_views": 53,
-   "yt_views": 287
-  },
-  {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
    "ig_views": 11,
    "tt_views": 135,
-   "yt_views": 211
+   "yt_views": 212
   },
   {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
    "ig_views": 41,
    "tt_views": 217,
-   "yt_views": 76
+   "yt_views": 77
   },
   {
    "post": "C19",
@@ -251,7 +251,7 @@
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 32,
    "tt_views": 168,
-   "yt_views": 83
+   "yt_views": 84
   },
   {
    "post": "C06",
@@ -268,6 +268,13 @@
    "yt_views": 180
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 8,
+   "tt_views": 128,
+   "yt_views": 114
+  },
+  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
@@ -279,7 +286,7 @@
    "titulo": "15 anos com a mesma palestra",
    "ig_views": 15,
    "tt_views": 93,
-   "yt_views": 136
+   "yt_views": 138
   },
   {
    "post": "D03",
@@ -287,13 +294,6 @@
    "ig_views": 64,
    "tt_views": 115,
    "yt_views": 63
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 7,
-   "tt_views": 112,
-   "yt_views": 85
   },
   {
    "post": "C01",
@@ -321,14 +321,14 @@
    "titulo": "D08",
    "ig_views": 0,
    "tt_views": 89,
-   "yt_views": 62
+   "yt_views": 63
   },
   {
    "post": "C43",
    "titulo": "Riram de mim até eu ter resultado",
    "ig_views": 10,
    "tt_views": 91,
-   "yt_views": 44
+   "yt_views": 45
   },
   {
    "post": "D07",
@@ -342,21 +342,28 @@
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 29
+   "yt_views": 30
   },
   {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 22
+   "yt_views": 25
+  },
+  {
+   "post": "C51",
+   "titulo": "A pandemia cancelou todas as minhas palestras",
+   "ig_views": 7,
+   "tt_views": 11,
+   "yt_views": 0
   },
   {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 7
+   "yt_views": 18
   },
   {
    "post": "teste-01",
@@ -369,11 +376,47 @@
  "feed": [
   {
    "rede": "YouTube",
+   "quando": "2026-12-17 06:08",
+   "texto": "Na crise, acelere | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/kN-j6W6W9zg",
+   "capa": "thumbs/C51.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-17 06:07",
+   "texto": "A pandemia cancelou todos os contratos. Ela fez 3 lives por dia e a empresa triplicou. 🚀",
+   "link": "https://www.instagram.com/reel/DhC0TiKxhVp/",
+   "capa": "thumbs/C51.jpg",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-17 06:03",
+   "texto": "A pandemia cancelou tudo. Triplicamos 🚀 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
+   "capa": "thumbs/C51.jpg",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
    "quando": "2026-12-16 18:56",
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 7,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -385,8 +428,8 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 287,
-   "curtidas": 8,
+   "views": 1000,
+   "curtidas": 21,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -397,7 +440,7 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 23,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -409,8 +452,8 @@
    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
    "capa": "thumbs/C55.jpg",
-   "views": 53,
-   "curtidas": 1,
+   "views": 87,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 1
@@ -421,7 +464,7 @@
    "texto": "Foque em um tema | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/zfRL0yqhAM4",
    "capa": "thumbs/C52.jpg",
-   "views": 85,
+   "views": 114,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -433,7 +476,7 @@
    "texto": "Sete temas de palestra e nenhuma venda. O erro que a Tathi cometeu. 🎯",
    "link": "https://www.instagram.com/reel/DhA44ODPojj/",
    "capa": "thumbs/C52.jpg",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -445,7 +488,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 112,
+   "views": 128,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -457,8 +500,8 @@
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 538,
-   "curtidas": 6,
+   "views": 606,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -469,8 +512,8 @@
    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
    "link": "https://www.instagram.com/reel/DhAPgXsxt5l/",
    "capa": "thumbs/C48.jpg",
-   "views": 16,
-   "curtidas": 1,
+   "views": 119,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -481,7 +524,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 134,
+   "views": 157,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -505,8 +548,8 @@
    "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
-   "views": 287,
-   "curtidas": 2,
+   "views": 293,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -541,7 +584,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 44,
+   "views": 45,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -577,7 +620,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 136,
+   "views": 138,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -601,7 +644,7 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -613,7 +656,7 @@
    "texto": "Você não vai agradar todo mundo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mJSqck-PseI",
    "capa": "thumbs/C28.jpg",
-   "views": 76,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -685,7 +728,7 @@
    "texto": "Existe história mal contada | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
-   "views": 211,
+   "views": 212,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -949,7 +992,7 @@
    "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/bBdvErry2_A",
    "capa": "thumbs/C21.jpg",
-   "views": 259,
+   "views": 260,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -985,7 +1028,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 22,
+   "views": 25,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -1225,7 +1268,7 @@
    "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
-   "views": 62,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1297,7 +1340,7 @@
    "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/ojxZgTEBSRM",
    "capa": "thumbs/C14.jpg",
-   "views": 237,
+   "views": 239,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -1741,7 +1784,7 @@
    "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
-   "views": 83,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2054,6 +2097,12 @@
    "instagram": 22,
    "tiktok": 16,
    "youtube": 0
+  },
+  {
+   "data": "2026-12-17",
+   "instagram": 22,
+   "tiktok": 16,
+   "youtube": 0
   }
  ],
  "analise": [
@@ -2358,10 +2407,10 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19943,
-  "interacoes": 472,
+  "visualizacoes": 20994,
+  "interacoes": 491,
   "compartilhamentos": 7,
   "salvamentos": 8,
-  "posts": 133
+  "posts": 136
  }
 }
