@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T14:05:13Z",
+ "atualizado": "2026-12-17T15:05:41Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7173,
+   "visualizacoes": 7203,
    "curtidas": 184,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -61,14 +61,14 @@
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 56,
-   "tt_views": 92,
+   "tt_views": 98,
    "yt_views": 1007
   },
   {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 120,
-   "tt_views": 170,
+   "tt_views": 172,
    "yt_views": 626
   },
   {
@@ -124,7 +124,7 @@
    "post": "C45",
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
    "ig_views": 10,
-   "tt_views": 189,
+   "tt_views": 191,
    "yt_views": 294
   },
   {
@@ -331,18 +331,18 @@
    "yt_views": 47
   },
   {
+   "post": "C51",
+   "titulo": "A pandemia cancelou todas as minhas palestras",
+   "ig_views": 16,
+   "tt_views": 72,
+   "yt_views": 41
+  },
+  {
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
    "tt_views": 112,
    "yt_views": 0
-  },
-  {
-   "post": "C51",
-   "titulo": "A pandemia cancelou todas as minhas palestras",
-   "ig_views": 16,
-   "tt_views": 52,
-   "yt_views": 41
   },
   {
    "post": "L02",
@@ -404,7 +404,7 @@
    "texto": "A pandemia cancelou tudo. Triplicamos 🚀 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
    "capa": "thumbs/C51.jpg",
-   "views": 52,
+   "views": 72,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -452,7 +452,7 @@
    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
    "capa": "thumbs/C55.jpg",
-   "views": 92,
+   "views": 98,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -524,7 +524,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 170,
+   "views": 172,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -560,7 +560,7 @@
    "texto": "Medicina ou palestra? 🩺",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
    "capa": "thumbs/C45.jpg",
-   "views": 189,
+   "views": 191,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2407,7 +2407,7 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 21190,
+  "visualizacoes": 21220,
   "interacoes": 500,
   "compartilhamentos": 7,
   "salvamentos": 8,
