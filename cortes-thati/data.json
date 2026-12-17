@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:05:33Z",
+ "atualizado": "2026-12-17T00:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 10278,
-   "curtidas": 209,
+   "visualizacoes": 10472,
+   "curtidas": 211,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
@@ -219,6 +219,13 @@
    "yt_views": 3
   },
   {
+   "post": "C55",
+   "titulo": "Perdi os dois pais e decidi dar certo",
+   "ig_views": 2,
+   "tt_views": 8,
+   "yt_views": 287
+  },
+  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
@@ -331,13 +338,6 @@
    "yt_views": 0
   },
   {
-   "post": "C55",
-   "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 2,
-   "tt_views": 8,
-   "yt_views": 100
-  },
-  {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
@@ -352,16 +352,16 @@
    "yt_views": 22
   },
   {
-   "post": "teste-01",
-   "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 5,
-   "tt_views": 0,
-   "yt_views": 0
-  },
-  {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 7
+  },
+  {
+   "post": "teste-01",
+   "titulo": "Por dentro da Imersão Palcos Milionários",
+   "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
   }
@@ -373,8 +373,8 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -385,8 +385,8 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 100,
-   "curtidas": 7,
+   "views": 287,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2358,8 +2358,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19604,
-  "interacoes": 469,
+  "visualizacoes": 19798,
+  "interacoes": 471,
   "compartilhamentos": 7,
   "salvamentos": 7,
   "posts": 133
