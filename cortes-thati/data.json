@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:05:32Z",
+ "atualizado": "2026-12-17T11:05:05Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -65,18 +65,18 @@
    "yt_views": 1000
   },
   {
-   "post": "C12",
-   "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 118,
-   "tt_views": 149,
-   "yt_views": 615
-  },
-  {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 119,
    "tt_views": 157,
    "yt_views": 606
+  },
+  {
+   "post": "C12",
+   "titulo": "Sua pior fase pode virar sua melhor palestra",
+   "ig_views": 118,
+   "tt_views": 149,
+   "yt_views": 615
   },
   {
    "post": "C10",
@@ -177,18 +177,18 @@
    "yt_views": 56
   },
   {
-   "post": "C33",
-   "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
-   "tt_views": 175,
-   "yt_views": 198
-  },
-  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
    "ig_views": 75,
    "tt_views": 152,
    "yt_views": 148
+  },
+  {
+   "post": "C33",
+   "titulo": "Sua palestra vende? Faça esse teste",
+   "ig_views": 2,
+   "tt_views": 175,
+   "yt_views": 198
   },
   {
    "post": "C17",
@@ -275,18 +275,18 @@
    "yt_views": 114
   },
   {
-   "post": "C20",
-   "titulo": "Palestra de graça atrapalha",
-   "ig_views": 14,
-   "tt_views": 133,
-   "yt_views": 99
-  },
-  {
    "post": "C31",
    "titulo": "15 anos com a mesma palestra",
    "ig_views": 15,
    "tt_views": 93,
    "yt_views": 138
+  },
+  {
+   "post": "C20",
+   "titulo": "Palestra de graça atrapalha",
+   "ig_views": 14,
+   "tt_views": 133,
+   "yt_views": 99
   },
   {
    "post": "D03",
