@@ -222,10 +222,17 @@
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
       "tt_buffer": "6b207dfede170f7913b961fe",
       "capa": true
+    },
+    {
+      "id": "C53",
+      "quando": "2026-12-17T12:00",
+      "ig": "https://www.instagram.com/reel/DhDdgAhNoRp/",
+      "yt": "https://www.youtube.com/watch?v=HqdG6TUHDXY",
+      "tt_buffer": "6b207dfef00666398b94eb45",
+      "capa": true
     }
   ],
   "proximos": [
-    "C53",
     "C60",
     "V01",
     "V02",
@@ -457,6 +464,11 @@
     "C51": {
       "video": "kN-j6W6W9zg",
       "quando": "2026-12-17T06:10-03:00",
+      "com_trilha": false
+    },
+    "C53": {
+      "video": "HqdG6TUHDXY",
+      "quando": "2026-12-17T12:07-03:00",
       "com_trilha": false
     }
   },
