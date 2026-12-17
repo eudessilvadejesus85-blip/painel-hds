@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T18:04:51Z",
+ "atualizado": "2026-12-17T19:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -177,18 +177,18 @@
    "yt_views": 56
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 148
-  },
-  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
    "tt_views": 175,
    "yt_views": 198
+  },
+  {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 148
   },
   {
    "post": "C17",
@@ -444,7 +444,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 21,
