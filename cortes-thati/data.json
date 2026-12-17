@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-17T11:05:05Z",
+ "atualizado": "2026-12-17T12:05:34Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2607,
+   "visualizacoes": 2628,
    "curtidas": 66,
    "comentarios": 1,
    "compartilhamentos": 2,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7089,
+   "visualizacoes": 7128,
    "curtidas": 182,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 11298,
-   "curtidas": 225,
+   "visualizacoes": 11352,
+   "curtidas": 229,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
@@ -60,16 +60,16 @@
   {
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 38,
-   "tt_views": 87,
-   "yt_views": 1000
+   "ig_views": 49,
+   "tt_views": 88,
+   "yt_views": 1001
   },
   {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 119,
-   "tt_views": 157,
-   "yt_views": 606
+   "ig_views": 120,
+   "tt_views": 167,
+   "yt_views": 619
   },
   {
    "post": "C12",
@@ -131,7 +131,7 @@
    "post": "C45",
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
    "ig_views": 10,
-   "tt_views": 168,
+   "tt_views": 175,
    "yt_views": 293
   },
   {
@@ -172,16 +172,9 @@
   {
    "post": "C44",
    "titulo": "15 mil reais por hora?",
-   "ig_views": 131,
+   "ig_views": 132,
    "tt_views": 203,
    "yt_views": 56
-  },
-  {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 148
   },
   {
    "post": "C33",
@@ -189,6 +182,13 @@
    "ig_views": 2,
    "tt_views": 175,
    "yt_views": 198
+  },
+  {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 148
   },
   {
    "post": "C17",
@@ -271,15 +271,8 @@
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 8,
-   "tt_views": 128,
-   "yt_views": 114
-  },
-  {
-   "post": "C31",
-   "titulo": "15 anos com a mesma palestra",
-   "ig_views": 15,
-   "tt_views": 93,
-   "yt_views": 138
+   "tt_views": 131,
+   "yt_views": 122
   },
   {
    "post": "C20",
@@ -287,6 +280,13 @@
    "ig_views": 14,
    "tt_views": 133,
    "yt_views": 99
+  },
+  {
+   "post": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "ig_views": 15,
+   "tt_views": 93,
+   "yt_views": 138
   },
   {
    "post": "D03",
@@ -328,7 +328,7 @@
    "titulo": "Riram de mim até eu ter resultado",
    "ig_views": 10,
    "tt_views": 91,
-   "yt_views": 45
+   "yt_views": 46
   },
   {
    "post": "D07",
@@ -336,6 +336,13 @@
    "ig_views": 10,
    "tt_views": 112,
    "yt_views": 0
+  },
+  {
+   "post": "C51",
+   "titulo": "A pandemia cancelou todas as minhas palestras",
+   "ig_views": 15,
+   "tt_views": 29,
+   "yt_views": 27
   },
   {
    "post": "L02",
@@ -349,21 +356,14 @@
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 25
-  },
-  {
-   "post": "C51",
-   "titulo": "A pandemia cancelou todas as minhas palestras",
-   "ig_views": 7,
-   "tt_views": 11,
-   "yt_views": 0
+   "yt_views": 26
   },
   {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 18
+   "yt_views": 21
   },
   {
    "post": "teste-01",
@@ -380,8 +380,8 @@
    "texto": "Na crise, acelere | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/kN-j6W6W9zg",
    "capa": "thumbs/C51.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 27,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -392,7 +392,7 @@
    "texto": "A pandemia cancelou todos os contratos. Ela fez 3 lives por dia e a empresa triplicou. 🚀",
    "link": "https://www.instagram.com/reel/DhC0TiKxhVp/",
    "capa": "thumbs/C51.jpg",
-   "views": 7,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -404,7 +404,7 @@
    "texto": "A pandemia cancelou tudo. Triplicamos 🚀 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
    "capa": "thumbs/C51.jpg",
-   "views": 11,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -416,7 +416,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 18,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -428,7 +428,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1000,
+   "views": 1001,
    "curtidas": 21,
    "comentarios": 0,
    "compart": 0,
@@ -440,7 +440,7 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 38,
+   "views": 49,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -452,7 +452,7 @@
    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
    "capa": "thumbs/C55.jpg",
-   "views": 87,
+   "views": 88,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -464,7 +464,7 @@
    "texto": "Foque em um tema | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/zfRL0yqhAM4",
    "capa": "thumbs/C52.jpg",
-   "views": 114,
+   "views": 122,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -488,7 +488,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 128,
+   "views": 131,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -500,7 +500,7 @@
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 606,
+   "views": 619,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -512,7 +512,7 @@
    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
    "link": "https://www.instagram.com/reel/DhAPgXsxt5l/",
    "capa": "thumbs/C48.jpg",
-   "views": 119,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -524,7 +524,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 157,
+   "views": 167,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -560,7 +560,7 @@
    "texto": "Medicina ou palestra? 🩺",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
    "capa": "thumbs/C45.jpg",
-   "views": 168,
+   "views": 175,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -584,7 +584,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 45,
+   "views": 46,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -872,7 +872,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 131,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1028,7 +1028,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 25,
+   "views": 26,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 1,
@@ -2407,8 +2407,8 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 20994,
-  "interacoes": 491,
+  "visualizacoes": 21108,
+  "interacoes": 495,
   "compartilhamentos": 7,
   "salvamentos": 8,
   "posts": 136
