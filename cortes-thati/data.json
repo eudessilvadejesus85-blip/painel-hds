@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-17T16:05:11Z",
+ "atualizado": "2026-12-17T17:05:44Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2636,
-   "curtidas": 66,
+   "visualizacoes": 2646,
+   "curtidas": 67,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 44
+   "posts": 45
   },
   {
    "canal": "TikTok",
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 0,
-   "visualizacoes": 11381,
-   "curtidas": 232,
+   "visualizacoes": 11480,
+   "curtidas": 235,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
-   "posts": 47
+   "posts": 48
   }
  ],
  "cortes": [
@@ -60,16 +60,16 @@
   {
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 56,
+   "ig_views": 64,
    "tt_views": 98,
-   "yt_views": 1007
+   "yt_views": 1011
   },
   {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 120,
    "tt_views": 172,
-   "yt_views": 626
+   "yt_views": 644
   },
   {
    "post": "C12",
@@ -125,7 +125,7 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?",
    "ig_views": 10,
    "tt_views": 191,
-   "yt_views": 294
+   "yt_views": 297
   },
   {
    "post": "C47",
@@ -172,7 +172,7 @@
   {
    "post": "C44",
    "titulo": "15 mil reais por hora?",
-   "ig_views": 132,
+   "ig_views": 131,
    "tt_views": 203,
    "yt_views": 56
   },
@@ -254,18 +254,18 @@
    "yt_views": 84
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 8,
+   "tt_views": 132,
+   "yt_views": 142
+  },
+  {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
    "tt_views": 130,
    "yt_views": 75
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 8,
-   "tt_views": 132,
-   "yt_views": 122
   },
   {
    "post": "C02",
@@ -275,18 +275,18 @@
    "yt_views": 180
   },
   {
+   "post": "C31",
+   "titulo": "15 anos com a mesma palestra",
+   "ig_views": 15,
+   "tt_views": 93,
+   "yt_views": 139
+  },
+  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
    "tt_views": 133,
    "yt_views": 99
-  },
-  {
-   "post": "C31",
-   "titulo": "15 anos com a mesma palestra",
-   "ig_views": 15,
-   "tt_views": 93,
-   "yt_views": 138
   },
   {
    "post": "D03",
@@ -317,6 +317,13 @@
    "yt_views": 3
   },
   {
+   "post": "C51",
+   "titulo": "A pandemia cancelou todas as minhas palestras",
+   "ig_views": 19,
+   "tt_views": 72,
+   "yt_views": 85
+  },
+  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -328,14 +335,7 @@
    "titulo": "Riram de mim até eu ter resultado",
    "ig_views": 10,
    "tt_views": 91,
-   "yt_views": 47
-  },
-  {
-   "post": "C51",
-   "titulo": "A pandemia cancelou todas as minhas palestras",
-   "ig_views": 16,
-   "tt_views": 72,
-   "yt_views": 41
+   "yt_views": 50
   },
   {
    "post": "D07",
@@ -366,6 +366,13 @@
    "yt_views": 21
   },
   {
+   "post": "C53",
+   "titulo": "Aqueles cursos que você nunca abriu",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 6
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
@@ -376,12 +383,36 @@
  "feed": [
   {
    "rede": "YouTube",
+   "quando": "2026-12-17 12:08",
+   "texto": "Transforme cursos em dinheiro | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/HqdG6TUHDXY",
+   "capa": "thumbs/C53.jpg",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-17 12:07",
+   "texto": "Sabe aqueles cursos que você comprou e nunca abriu? Dá para transformar em dinheiro. 📚",
+   "link": "https://www.instagram.com/reel/DhDdgAhNoRp/",
+   "capa": "thumbs/C53.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "YouTube",
    "quando": "2026-12-17 06:08",
    "texto": "Na crise, acelere | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/kN-j6W6W9zg",
    "capa": "thumbs/C51.jpg",
-   "views": 41,
-   "curtidas": 4,
+   "views": 85,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -392,7 +423,7 @@
    "texto": "A pandemia cancelou todos os contratos. Ela fez 3 lives por dia e a empresa triplicou. 🚀",
    "link": "https://www.instagram.com/reel/DhC0TiKxhVp/",
    "capa": "thumbs/C51.jpg",
-   "views": 16,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -428,7 +459,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1007,
+   "views": 1011,
    "curtidas": 22,
    "comentarios": 0,
    "compart": 0,
@@ -440,8 +471,8 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 56,
-   "curtidas": 0,
+   "views": 64,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -464,8 +495,8 @@
    "texto": "Foque em um tema | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/zfRL0yqhAM4",
    "capa": "thumbs/C52.jpg",
-   "views": 122,
-   "curtidas": 3,
+   "views": 142,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -500,7 +531,7 @@
    "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
-   "views": 626,
+   "views": 644,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -548,7 +579,7 @@
    "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
-   "views": 294,
+   "views": 297,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -584,7 +615,7 @@
    "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
-   "views": 47,
+   "views": 50,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -620,7 +651,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 138,
+   "views": 139,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -872,7 +903,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 132,
+   "views": 131,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2407,10 +2438,10 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 21220,
-  "interacoes": 500,
+  "visualizacoes": 21329,
+  "interacoes": 504,
   "compartilhamentos": 7,
   "salvamentos": 8,
-  "posts": 136
+  "posts": 138
  }
 }
