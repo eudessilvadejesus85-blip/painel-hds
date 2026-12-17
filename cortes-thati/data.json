@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-17T01:05:37Z",
+ "atualizado": "2026-12-17T02:05:11Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2471,
+   "visualizacoes": 2481,
    "curtidas": 64,
    "comentarios": 1,
    "compartilhamentos": 2,
@@ -88,7 +88,7 @@
   {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
-   "ig_views": 9,
+   "ig_views": 16,
    "tt_views": 134,
    "yt_views": 538
   },
@@ -170,18 +170,18 @@
    "yt_views": 56
   },
   {
-   "post": "C18",
-   "titulo": "O truque dos 7 minutos",
-   "ig_views": 75,
-   "tt_views": 152,
-   "yt_views": 148
-  },
-  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 2,
    "tt_views": 175,
    "yt_views": 198
+  },
+  {
+   "post": "C18",
+   "titulo": "O truque dos 7 minutos",
+   "ig_views": 75,
+   "tt_views": 152,
+   "yt_views": 148
   },
   {
    "post": "C17",
@@ -200,7 +200,7 @@
   {
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 20,
+   "ig_views": 23,
    "tt_views": 53,
    "yt_views": 287
   },
@@ -397,7 +397,7 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 20,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -469,7 +469,7 @@
    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
    "link": "https://www.instagram.com/reel/DhAPgXsxt5l/",
    "capa": "thumbs/C48.jpg",
-   "views": 9,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2358,7 +2358,7 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 19933,
+  "visualizacoes": 19943,
   "interacoes": 472,
   "compartilhamentos": 7,
   "salvamentos": 8,
