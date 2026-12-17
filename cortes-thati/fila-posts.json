@@ -628,6 +628,21 @@
    "id": "V04",
    "quando": "2026-12-19T18:00",
    "buffer_post": "6b2321089d055cc19dabe05f"
+  },
+  {
+   "id": "V05",
+   "quando": "2026-12-20T06:00",
+   "buffer_post": "6b2472704487d8c9690a47fd"
+  },
+  {
+   "id": "D17",
+   "quando": "2026-12-20T12:00",
+   "buffer_post": "6b2472719ad967ec1ed9d374"
+  },
+  {
+   "id": "V07",
+   "quando": "2026-12-20T18:00",
+   "buffer_post": "6b247271c0c7ba1de1622283"
   }
  ],
  "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
