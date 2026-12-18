@@ -65,6 +65,15 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .mini small { color: var(--mu); font-size: 10.5px; letter-spacing:.08em; text-transform: uppercase; }
 .barra { height:4px; border-radius:4px; background: rgba(255,255,255,.06); margin-top:12px; overflow:hidden; }
 .barra i { display:block; height:100%; background: var(--c); box-shadow: 0 0 10px var(--c); width:0; transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
+.c2 { margin-top:14px; padding-top:12px; border-top:1px dashed var(--ln); }
+.c2 .lin { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+.c2 .tag { font: 600 10.5px/1 var(--mono); letter-spacing:.2em; text-transform:uppercase; color: var(--ou); }
+.c2 .tag.c1 { color: var(--mu); }
+.c2 a.perfil { font: 500 11px var(--mono); color: var(--mu); text-decoration:none; border-bottom:1px dotted currentColor; }
+.c2 .num2 { font: 500 28px/1.1 var(--mono); color:#fff; margin-top:6px; font-variant-numeric: tabular-nums; }
+.cmp td.n2 { color:#fff; } .cmp td .up { color:#46e39a; } .cmp td .dn { color:#ff7a7a; } .cmp th.g { text-align:center; border-left:1px solid var(--ln); }
+.cmp td.bl { border-left:1px solid var(--ln); }
+#gav-tab td:nth-child(2), #gav-tab th:nth-child(2) { text-align:left; }
 .box { border:1px solid var(--ln); border-radius:12px; padding:14px; background: rgba(4,9,20,.6); }
 .leg { display:flex; gap:14px; flex-wrap:wrap; font: 11px var(--mono); color: var(--mu); margin-bottom:8px; }
 .leg i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
@@ -151,6 +160,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <button class="aba" role="tab" aria-selected="false" data-aba="analise">Análise · melhorias</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="proximos">Próximos cortes · ajustes</button>
     <button class="aba" role="tab" aria-selected="false" data-aba="longos">YouTube · vídeos longos</button>
+    <button class="aba" role="tab" aria-selected="false" data-aba="comparacao">Comparação · canal 1 × 2</button>
   </div>
 
   <section class="painel" data-painel="geral">
@@ -204,6 +214,16 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <div class="longos" id="longos"><div class="vazio">Carregando…</div></div>
   </section>
 
+  <section class="painel" data-painel="comparacao" hidden>
+    <p class="lead">O mesmo corte no <b>canal 1</b> (@cortes.thatideandhela) e no <b>canal 2</b> (Melhores cortes): views de cada um, rede por rede. O canal 2 só posta os cortes que mais renderam no canal 1.</p>
+    <div class="grid" id="cmp-cards" style="margin-top:14px"></div>
+    <h2>Mesmo vídeo nos dois canais</h2>
+    <div class="tabwrap"><table class="tab cmp" id="cmp-tab"></table></div>
+    <h2>Gaveta do canal 2 · próximos a postar</h2>
+    <p class="rodape" id="gav-nota"></p>
+    <div class="tabwrap"><table class="tab" id="gav-tab"></table></div>
+  </section>
+
   <p class="rodape">Números do Instagram e TikTok (Supermetrics) e do YouTube (Windsor.ai), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
 </main>
 
@@ -247,16 +267,25 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
         if (url) { const a = mk('a', 'perfil', c.perfil); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Abrir o perfil no ' + c.canal; h.append(a); }
         else h.append(mk('small', null, c.perfil || ''));
         card.append(h);
-        const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos' : 'seguidores'));
+        const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos · canal 1' : 'seguidores · canal 1'));
         const mini = mk('div', 'mini');
         for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
-        card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar); box.append(card);
+        card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar);
+        const c2 = (D.canal2 && D.canal2.canais || []).find((x) => x.canal === c.canal);
+        const blk = mk('div', 'c2'); const l1 = mk('div', 'lin'); l1.append(mk('span', 'tag', 'Canal 2 · Melhores cortes'));
+        if (c2 && c2.url) { const a = mk('a', 'perfil', c2.perfil); a.href = c2.url; a.target = '_blank'; a.rel = 'noopener'; l1.append(a); }
+        blk.append(l1); const n2 = mk('div', 'num2', '0'); n2.dataset.f2 = 'seguidores'; blk.append(n2, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos no canal 2' : 'seguidores no canal 2'));
+        const mini2 = mk('div', 'mini');
+        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['posts', 'posts']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f2 = f; d.append(b, mk('small', null, r)); mini2.append(d); }
+        blk.append(mini2); card.append(blk); box.append(card);
       }
     }
     const tot = D.canais.reduce((s, c) => s + (+c.visualizacoes || 0), 0);
     for (const card of box.children) {
       const c = D.canais.find((x) => x.canal === card.dataset.canal) || {};
       for (const el of card.querySelectorAll('[data-f]')) { const v = c[el.dataset.f]; if (v === null || v === undefined) { el.textContent = '—'; el.title = 'O ' + c.canal + ' não informa essa métrica'; } else conta(el, +v || 0); }
+      const c2 = (D.canal2 && D.canal2.canais || []).find((x) => x.canal === card.dataset.canal) || {};
+      for (const el of card.querySelectorAll('[data-f2]')) { const v = c2[el.dataset.f2]; if (v === null || v === undefined) el.textContent = '—'; else conta(el, +v || 0); }
       card.querySelector('.barra i').style.width = tot ? (100 * (+c.visualizacoes || 0) / tot).toFixed(1) + '%' : '0%';
     }
   }
@@ -421,9 +450,44 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     $('#fita').textContent = txt ? txt + '        ' + txt : '';
   }
 
+  function comparacao() {
+    const cards = $('#cmp-cards'), tab = $('#cmp-tab'), gv = $('#gav-tab'); cards.replaceChildren(); tab.replaceChildren(); gv.replaceChildren();
+    const C = D.comparacao || [], T2 = (D.canal2 && D.canal2.totais) || {};
+    const pares = C.flatMap((c) => Object.values(c.redes || {}).filter((r) => r.c1 && r.c2));
+    const v1 = pares.reduce((a, r) => a + (+r.c1.views || 0), 0), v2 = pares.reduce((a, r) => a + (+r.c2.views || 0), 0);
+    for (const [rot, val, sub, cor] of [['Seguidores canal 2', T2.seguidores || 0, 'Instagram + TikTok + YouTube', 'var(--ou)'], ['Posts no canal 2', T2.posts || 0, 'somando as três redes', 'var(--tt)'], ['Views canal 1', v1, 'dos cortes que também foram ao canal 2', 'var(--mu)'], ['Views canal 2', v2, 'dos mesmos cortes no canal 2', 'var(--ig)']]) {
+      const c = mk('div', 'card'); c.style.setProperty('--c', cor); c.append(mk('div', 'rot', rot), mk('div', 'num', fmt(val)), mk('div', 'sub', sub)); cards.append(c);
+    }
+    const redes = ['Instagram', 'TikTok', 'YouTube'];
+    const th = document.createElement('tr'); th.append(mk('th', null, 'Corte'));
+    for (const r of redes) { const h = mk('th', 'g', r); h.colSpan = 3; th.append(h); }
+    const th2 = document.createElement('tr'); th2.append(mk('th', null, ''));
+    for (const r of redes) { th2.append(mk('th', 'g', 'canal 1'), mk('th', null, 'canal 2'), mk('th', null, '2 × 1')); }
+    const thead = document.createElement('thead'); thead.append(th, th2); tab.append(thead);
+    const tb = document.createElement('tbody');
+    if (!C.length) { const tr = document.createElement('tr'); const td = mk('td', null, 'Ainda não há corte postado nos dois canais.'); td.colSpan = 10; tr.append(td); tb.append(tr); }
+    for (const c of C) {
+      const tr = document.createElement('tr'); const t0 = mk('td'); t0.append(mk('b', null, c.corte), ' ' + String(c.titulo || '').slice(0, 42)); tr.append(t0);
+      for (const r of redes) {
+        const x = (c.redes || {})[r];
+        const a = mk('td', 'bl', x && x.c1 ? fmt(x.c1.views) : '—'), b = mk('td', 'n2', x && x.c2 ? fmt(x.c2.views) : '—'), dd = mk('td');
+        if (x && x.c1 && x.c2) { const k = (+x.c2.views || 0) - (+x.c1.views || 0); const sp = mk('span', k >= 0 ? 'up' : 'dn', (k >= 0 ? '+' : '') + fmt(k)); dd.append(sp); } else dd.textContent = '—';
+        tr.append(a, b, dd);
+      }
+      tb.append(tr);
+    }
+    tab.append(tb);
+    const F = D.canal2_fila || {};
+    $('#gav-nota').textContent = (F.proximo ? 'Próximo do canal 2: ' + F.proximo + '. ' : '') + (F.longo ? 'Longo da semana: ' + F.longo + '. ' : '') + 'Nota = desempenho do corte no canal 1 comparado com os cortes da mesma semana (1,0 = mediana). Só entra corte com 48 h no ar.' + (F.calculado ? ' Calculado em ' + F.calculado.split(' ')[0].split('-').reverse().join('/') + ' ' + F.calculado.split(' ')[1] + '.' : '');
+    const gh = document.createElement('thead'); const ghr = document.createElement('tr'); for (const h of ['#', 'Corte', 'Nota', 'Views no canal 1', 'Semana']) ghr.append(mk('th', null, h)); gh.append(ghr); gv.append(gh);
+    const gb = document.createElement('tbody'); const notas = Object.fromEntries((F.notas || []).map((n) => [n.corte, n]));
+    (F.gaveta || []).forEach((k, i) => { const n = notas[k] || {}; const tr = document.createElement('tr'); const t = mk('td'); t.append(mk('b', null, k), ' ' + String(n.titulo || '').slice(0, 46)); tr.append(mk('td', null, String(i + 1)), t, mk('td', null, (n.nota != null ? n.nota.toLocaleString('pt-BR', { minimumFractionDigits: 2 }) : '—')), mk('td', null, fmtN(n.views)), mk('td', null, n.semana || '')); gb.append(tr); });
+    gv.append(gb);
+  }
+
   function desenha() {
     for (const el of document.querySelectorAll('[data-k]')) conta(el, +pega(D, el.dataset.k) || 0);
-    for (const f of [canais, resumo, barras, linhas, feed, analise]) { try { f(); } catch (e) { console.error(f.name, e); } }
+    for (const f of [canais, resumo, barras, linhas, feed, analise, comparacao]) { try { f(); } catch (e) { console.error(f.name, e); } }
     const d = new Date(D.atualizado); $('#dados').textContent = 'dados de ' + (isNaN(d) ? '—' : d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }));
   }
 

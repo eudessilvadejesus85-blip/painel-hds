@@ -366,15 +366,15 @@
    "yt_views": 0
   },
   {
-   "post": "L02",
-   "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+   "post": "L03",
+   "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 39
   },
   {
-   "post": "L03",
-   "titulo": "Vídeo longo · Como ser lembrada",
+   "post": "L02",
+   "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 39
@@ -2547,5 +2547,446 @@
   "compartilhamentos": 7,
   "salvamentos": 8,
   "posts": 145
+ },
+ "canal2": {
+  "canais": [
+   {
+    "canal": "Instagram",
+    "perfil": "@cortesdatathi2",
+    "url": "https://www.instagram.com/cortesdatathi2/",
+    "seguidores": 1,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "posts": 0
+   },
+   {
+    "canal": "TikTok",
+    "perfil": "@cortesda.tathi2",
+    "url": "https://www.tiktok.com/@cortesda.tathi2",
+    "seguidores": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "posts": 0
+   },
+   {
+    "canal": "YouTube",
+    "perfil": "Melhores cortes Tathi Deândhela",
+    "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
+    "seguidores": 1,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": null,
+    "salvamentos": null,
+    "posts": 2
+   }
+  ],
+  "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "C12",
+    "quando": "2026-12-17 18:30",
+    "texto": "Sua pior fase pode virar sua melhor palestra | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/793LA0R6ZyY",
+    "capa": "thumbs/C12.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": null,
+    "salvos": null
+   },
+   {
+    "rede": "YouTube",
+    "corte": "C13",
+    "quando": "2026-12-16 18:30",
+    "texto": "Travou? Entre em movimento | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/hJK7UNyNLM4",
+    "capa": "thumbs/C13.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": null,
+    "salvos": null
+   }
+  ],
+  "base": [
+   {
+    "data": "2026-12-18",
+    "instagram": 1,
+    "tiktok": 0,
+    "youtube": 1
+   }
+  ],
+  "totais": {
+   "seguidores": 2,
+   "visualizacoes": 0,
+   "posts": 2
+  }
+ },
+ "comparacao": [
+  {
+   "corte": "C12",
+   "titulo": "Sua pior fase pode virar sua melhor palestra",
+   "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-06 05:07",
+      "views": 615,
+      "curtidas": 15,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/lT3bK3HRatw"
+     },
+     "c2": {
+      "quando": "2026-12-17 18:30",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": null,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/793LA0R6ZyY"
+     }
+    }
+   }
+  },
+  {
+   "corte": "C13",
+   "titulo": "Travou? Entre em movimento",
+   "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-06 06:00",
+      "views": 1207,
+      "curtidas": 41,
+      "comentarios": 1,
+      "compart": 1,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/dzrTHeEO6dw"
+     },
+     "c2": {
+      "quando": "2026-12-16 18:30",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": null,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/hJK7UNyNLM4"
+     }
+    }
+   }
+  }
+ ],
+ "canal2_fila": {
+  "proximo": "C48",
+  "gaveta": [
+   "C48",
+   "C47",
+   "C13",
+   "C14",
+   "C12",
+   "C26",
+   "C50",
+   "C15",
+   "C28",
+   "C38",
+   "C30",
+   "C21",
+   "C18",
+   "C44",
+   "C45",
+   "C16",
+   "C52"
+  ],
+  "longo": "L02",
+  "calculado": "2026-12-18 13:53",
+  "notas": [
+   {
+    "corte": "C55",
+    "titulo": "Perdi os dois pais e decidi dar certo",
+    "nota": 4.21,
+    "views": 1245,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C48",
+    "titulo": "Eu invisto 1 milhão por ano em mim",
+    "nota": 3.85,
+    "views": 1021,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 3.73,
+    "views": 480,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C13",
+    "titulo": "Travou? Entre em movimento",
+    "nota": 3.49,
+    "views": 1485,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C11",
+    "titulo": "Nunca é sobre você",
+    "nota": 3.17,
+    "views": 1557,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C14",
+    "titulo": "Tem mercado para tanto palestrante?",
+    "nota": 2.3,
+    "views": 718,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.25,
+    "views": 1279,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.19,
+    "views": 882,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C60",
+    "titulo": "Ele ficou milionário vendendo pipa",
+    "nota": 2.11,
+    "views": 711,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.04,
+    "views": 667,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.97,
+    "views": 440,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.96,
+    "views": 742,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C50",
+    "titulo": "83 anos e começando a palestrar",
+    "nota": 1.92,
+    "views": 701,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C15",
+    "titulo": "A fama não vem antes. Ela vem depois",
+    "nota": 1.9,
+    "views": 624,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.64,
+    "views": 336,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.53,
+    "views": 458,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 442,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.45,
+    "views": 515,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 378,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.33,
+    "views": 391,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.29,
+    "views": 364,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.26,
+    "views": 501,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C16",
+    "titulo": "Palestrei depois de uma celebridade",
+    "nota": 1.07,
+    "views": 285,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.06,
+    "views": 323,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.02,
+    "views": 261,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 421,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C17",
+    "titulo": "Quer escrever um livro? Comece pelo palco",
+    "nota": 0.98,
+    "views": 374,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 0.96,
+    "views": 357,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C51",
+    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "nota": 0.95,
+    "views": 264,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 0.94,
+    "views": 249,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C06",
+    "titulo": "O médico que não pode fazer propaganda",
+    "nota": 0.79,
+    "views": 281,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "D03",
+    "titulo": "D03",
+    "nota": 0.75,
+    "views": 242,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "nota": 0.74,
+    "views": 284,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C34",
+    "titulo": "Pobreza não é sobre dinheiro",
+    "nota": 0.74,
+    "views": 286,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C20",
+    "titulo": "Palestra de graça atrapalha",
+    "nota": 0.73,
+    "views": 246,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C19",
+    "titulo": "O maior inimigo está na sua cabeça",
+    "nota": 0.7,
+    "views": 333,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C07",
+    "titulo": "O bilionário que quer palestrar de graça",
+    "nota": 0.69,
+    "views": 194,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "C53",
+    "titulo": "Aqueles cursos que você nunca abriu",
+    "nota": 0.69,
+    "views": 123,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C33",
+    "titulo": "Sua palestra vende? Faça esse teste",
+    "nota": 0.69,
+    "views": 375,
+    "semana": "2026-S49"
+   }
+  ]
  }
 }
