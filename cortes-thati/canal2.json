@@ -582,20 +582,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C07",
-   "nota": 0.69,
-   "views": 194,
-   "redes": {
-    "Instagram": 20,
-    "TikTok": 117,
-    "YouTube": 57
-   },
-   "no_ar": "2026-11-29 12:00",
-   "semana": "2026-S48",
-   "horas": 458,
-   "titulo": "O bilionário que quer palestrar de graça"
-  },
-  {
    "corte": "C53",
    "nota": 0.69,
    "views": 123,
@@ -636,6 +622,20 @@
    "semana": "2026-S51",
    "horas": 74,
    "titulo": "Riram de mim até eu ter resultado"
+  },
+  {
+   "corte": "C07",
+   "nota": 0.69,
+   "views": 194,
+   "redes": {
+    "Instagram": 20,
+    "TikTok": 117,
+    "YouTube": 57
+   },
+   "no_ar": "2026-11-29 12:00",
+   "semana": "2026-S48",
+   "horas": 458,
+   "titulo": "O bilionário que quer palestrar de graça"
   },
   {
    "corte": "D12",
@@ -747,13 +747,13 @@
  ],
  "proximo": "C48",
  "longo_da_semana": {
-  "id": "L02",
-  "titulo": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
-  "views": 39,
-  "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L02.mp4",
-  "thumb": "yt-longo/L02.jpg"
+  "id": "L03",
+  "titulo": "Como ser lembrada",
+  "views": 41,
+  "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L03.mp4",
+  "thumb": "yt-longo/L03.jpg"
  },
- "calculado": "2026-12-18 13:53",
+ "calculado": "2026-12-18 14:05",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
