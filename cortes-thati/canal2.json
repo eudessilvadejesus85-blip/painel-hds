@@ -57,6 +57,14 @@
    "quando": "2026-12-18 14:58",
    "buffer_post": "6b2574492b182f5020b96938",
    "capa": false
+  },
+  {
+   "corte": "C48",
+   "rede": "TikTok",
+   "quando": "2026-12-18 14:57",
+   "buffer_post": "6b25742481f4f96425dccb86",
+   "capa": false,
+   "obs": "DUPLICADO: duas execuções do agendamento rodaram ao mesmo tempo; não apagado (regra). Eudes decide se remove um dos dois no TikTok 2."
   }
  ],
  "agendados_yt": [
