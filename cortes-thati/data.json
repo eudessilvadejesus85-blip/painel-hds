@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-17T23:04:38Z",
+ "atualizado": "2026-12-18T00:04:53Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 22,
-   "visualizacoes": 2646,
-   "curtidas": 67,
+   "visualizacoes": 2675,
+   "curtidas": 68,
    "comentarios": 1,
    "compartilhamentos": 2,
    "salvamentos": 3,
-   "posts": 45
+   "posts": 46
   },
   {
    "canal": "TikTok",
@@ -60,7 +60,7 @@
   {
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
-   "ig_views": 64,
+   "ig_views": 87,
    "tt_views": 125,
    "yt_views": 1011
   },
@@ -130,7 +130,7 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 143,
+   "ig_views": 144,
    "tt_views": 224,
    "yt_views": 112
   },
@@ -312,7 +312,7 @@
   {
    "post": "C51",
    "titulo": "A pandemia cancelou todas as minhas palestras",
-   "ig_views": 19,
+   "ig_views": 21,
    "tt_views": 84,
    "yt_views": 85
   },
@@ -347,7 +347,7 @@
   {
    "post": "C53",
    "titulo": "Aqueles cursos que você nunca abriu",
-   "ig_views": 0,
+   "ig_views": 1,
    "tt_views": 77,
    "yt_views": 6
   },
@@ -368,7 +368,7 @@
   {
    "post": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
-   "ig_views": 0,
+   "ig_views": 2,
    "tt_views": 23,
    "yt_views": 0
   },
@@ -388,6 +388,18 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-17 18:13",
+   "texto": "Ele vende pipa. Sim, pipa. E fatura milhões com palestras. 🪁",
+   "link": "https://www.instagram.com/reel/DhEHd43ReoH/",
+   "capa": "thumbs/C60.jpg",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "TikTok",
    "quando": "2026-12-17 18:04",
@@ -418,8 +430,8 @@
    "texto": "Sabe aqueles cursos que você comprou e nunca abriu? Dá para transformar em dinheiro. 📚",
    "link": "https://www.instagram.com/reel/DhDdgAhNoRp/",
    "capa": "thumbs/C53.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 1,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -454,7 +466,7 @@
    "texto": "A pandemia cancelou todos os contratos. Ela fez 3 lives por dia e a empresa triplicou. 🚀",
    "link": "https://www.instagram.com/reel/DhC0TiKxhVp/",
    "capa": "thumbs/C51.jpg",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -502,7 +514,7 @@
    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
    "link": "https://www.instagram.com/reel/DhBh52bK_Fn/",
    "capa": "thumbs/C55.jpg",
-   "views": 64,
+   "views": 87,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -766,7 +778,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 143,
+   "views": 144,
    "curtidas": 3,
    "comentarios": 1,
    "compart": 0,
@@ -2469,10 +2481,10 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 21497,
-  "interacoes": 506,
+  "visualizacoes": 21526,
+  "interacoes": 507,
   "compartilhamentos": 7,
   "salvamentos": 8,
-  "posts": 140
+  "posts": 141
  }
 }
