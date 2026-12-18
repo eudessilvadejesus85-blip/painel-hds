@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T21:05:44Z",
+ "atualizado": "2026-12-18T22:05:25Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12334,
+   "visualizacoes": 12338,
    "curtidas": 260,
    "comentarios": 2,
    "compartilhamentos": 5,
@@ -377,7 +377,7 @@
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 41
+   "yt_views": 45
   },
   {
    "post": "L02",
@@ -585,10 +585,10 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 41,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2585,7 +2585,7 @@
  ],
  "totais": {
   "seguidores": 76,
-  "visualizacoes": 22914,
+  "visualizacoes": 22918,
   "interacoes": 540,
   "compartilhamentos": 8,
   "salvamentos": 8,
@@ -2778,7 +2778,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 41,
+      "views": 45,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -2872,7 +2872,7 @@
    "C16"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 18:05",
+  "calculado": "2026-12-18 19:05",
   "notas": [
    {
     "corte": "C55",
@@ -3106,10 +3106,10 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C34",
-    "titulo": "Pobreza não é sobre dinheiro",
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
-    "views": 286,
+    "views": 285,
     "semana": "2026-S49"
    },
    {
@@ -3120,10 +3120,10 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C35",
-    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "corte": "C34",
+    "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
-    "views": 285,
+    "views": 286,
     "semana": "2026-S49"
    },
    {
@@ -3148,11 +3148,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C33",
-    "titulo": "Sua palestra vende? Faça esse teste",
+    "corte": "C07",
+    "titulo": "O bilionário que quer palestrar de graça",
     "nota": 0.69,
-    "views": 376,
-    "semana": "2026-S49"
+    "views": 194,
+    "semana": "2026-S48"
    }
   ]
  }
