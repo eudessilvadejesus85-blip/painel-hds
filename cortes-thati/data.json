@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T18:05:24Z",
+ "atualizado": "2026-12-18T19:04:48Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 24,
+   "seguidores": 25,
    "visualizacoes": 2871,
    "curtidas": 72,
    "comentarios": 1,
@@ -16,18 +16,18 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7677,
+   "visualizacoes": 7618,
    "curtidas": 188,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 5,
+   "salvamentos": 4,
    "posts": 49
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 36,
-   "visualizacoes": 12334,
+   "seguidores": 35,
+   "visualizacoes": 12333,
    "curtidas": 260,
    "comentarios": 2,
    "compartilhamentos": 5,
@@ -62,7 +62,7 @@
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 87,
    "tt_views": 125,
-   "yt_views": 1041
+   "yt_views": 1040
   },
   {
    "post": "C48",
@@ -82,7 +82,7 @@
    "post": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
    "ig_views": 56,
-   "tt_views": 89,
+   "tt_views": 88,
    "yt_views": 623
   },
   {
@@ -254,18 +254,18 @@
    "yt_views": 106
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 32,
-   "tt_views": 169,
-   "yt_views": 84
-  },
-  {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 68,
    "tt_views": 119,
    "yt_views": 98
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 32,
+   "tt_views": 168,
+   "yt_views": 84
   },
   {
    "post": "C06",
@@ -313,7 +313,7 @@
    "post": "V01",
    "titulo": "Em uma hora dava para ganhar 5 mil",
    "ig_views": 112,
-   "tt_views": 86,
+   "tt_views": 82,
    "yt_views": 16
   },
   {
@@ -366,13 +366,6 @@
    "yt_views": 0
   },
   {
-   "post": "D01",
-   "titulo": "Da depressão e falência ao palco para mil pessoas",
-   "ig_views": 0,
-   "tt_views": 82,
-   "yt_views": 0
-  },
-  {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
@@ -392,6 +385,13 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 33
+  },
+  {
+   "post": "D01",
+   "titulo": "Da depressão e falência ao palco para mil pessoas",
+   "ig_views": 0,
+   "tt_views": 29,
+   "yt_views": 0
   },
   {
    "post": "teste-01",
@@ -432,7 +432,7 @@
    "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720660458121825543",
    "capa": "thumbs/D01.jpg",
-   "views": 82,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -468,7 +468,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
    "capa": "thumbs/V01.jpg",
-   "views": 86,
+   "views": 82,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -504,7 +504,7 @@
    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
    "capa": "thumbs/C60.jpg",
-   "views": 89,
+   "views": 88,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -600,7 +600,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1041,
+   "views": 1040,
    "curtidas": 22,
    "comentarios": 0,
    "compart": 0,
@@ -1944,7 +1944,7 @@
    "texto": "Ninguém te contrata? Olha sua bio 📲 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
    "capa": "thumbs/C35.jpg",
-   "views": 169,
+   "views": 168,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -2080,7 +2080,7 @@
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -2278,9 +2278,9 @@
   },
   {
    "data": "2026-12-18",
-   "instagram": 24,
+   "instagram": 25,
    "tiktok": 16,
-   "youtube": 36
+   "youtube": 35
   }
  ],
  "analise": [
@@ -2585,10 +2585,10 @@
  ],
  "totais": {
   "seguidores": 76,
-  "visualizacoes": 22882,
-  "interacoes": 539,
+  "visualizacoes": 22822,
+  "interacoes": 538,
   "compartilhamentos": 8,
-  "salvamentos": 8,
+  "salvamentos": 7,
   "posts": 148
  },
  "canal2": {
@@ -2621,7 +2621,7 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 2,
+    "seguidores": 1,
     "visualizacoes": 0,
     "curtidas": 0,
     "comentarios": 0,
@@ -2715,11 +2715,11 @@
     "data": "2026-12-18",
     "instagram": 1,
     "tiktok": 0,
-    "youtube": 2
+    "youtube": 1
    }
   ],
   "totais": {
-   "seguidores": 3,
+   "seguidores": 2,
    "visualizacoes": 0,
    "posts": 6
   }
@@ -2863,21 +2863,21 @@
    "C28",
    "C38",
    "C30",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "C45",
    "C52",
    "C16"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 15:05",
+  "calculado": "2026-12-18 16:04",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
     "nota": 3.9,
-    "views": 1252,
+    "views": 1253,
     "semana": "2026-S51"
    },
    {
@@ -2909,18 +2909,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C60",
-    "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 2.3,
-    "views": 767,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
     "nota": 2.3,
     "views": 719,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C60",
+    "titulo": "Ele ficou milionário vendendo pipa",
+    "nota": 2.3,
+    "views": 768,
+    "semana": "2026-S51"
    },
    {
     "corte": "C09",
@@ -2975,7 +2975,7 @@
     "corte": "V01",
     "titulo": "Em uma hora dava para ganhar 5 mil",
     "nota": 1.76,
-    "views": 210,
+    "views": 214,
     "semana": "2026-S51"
    },
    {
@@ -3007,17 +3007,17 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 378,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 378,
     "semana": "2026-S50"
    },
    {
@@ -3028,18 +3028,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.29,
+    "views": 364,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.29,
     "views": 501,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.23,
-    "views": 364,
-    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -3056,18 +3056,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 421,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 421,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -3115,7 +3115,7 @@
     "corte": "C35",
     "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
-    "views": 284,
+    "views": 285,
     "semana": "2026-S49"
    },
    {
