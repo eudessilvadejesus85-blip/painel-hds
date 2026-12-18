@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T00:04:53Z",
+ "atualizado": "2026-12-18T01:04:37Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7371,
+   "visualizacoes": 7411,
    "curtidas": 186,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -68,7 +68,7 @@
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 120,
-   "tt_views": 194,
+   "tt_views": 197,
    "yt_views": 644
   },
   {
@@ -226,6 +226,13 @@
    "yt_views": 3
   },
   {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 8,
+   "tt_views": 146,
+   "yt_views": 142
+  },
+  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
@@ -238,13 +245,6 @@
    "ig_views": 32,
    "tt_views": 148,
    "yt_views": 106
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 8,
-   "tt_views": 136,
-   "yt_views": 142
   },
   {
    "post": "C16",
@@ -348,8 +348,15 @@
    "post": "C53",
    "titulo": "Aqueles cursos que você nunca abriu",
    "ig_views": 1,
-   "tt_views": 77,
+   "tt_views": 78,
    "yt_views": 6
+  },
+  {
+   "post": "C60",
+   "titulo": "Ele ficou milionário vendendo pipa",
+   "ig_views": 2,
+   "tt_views": 49,
+   "yt_views": 0
   },
   {
    "post": "L02",
@@ -364,13 +371,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 26
-  },
-  {
-   "post": "C60",
-   "titulo": "Ele ficou milionário vendendo pipa",
-   "ig_views": 2,
-   "tt_views": 23,
-   "yt_views": 0
   },
   {
    "post": "L03",
@@ -406,7 +406,7 @@
    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
    "capa": "thumbs/C60.jpg",
-   "views": 23,
+   "views": 49,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -442,7 +442,7 @@
    "texto": "Aqueles cursos que você nunca abriu 📚 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720289585040952628",
    "capa": "thumbs/C53.jpg",
-   "views": 77,
+   "views": 78,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -562,7 +562,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 136,
+   "views": 146,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -598,7 +598,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 194,
+   "views": 197,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -2481,7 +2481,7 @@
  ],
  "totais": {
   "seguidores": 38,
-  "visualizacoes": 21526,
+  "visualizacoes": 21566,
   "interacoes": 507,
   "compartilhamentos": 7,
   "salvamentos": 8,
