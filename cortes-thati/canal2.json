@@ -165,20 +165,6 @@
    "titulo": "O gênio que não conseguia ensinar"
   },
   {
-   "corte": "C14",
-   "nota": 2.3,
-   "views": 719,
-   "redes": {
-    "Instagram": 163,
-    "TikTok": 313,
-    "YouTube": 243
-   },
-   "no_ar": "2026-12-06 18:00",
-   "semana": "2026-S49",
-   "horas": 285,
-   "titulo": "Tem mercado para tanto palestrante?"
-  },
-  {
    "corte": "C60",
    "nota": 2.3,
    "views": 767,
@@ -191,6 +177,20 @@
    "semana": "2026-S51",
    "horas": 21,
    "titulo": "Ele ficou milionário vendendo pipa"
+  },
+  {
+   "corte": "C14",
+   "nota": 2.3,
+   "views": 719,
+   "redes": {
+    "Instagram": 163,
+    "TikTok": 313,
+    "YouTube": 243
+   },
+   "no_ar": "2026-12-06 18:00",
+   "semana": "2026-S49",
+   "horas": 285,
+   "titulo": "Tem mercado para tanto palestrante?"
   },
   {
    "corte": "C09",
@@ -361,20 +361,6 @@
    "titulo": "Quanto ganha um palestrante iniciante"
   },
   {
-   "corte": "C21",
-   "nota": 1.35,
-   "views": 449,
-   "redes": {
-    "YouTube": 260,
-    "Instagram": 6,
-    "TikTok": 183
-   },
-   "no_ar": "2026-12-11 18:02",
-   "semana": "2026-S50",
-   "horas": 165,
-   "titulo": "Por que quem ganha na loteria fica pobre"
-  },
-  {
    "corte": "C18",
    "nota": 1.35,
    "views": 378,
@@ -387,6 +373,20 @@
    "semana": "2026-S50",
    "horas": 196,
    "titulo": "O truque dos 7 minutos"
+  },
+  {
+   "corte": "C21",
+   "nota": 1.35,
+   "views": 449,
+   "redes": {
+    "YouTube": 260,
+    "Instagram": 6,
+    "TikTok": 183
+   },
+   "no_ar": "2026-12-11 18:02",
+   "semana": "2026-S50",
+   "horas": 165,
+   "titulo": "Por que quem ganha na loteria fica pobre"
   },
   {
    "corte": "C44",
@@ -459,20 +459,6 @@
    "titulo": "Palestrei depois de uma celebridade"
   },
   {
-   "corte": "C02",
-   "nota": 1.02,
-   "views": 261,
-   "redes": {
-    "YouTube": 180,
-    "TikTok": 3,
-    "Instagram": 78
-   },
-   "no_ar": "2026-11-27 16:00",
-   "semana": "2026-S48",
-   "horas": 503,
-   "titulo": "Seu medo não é de fracassar"
-  },
-  {
    "corte": "C03",
    "nota": 1.02,
    "views": 421,
@@ -485,6 +471,20 @@
    "semana": "2026-S49",
    "horas": 369,
    "titulo": "Eu fiz o trabalho. Ela levou o emprego."
+  },
+  {
+   "corte": "C02",
+   "nota": 1.02,
+   "views": 261,
+   "redes": {
+    "YouTube": 180,
+    "TikTok": 3,
+    "Instagram": 78
+   },
+   "no_ar": "2026-11-27 16:00",
+   "semana": "2026-S48",
+   "horas": 503,
+   "titulo": "Seu medo não é de fracassar"
   },
   {
    "corte": "C17",
@@ -571,20 +571,6 @@
    "titulo": "D03"
   },
   {
-   "corte": "C34",
-   "nota": 0.74,
-   "views": 286,
-   "redes": {
-    "YouTube": 106,
-    "Instagram": 32,
-    "TikTok": 148
-   },
-   "no_ar": "2026-12-02 06:03",
-   "semana": "2026-S49",
-   "horas": 393,
-   "titulo": "Pobreza não é sobre dinheiro"
-  },
-  {
    "corte": "C35",
    "nota": 0.74,
    "views": 284,
@@ -597,6 +583,20 @@
    "semana": "2026-S49",
    "horas": 387,
    "titulo": "Ninguém te contrata? Olha a sua bio"
+  },
+  {
+   "corte": "C34",
+   "nota": 0.74,
+   "views": 286,
+   "redes": {
+    "YouTube": 106,
+    "Instagram": 32,
+    "TikTok": 148
+   },
+   "no_ar": "2026-12-02 06:03",
+   "semana": "2026-S49",
+   "horas": 393,
+   "titulo": "Pobreza não é sobre dinheiro"
   },
   {
    "corte": "C20",
@@ -641,20 +641,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C33",
-   "nota": 0.69,
-   "views": 375,
-   "redes": {
-    "Instagram": 2,
-    "TikTok": 175,
-    "YouTube": 198
-   },
-   "no_ar": "2026-12-02 18:00",
-   "semana": "2026-S49",
-   "horas": 381,
-   "titulo": "Sua palestra vende? Faça esse teste"
-  },
-  {
    "corte": "C43",
    "nota": 0.69,
    "views": 152,
@@ -667,6 +653,20 @@
    "semana": "2026-S51",
    "horas": 75,
    "titulo": "Riram de mim até eu ter resultado"
+  },
+  {
+   "corte": "C33",
+   "nota": 0.69,
+   "views": 375,
+   "redes": {
+    "Instagram": 2,
+    "TikTok": 175,
+    "YouTube": 198
+   },
+   "no_ar": "2026-12-02 18:00",
+   "semana": "2026-S49",
+   "horas": 381,
+   "titulo": "Sua palestra vende? Faça esse teste"
   },
   {
    "corte": "C07",
@@ -768,7 +768,6 @@
  ],
  "gaveta": [
   "C13",
-  "C48",
   "C47",
   "C14",
   "C12",
@@ -778,8 +777,8 @@
   "C28",
   "C38",
   "C30",
-  "C21",
   "C18",
+  "C21",
   "C44",
   "C45",
   "C52",
@@ -790,15 +789,15 @@
   "C42",
   "C31"
  ],
- "proximo": "C48",
+ "proximo": "C13",
  "longo_da_semana": {
-  "id": "L03",
-  "titulo": "Como ser lembrada",
-  "views": 41,
-  "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L03.mp4",
-  "thumb": "yt-longo/L03.jpg"
+  "id": "L02",
+  "titulo": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
+  "views": 40,
+  "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L02.mp4",
+  "thumb": "yt-longo/L02.jpg"
  },
- "calculado": "2026-12-18 14:57",
+ "calculado": "2026-12-18 15:05",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
