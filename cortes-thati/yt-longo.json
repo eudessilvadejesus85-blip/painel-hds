@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:56:08Z",
+ "atualizado": "2026-12-18T21:54:30Z",
  "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
  "videos": [
   {
@@ -44,7 +44,7 @@
    "dur": "11:32",
    "fonte": "Live jan/2025 (dia 1)",
    "link": "https://youtu.be/Rnam22jrihA",
-   "views": 41,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "direcao": "Como ser lembrada: presença de palco, quem não é visto não é lembrado, a dinâmica da vela, marcas que você deixa nas pessoas. Material: Live jan/2025 dia 1 e dia 4.",
@@ -73,14 +73,14 @@
    "id": "L04",
    "titulo": "Cobre o seu valor",
    "thumb": "yt-longo/L04.jpg",
-   "status": "pronto",
-   "quando": "2026-12-18 19:00",
+   "status": "publicado",
+   "quando": "2026-12-18 18:54",
    "dur": "11:23",
    "fonte": "Live jan/2025 (dia 3)",
-   "link": null,
-   "views": null,
-   "curtidas": null,
-   "comentarios": null,
+   "link": "https://youtu.be/aLaygPDh7VA",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
    "direcao": "Cobre o seu valor: quanto ganha um palestrante, palestra de graça atrapalha, R$ 15 mil por palestra, mentalidade de escassez. Material: Live jan/2025 dia 3.",
    "titulo_yt": "Cobre o seu valor: por que palestra de graça atrapalha | Tathi Deândhela",
    "descricao": "Propósito sem dinheiro não se sustenta. Nesta aula, Tathi Deândhela explica por que fazer palestra de graça atrapalha você e quem te assiste, quantas palestras gratuitas fazer no máximo, a diferença entre mentalidade de escassez e de abundância e a escada de valores do palestrante: do primeiro cachê de R$ 500 até os R$ 15 mil que o mercado paga por hora. E conta a história do aluno que cobrou 5 mil na primeira palestra e voltou pra casa com remorso de não ter cobrado mais.\n\n00:00 Quem vai me pagar 15 mil reais por uma hora?\n00:11 Propósito sem dinheiro não se sustenta\n03:19 Mentalidade de escassez x abundância\n05:28 No máximo 5 palestras de graça\n06:40 O aluno que cobrou 5 mil e se arrependeu\n07:38 A escada de valores: de R$ 500 a R$ 15 mil\n09:41 Cobre o que você vale\n\n#TathiDeandhela #Palestrante #Palestras #Precificacao #Mentalidade",
@@ -99,7 +99,8 @@
    ],
    "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L04.mp4",
    "aprovado": "13/12 (Eudes, página de aprovação)",
-   "aviso": "Na página consta emenda corrigida (versão nova no PC); o arquivo no repositório é de 12/12. Trocar pelo arquivo corrigido antes da postagem."
+   "aviso": "Na página consta emenda corrigida (versão nova no PC); o arquivo no repositório é de 12/12. Trocar pelo arquivo corrigido antes da postagem.",
+   "video_id": "aLaygPDh7VA"
   }
  ]
 }
