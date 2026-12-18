@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-18T22:05:25Z",
+ "atualizado": "2026-12-18T23:05:17Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 24,
+   "seguidores": 25,
    "visualizacoes": 2903,
    "curtidas": 73,
    "comentarios": 1,
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12338,
+   "visualizacoes": 12334,
    "curtidas": 260,
    "comentarios": 2,
    "compartilhamentos": 5,
@@ -254,18 +254,18 @@
    "yt_views": 106
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 32,
-   "tt_views": 169,
-   "yt_views": 84
-  },
-  {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 68,
    "tt_views": 119,
    "yt_views": 98
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 32,
+   "tt_views": 169,
+   "yt_views": 84
   },
   {
    "post": "C06",
@@ -377,7 +377,7 @@
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 45
+   "yt_views": 41
   },
   {
    "post": "L02",
@@ -588,7 +588,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 45,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2278,7 +2278,7 @@
   },
   {
    "data": "2026-12-18",
-   "instagram": 24,
+   "instagram": 25,
    "tiktok": 16,
    "youtube": 36
   }
@@ -2584,8 +2584,8 @@
   }
  ],
  "totais": {
-  "seguidores": 76,
-  "visualizacoes": 22918,
+  "seguidores": 77,
+  "visualizacoes": 22914,
   "interacoes": 540,
   "compartilhamentos": 8,
   "salvamentos": 8,
@@ -2778,7 +2778,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 45,
+      "views": 41,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -2872,7 +2872,7 @@
    "C16"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 19:05",
+  "calculado": "2026-12-18 20:05",
   "notas": [
    {
     "corte": "C55",
@@ -3057,18 +3057,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -3106,6 +3106,13 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C34",
+    "titulo": "Pobreza não é sobre dinheiro",
+    "nota": 0.74,
+    "views": 286,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "C35",
     "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
@@ -3117,13 +3124,6 @@
     "titulo": "D03",
     "nota": 0.74,
     "views": 242,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C34",
-    "titulo": "Pobreza não é sobre dinheiro",
-    "nota": 0.74,
-    "views": 286,
     "semana": "2026-S49"
    },
    {
@@ -3148,11 +3148,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C07",
-    "titulo": "O bilionário que quer palestrar de graça",
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
     "nota": 0.69,
-    "views": 194,
-    "semana": "2026-S48"
+    "views": 152,
+    "semana": "2026-S51"
    }
   ]
  }
