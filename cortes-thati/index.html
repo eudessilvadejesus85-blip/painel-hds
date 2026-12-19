@@ -165,10 +165,10 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
 
   <section class="painel" data-painel="geral">
     <div class="grid">
-      <div class="card"><div class="rot">Seguidores somados</div><div class="num" data-k="totais.seguidores">0</div><div class="sub">Instagram + TikTok + YouTube</div></div>
-      <div class="card" style="--c:var(--ig)"><div class="rot">Visualizações</div><div class="num" data-k="totais.visualizacoes">0</div><div class="sub">todos os cortes, nas três redes</div></div>
-      <div class="card" style="--c:var(--ou)"><div class="rot">Interações</div><div class="num" data-k="totais.interacoes">0</div><div class="sub">curtidas + comentários + compartilhamentos + salvamentos</div></div>
-      <div class="card" style="--c:var(--yt)"><div class="rot">Posts publicados</div><div class="num" data-k="totais.posts">0</div><div class="sub">somando as três redes</div></div>
+      <div class="card"><div class="rot">Seguidores somados</div><div class="num" data-k="t6.seguidores">0</div><div class="sub" data-s="seguidores">6 redes: Instagram, TikTok e YouTube dos canais 1 e 2</div></div>
+      <div class="card" style="--c:var(--ig)"><div class="rot">Visualizações</div><div class="num" data-k="t6.visualizacoes">0</div><div class="sub" data-s="visualizacoes">todos os cortes, nas 6 redes</div></div>
+      <div class="card" style="--c:var(--ou)"><div class="rot">Interações</div><div class="num" data-k="t6.interacoes">0</div><div class="sub" data-s="interacoes">curtidas + comentários + compartilhamentos + salvamentos, nas 6 redes</div></div>
+      <div class="card" style="--c:var(--yt)"><div class="rot">Posts publicados</div><div class="num" data-k="t6.posts">0</div><div class="sub" data-s="posts">somando as 6 redes</div></div>
     </div>
     <h2>Canais</h2>
     <div class="grid" id="canais"></div>
@@ -444,7 +444,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     const el = $('#resumo'); el.replaceChildren(); const t = D.totais || {};
     const b = (s) => mk('b', null, s);
     const lider = [...D.canais].sort((a, b2) => (+b2.visualizacoes || 0) - (+a.visualizacoes || 0))[0];
-    if (!+t.visualizacoes) el.append('Perfis no ar: ', b(fmt(t.posts)), ' posts publicados nas três redes. As primeiras visualizações chegam nas próximas horas.');
+    if (!+t.visualizacoes) el.append('Perfis no ar: ', b(fmt(t.posts)), ' posts publicados nas três redes do canal 1. As primeiras visualizações chegam nas próximas horas.');
     else el.append('Os cortes somam ', b(fmt(t.visualizacoes)), ' visualizações. A rede que mais entrega agora é o ', b(lider.canal), ', com ', b(fmt(lider.visualizacoes)), '.');
     const txt = (D.feed || []).slice(0, 12).map((p) => `● ${String(p.rede).toUpperCase()}  ${String(p.texto || '').split('\n')[0].slice(0, 48)}  ▸ ${fmt(p.views)} views  ♥ ${fmt(p.curtidas)}  ✎ ${fmt(p.comentarios)}  ↗ ${fmtN(p.compart)}  ⚑ ${fmtN(p.salvos)}`).join('        ');
     $('#fita').textContent = txt ? txt + '        ' + txt : '';
@@ -486,6 +486,12 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
   }
 
   function desenha() {
+    { const t1 = D.totais || {}, c2 = (D.canal2 && D.canal2.canais) || [], t2 = (D.canal2 && D.canal2.totais) || {};
+      const i2 = c2.reduce((s, c) => s + (+c.curtidas || 0) + (+c.comentarios || 0) + (+c.compartilhamentos || 0) + (+c.salvamentos || 0), 0);
+      const p2 = { seguidores: +t2.seguidores || 0, visualizacoes: +t2.visualizacoes || 0, interacoes: +t2.interacoes || i2, posts: +t2.posts || 0 };
+      D.t6 = {}; for (const k of ['seguidores', 'visualizacoes', 'interacoes', 'posts']) D.t6[k] = (+t1[k] || 0) + p2[k];
+      const base = { seguidores: '6 redes', visualizacoes: 'nas 6 redes', interacoes: 'nas 6 redes', posts: 'nas 6 redes' };
+      for (const el of document.querySelectorAll('[data-s]')) { const k = el.dataset.s; el.textContent = 'canal 1: ' + fmt(t1[k]) + ' · canal 2: ' + fmt(p2[k]) + ' (' + base[k] + ')'; } }
     for (const el of document.querySelectorAll('[data-k]')) conta(el, +pega(D, el.dataset.k) || 0);
     for (const f of [canais, resumo, barras, linhas, feed, analise, comparacao]) { try { f(); } catch (e) { console.error(f.name, e); } }
     const d = new Date(D.atualizado); $('#dados').textContent = 'dados de ' + (isNaN(d) ? '—' : d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }));
