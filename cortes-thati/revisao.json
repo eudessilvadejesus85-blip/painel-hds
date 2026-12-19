@@ -4,8 +4,8 @@
     "V12": {
       "data": "2026-12-19",
       "resultado": "ok",
-      "obs": "fala, emendas e contexto ok; sem estouro",
-      "ruido_db": "-65.547623",
+      "obs": "fala, emendas e contexto ok; sem estouro (arquivo novo revisado de novo)",
+      "ruido_db": "-47.897692",
       "pausas": [
         [
           26.4,
@@ -16,8 +16,8 @@
     "V14": {
       "data": "2026-12-19",
       "resultado": "problema",
-      "obs": "sem contexto: começa 'Porque nem toda celebridade… o que aconteceu com ele?' sem dizer quem é; pode ter palavra cortada no início",
-      "ruido_db": "-inf",
+      "obs": "arquivo novo ainda começa \"Porque nem toda celebridade… o que aconteceu com ele?\" sem dizer quem é",
+      "ruido_db": "-51.397012",
       "pausas": []
     },
     "V15": {
@@ -46,7 +46,7 @@
     "D21": {
       "data": "2026-12-19",
       "resultado": "problema",
-      "obs": "começa respondendo a entrevistadora ('Sim, a gente não ensina…')",
+      "obs": "começa respondendo a entrevistadora (\"Sim, a gente não ensina…\")",
       "ruido_db": "-inf",
       "pausas": []
     },
@@ -60,11 +60,11 @@
     "L05": {
       "data": "2026-12-19",
       "resultado": "ok",
-      "obs": "fala, emendas e contexto ok; sem estouro",
-      "ruido_db": "-41.632793",
+      "obs": "arquivo novo (anti-zumbido) revisado: começo forte, contexto ok, ruído -44 dB; arquivo com 100,3 MB (no limite)",
+      "ruido_db": "-44.319232",
       "pausas": [
         [
-          141.6,
+          357.0,
           1.0
         ],
         [
@@ -72,15 +72,11 @@
           1.1
         ],
         [
-          507.5,
-          1.0
+          487.8,
+          1.2
         ],
         [
           556.2,
-          1.1
-        ],
-        [
-          632.5,
           1.0
         ]
       ]
@@ -194,6 +190,110 @@
         [
           600.4,
           1.1
+        ]
+      ]
+    },
+    "D15": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa pela apresentação (\"Meu nome é Thais Monsores\") antes do gancho; \"É.\" e \"Fela.\" soltos; áudio limpo",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V04": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começo forte, emendas e contexto ok; sem estouro",
+      "ruido_db": "-45.648779",
+      "pausas": [
+        [
+          50.4,
+          1.5
+        ]
+      ]
+    },
+    "V05": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começo forte, emendas e contexto ok; sem estouro",
+      "ruido_db": "-52.145700",
+      "pausas": [
+        [
+          41.3,
+          1.6
+        ],
+        [
+          52.4,
+          1.2
+        ],
+        [
+          73.6,
+          1.1
+        ]
+      ]
+    },
+    "D17": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "~0:20 \"Entendi.\" parece voz da entrevistadora; resto ok",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V07": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa com \"É triste, né?\" solto, sem dizer o que é triste",
+      "ruido_db": "-43.453959",
+      "pausas": [
+        [
+          12.8,
+          1.2
+        ]
+      ]
+    },
+    "V09": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começa \"esse menino...\" mas o filme (Prenda-me se for capaz) explica quem é; áudio ok",
+      "ruido_db": "-43.771247",
+      "pausas": []
+    },
+    "D19": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "emenda corta a fala no começo (\"...P.O., as quatro aulas...\") e começa pela apresentação",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V10": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-48.306191",
+      "pausas": [
+        [
+          36.5,
+          1.2
+        ]
+      ]
+    },
+    "L09": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começo e fim ok; 11,7 s sem fala aos 8:23 e 7,8 s aos 10:35 sem silêncio (provavelmente vídeo/homenagem da mãe) — conferir; ruído -42 dB",
+      "ruido_db": "-42.371841",
+      "pausas": [
+        [
+          470.1,
+          1.1
+        ],
+        [
+          502.9,
+          11.7
+        ],
+        [
+          635.4,
+          7.8
         ]
       ]
     }
