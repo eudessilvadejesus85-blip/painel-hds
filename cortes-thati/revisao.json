@@ -1,0 +1,201 @@
+{
+  "regra": "Revisão antes de postar (Eudes 19/12/2026): todo vídeo é revisado antes de sair (python3 cortes-thati/revisar_video.py small <arquivos> — transcrição + ruído/estouro/pausas/começo/fim; ler o texto para conferir contexto e palavra cortada). Nunca tirar da fila o que já está agendado; problema = avisar.",
+  "videos": {
+    "V12": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-65.547623",
+      "pausas": [
+        [
+          26.4,
+          1.1
+        ]
+      ]
+    },
+    "V14": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "sem contexto: começa 'Porque nem toda celebridade… o que aconteceu com ele?' sem dizer quem é; pode ter palavra cortada no início",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V15": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "2 pausas de 1–1,4 s e fim sem fechar a ideia",
+      "ruido_db": "-53.369271",
+      "pausas": [
+        [
+          22.8,
+          1.4
+        ],
+        [
+          52.5,
+          1.0
+        ]
+      ]
+    },
+    "V17": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "primeira palavra pode estar cortada (ouvir os 2 s iniciais)",
+      "ruido_db": "-94.948596",
+      "pausas": []
+    },
+    "D21": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa respondendo a entrevistadora ('Sim, a gente não ensina…')",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "D22": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "L05": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-41.632793",
+      "pausas": [
+        [
+          141.6,
+          1.0
+        ],
+        [
+          360.6,
+          1.1
+        ],
+        [
+          507.5,
+          1.0
+        ],
+        [
+          556.2,
+          1.1
+        ],
+        [
+          632.5,
+          1.0
+        ]
+      ]
+    },
+    "L06": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-44.517754",
+      "pausas": [
+        [
+          29.2,
+          2.1
+        ],
+        [
+          104.9,
+          1.1
+        ],
+        [
+          291.2,
+          1.5
+        ],
+        [
+          331.7,
+          1.1
+        ],
+        [
+          347.4,
+          1.7
+        ]
+      ]
+    },
+    "L07": {
+      "data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; sem estouro",
+      "ruido_db": "-42.387294",
+      "pausas": [
+        [
+          104.5,
+          1.0
+        ],
+        [
+          129.0,
+          1.5
+        ],
+        [
+          179.3,
+          1.1
+        ],
+        [
+          181.3,
+          1.2
+        ],
+        [
+          184.3,
+          1.1
+        ],
+        [
+          377.7,
+          1.2
+        ],
+        [
+          625.8,
+          1.2
+        ]
+      ]
+    },
+    "L08": {
+      "data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa com 'isso.' solto (sobra da frase anterior)",
+      "ruido_db": "-42.972184",
+      "pausas": [
+        [
+          163.6,
+          5.0
+        ],
+        [
+          236.7,
+          1.3
+        ],
+        [
+          337.3,
+          1.0
+        ],
+        [
+          455.2,
+          2.8
+        ],
+        [
+          461.4,
+          1.4
+        ],
+        [
+          463.3,
+          1.3
+        ],
+        [
+          502.8,
+          1.2
+        ],
+        [
+          530.5,
+          1.6
+        ],
+        [
+          566.4,
+          1.1
+        ],
+        [
+          600.4,
+          1.1
+        ]
+      ]
+    }
+  }
+}
