@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-19T21:11:03Z",
+ "atualizado": "2026-12-19T22:11:12Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3084,
+   "visualizacoes": 3085,
    "curtidas": 82,
    "comentarios": 1,
    "compartilhamentos": 4,
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 128,
+   "ig_views": 129,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -2176,7 +2176,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 128,
+   "views": 129,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2739,7 +2739,7 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23762,
+  "visualizacoes": 23763,
   "interacoes": 560,
   "compartilhamentos": 11,
   "salvamentos": 9,
@@ -3179,7 +3179,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-19 18:11",
+  "calculado": "2026-12-19 19:11",
   "notas": [
    {
     "corte": "C55",
@@ -3308,18 +3308,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.45,
-    "views": 516,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.45,
     "views": 442,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.45,
+    "views": 516,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
