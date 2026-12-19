@@ -112,12 +112,12 @@
  "notas": [
   {
    "corte": "V01",
-   "nota": 4.71,
-   "views": 376,
+   "nota": 4.56,
+   "views": 381,
    "redes": {
     "Instagram": 233,
-    "YouTube": 28,
-    "TikTok": 115
+    "YouTube": 29,
+    "TikTok": 119
    },
    "no_ar": "2026-12-18 06:02",
    "semana": "2026-S51",
@@ -126,7 +126,7 @@
   },
   {
    "corte": "C55",
-   "nota": 4.55,
+   "nota": 4.48,
    "views": 1266,
    "redes": {
     "YouTube": 1054,
@@ -140,7 +140,7 @@
   },
   {
    "corte": "C48",
-   "nota": 3.79,
+   "nota": 3.7,
    "views": 1022,
    "redes": {
     "YouTube": 671,
@@ -154,11 +154,11 @@
   },
   {
    "corte": "C47",
-   "nota": 3.58,
-   "views": 480,
+   "nota": 3.48,
+   "views": 481,
    "redes": {
     "YouTube": 112,
-    "Instagram": 144,
+    "Instagram": 145,
     "TikTok": 224
    },
    "no_ar": "2026-12-14 12:05",
@@ -196,7 +196,7 @@
   },
   {
    "corte": "C60",
-   "nota": 3.13,
+   "nota": 3.08,
    "views": 853,
    "redes": {
     "YouTube": 691,
@@ -253,11 +253,11 @@
   {
    "corte": "C37",
    "nota": 2.16,
-   "views": 721,
+   "views": 722,
    "redes": {
     "YouTube": 320,
     "Instagram": 98,
-    "TikTok": 303
+    "TikTok": 304
    },
    "no_ar": "2026-12-13 18:01",
    "semana": "2026-S50",
@@ -322,7 +322,7 @@
   },
   {
    "corte": "C28",
-   "nota": 1.73,
+   "nota": 1.69,
    "views": 337,
    "redes": {
     "YouTube": 78,
@@ -349,20 +349,6 @@
    "titulo": "Eu perdi 1,3 milhão em um ano"
   },
   {
-   "corte": "C30",
-   "nota": 1.45,
-   "views": 442,
-   "redes": {
-    "Instagram": 117,
-    "YouTube": 45,
-    "TikTok": 280
-   },
-   "no_ar": "2026-12-13 12:02",
-   "semana": "2026-S50",
-   "horas": 141,
-   "titulo": "A palestra que eu mais vendo para empresas"
-  },
-  {
    "corte": "C08",
    "nota": 1.45,
    "views": 516,
@@ -377,8 +363,22 @@
    "titulo": "Quanto ganha um palestrante iniciante"
   },
   {
+   "corte": "C30",
+   "nota": 1.45,
+   "views": 442,
+   "redes": {
+    "Instagram": 117,
+    "YouTube": 45,
+    "TikTok": 280
+   },
+   "no_ar": "2026-12-13 12:02",
+   "semana": "2026-S50",
+   "horas": 141,
+   "titulo": "A palestra que eu mais vendo para empresas"
+  },
+  {
    "corte": "C45",
-   "nota": 1.39,
+   "nota": 1.38,
    "views": 500,
    "redes": {
     "Instagram": 10,
@@ -434,10 +434,10 @@
   },
   {
    "corte": "C04",
-   "nota": 1.31,
-   "views": 369,
+   "nota": 1.3,
+   "views": 368,
    "redes": {
-    "Instagram": 129,
+    "Instagram": 128,
     "TikTok": 130,
     "YouTube": 110
    },
@@ -448,12 +448,12 @@
   },
   {
    "corte": "C52",
-   "nota": 1.26,
-   "views": 336,
+   "nota": 1.25,
+   "views": 338,
    "redes": {
     "YouTube": 160,
     "Instagram": 9,
-    "TikTok": 167
+    "TikTok": 169
    },
    "no_ar": "2026-12-16 12:06",
    "semana": "2026-S51",
@@ -475,36 +475,8 @@
    "titulo": "Palestrei depois de uma celebridade"
   },
   {
-   "corte": "C51",
-   "nota": 1.03,
-   "views": 273,
-   "redes": {
-    "YouTube": 149,
-    "Instagram": 30,
-    "TikTok": 94
-   },
-   "no_ar": "2026-12-17 06:03",
-   "semana": "2026-S51",
-   "horas": 51,
-   "titulo": "A pandemia cancelou todas as minhas palestras"
-  },
-  {
-   "corte": "C31",
-   "nota": 1.03,
-   "views": 256,
-   "redes": {
-    "Instagram": 15,
-    "YouTube": 148,
-    "TikTok": 93
-   },
-   "no_ar": "2026-12-15 06:02",
-   "semana": "2026-S51",
-   "horas": 99,
-   "titulo": "15 anos com a mesma palestra"
-  },
-  {
    "corte": "C42",
-   "nota": 1.03,
+   "nota": 1.02,
    "views": 357,
    "redes": {
     "YouTube": 211,
@@ -515,6 +487,20 @@
    "semana": "2026-S51",
    "horas": 123,
    "titulo": "Não existe história ruim. Existe história mal contada"
+  },
+  {
+   "corte": "C31",
+   "nota": 1.02,
+   "views": 256,
+   "redes": {
+    "Instagram": 15,
+    "YouTube": 148,
+    "TikTok": 93
+   },
+   "no_ar": "2026-12-15 06:02",
+   "semana": "2026-S51",
+   "horas": 99,
+   "titulo": "15 anos com a mesma palestra"
   },
   {
    "corte": "C02",
@@ -543,6 +529,20 @@
    "semana": "2026-S49",
    "horas": 387,
    "titulo": "Eu fiz o trabalho. Ela levou o emprego."
+  },
+  {
+   "corte": "C51",
+   "nota": 1.0,
+   "views": 273,
+   "redes": {
+    "YouTube": 149,
+    "Instagram": 30,
+    "TikTok": 94
+   },
+   "no_ar": "2026-12-17 06:03",
+   "semana": "2026-S51",
+   "horas": 51,
+   "titulo": "A pandemia cancelou todas as minhas palestras"
   },
   {
    "corte": "C17",
@@ -574,7 +574,7 @@
   },
   {
    "corte": "C53",
-   "nota": 0.78,
+   "nota": 0.77,
    "views": 135,
    "redes": {
     "YouTube": 32,
@@ -588,7 +588,7 @@
   },
   {
    "corte": "C43",
-   "nota": 0.76,
+   "nota": 0.75,
    "views": 152,
    "redes": {
     "Instagram": 10,
@@ -615,20 +615,6 @@
    "titulo": "D03"
   },
   {
-   "corte": "C34",
-   "nota": 0.74,
-   "views": 286,
-   "redes": {
-    "YouTube": 106,
-    "Instagram": 32,
-    "TikTok": 148
-   },
-   "no_ar": "2026-12-02 06:03",
-   "semana": "2026-S49",
-   "horas": 411,
-   "titulo": "Pobreza não é sobre dinheiro"
-  },
-  {
    "corte": "C35",
    "nota": 0.74,
    "views": 285,
@@ -641,6 +627,20 @@
    "semana": "2026-S49",
    "horas": 405,
    "titulo": "Ninguém te contrata? Olha a sua bio"
+  },
+  {
+   "corte": "C34",
+   "nota": 0.74,
+   "views": 286,
+   "redes": {
+    "YouTube": 106,
+    "Instagram": 32,
+    "TikTok": 148
+   },
+   "no_ar": "2026-12-02 06:03",
+   "semana": "2026-S49",
+   "horas": 411,
+   "titulo": "Pobreza não é sobre dinheiro"
   },
   {
    "corte": "C20",
@@ -671,20 +671,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C07",
-   "nota": 0.69,
-   "views": 195,
-   "redes": {
-    "Instagram": 20,
-    "TikTok": 117,
-    "YouTube": 58
-   },
-   "no_ar": "2026-11-29 12:00",
-   "semana": "2026-S48",
-   "horas": 477,
-   "titulo": "O bilionário que quer palestrar de graça"
-  },
-  {
    "corte": "C33",
    "nota": 0.69,
    "views": 376,
@@ -699,13 +685,27 @@
    "titulo": "Sua palestra vende? Faça esse teste"
   },
   {
-   "corte": "D01",
-   "nota": 0.67,
-   "views": 120,
+   "corte": "C07",
+   "nota": 0.69,
+   "views": 195,
    "redes": {
-    "YouTube": 5,
+    "Instagram": 20,
+    "TikTok": 117,
+    "YouTube": 58
+   },
+   "no_ar": "2026-11-29 12:00",
+   "semana": "2026-S48",
+   "horas": 477,
+   "titulo": "O bilionário que quer palestrar de graça"
+  },
+  {
+   "corte": "D01",
+   "nota": 0.66,
+   "views": 122,
+   "redes": {
+    "YouTube": 6,
     "Instagram": 11,
-    "TikTok": 104
+    "TikTok": 105
    },
    "no_ar": "2026-12-18 12:05",
    "semana": "2026-S51",
@@ -714,12 +714,12 @@
   },
   {
    "corte": "V02",
-   "nota": 0.61,
-   "views": 162,
+   "nota": 0.62,
+   "views": 167,
    "redes": {
-    "YouTube": 59,
-    "Instagram": 17,
-    "TikTok": 86
+    "YouTube": 60,
+    "Instagram": 19,
+    "TikTok": 88
    },
    "no_ar": "2026-12-18 18:02",
    "semana": "2026-S51",
@@ -797,12 +797,12 @@
   },
   {
    "corte": "V03",
-   "nota": 0.06,
-   "views": 26,
+   "nota": 0.2,
+   "views": 81,
    "redes": {
-    "YouTube": 0,
-    "Instagram": 0,
-    "TikTok": 26
+    "YouTube": 2,
+    "Instagram": 3,
+    "TikTok": 76
    },
    "no_ar": "2026-12-19 06:02",
    "semana": "2026-S51",
@@ -827,9 +827,9 @@
   "C44",
   "C52",
   "C16",
-  "C51",
+  "C42",
   "C31",
-  "C42"
+  "C51"
  ],
  "reserva": [
   "C17"
@@ -838,7 +838,7 @@
  "longo_da_semana": {
   "id": "L02",
   "titulo": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
-  "views": 41,
+  "views": 42,
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L02.mp4",
   "thumb": "yt-longo/L02.jpg"
  },
