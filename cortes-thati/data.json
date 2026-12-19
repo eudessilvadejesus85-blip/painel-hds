@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T00:05:12Z",
+ "atualizado": "2026-12-19T01:05:35Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -2959,76 +2959,84 @@
    "C28",
    "C38",
    "C30",
-   "C21",
    "C18",
-   "C44",
+   "C21",
    "C45",
+   "C44",
    "C52",
-   "C16"
+   "C16",
+   "C42"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 21:05",
+  "calculado": "2026-12-18 22:05",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 3.9,
-    "views": 1253,
+    "nota": 4.14,
+    "views": 1260,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C48",
+    "titulo": "Eu invisto 1 milhão por ano em mim",
+    "nota": 3.63,
+    "views": 1022,
     "semana": "2026-S51"
    },
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.48,
+    "nota": 3.49,
     "views": 1485,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C48",
-    "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 3.21,
-    "views": 1022,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C11",
-    "titulo": "Nunca é sobre você",
-    "nota": 3.16,
-    "views": 1557,
     "semana": "2026-S49"
    },
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.03,
-    "views": 481,
+    "nota": 3.4,
+    "views": 480,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C11",
+    "titulo": "Nunca é sobre você",
+    "nota": 3.17,
+    "views": 1557,
+    "semana": "2026-S49"
    },
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 2.36,
-    "views": 774,
+    "nota": 2.73,
+    "views": 806,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V01",
+    "titulo": "Em uma hora dava para ganhar 5 mil",
+    "nota": 2.55,
+    "views": 270,
     "semana": "2026-S51"
    },
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
+    "nota": 2.3,
     "views": 719,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
+    "nota": 2.25,
     "views": 1279,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
+    "nota": 2.19,
     "views": 882,
     "semana": "2026-S49"
    },
@@ -3042,14 +3050,14 @@
    {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
-    "nota": 1.96,
+    "nota": 1.97,
     "views": 440,
     "semana": "2026-S50"
    },
    {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
+    "nota": 1.96,
     "views": 742,
     "semana": "2026-S49"
    },
@@ -3064,34 +3072,27 @@
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.9,
-    "views": 626,
+    "views": 624,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "V01",
-    "titulo": "Em uma hora dava para ganhar 5 mil",
-    "nota": 1.89,
-    "views": 227,
-    "semana": "2026-S51"
    },
    {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.57,
+    "nota": 1.61,
     "views": 336,
     "semana": "2026-S51"
    },
    {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
+    "nota": 1.53,
     "views": 458,
     "semana": "2026-S50"
    },
    {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.45,
+    "nota": 1.46,
     "views": 442,
     "semana": "2026-S50"
    },
@@ -3099,8 +3100,15 @@
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.45,
-    "views": 515,
+    "views": 516,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 378,
+    "semana": "2026-S50"
    },
    {
     "corte": "C21",
@@ -3110,38 +3118,31 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.34,
-    "views": 378,
-    "semana": "2026-S50"
+    "views": 500,
+    "semana": "2026-S51"
    },
    {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 391,
+    "nota": 1.33,
+    "views": 392,
     "semana": "2026-S50"
    },
    {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.3,
-    "views": 368,
-    "semana": "2026-S48"
-   },
-   {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.29,
-    "views": 501,
-    "semana": "2026-S51"
+    "views": 364,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.13,
-    "views": 324,
+    "nota": 1.17,
+    "views": 327,
     "semana": "2026-S51"
    },
    {
@@ -3155,7 +3156,7 @@
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
     "nota": 1.02,
-    "views": 423,
+    "views": 421,
     "semana": "2026-S49"
    },
    {
@@ -3166,31 +3167,31 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C17",
-    "titulo": "Quer escrever um livro? Comece pelo palco",
-    "nota": 0.97,
-    "views": 374,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C42",
     "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 0.95,
+    "nota": 1.0,
     "views": 357,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 0.91,
-    "views": 249,
     "semana": "2026-S51"
    },
    {
     "corte": "C51",
     "titulo": "A pandemia cancelou todas as minhas palestras",
-    "nota": 0.86,
-    "views": 271,
+    "nota": 0.98,
+    "views": 273,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C17",
+    "titulo": "Quer escrever um livro? Comece pelo palco",
+    "nota": 0.98,
+    "views": 374,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 0.96,
+    "views": 249,
     "semana": "2026-S51"
    },
    {
@@ -3201,9 +3202,16 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C53",
+    "titulo": "Aqueles cursos que você nunca abriu",
+    "nota": 0.78,
+    "views": 133,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "D03",
     "titulo": "D03",
-    "nota": 0.74,
+    "nota": 0.75,
     "views": 242,
     "semana": "2026-S49"
    },
@@ -3229,10 +3237,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C53",
-    "titulo": "Aqueles cursos que você nunca abriu",
-    "nota": 0.71,
-    "views": 132,
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
+    "nota": 0.72,
+    "views": 152,
     "semana": "2026-S51"
    },
    {
@@ -3241,13 +3249,6 @@
     "nota": 0.7,
     "views": 333,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C07",
-    "titulo": "O bilionário que quer palestrar de graça",
-    "nota": 0.69,
-    "views": 194,
-    "semana": "2026-S48"
    }
   ]
  }
