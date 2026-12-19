@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-19T18:11:55Z",
+ "atualizado": "2026-12-19T19:12:26Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3037,
-   "curtidas": 78,
+   "visualizacoes": 3070,
+   "curtidas": 81,
    "comentarios": 1,
    "compartilhamentos": 4,
    "salvamentos": 4,
-   "posts": 50
+   "posts": 51
   },
   {
    "canal": "TikTok",
@@ -331,18 +331,18 @@
    "yt_views": 58
   },
   {
+   "post": "V02",
+   "titulo": "Eu me sentia o chulé da barata",
+   "ig_views": 39,
+   "tt_views": 90,
+   "yt_views": 63
+  },
+  {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 4
-  },
-  {
-   "post": "V02",
-   "titulo": "Eu me sentia o chulé da barata",
-   "ig_views": 17,
-   "tt_views": 90,
-   "yt_views": 63
   },
   {
    "post": "C43",
@@ -368,7 +368,7 @@
   {
    "post": "D01",
    "titulo": "Da depressão e falência ao palco para mil pessoas",
-   "ig_views": 11,
+   "ig_views": 13,
    "tt_views": 109,
    "yt_views": 8
   },
@@ -382,14 +382,14 @@
   {
    "post": "V03",
    "titulo": "Já palestrei até com blackout",
-   "ig_views": 0,
+   "ig_views": 7,
    "tt_views": 83,
    "yt_views": 6
   },
   {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
-   "ig_views": 0,
+   "ig_views": 2,
    "tt_views": 73,
    "yt_views": 0
   },
@@ -430,6 +430,18 @@
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-19 12:17",
+   "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 O depoimento de Thaís Monsores.",
+   "link": "https://www.instagram.com/reel/DhIoKhThHG4/",
+   "capa": "thumbs/D15.jpg",
+   "views": 2,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-19 12:17",
@@ -472,8 +484,8 @@
    "texto": "Já palestrei até com blackout",
    "link": "https://www.instagram.com/reel/DhH-2U9OzOW/",
    "capa": "thumbs/V03.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -493,7 +505,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor",
+   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 7,
@@ -520,7 +532,7 @@
    "texto": "Eu me sentia o chulé da barata",
    "link": "https://www.instagram.com/reel/DhGra3TsfDt/",
    "capa": "thumbs/V02.jpg",
-   "views": 17,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -556,8 +568,8 @@
    "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 O depoimento de Rosana Kelly.",
    "link": "https://www.instagram.com/reel/DhGCOjyBD4F/",
    "capa": "thumbs/D01.jpg",
-   "views": 11,
-   "curtidas": 1,
+   "views": 13,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -721,7 +733,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 66,
@@ -2727,11 +2739,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23676,
-  "interacoes": 554,
+  "visualizacoes": 23709,
+  "interacoes": 557,
   "compartilhamentos": 9,
   "salvamentos": 9,
-  "posts": 157
+  "posts": 158
  },
  "canal2": {
   "canais": [
@@ -2769,10 +2781,23 @@
     "comentarios": 0,
     "compartilhamentos": null,
     "salvamentos": null,
-    "posts": 4
+    "posts": 5
    }
   ],
   "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "L02",
+    "quando": "2026-12-19 10:24",
+    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "link": "https://youtu.be/7oTM2GtFENY",
+    "capa": "thumbs/L02.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": null,
+    "salvos": null
+   },
    {
     "rede": "Instagram",
     "corte": "C15",
@@ -2908,10 +2933,36 @@
   "totais": {
    "seguidores": 3,
    "visualizacoes": 2,
-   "posts": 9
+   "posts": 10
   }
  },
  "comparacao": [
+  {
+   "corte": "L02",
+   "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+   "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-14 18:55",
+      "views": 42,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtu.be/Ocgzgj0sNTI"
+     },
+     "c2": {
+      "quando": "2026-12-19 10:24",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": null,
+      "salvos": null,
+      "link": "https://youtu.be/7oTM2GtFENY"
+     }
+    }
+   }
+  },
   {
    "corte": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
@@ -3111,49 +3162,49 @@
    "C13",
    "C14",
    "C12",
+   "C28",
    "C26",
    "C50",
-   "C28",
+   "C45",
    "C38",
    "C30",
-   "C45",
+   "C52",
    "C21",
    "C18",
    "C44",
-   "C52",
-   "C16",
    "C31",
    "C42",
-   "C51"
+   "C51",
+   "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-19 15:12",
+  "calculado": "2026-12-19 16:12",
   "notas": [
-   {
-    "corte": "V01",
-    "titulo": "Em uma hora dava para ganhar 5 mil",
-    "nota": 4.72,
-    "views": 381,
-    "semana": "2026-S51"
-   },
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 4.54,
+    "nota": 5.22,
     "views": 1266,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V01",
+    "titulo": "Em uma hora dava para ganhar 5 mil",
+    "nota": 4.78,
+    "views": 387,
     "semana": "2026-S51"
    },
    {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 3.78,
+    "nota": 4.03,
     "views": 1022,
     "semana": "2026-S51"
    },
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.57,
+    "nota": 3.81,
     "views": 480,
     "semana": "2026-S51"
    },
@@ -3165,18 +3216,18 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "C60",
+    "titulo": "Ele ficou milionário vendendo pipa",
+    "nota": 3.45,
+    "views": 858,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 3.16,
     "views": 1557,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "C60",
-    "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 3.12,
-    "views": 853,
-    "semana": "2026-S51"
    },
    {
     "corte": "C14",
@@ -3207,6 +3258,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.99,
+    "views": 337,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.96,
@@ -3235,10 +3293,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.72,
-    "views": 337,
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.56,
+    "views": 500,
     "semana": "2026-S51"
    },
    {
@@ -3249,13 +3307,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.45,
-    "views": 516,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.45,
@@ -3263,11 +3314,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.38,
-    "views": 500,
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.45,
+    "views": 341,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.45,
+    "views": 516,
+    "semana": "2026-S48"
    },
    {
     "corte": "C21",
@@ -3298,10 +3356,24 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.26,
-    "views": 338,
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.17,
+    "views": 256,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 1.14,
+    "views": 357,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C51",
+    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "nota": 1.1,
+    "views": 273,
     "semana": "2026-S51"
    },
    {
@@ -3312,25 +3384,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 1.03,
-    "views": 256,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.03,
-    "views": 357,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C51",
-    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
-    "views": 273,
-    "semana": "2026-S51"
+    "views": 261,
+    "semana": "2026-S48"
    },
    {
     "corte": "C03",
@@ -3340,18 +3398,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C17",
     "titulo": "Quer escrever um livro? Comece pelo palco",
     "nota": 0.97,
     "views": 374,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
+    "nota": 0.86,
+    "views": 152,
+    "semana": "2026-S51"
    },
    {
     "corte": "C06",
@@ -3363,15 +3421,15 @@
    {
     "corte": "C53",
     "titulo": "Aqueles cursos que você nunca abriu",
-    "nota": 0.78,
-    "views": 135,
+    "nota": 0.79,
+    "views": 136,
     "semana": "2026-S51"
    },
    {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.76,
-    "views": 152,
+    "corte": "D01",
+    "titulo": "Da depressão e falência ao palco para mil pessoas",
+    "nota": 0.79,
+    "views": 128,
     "semana": "2026-S51"
    },
    {
@@ -3400,13 +3458,6 @@
     "titulo": "Palestra de graça atrapalha",
     "nota": 0.73,
     "views": 247,
-    "semana": "2026-S50"
-   },
-   {
-    "corte": "C19",
-    "titulo": "O maior inimigo está na sua cabeça",
-    "nota": 0.7,
-    "views": 333,
     "semana": "2026-S50"
    }
   ]
