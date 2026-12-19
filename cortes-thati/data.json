@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:11:50Z",
+ "atualizado": "2026-12-19T15:11:15Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -261,18 +261,18 @@
    "yt_views": 106
   },
   {
-   "post": "C16",
-   "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 68,
-   "tt_views": 119,
-   "yt_views": 98
-  },
-  {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 32,
    "tt_views": 169,
    "yt_views": 84
+  },
+  {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 68,
+   "tt_views": 119,
+   "yt_views": 98
   },
   {
    "post": "C06",
@@ -366,18 +366,18 @@
    "yt_views": 32
   },
   {
-   "post": "D01",
-   "titulo": "Da depressão e falência ao palco para mil pessoas",
-   "ig_views": 11,
-   "tt_views": 105,
-   "yt_views": 6
-  },
-  {
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
    "tt_views": 112,
    "yt_views": 0
+  },
+  {
+   "post": "D01",
+   "titulo": "Da depressão e falência ao palco para mil pessoas",
+   "ig_views": 11,
+   "tt_views": 105,
+   "yt_views": 6
   },
   {
    "post": "V03",
@@ -3096,7 +3096,7 @@
    "C51"
   ],
   "longo": "L04",
-  "calculado": "2026-12-19 11:12",
+  "calculado": "2026-12-19 12:11",
   "notas": [
    {
     "corte": "V01",
@@ -3295,18 +3295,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C51",
     "titulo": "A pandemia cancelou todas as minhas palestras",
     "nota": 1.02,
     "views": 273,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C02",
@@ -3344,13 +3344,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "D03",
-    "titulo": "D03",
-    "nota": 0.74,
-    "views": 242,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C35",
     "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
@@ -3362,6 +3355,13 @@
     "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
     "views": 286,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "D03",
+    "titulo": "D03",
+    "nota": 0.74,
+    "views": 242,
     "semana": "2026-S49"
    },
    {
