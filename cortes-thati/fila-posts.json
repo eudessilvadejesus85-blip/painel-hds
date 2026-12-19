@@ -260,15 +260,23 @@
     {
       "id": "V02",
       "quando": "2026-12-18T18:00",
-      "ig": "media_id 18118337699579270 (link ainda não saiu no Windsor)",
+      "ig": "https://www.instagram.com/reel/DhGra3TsfDt/",
       "yt": "https://www.youtube.com/watch?v=Lq6NoXcuxt0",
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
       "tt_buffer": "6b21cf7371a67a0ed8d6edc0",
       "capa": true
+    },
+    {
+      "id": "V03",
+      "quando": "2026-12-19T06:00",
+      "ig": "https://www.instagram.com/reel/DhH-2U9OzOW/",
+      "yt": "https://www.youtube.com/watch?v=-XJhvJcLbrk",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
+      "tt_buffer": "6b23210755ab2eb5f02a7543",
+      "capa": true
     }
   ],
   "proximos": [
-    "V03",
     "V04",
     "V05",
     "V07",
@@ -551,6 +559,11 @@
     "V02": {
       "video": "Lq6NoXcuxt0",
       "quando": "2026-12-18T18:06-03:00",
+      "com_trilha": true
+    },
+    "V03": {
+      "video": "-XJhvJcLbrk",
+      "quando": "2026-12-19T06:16-03:00",
       "com_trilha": true
     }
   },
