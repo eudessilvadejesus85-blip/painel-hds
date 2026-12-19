@@ -65,6 +65,22 @@
    "buffer_post": "6b25742481f4f96425dccb86",
    "capa": false,
    "obs": "DUPLICADO: duas execuções do agendamento rodaram ao mesmo tempo; não apagado (regra). Eudes decide se remove um dos dois no TikTok 2."
+  },
+  {
+   "corte": "C15",
+   "rede": "Instagram",
+   "quando": "2026-12-19 08:4x",
+   "media_id": "17923102155496136",
+   "capa": true,
+   "obs": "postado pela rotina nova (trig_01Qz5aW8Nw3q83QURjAhXQeR); horário exato não informado"
+  },
+  {
+   "corte": "C15",
+   "rede": "TikTok",
+   "quando": "2026-12-19 08:52",
+   "buffer_post": "6b26701b4d1fecd24aa9654b",
+   "capa": true,
+   "capa_ms": 9100
   }
  ],
  "agendados_yt": [
@@ -858,5 +874,9 @@
   "C17": 37600,
   "C42": 11400,
   "C31": 33400
+ },
+ "trava": {
+  "dia": "2026-12-19",
+  "corte": "C15"
  }
 }
