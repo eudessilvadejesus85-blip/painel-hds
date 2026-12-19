@@ -821,5 +821,27 @@
   "C10": "plano aberto com faixa borrada/plateia",
   "C11": "plano aberto com faixa borrada/plateia"
  },
- "proximo_yt": null
+ "proximo_yt": null,
+ "capa_tiktok_ms": {
+  "C48": 12300,
+  "C15": 9100,
+  "C50": 18900,
+  "C13": 45000,
+  "C47": 41000,
+  "C14": 6900,
+  "C12": 23200,
+  "C26": 1700,
+  "C28": 36800,
+  "C38": 32300,
+  "C30": 34300,
+  "C21": 23200,
+  "C18": 8700,
+  "C44": 40600,
+  "C45": 19500,
+  "C52": 24000,
+  "C16": 21300,
+  "C17": 37600,
+  "C42": 11400,
+  "C31": 33400
+ }
 }
