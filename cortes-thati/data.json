@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T01:05:35Z",
+ "atualizado": "2026-12-19T02:05:55Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7784,
+   "visualizacoes": 7814,
    "curtidas": 190,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12415,
-   "curtidas": 262,
+   "visualizacoes": 12455,
+   "curtidas": 263,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
@@ -62,7 +62,7 @@
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 87,
    "tt_views": 125,
-   "yt_views": 1048
+   "yt_views": 1051
   },
   {
    "post": "C48",
@@ -82,8 +82,8 @@
    "post": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
    "ig_views": 62,
-   "tt_views": 92,
-   "yt_views": 652
+   "tt_views": 94,
+   "yt_views": 666
   },
   {
    "post": "C10",
@@ -236,7 +236,7 @@
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 9,
-   "tt_views": 158,
+   "tt_views": 161,
    "yt_views": 160
   },
   {
@@ -272,7 +272,14 @@
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
    "tt_views": 130,
-   "yt_views": 75
+   "yt_views": 76
+  },
+  {
+   "post": "V01",
+   "titulo": "Em uma hora dava para ganhar 5 mil",
+   "ig_views": 147,
+   "tt_views": 105,
+   "yt_views": 25
   },
   {
    "post": "C51",
@@ -280,13 +287,6 @@
    "ig_views": 30,
    "tt_views": 94,
    "yt_views": 149
-  },
-  {
-   "post": "V01",
-   "titulo": "Em uma hora dava para ganhar 5 mil",
-   "ig_views": 147,
-   "tt_views": 101,
-   "yt_views": 22
   },
   {
    "post": "C02",
@@ -355,7 +355,7 @@
    "post": "C53",
    "titulo": "Aqueles cursos que você nunca abriu",
    "ig_views": 19,
-   "tt_views": 83,
+   "tt_views": 84,
    "yt_views": 31
   },
   {
@@ -366,25 +366,25 @@
    "yt_views": 0
   },
   {
-   "post": "D01",
-   "titulo": "Da depressão e falência ao palco para mil pessoas",
-   "ig_views": 6,
-   "tt_views": 93,
-   "yt_views": 2
-  },
-  {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 0,
-   "tt_views": 74,
-   "yt_views": 26
+   "tt_views": 83,
+   "yt_views": 38
+  },
+  {
+   "post": "D01",
+   "titulo": "Da depressão e falência ao palco para mil pessoas",
+   "ig_views": 6,
+   "tt_views": 104,
+   "yt_views": 2
   },
   {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 47
+   "yt_views": 54
   },
   {
    "post": "L02",
@@ -434,7 +434,7 @@
    "texto": "Eu me sentia o chulé da barata | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Lq6NoXcuxt0",
    "capa": "thumbs/V02.jpg",
-   "views": 26,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -458,7 +458,7 @@
    "texto": "Eu me sentia o chulé da barata ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
    "capa": "thumbs/V02.jpg",
-   "views": 74,
+   "views": 83,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -494,7 +494,7 @@
    "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720660458121825543",
    "capa": "thumbs/D01.jpg",
-   "views": 93,
+   "views": 104,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -518,7 +518,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/27de_9N1Lbo",
    "capa": "thumbs/V01.jpg",
-   "views": 22,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -530,7 +530,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
    "capa": "thumbs/V01.jpg",
-   "views": 101,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -542,7 +542,7 @@
    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
-   "views": 652,
+   "views": 666,
    "curtidas": 23,
    "comentarios": 0,
    "compart": 0,
@@ -566,7 +566,7 @@
    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
    "capa": "thumbs/C60.jpg",
-   "views": 92,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -602,7 +602,7 @@
    "texto": "Aqueles cursos que você nunca abriu 📚 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720289585040952628",
    "capa": "thumbs/C53.jpg",
-   "views": 83,
+   "views": 84,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -650,7 +650,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 47,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -662,7 +662,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1048,
+   "views": 1051,
    "curtidas": 22,
    "comentarios": 0,
    "compart": 0,
@@ -722,7 +722,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 158,
+   "views": 161,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -879,7 +879,7 @@
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
    "views": 40,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2174,7 +2174,7 @@
    "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "thumbs/C06.jpg",
-   "views": 75,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2647,8 +2647,8 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23117,
-  "interacoes": 544,
+  "visualizacoes": 23187,
+  "interacoes": 545,
   "compartilhamentos": 8,
   "salvamentos": 8,
   "posts": 152
@@ -2873,7 +2873,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 47,
+      "views": 54,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -2959,8 +2959,8 @@
    "C28",
    "C38",
    "C30",
-   "C18",
    "C21",
+   "C18",
    "C45",
    "C44",
    "C52",
@@ -2968,7 +2968,7 @@
    "C42"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 22:05",
+  "calculado": "2026-12-18 23:05",
   "notas": [
    {
     "corte": "C55",
@@ -3104,17 +3104,17 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 378,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 378,
     "semana": "2026-S50"
    },
    {
@@ -3216,17 +3216,17 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C35",
-    "titulo": "Ninguém te contrata? Olha a sua bio",
-    "nota": 0.74,
-    "views": 285,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C34",
     "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
     "views": 286,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "nota": 0.74,
+    "views": 285,
     "semana": "2026-S49"
    },
    {
