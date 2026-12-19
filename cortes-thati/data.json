@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-19T15:11:15Z",
+ "atualizado": "2026-12-19T16:11:53Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3037,
+   "visualizacoes": 3042,
    "curtidas": 78,
    "comentarios": 1,
    "compartilhamentos": 4,
@@ -137,7 +137,7 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 144,
+   "ig_views": 145,
    "tt_views": 224,
    "yt_views": 112
   },
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 129,
+   "ig_views": 128,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -340,7 +340,7 @@
   {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
-   "ig_views": 17,
+   "ig_views": 19,
    "tt_views": 88,
    "yt_views": 60
   },
@@ -382,7 +382,7 @@
   {
    "post": "V03",
    "titulo": "Já palestrei até com blackout",
-   "ig_views": 0,
+   "ig_views": 3,
    "tt_views": 76,
    "yt_views": 2
   },
@@ -441,7 +441,7 @@
    "texto": "Já palestrei até com blackout",
    "link": "https://www.instagram.com/reel/DhH-2U9OzOW/",
    "capa": "thumbs/V03.jpg",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -489,7 +489,7 @@
    "texto": "Eu me sentia o chulé da barata",
    "link": "https://www.instagram.com/reel/DhGra3TsfDt/",
    "capa": "thumbs/V02.jpg",
-   "views": 17,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -981,7 +981,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 144,
+   "views": 145,
    "curtidas": 3,
    "comentarios": 1,
    "compart": 0,
@@ -2133,7 +2133,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 129,
+   "views": 128,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2696,7 +2696,7 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23559,
+  "visualizacoes": 23564,
   "interacoes": 554,
   "compartilhamentos": 9,
   "salvamentos": 9,
@@ -2785,7 +2785,7 @@
     "rede": "Instagram",
     "corte": "C48",
     "quando": "2026-12-18 14:58",
-    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento.",
+    "texto": "R$ 1 milhão por ano. Não é gasto, é investimento. 📈",
     "link": "https://www.instagram.com/reel/DhGV68XPHk3/",
     "capa": "thumbs/C48.jpg",
     "views": 0,
@@ -3091,12 +3091,12 @@
    "C44",
    "C52",
    "C16",
-   "C42",
    "C31",
+   "C42",
    "C51"
   ],
   "longo": "L04",
-  "calculado": "2026-12-19 12:11",
+  "calculado": "2026-12-19 13:11",
   "notas": [
    {
     "corte": "V01",
@@ -3281,13 +3281,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.03,
-    "views": 357,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
     "nota": 1.03,
@@ -3295,11 +3288,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C51",
-    "titulo": "A pandemia cancelou todas as minhas palestras",
-    "nota": 1.02,
-    "views": 273,
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 1.03,
+    "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.02,
+    "views": 261,
+    "semana": "2026-S48"
    },
    {
     "corte": "C03",
@@ -3309,11 +3309,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
+    "corte": "C51",
+    "titulo": "A pandemia cancelou todas as minhas palestras",
     "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
+    "views": 273,
+    "semana": "2026-S51"
    },
    {
     "corte": "C17",
@@ -3344,17 +3344,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C35",
-    "titulo": "Ninguém te contrata? Olha a sua bio",
-    "nota": 0.74,
-    "views": 285,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C34",
     "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
     "views": 286,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "nota": 0.74,
+    "views": 285,
     "semana": "2026-S49"
    },
    {
