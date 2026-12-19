@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-19T02:05:55Z",
+ "atualizado": "2026-12-19T10:12:00Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 2918,
-   "curtidas": 73,
+   "visualizacoes": 3037,
+   "curtidas": 78,
    "comentarios": 1,
-   "compartilhamentos": 3,
-   "salvamentos": 3,
-   "posts": 49
+   "compartilhamentos": 4,
+   "salvamentos": 4,
+   "posts": 50
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 7814,
-   "curtidas": 190,
+   "visualizacoes": 7918,
+   "curtidas": 192,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
-   "posts": 50
+   "posts": 51
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12455,
+   "visualizacoes": 12537,
    "curtidas": 263,
    "comentarios": 2,
    "compartilhamentos": 5,
    "salvamentos": null,
-   "posts": 53
+   "posts": 54
   }
  ],
  "cortes": [
@@ -62,7 +62,7 @@
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 87,
    "tt_views": 125,
-   "yt_views": 1051
+   "yt_views": 1054
   },
   {
    "post": "C48",
@@ -76,14 +76,14 @@
    "titulo": "Sua pior fase pode virar sua melhor palestra",
    "ig_views": 118,
    "tt_views": 149,
-   "yt_views": 615
+   "yt_views": 616
   },
   {
    "post": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
-   "ig_views": 62,
-   "tt_views": 94,
-   "yt_views": 666
+   "ig_views": 63,
+   "tt_views": 99,
+   "yt_views": 691
   },
   {
    "post": "C10",
@@ -91,6 +91,13 @@
    "ig_views": 113,
    "tt_views": 203,
    "yt_views": 426
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 98,
+   "tt_views": 303,
+   "yt_views": 320
   },
   {
    "post": "C14",
@@ -107,16 +114,9 @@
    "yt_views": 314
   },
   {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 98,
-   "tt_views": 249,
-   "yt_views": 320
-  },
-  {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 63,
+   "ig_views": 65,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -172,7 +172,7 @@
   {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 51,
+   "ig_views": 53,
    "tt_views": 160,
    "yt_views": 210
   },
@@ -193,9 +193,16 @@
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 2,
+   "ig_views": 3,
    "tt_views": 175,
    "yt_views": 198
+  },
+  {
+   "post": "V01",
+   "titulo": "Em uma hora dava para ganhar 5 mil",
+   "ig_views": 233,
+   "tt_views": 115,
+   "yt_views": 28
   },
   {
    "post": "C17",
@@ -207,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 124,
+   "ig_views": 129,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -223,7 +230,14 @@
    "titulo": "Nem Jesus agradou todo mundo",
    "ig_views": 41,
    "tt_views": 218,
-   "yt_views": 77
+   "yt_views": 78
+  },
+  {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 9,
+   "tt_views": 167,
+   "yt_views": 160
   },
   {
    "post": "C19",
@@ -231,13 +245,6 @@
    "ig_views": 44,
    "tt_views": 286,
    "yt_views": 3
-  },
-  {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 9,
-   "tt_views": 161,
-   "yt_views": 160
   },
   {
    "post": "D12",
@@ -275,13 +282,6 @@
    "yt_views": 76
   },
   {
-   "post": "V01",
-   "titulo": "Em uma hora dava para ganhar 5 mil",
-   "ig_views": 147,
-   "tt_views": 105,
-   "yt_views": 25
-  },
-  {
    "post": "C51",
    "titulo": "A pandemia cancelou todas as minhas palestras",
    "ig_views": 30,
@@ -300,14 +300,14 @@
    "titulo": "15 anos com a mesma palestra",
    "ig_views": 15,
    "tt_views": 93,
-   "yt_views": 141
+   "yt_views": 148
   },
   {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
    "tt_views": 133,
-   "yt_views": 99
+   "yt_views": 100
   },
   {
    "post": "D03",
@@ -328,7 +328,7 @@
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
-   "yt_views": 57
+   "yt_views": 58
   },
   {
    "post": "D11",
@@ -336,6 +336,13 @@
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 3
+  },
+  {
+   "post": "V02",
+   "titulo": "Eu me sentia o chulé da barata",
+   "ig_views": 17,
+   "tt_views": 86,
+   "yt_views": 59
   },
   {
    "post": "C43",
@@ -356,7 +363,7 @@
    "titulo": "Aqueles cursos que você nunca abriu",
    "ig_views": 19,
    "tt_views": 84,
-   "yt_views": 31
+   "yt_views": 32
   },
   {
    "post": "D07",
@@ -366,32 +373,25 @@
    "yt_views": 0
   },
   {
-   "post": "V02",
-   "titulo": "Eu me sentia o chulé da barata",
-   "ig_views": 0,
-   "tt_views": 83,
-   "yt_views": 38
-  },
-  {
    "post": "D01",
    "titulo": "Da depressão e falência ao palco para mil pessoas",
-   "ig_views": 6,
+   "ig_views": 11,
    "tt_views": 104,
-   "yt_views": 2
+   "yt_views": 5
   },
   {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 54
+   "yt_views": 63
   },
   {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 40
+   "yt_views": 41
   },
   {
    "post": "L01",
@@ -399,6 +399,13 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 35
+  },
+  {
+   "post": "V03",
+   "titulo": "Já palestrei até com blackout",
+   "ig_views": 0,
+   "tt_views": 26,
+   "yt_views": 0
   },
   {
    "post": "teste-01",
@@ -412,17 +419,53 @@
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 0
+   "yt_views": 5
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-19 06:16",
+   "texto": "Já palestrei até com blackout | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/-XJhvJcLbrk",
+   "capa": "thumbs/V03.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-19 06:15",
+   "texto": "Já palestrei até com blackout",
+   "link": "https://www.instagram.com/reel/DhH-2U9OzOW/",
+   "capa": "thumbs/V03.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-19 06:02",
+   "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
+   "capa": "thumbs/V03.jpg",
+   "views": 26,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -434,7 +477,7 @@
    "texto": "Eu me sentia o chulé da barata | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Lq6NoXcuxt0",
    "capa": "thumbs/V02.jpg",
-   "views": 38,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -446,8 +489,8 @@
    "texto": "Eu me sentia o chulé da barata",
    "link": "https://www.instagram.com/reel/DhGra3TsfDt/",
    "capa": "thumbs/V02.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 17,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -458,7 +501,7 @@
    "texto": "Eu me sentia o chulé da barata ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
    "capa": "thumbs/V02.jpg",
-   "views": 83,
+   "views": 86,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -470,7 +513,7 @@
    "texto": "Da depressão e falência ao palco para mil pessoas | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Bj_DdhJH3lE",
    "capa": "thumbs/D01.jpg",
-   "views": 2,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -482,7 +525,7 @@
    "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 O depoimento de Rosana Kelly.",
    "link": "https://www.instagram.com/reel/DhGCOjyBD4F/",
    "capa": "thumbs/D01.jpg",
-   "views": 6,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -506,11 +549,11 @@
    "texto": "Em uma hora dava para ganhar 5 mil",
    "link": "https://www.instagram.com/reel/DhFY_dJp0Yq/",
    "capa": "thumbs/V01.jpg",
-   "views": 147,
-   "curtidas": 1,
+   "views": 233,
+   "curtidas": 4,
    "comentarios": 0,
-   "compart": 1,
-   "salvos": 0
+   "compart": 2,
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -518,7 +561,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/27de_9N1Lbo",
    "capa": "thumbs/V01.jpg",
-   "views": 25,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -530,7 +573,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
    "capa": "thumbs/V01.jpg",
-   "views": 105,
+   "views": 115,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -542,7 +585,7 @@
    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
-   "views": 666,
+   "views": 691,
    "curtidas": 23,
    "comentarios": 0,
    "compart": 0,
@@ -554,8 +597,8 @@
    "texto": "Ele vende pipa. Sim, pipa. E fatura milhões com palestras. 🪁",
    "link": "https://www.instagram.com/reel/DhEHd43ReoH/",
    "capa": "thumbs/C60.jpg",
-   "views": 62,
-   "curtidas": 1,
+   "views": 63,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -566,7 +609,7 @@
    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
    "capa": "thumbs/C60.jpg",
-   "views": 94,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -578,7 +621,7 @@
    "texto": "Transforme cursos em dinheiro | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/HqdG6TUHDXY",
    "capa": "thumbs/C53.jpg",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -650,7 +693,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 54,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -662,7 +705,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1051,
+   "views": 1054,
    "curtidas": 22,
    "comentarios": 0,
    "compart": 0,
@@ -722,7 +765,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 161,
+   "views": 167,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -854,7 +897,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 141,
+   "views": 148,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -878,7 +921,7 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 40,
+   "views": 41,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -890,7 +933,7 @@
    "texto": "Você não vai agradar todo mundo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mJSqck-PseI",
    "capa": "thumbs/C28.jpg",
-   "views": 77,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1022,8 +1065,8 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
    "capa": "thumbs/C37.jpg",
-   "views": 249,
-   "curtidas": 11,
+   "views": 303,
+   "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1322,7 +1365,7 @@
    "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
-   "views": 99,
+   "views": 100,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1514,7 +1557,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 63,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1658,7 +1701,7 @@
    "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
-   "views": 615,
+   "views": 616,
    "curtidas": 15,
    "comentarios": 0,
    "compart": 0,
@@ -1910,7 +1953,7 @@
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
    "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
    "capa": "thumbs/C03.jpg",
-   "views": 51,
+   "views": 53,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1958,7 +2001,7 @@
    "texto": "Como saber se a sua palestra tem pegada comercial? A Thati ensina o teste. ✅",
    "link": "https://www.instagram.com/reel/DgdfaUpBysp/",
    "capa": "thumbs/C33.jpg",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2090,7 +2133,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 124,
+   "views": 129,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2162,7 +2205,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 57,
+   "views": 58,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2340,6 +2383,12 @@
   },
   {
    "data": "2026-12-18",
+   "instagram": 25,
+   "tiktok": 16,
+   "youtube": 36
+  },
+  {
+   "data": "2026-12-19",
    "instagram": 25,
    "tiktok": 16,
    "youtube": 36
@@ -2647,11 +2696,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23187,
-  "interacoes": 545,
-  "compartilhamentos": 8,
-  "salvamentos": 8,
-  "posts": 152
+  "visualizacoes": 23492,
+  "interacoes": 554,
+  "compartilhamentos": 9,
+  "salvamentos": 9,
+  "posts": 155
  },
  "canal2": {
   "canais": [
@@ -2684,7 +2733,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 2,
-    "visualizacoes": 0,
+    "visualizacoes": 2,
     "curtidas": 0,
     "comentarios": 0,
     "compartilhamentos": null,
@@ -2765,7 +2814,7 @@
     "texto": "Sua pior fase pode virar sua melhor palestra | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/793LA0R6ZyY",
     "capa": "thumbs/C12.jpg",
-    "views": 0,
+    "views": 2,
     "curtidas": 0,
     "comentarios": 0,
     "compart": null,
@@ -2791,11 +2840,17 @@
     "instagram": 1,
     "tiktok": 0,
     "youtube": 2
+   },
+   {
+    "data": "2026-12-19",
+    "instagram": 1,
+    "tiktok": 0,
+    "youtube": 2
    }
   ],
   "totais": {
    "seguidores": 3,
-   "visualizacoes": 0,
+   "visualizacoes": 2,
    "posts": 7
   }
  },
@@ -2873,7 +2928,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 54,
+      "views": 63,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -2899,7 +2954,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-06 05:07",
-      "views": 615,
+      "views": 616,
       "curtidas": 15,
       "comentarios": 0,
       "compart": 0,
@@ -2908,7 +2963,7 @@
      },
      "c2": {
       "quando": "2026-12-17 18:30",
-      "views": 0,
+      "views": 2,
       "curtidas": 0,
       "comentarios": 0,
       "compart": null,
@@ -2946,7 +3001,7 @@
   }
  ],
  "canal2_fila": {
-  "proximo": "C55",
+  "proximo": "C15",
   "gaveta": [
    "C55",
    "C13",
@@ -2959,28 +3014,27 @@
    "C28",
    "C38",
    "C30",
-   "C21",
    "C18",
-   "C45",
+   "C21",
    "C44",
+   "C45",
    "C52",
-   "C16",
-   "C42"
+   "C16"
   ],
   "longo": "L02",
-  "calculado": "2026-12-18 23:05",
+  "calculado": "2026-12-19 07:12",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
     "nota": 4.14,
-    "views": 1260,
+    "views": 1263,
     "semana": "2026-S51"
    },
    {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 3.63,
+    "nota": 3.61,
     "views": 1022,
     "semana": "2026-S51"
    },
@@ -2994,7 +3048,7 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.4,
+    "nota": 3.38,
     "views": 480,
     "semana": "2026-S51"
    },
@@ -3008,15 +3062,15 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 2.73,
-    "views": 806,
+    "nota": 2.75,
+    "views": 822,
     "semana": "2026-S51"
    },
    {
     "corte": "V01",
     "titulo": "Em uma hora dava para ganhar 5 mil",
     "nota": 2.55,
-    "views": 270,
+    "views": 277,
     "semana": "2026-S51"
    },
    {
@@ -3078,7 +3132,7 @@
    {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.61,
+    "nota": 1.59,
     "views": 336,
     "semana": "2026-S51"
    },
@@ -3104,13 +3158,6 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
@@ -3118,11 +3165,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.34,
-    "views": 500,
-    "semana": "2026-S51"
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
+    "semana": "2026-S50"
    },
    {
     "corte": "C44",
@@ -3130,6 +3177,13 @@
     "nota": 1.33,
     "views": 392,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.32,
+    "views": 500,
+    "semana": "2026-S51"
    },
    {
     "corte": "C04",
@@ -3141,8 +3195,8 @@
    {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.17,
-    "views": 327,
+    "nota": 1.16,
+    "views": 330,
     "semana": "2026-S51"
    },
    {
@@ -3153,13 +3207,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 421,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
@@ -3167,17 +3214,17 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.0,
-    "views": 357,
-    "semana": "2026-S51"
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 421,
+    "semana": "2026-S49"
    },
    {
-    "corte": "C51",
-    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
     "nota": 0.98,
-    "views": 273,
+    "views": 357,
     "semana": "2026-S51"
    },
    {
@@ -3188,9 +3235,16 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "C51",
+    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "nota": 0.97,
+    "views": 273,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
-    "nota": 0.96,
+    "nota": 0.95,
     "views": 249,
     "semana": "2026-S51"
    },
@@ -3198,14 +3252,14 @@
     "corte": "C06",
     "titulo": "O médico que não pode fazer propaganda",
     "nota": 0.79,
-    "views": 281,
+    "views": 282,
     "semana": "2026-S48"
    },
    {
     "corte": "C53",
     "titulo": "Aqueles cursos que você nunca abriu",
-    "nota": 0.78,
-    "views": 133,
+    "nota": 0.77,
+    "views": 134,
     "semana": "2026-S51"
    },
    {
@@ -3239,7 +3293,7 @@
    {
     "corte": "C43",
     "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.72,
+    "nota": 0.71,
     "views": 152,
     "semana": "2026-S51"
    },
