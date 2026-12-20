@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-20T14:05:59Z",
+ "atualizado": "2026-12-20T15:06:11Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3176,
+   "visualizacoes": 3178,
    "curtidas": 83,
    "comentarios": 1,
    "compartilhamentos": 4,
@@ -16,19 +16,19 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 8338,
+   "visualizacoes": 8339,
    "curtidas": 200,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
-   "posts": 54
+   "posts": 55
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12749,
-   "curtidas": 266,
+   "visualizacoes": 12751,
+   "curtidas": 267,
    "comentarios": 2,
    "compartilhamentos": 7,
    "salvamentos": null,
@@ -144,7 +144,7 @@
   {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 193,
+   "ig_views": 194,
    "tt_views": 150,
    "yt_views": 115
   },
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 128,
+   "ig_views": 129,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -229,7 +229,7 @@
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 9,
-   "tt_views": 187,
+   "tt_views": 186,
    "yt_views": 160
   },
   {
@@ -327,8 +327,8 @@
    "post": "V04",
    "titulo": "Deu branco no palco? Ria de si mesmo",
    "ig_views": 32,
-   "tt_views": 101,
-   "yt_views": 72
+   "tt_views": 102,
+   "yt_views": 74
   },
   {
    "post": "C01",
@@ -394,18 +394,18 @@
    "yt_views": 0
   },
   {
+   "post": "V05",
+   "titulo": "O antídoto para se sentir incapaz",
+   "ig_views": 15,
+   "tt_views": 91,
+   "yt_views": 0
+  },
+  {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 7,
    "tt_views": 93,
    "yt_views": 5
-  },
-  {
-   "post": "V05",
-   "titulo": "O antídoto para se sentir incapaz",
-   "ig_views": 15,
-   "tt_views": 90,
-   "yt_views": 0
   },
   {
    "post": "L03",
@@ -441,9 +441,28 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "D17",
+   "titulo": "Cirurgião, de terno, no palco da Tathi",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-20 12:04",
+   "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
+   "capa": "thumbs/D17.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-20 06:07",
@@ -474,7 +493,7 @@
    "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
    "capa": "thumbs/V05.jpg",
-   "views": 90,
+   "views": 91,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -486,7 +505,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vbiEgbecA_M",
    "capa": "thumbs/V04.jpg",
-   "views": 72,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -510,7 +529,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 101,
+   "views": 102,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -894,7 +913,7 @@
    "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
    "capa": "thumbs/C52.jpg",
-   "views": 187,
+   "views": 186,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1314,7 +1333,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 193,
+   "views": 194,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2262,7 +2281,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 128,
+   "views": 129,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2323,7 +2342,7 @@
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
    "views": 395,
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2831,11 +2850,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 24263,
-  "interacoes": 572,
+  "visualizacoes": 24268,
+  "interacoes": 573,
   "compartilhamentos": 11,
   "salvamentos": 9,
-  "posts": 164
+  "posts": 165
  },
  "canal2": {
   "canais": [
@@ -3344,12 +3363,13 @@
    "C42",
    "C21",
    "C18",
-   "C51",
    "C44",
-   "C16"
+   "C51",
+   "C16",
+   "D01"
   ],
   "longo": "L04",
-  "calculado": "2026-12-20 11:06",
+  "calculado": "2026-12-20 12:06",
   "notas": [
    {
     "corte": "C55",
@@ -3488,7 +3508,7 @@
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
-    "views": 459,
+    "views": 458,
     "semana": "2026-S50"
    },
    {
@@ -3534,13 +3554,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C51",
-    "titulo": "A pandemia cancelou todas as minhas palestras",
-    "nota": 1.32,
-    "views": 274,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
@@ -3548,10 +3561,17 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C51",
+    "titulo": "A pandemia cancelou todas as minhas palestras",
+    "nota": 1.32,
+    "views": 274,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.31,
-    "views": 369,
+    "nota": 1.3,
+    "views": 368,
     "semana": "2026-S48"
    },
    {
@@ -3569,6 +3589,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "D01",
     "titulo": "Da depressão e falência ao palco para mil pessoas",
     "nota": 1.02,
@@ -3583,11 +3610,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
+    "corte": "V05",
+    "titulo": "O antídoto para se sentir incapaz",
+    "nota": 0.99,
+    "views": 105,
+    "semana": "2026-S51"
    },
    {
     "corte": "C43",
@@ -3604,13 +3631,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V05",
-    "titulo": "O antídoto para se sentir incapaz",
-    "nota": 0.82,
-    "views": 75,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C53",
     "titulo": "Aqueles cursos que você nunca abriu",
     "nota": 0.82,
@@ -3625,10 +3645,10 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C34",
-    "titulo": "Pobreza não é sobre dinheiro",
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
-    "views": 286,
+    "views": 285,
     "semana": "2026-S49"
    }
   ]
