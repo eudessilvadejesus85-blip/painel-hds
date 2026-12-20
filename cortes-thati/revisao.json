@@ -44,11 +44,16 @@
       "pausas": []
     },
     "D21": {
-      "data": "2026-12-19",
-      "resultado": "problema",
-      "obs": "começa respondendo a entrevistadora (\"Sim, a gente não ensina…\")",
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "arquivo novo (20/12): agora começa forte em \"A gente não ensina só o que a gente sabe, a gente ensina o que a gente é\"; sem voz da entrevistadora no texto; fim fecha",
       "ruido_db": "-inf",
-      "pausas": []
+      "pausas": [
+        [
+          9.4,
+          1.1
+        ]
+      ]
     },
     "D22": {
       "data": "2026-12-19",
@@ -58,10 +63,10 @@
       "pausas": []
     },
     "L05": {
-      "data": "2026-12-19",
+      "data": "2026-12-20",
       "resultado": "ok",
-      "obs": "arquivo novo (anti-zumbido) revisado: começo forte, contexto ok, ruído -44 dB; arquivo com 100,3 MB (no limite)",
-      "ruido_db": "-44.319232",
+      "obs": "arquivo novo (95 MB, abaixo de 100 MB) revisado: começo forte, contexto ok, ruído -44 dB, sem pausa longa estranha",
+      "ruido_db": "-43.82449",
       "pausas": [
         [
           357.0,
@@ -73,11 +78,7 @@
         ],
         [
           487.8,
-          1.2
-        ],
-        [
-          556.2,
-          1.0
+          1.1
         ]
       ]
     },
@@ -259,9 +260,9 @@
       "pausas": []
     },
     "D19": {
-      "data": "2026-12-19",
+      "data": "2026-12-20",
       "resultado": "problema",
-      "obs": "emenda corta a fala no começo (\"...P.O., as quatro aulas...\") e começa pela apresentação",
+      "obs": "arquivo novo (20/12) ainda começa pela apresentação com a primeira palavra cortada (\"...sucessa, tenho 13 anos\") e tem salto na fala (\"...Bom Comércio, P.O., as quatro aulas\"); sem gancho",
       "ruido_db": "-inf",
       "pausas": []
     },
