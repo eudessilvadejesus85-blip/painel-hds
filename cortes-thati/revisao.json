@@ -297,6 +297,97 @@
           7.8
         ]
       ]
+    },
+    "V45": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começa em \"Mas geralmente nas instituições de MBA\" (o \"Mas\" é leve); história completa até o método; ruído -43 dB (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-43.193160",
+      "pausas": []
+    },
+    "V47": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começo forte, contexto (Joel Jota) e fim ok; sem pausa longa (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-44.599966",
+      "pausas": []
+    },
+    "V49": {
+      "data": "2026-12-20",
+      "resultado": "problema",
+      "obs": "começo parece cortado no meio da frase (\"você chegar para palestrar e você ver os outros palestrantes...\") (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-51.257896",
+      "pausas": []
+    },
+    "V50": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok; fecha em \"estar em movimento extermina as travas\" (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-52.298769",
+      "pausas": []
+    },
+    "V51": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "fala, emendas e contexto ok (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-53.565856",
+      "pausas": []
+    },
+    "V52": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começa em \"Mas quantas pessoas falam assim\" (leve); história do crachá completa (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-52.734042",
+      "pausas": []
+    },
+    "V53": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "pausa de 1,5 s aos 0:51 é de efeito; contexto ok (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-51.325447",
+      "pausas": [
+        [
+          51.2,
+          1.5
+        ]
+      ]
+    },
+    "V54": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começo forte, contexto ok; pausas de 1 s (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-51.836333",
+      "pausas": [
+        [
+          22.5,
+          1.1
+        ],
+        [
+          29.8,
+          1.0
+        ]
+      ]
+    },
+    "V60": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começa em \"Mas eu sei que nunca é tarde para começar\" (leve); história do avô completa (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-44.340073",
+      "pausas": []
+    },
+    "V62": {
+      "data": "2026-12-20",
+      "resultado": "ok",
+      "obs": "começo forte, história completa, áudio limpo (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-60.000480",
+      "pausas": []
+    },
+    "V63": {
+      "data": "2026-12-20",
+      "resultado": "problema",
+      "obs": "começa em \"Eu apoiei ele no início\" sem dizer quem é \"ele\" (só depois aparece \"amor\"/pipa) (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "ruido_db": "-55.504536",
+      "pausas": []
     }
   }
 }
