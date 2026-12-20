@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-20T20:05:25Z",
+ "atualizado": "2026-12-20T21:05:35Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3251,
+   "visualizacoes": 3239,
    "curtidas": 85,
    "comentarios": 1,
    "compartilhamentos": 4,
@@ -16,18 +16,18 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 8445,
-   "curtidas": 202,
+   "visualizacoes": 8488,
+   "curtidas": 205,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 4,
-   "posts": 55
+   "salvamentos": 5,
+   "posts": 56
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12797,
+   "visualizacoes": 12782,
    "curtidas": 268,
    "comentarios": 2,
    "compartilhamentos": 7,
@@ -68,7 +68,7 @@
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 121,
-   "tt_views": 248,
+   "tt_views": 254,
    "yt_views": 674
   },
   {
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 131,
+   "ig_views": 129,
    "tt_views": 131,
    "yt_views": 110
   },
@@ -293,7 +293,7 @@
    "titulo": "15 anos com a mesma palestra",
    "ig_views": 15,
    "tt_views": 93,
-   "yt_views": 156
+   "yt_views": 155
   },
   {
    "post": "C02",
@@ -326,9 +326,16 @@
   {
    "post": "V04",
    "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 48,
-   "tt_views": 106,
-   "yt_views": 77
+   "ig_views": 47,
+   "tt_views": 111,
+   "yt_views": 74
+  },
+  {
+   "post": "V05",
+   "titulo": "O antídoto para se sentir incapaz",
+   "ig_views": 56,
+   "tt_views": 135,
+   "yt_views": 9
   },
   {
    "post": "C01",
@@ -343,13 +350,6 @@
    "ig_views": 20,
    "tt_views": 117,
    "yt_views": 59
-  },
-  {
-   "post": "V05",
-   "titulo": "O antídoto para se sentir incapaz",
-   "ig_views": 65,
-   "tt_views": 108,
-   "yt_views": 13
   },
   {
    "post": "D11",
@@ -377,7 +377,7 @@
    "titulo": "Da depressão e falência ao palco para mil pessoas",
    "ig_views": 13,
    "tt_views": 119,
-   "yt_views": 15
+   "yt_views": 11
   },
   {
    "post": "C53",
@@ -404,7 +404,7 @@
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 11,
-   "tt_views": 94,
+   "tt_views": 96,
    "yt_views": 5
   },
   {
@@ -418,15 +418,8 @@
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 76,
+   "tt_views": 79,
    "yt_views": 0
-  },
-  {
-   "post": "L01",
-   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 44
   },
   {
    "post": "L02",
@@ -436,11 +429,18 @@
    "yt_views": 43
   },
   {
+   "post": "L01",
+   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 42
+  },
+  {
    "post": "L04",
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 21
+   "yt_views": 20
   },
   {
    "post": "teste-01",
@@ -448,9 +448,28 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-20 18:02",
+   "texto": "O silêncio dos bons ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
+   "capa": "thumbs/V07.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-20 12:07",
@@ -481,8 +500,8 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 76,
-   "curtidas": 1,
+   "views": 79,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -493,7 +512,7 @@
    "texto": "O antídoto para se sentir incapaz | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/BqWpbooV7pg",
    "capa": "thumbs/V05.jpg",
-   "views": 13,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -505,7 +524,7 @@
    "texto": "O antídoto para se sentir incapaz",
    "link": "https://www.instagram.com/reel/DhKin20Nqmk/",
    "capa": "thumbs/V05.jpg",
-   "views": 65,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -517,8 +536,8 @@
    "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
    "capa": "thumbs/V05.jpg",
-   "views": 108,
-   "curtidas": 7,
+   "views": 135,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -529,7 +548,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vbiEgbecA_M",
    "capa": "thumbs/V04.jpg",
-   "views": 77,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -541,7 +560,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo",
    "link": "https://www.instagram.com/reel/DhJRS7Bhzuu/",
    "capa": "thumbs/V04.jpg",
-   "views": 48,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -553,8 +572,8 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 106,
-   "curtidas": 1,
+   "views": 111,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -589,7 +608,7 @@
    "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
    "capa": "thumbs/D15.jpg",
-   "views": 94,
+   "views": 96,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -637,7 +656,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 21,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -685,7 +704,7 @@
    "texto": "Da depressão e falência ao palco para mil pessoas | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Bj_DdhJH3lE",
    "capa": "thumbs/D01.jpg",
-   "views": 15,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -973,7 +992,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 248,
+   "views": 254,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1069,7 +1088,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 156,
+   "views": 155,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1409,7 +1428,7 @@
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -1477,7 +1496,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 44,
+   "views": 42,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 2,
@@ -2305,7 +2324,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 131,
+   "views": 129,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2874,11 +2893,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 24493,
-  "interacoes": 578,
+  "visualizacoes": 24509,
+  "interacoes": 582,
   "compartilhamentos": 11,
-  "salvamentos": 9,
-  "posts": 167
+  "salvamentos": 10,
+  "posts": 168
  },
  "canal2": {
   "canais": [
@@ -2914,7 +2933,7 @@
     "visualizacoes": 2,
     "curtidas": 0,
     "comentarios": 0,
-    "compartilhamentos": null,
+    "compartilhamentos": 0,
     "salvamentos": null,
     "posts": 6
    }
@@ -2956,7 +2975,7 @@
     "views": 0,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    },
    {
@@ -2969,7 +2988,7 @@
     "views": 0,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    },
    {
@@ -3008,7 +3027,7 @@
     "views": 0,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    },
    {
@@ -3047,7 +3066,7 @@
     "views": 0,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    },
    {
@@ -3073,7 +3092,7 @@
     "views": 2,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    },
    {
@@ -3086,7 +3105,7 @@
     "views": 0,
     "curtidas": 0,
     "comentarios": 0,
-    "compart": null,
+    "compart": 0,
     "salvos": null
    }
   ],
@@ -3182,7 +3201,7 @@
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtube.com/shorts/cTkIGdmxn5U"
      }
@@ -3248,7 +3267,7 @@
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtu.be/7oTM2GtFENY"
      }
@@ -3274,7 +3293,7 @@
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtube.com/shorts/zMFYMgr6bZg"
      }
@@ -3302,7 +3321,7 @@
     "TikTok": {
      "c1": {
       "quando": "2026-12-16 06:02",
-      "views": 248,
+      "views": 254,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -3340,7 +3359,7 @@
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtu.be/pCaPNPsUdN4"
      }
@@ -3366,7 +3385,7 @@
       "views": 2,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtube.com/shorts/793LA0R6ZyY"
      }
@@ -3392,7 +3411,7 @@
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
-      "compart": null,
+      "compart": 0,
       "salvos": null,
       "link": "https://youtube.com/shorts/hJK7UNyNLM4"
      }
@@ -3416,8 +3435,9 @@
    "C52",
    "C38",
    "C30",
-   "C31",
+   "V02",
    "C21",
+   "C31",
    "C18",
    "C44",
    "C42",
@@ -3425,7 +3445,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-20 17:05",
+  "calculado": "2026-12-20 18:05",
   "notas": [
    {
     "corte": "C55",
@@ -3512,18 +3532,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 742,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
     "nota": 1.95,
     "views": 339,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 742,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -3589,18 +3609,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 1.35,
-    "views": 264,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.35,
+    "views": 264,
+    "semana": "2026-S51"
    },
    {
     "corte": "C18",
@@ -3610,18 +3630,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 372,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 393,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 372,
+    "semana": "2026-S48"
    },
    {
     "corte": "C42",
@@ -3652,18 +3672,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "D01",
@@ -3701,10 +3721,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "D03",
-    "titulo": "D03",
+    "corte": "C34",
+    "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
-    "views": 243,
+    "views": 286,
     "semana": "2026-S49"
    }
   ]
