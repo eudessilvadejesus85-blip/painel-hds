@@ -81,6 +81,22 @@
    "buffer_post": "6b26701b4d1fecd24aa9654b",
    "capa": true,
    "capa_ms": 9100
+  },
+  {
+   "corte": "C50",
+   "rede": "Instagram",
+   "quando": "2026-12-20 08:51",
+   "media_id": "18037056560752485",
+   "capa": true,
+   "obs": "postado pela rotina v2; registro gravado pela tarefa do TikTok 2 porque a v2 não grava no repositório"
+  },
+  {
+   "corte": "C50",
+   "rede": "TikTok",
+   "quando": "2026-12-20 08:52",
+   "buffer_post": "6b27c198cdca2b4c2a7f95dd",
+   "capa": true,
+   "capa_ms": 18900
   }
  ],
  "agendados_yt": [
@@ -928,7 +944,7 @@
   "C31": 33400
  },
  "trava": {
-  "dia": "2026-12-19",
-  "corte": "C15"
+  "dia": "2026-12-20",
+  "corte": "C50"
  }
 }
