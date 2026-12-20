@@ -344,20 +344,6 @@
    "titulo": "83 anos e começando a palestrar"
   },
   {
-   "corte": "C15",
-   "nota": 1.89,
-   "views": 626,
-   "redes": {
-    "Instagram": 65,
-    "TikTok": 141,
-    "YouTube": 420
-   },
-   "no_ar": "2026-12-07 06:00",
-   "semana": "2026-S50",
-   "horas": 315,
-   "titulo": "A fama não vem antes. Ela vem depois"
-  },
-  {
    "corte": "C45",
    "nota": 1.89,
    "views": 501,
@@ -372,13 +358,27 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?"
   },
   {
+   "corte": "C15",
+   "nota": 1.89,
+   "views": 626,
+   "redes": {
+    "Instagram": 65,
+    "TikTok": 141,
+    "YouTube": 420
+   },
+   "no_ar": "2026-12-07 06:00",
+   "semana": "2026-S50",
+   "horas": 315,
+   "titulo": "A fama não vem antes. Ela vem depois"
+  },
+  {
    "corte": "C52",
    "nota": 1.86,
-   "views": 355,
+   "views": 356,
    "redes": {
     "YouTube": 160,
     "Instagram": 9,
-    "TikTok": 186
+    "TikTok": 187
    },
    "no_ar": "2026-12-16 12:06",
    "semana": "2026-S51",
@@ -402,9 +402,9 @@
   {
    "corte": "C38",
    "nota": 1.52,
-   "views": 459,
+   "views": 458,
    "redes": {
-    "Instagram": 194,
+    "Instagram": 193,
     "YouTube": 115,
     "TikTok": 150
    },
@@ -415,7 +415,7 @@
   },
   {
    "corte": "C08",
-   "nota": 1.51,
+   "nota": 1.46,
    "views": 521,
    "redes": {
     "Instagram": 7,
@@ -527,10 +527,10 @@
   },
   {
    "corte": "C04",
-   "nota": 1.31,
-   "views": 369,
+   "nota": 1.3,
+   "views": 368,
    "redes": {
-    "Instagram": 129,
+    "Instagram": 128,
     "TikTok": 130,
     "YouTube": 110
    },
@@ -542,9 +542,9 @@
   {
    "corte": "V04",
    "nota": 1.14,
-   "views": 207,
+   "views": 205,
    "redes": {
-    "YouTube": 74,
+    "YouTube": 72,
     "Instagram": 32,
     "TikTok": 101
    },
@@ -566,6 +566,20 @@
    "semana": "2026-S50",
    "horas": 303,
    "titulo": "Palestrei depois de uma celebridade"
+  },
+  {
+   "corte": "C03",
+   "nota": 1.02,
+   "views": 423,
+   "redes": {
+    "Instagram": 53,
+    "TikTok": 160,
+    "YouTube": 210
+   },
+   "no_ar": "2026-12-03 06:00",
+   "semana": "2026-S49",
+   "horas": 411,
+   "titulo": "Eu fiz o trabalho. Ela levou o emprego."
   },
   {
    "corte": "D01",
@@ -596,20 +610,6 @@
    "titulo": "Seu medo não é de fracassar"
   },
   {
-   "corte": "C03",
-   "nota": 1.02,
-   "views": 423,
-   "redes": {
-    "Instagram": 53,
-    "TikTok": 160,
-    "YouTube": 210
-   },
-   "no_ar": "2026-12-03 06:00",
-   "semana": "2026-S49",
-   "horas": 411,
-   "titulo": "Eu fiz o trabalho. Ela levou o emprego."
-  },
-  {
    "corte": "C43",
    "nota": 0.98,
    "views": 153,
@@ -636,6 +636,20 @@
    "semana": "2026-S49",
    "horas": 354,
    "titulo": "Quer escrever um livro? Comece pelo palco"
+  },
+  {
+   "corte": "V05",
+   "nota": 0.82,
+   "views": 75,
+   "redes": {
+    "YouTube": 0,
+    "Instagram": 15,
+    "TikTok": 60
+   },
+   "no_ar": "2026-12-20 06:01",
+   "semana": "2026-S51",
+   "horas": 3,
+   "titulo": "O antídoto para se sentir incapaz"
   },
   {
    "corte": "C53",
@@ -680,20 +694,6 @@
    "titulo": "D03"
   },
   {
-   "corte": "C35",
-   "nota": 0.74,
-   "views": 285,
-   "redes": {
-    "Instagram": 32,
-    "TikTok": 169,
-    "YouTube": 84
-   },
-   "no_ar": "2026-12-02 12:00",
-   "semana": "2026-S49",
-   "horas": 429,
-   "titulo": "Ninguém te contrata? Olha a sua bio"
-  },
-  {
    "corte": "C34",
    "nota": 0.74,
    "views": 286,
@@ -706,6 +706,20 @@
    "semana": "2026-S49",
    "horas": 435,
    "titulo": "Pobreza não é sobre dinheiro"
+  },
+  {
+   "corte": "C35",
+   "nota": 0.74,
+   "views": 285,
+   "redes": {
+    "Instagram": 32,
+    "TikTok": 169,
+    "YouTube": 84
+   },
+   "no_ar": "2026-12-02 12:00",
+   "semana": "2026-S49",
+   "horas": 429,
+   "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
    "corte": "C20",
@@ -736,20 +750,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C33",
-   "nota": 0.69,
-   "views": 376,
-   "redes": {
-    "Instagram": 3,
-    "TikTok": 175,
-    "YouTube": 198
-   },
-   "no_ar": "2026-12-02 18:00",
-   "semana": "2026-S49",
-   "horas": 423,
-   "titulo": "Sua palestra vende? Faça esse teste"
-  },
-  {
    "corte": "C07",
    "nota": 0.69,
    "views": 196,
@@ -764,18 +764,18 @@
    "titulo": "O bilionário que quer palestrar de graça"
   },
   {
-   "corte": "V03",
-   "nota": 0.59,
-   "views": 129,
+   "corte": "C33",
+   "nota": 0.69,
+   "views": 376,
    "redes": {
-    "YouTube": 18,
-    "Instagram": 18,
-    "TikTok": 93
+    "Instagram": 3,
+    "TikTok": 175,
+    "YouTube": 198
    },
-   "no_ar": "2026-12-19 06:02",
-   "semana": "2026-S51",
-   "horas": 27,
-   "titulo": "Já palestrei até com blackout"
+   "no_ar": "2026-12-02 18:00",
+   "semana": "2026-S49",
+   "horas": 423,
+   "titulo": "Sua palestra vende? Faça esse teste"
   },
   {
    "corte": "D12",
@@ -792,18 +792,18 @@
    "titulo": "15 milhões de dívida não me definiram"
   },
   {
-   "corte": "C01",
-   "nota": 0.58,
-   "views": 199,
+   "corte": "V03",
+   "nota": 0.59,
+   "views": 129,
    "redes": {
-    "Instagram": 11,
-    "TikTok": 94,
-    "YouTube": 94
+    "YouTube": 18,
+    "Instagram": 18,
+    "TikTok": 93
    },
-   "no_ar": "2026-12-03 18:00",
-   "semana": "2026-S49",
-   "horas": 399,
-   "titulo": "O segredo para ficar rico"
+   "no_ar": "2026-12-19 06:02",
+   "semana": "2026-S51",
+   "horas": 27,
+   "titulo": "Já palestrei até com blackout"
   },
   {
    "corte": "D08",
@@ -819,6 +819,20 @@
    "titulo": "D08"
   },
   {
+   "corte": "C01",
+   "nota": 0.58,
+   "views": 199,
+   "redes": {
+    "Instagram": 11,
+    "TikTok": 94,
+    "YouTube": 94
+   },
+   "no_ar": "2026-12-03 18:00",
+   "semana": "2026-S49",
+   "horas": 399,
+   "titulo": "O segredo para ficar rico"
+  },
+  {
    "corte": "D11",
    "nota": 0.51,
    "views": 185,
@@ -831,20 +845,6 @@
    "semana": "2026-S50",
    "horas": 237,
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento"
-  },
-  {
-   "corte": "V05",
-   "nota": 0.47,
-   "views": 51,
-   "redes": {
-    "YouTube": 0,
-    "Instagram": 15,
-    "TikTok": 36
-   },
-   "no_ar": "2026-12-20 06:01",
-   "semana": "2026-S51",
-   "horas": 3,
-   "titulo": "O antídoto para se sentir incapaz"
   },
   {
    "corte": "D15",
