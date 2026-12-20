@@ -1,33 +1,33 @@
 {
- "atualizado": "2026-12-20T22:05:37Z",
+ "atualizado": "2026-12-20T23:05:59Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3239,
-   "curtidas": 85,
+   "visualizacoes": 3407,
+   "curtidas": 91,
    "comentarios": 1,
    "compartilhamentos": 4,
-   "salvamentos": 5,
-   "posts": 54
+   "salvamentos": 6,
+   "posts": 55
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 8488,
-   "curtidas": 205,
+   "visualizacoes": 8445,
+   "curtidas": 202,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 5,
+   "salvamentos": 4,
    "posts": 56
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12782,
+   "visualizacoes": 12797,
    "curtidas": 268,
    "comentarios": 2,
    "compartilhamentos": 7,
@@ -68,7 +68,7 @@
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 121,
-   "tt_views": 254,
+   "tt_views": 248,
    "yt_views": 674
   },
   {
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 129,
+   "ig_views": 131,
    "tt_views": 131,
    "yt_views": 110
   },
@@ -293,7 +293,7 @@
    "titulo": "15 anos com a mesma palestra",
    "ig_views": 15,
    "tt_views": 93,
-   "yt_views": 155
+   "yt_views": 156
   },
   {
    "post": "C02",
@@ -317,6 +317,13 @@
    "yt_views": 100
   },
   {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 63,
+   "tt_views": 106,
+   "yt_views": 77
+  },
+  {
    "post": "D03",
    "titulo": "D03",
    "ig_views": 64,
@@ -324,25 +331,18 @@
    "yt_views": 64
   },
   {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 47,
-   "tt_views": 111,
-   "yt_views": 74
-  },
-  {
-   "post": "V05",
-   "titulo": "O antídoto para se sentir incapaz",
-   "ig_views": 56,
-   "tt_views": 135,
-   "yt_views": 9
-  },
-  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
+  },
+  {
+   "post": "V05",
+   "titulo": "O antídoto para se sentir incapaz",
+   "ig_views": 78,
+   "tt_views": 108,
+   "yt_views": 13
   },
   {
    "post": "C07",
@@ -377,7 +377,7 @@
    "titulo": "Da depressão e falência ao palco para mil pessoas",
    "ig_views": 13,
    "tt_views": 119,
-   "yt_views": 11
+   "yt_views": 15
   },
   {
    "post": "C53",
@@ -394,6 +394,13 @@
    "yt_views": 19
   },
   {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 128,
+   "tt_views": 0,
+   "yt_views": 0
+  },
+  {
    "post": "D07",
    "titulo": "D07",
    "ig_views": 10,
@@ -404,7 +411,7 @@
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 11,
-   "tt_views": 96,
+   "tt_views": 94,
    "yt_views": 5
   },
   {
@@ -418,8 +425,15 @@
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 79,
+   "tt_views": 76,
    "yt_views": 0
+  },
+  {
+   "post": "L01",
+   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 44
   },
   {
    "post": "L02",
@@ -429,18 +443,11 @@
    "yt_views": 43
   },
   {
-   "post": "L01",
-   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 42
-  },
-  {
    "post": "L04",
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 20
+   "yt_views": 21
   },
   {
    "post": "teste-01",
@@ -448,16 +455,21 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-20 18:06",
+   "texto": "O silêncio dos bons",
+   "link": "https://www.instagram.com/reel/DhL1A1SAu0n/",
+   "capa": "thumbs/V07.jpg",
+   "views": 128,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
+  },
   {
    "rede": "TikTok",
    "quando": "2026-12-20 18:02",
@@ -500,8 +512,8 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 79,
-   "curtidas": 2,
+   "views": 76,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -512,7 +524,7 @@
    "texto": "O antídoto para se sentir incapaz | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/BqWpbooV7pg",
    "capa": "thumbs/V05.jpg",
-   "views": 9,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -524,7 +536,7 @@
    "texto": "O antídoto para se sentir incapaz",
    "link": "https://www.instagram.com/reel/DhKin20Nqmk/",
    "capa": "thumbs/V05.jpg",
-   "views": 56,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -536,8 +548,8 @@
    "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
    "capa": "thumbs/V05.jpg",
-   "views": 135,
-   "curtidas": 8,
+   "views": 108,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -548,7 +560,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vbiEgbecA_M",
    "capa": "thumbs/V04.jpg",
-   "views": 74,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -560,8 +572,8 @@
    "texto": "Deu branco no palco? Ria de si mesmo",
    "link": "https://www.instagram.com/reel/DhJRS7Bhzuu/",
    "capa": "thumbs/V04.jpg",
-   "views": 47,
-   "curtidas": 1,
+   "views": 63,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -572,8 +584,8 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 111,
-   "curtidas": 2,
+   "views": 106,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -608,7 +620,7 @@
    "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
    "capa": "thumbs/D15.jpg",
-   "views": 96,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -656,7 +668,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -704,7 +716,7 @@
    "texto": "Da depressão e falência ao palco para mil pessoas | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Bj_DdhJH3lE",
    "capa": "thumbs/D01.jpg",
-   "views": 11,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -992,7 +1004,7 @@
    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
    "capa": "thumbs/C48.jpg",
-   "views": 254,
+   "views": 248,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1088,7 +1100,7 @@
    "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
-   "views": 155,
+   "views": 156,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1428,7 +1440,7 @@
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -1496,7 +1508,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 42,
+   "views": 44,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 2,
@@ -2324,7 +2336,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 129,
+   "views": 131,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2893,11 +2905,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 24509,
-  "interacoes": 582,
+  "visualizacoes": 24649,
+  "interacoes": 585,
   "compartilhamentos": 11,
   "salvamentos": 10,
-  "posts": 168
+  "posts": 169
  },
  "canal2": {
   "canais": [
@@ -2935,10 +2947,23 @@
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": null,
-    "posts": 6
+    "posts": 7
    }
   ],
   "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "C50",
+    "quando": "2026-12-20 18:30",
+    "texto": "83 anos e começando a palestrar | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/v7S_wSGG09Y",
+    "capa": "thumbs/C50.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": null
+   },
    {
     "rede": "Instagram",
     "corte": "C50",
@@ -3132,7 +3157,7 @@
   "totais": {
    "seguidores": 3,
    "visualizacoes": 2,
-   "posts": 13
+   "posts": 14
   }
  },
  "comparacao": [
@@ -3140,6 +3165,26 @@
    "corte": "C50",
    "titulo": "83 anos e começando a palestrar",
    "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-13 06:06",
+      "views": 316,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/_Li4JOEDfTE"
+     },
+     "c2": {
+      "quando": "2026-12-20 18:30",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/v7S_wSGG09Y"
+     }
+    },
     "Instagram": {
      "c1": {
       "quando": "2026-12-13 06:06",
@@ -3321,7 +3366,7 @@
     "TikTok": {
      "c1": {
       "quando": "2026-12-16 06:02",
-      "views": 254,
+      "views": 248,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -3445,7 +3490,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-20 19:05",
+  "calculado": "2026-12-20 20:06",
   "notas": [
    {
     "corte": "C55",
@@ -3721,10 +3766,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C35",
-    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "corte": "D03",
+    "titulo": "D03",
     "nota": 0.74,
-    "views": 285,
+    "views": 243,
     "semana": "2026-S49"
    }
   ]
