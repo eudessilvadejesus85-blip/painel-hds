@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-19T23:15:05Z",
+ "atualizado": "2026-12-20T00:05:06Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 25,
-   "visualizacoes": 3085,
+   "visualizacoes": 3084,
    "curtidas": 82,
    "comentarios": 1,
    "compartilhamentos": 4,
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12597,
+   "visualizacoes": 12625,
    "curtidas": 263,
    "comentarios": 2,
    "compartilhamentos": 7,
    "salvamentos": null,
-   "posts": 55
+   "posts": 56
   }
  ],
  "cortes": [
@@ -83,7 +83,7 @@
    "titulo": "Ele ficou milionário vendendo pipa",
    "ig_views": 63,
    "tt_views": 99,
-   "yt_views": 698
+   "yt_views": 700
   },
   {
    "post": "C10",
@@ -188,7 +188,7 @@
    "titulo": "Em uma hora dava para ganhar 5 mil",
    "ig_views": 234,
    "tt_views": 123,
-   "yt_views": 32
+   "yt_views": 33
   },
   {
    "post": "C18",
@@ -214,7 +214,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 129,
+   "ig_views": 128,
    "tt_views": 130,
    "yt_views": 110
   },
@@ -321,7 +321,7 @@
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 47,
    "tt_views": 90,
-   "yt_views": 67
+   "yt_views": 71
   },
   {
    "post": "C01",
@@ -384,21 +384,21 @@
    "titulo": "Já palestrei até com blackout",
    "ig_views": 9,
    "tt_views": 83,
-   "yt_views": 8
+   "yt_views": 11
   },
   {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 5,
    "tt_views": 81,
-   "yt_views": 1
+   "yt_views": 3
   },
   {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 68
+   "yt_views": 74
   },
   {
    "post": "L02",
@@ -412,14 +412,21 @@
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 36
+   "yt_views": 38
   },
   {
    "post": "L04",
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 8
+   "yt_views": 9
+  },
+  {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 7
   },
   {
    "post": "teste-01",
@@ -430,6 +437,18 @@
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-19 18:16",
+   "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/vbiEgbecA_M",
+   "capa": "thumbs/V04.jpg",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-19 12:17",
@@ -448,7 +467,7 @@
    "texto": "22 anos na aviação, longe do filho: a virada | Depoimento #shorts",
    "link": "https://youtube.com/shorts/DCHsDZ74m2o",
    "capa": "thumbs/D15.jpg",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -472,7 +491,7 @@
    "texto": "Já palestrei até com blackout | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/-XJhvJcLbrk",
    "capa": "thumbs/V03.jpg",
-   "views": 8,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -508,7 +527,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -520,7 +539,7 @@
    "texto": "Eu me sentia o chulé da barata | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Lq6NoXcuxt0",
    "capa": "thumbs/V02.jpg",
-   "views": 67,
+   "views": 71,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -604,7 +623,7 @@
    "texto": "Em uma hora dava para ganhar 5 mil | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/27de_9N1Lbo",
    "capa": "thumbs/V01.jpg",
-   "views": 32,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -628,7 +647,7 @@
    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
-   "views": 698,
+   "views": 700,
    "curtidas": 23,
    "comentarios": 0,
    "compart": 0,
@@ -736,7 +755,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 68,
+   "views": 74,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -1348,7 +1367,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 36,
+   "views": 38,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 2,
@@ -2176,7 +2195,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 129,
+   "views": 128,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2739,11 +2758,11 @@
  ],
  "totais": {
   "seguidores": 77,
-  "visualizacoes": 23763,
+  "visualizacoes": 23790,
   "interacoes": 560,
   "compartilhamentos": 11,
   "salvamentos": 9,
-  "posts": 158
+  "posts": 159
  },
  "canal2": {
   "canais": [
@@ -2781,10 +2800,23 @@
     "comentarios": 0,
     "compartilhamentos": null,
     "salvamentos": null,
-    "posts": 5
+    "posts": 6
    }
   ],
   "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "C15",
+    "quando": "2026-12-19 18:30",
+    "texto": "A fama vem depois, não antes | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/cTkIGdmxn5U",
+    "capa": "thumbs/C15.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": null,
+    "salvos": null
+   },
    {
     "rede": "YouTube",
     "corte": "L02",
@@ -2933,40 +2965,34 @@
   "totais": {
    "seguidores": 3,
    "visualizacoes": 2,
-   "posts": 10
+   "posts": 11
   }
  },
  "comparacao": [
   {
-   "corte": "L02",
-   "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+   "corte": "C15",
+   "titulo": "A fama não vem antes. Ela vem depois",
    "redes": {
     "YouTube": {
      "c1": {
-      "quando": "2026-12-14 18:55",
-      "views": 42,
-      "curtidas": 2,
+      "quando": "2026-12-07 06:00",
+      "views": 420,
+      "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
-      "link": "https://youtu.be/Ocgzgj0sNTI"
+      "link": "https://youtube.com/shorts/owCa4lk7dzU"
      },
      "c2": {
-      "quando": "2026-12-19 10:24",
+      "quando": "2026-12-19 18:30",
       "views": 0,
       "curtidas": 0,
       "comentarios": 0,
       "compart": null,
       "salvos": null,
-      "link": "https://youtu.be/7oTM2GtFENY"
+      "link": "https://youtube.com/shorts/cTkIGdmxn5U"
      }
-    }
-   }
-  },
-  {
-   "corte": "C15",
-   "titulo": "A fama não vem antes. Ela vem depois",
-   "redes": {
+    },
     "Instagram": {
      "c1": {
       "quando": "2026-12-07 06:11",
@@ -3005,6 +3031,32 @@
       "compart": 0,
       "salvos": 0,
       "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720981885026913588"
+     }
+    }
+   }
+  },
+  {
+   "corte": "L02",
+   "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+   "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-14 18:55",
+      "views": 42,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtu.be/Ocgzgj0sNTI"
+     },
+     "c2": {
+      "quando": "2026-12-19 10:24",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": null,
+      "salvos": null,
+      "link": "https://youtu.be/7oTM2GtFENY"
      }
     }
    }
@@ -3082,7 +3134,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 68,
+      "views": 74,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 1,
@@ -3179,7 +3231,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-19 20:15",
+  "calculado": "2026-12-19 21:05",
   "notas": [
    {
     "corte": "C55",
@@ -3308,18 +3360,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.45,
-    "views": 442,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.45,
     "views": 516,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.45,
+    "views": 442,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -3392,18 +3444,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -3441,10 +3493,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C35",
-    "titulo": "Ninguém te contrata? Olha a sua bio",
+    "corte": "C34",
+    "titulo": "Pobreza não é sobre dinheiro",
     "nota": 0.74,
-    "views": 285,
+    "views": 286,
     "semana": "2026-S49"
    },
    {
@@ -3455,10 +3507,10 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C34",
-    "titulo": "Pobreza não é sobre dinheiro",
+    "corte": "C35",
+    "titulo": "Ninguém te contrata? Olha a sua bio",
     "nota": 0.74,
-    "views": 286,
+    "views": 285,
     "semana": "2026-S49"
    }
   ]
