@@ -80,6 +80,37 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .chart { position:relative; min-height:240px; }
 .chart svg { display:block; width:100%; height:auto; }
 .chart text { fill:#90a6c8; font: 11px var(--mono); }
+.rk-ctl { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin-bottom:10px; }
+.rk-grp { display:flex; gap:6px; flex-wrap:wrap; }
+.rk-ctl .chip { padding:7px 11px; }
+.rk-ctl .chip.off { opacity:.45; text-decoration:line-through; }
+#rk-busca { flex:1 1 200px; min-width:160px; background:rgba(255,255,255,.04); border:1px solid var(--ln); color:var(--tx); border-radius:999px; padding:8px 14px; font:12px var(--mono); }
+#rk-busca:focus { outline:none; border-color:var(--tt); box-shadow:0 0 10px rgba(37,244,238,.35); }
+.rk-info { font:11px var(--mono); color:var(--mu); margin-bottom:8px; }
+.chart.rk { min-height:0; }
+.rk-row { display:grid; grid-template-columns: 26px 40px minmax(120px,300px) 1fr 70px; gap:10px; align-items:center; padding:6px 8px; border-radius:8px; cursor:pointer; border:1px solid transparent; }
+.rk-row:hover, .rk-row:focus-visible { background:rgba(90,200,255,.06); border-color:var(--ln); outline:none; }
+.rk-row.aberto { background:rgba(231,194,125,.07); border-color:rgba(231,194,125,.35); }
+.rk-pos { font:600 11px var(--mono); color:var(--mu); text-align:right; }
+.rk-cap { width:40px; height:50px; border-radius:5px; object-fit:cover; background:#0b1426; display:block; }
+.rk-tit { min-width:0; }
+.rk-tit b { display:block; font:600 11px var(--mono); color:var(--ou); letter-spacing:.08em; }
+.rk-tit span { display:block; font-size:13px; color:#dfe9fb; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rk-bar { display:flex; height:16px; border-radius:4px; overflow:hidden; background:rgba(255,255,255,.04); }
+.rk-bar i { display:block; height:100%; width:0; transition:width .9s cubic-bezier(.2,.8,.2,1); }
+.rk-bar i + i { border-left:2px solid #04060d; }
+.rk-bar i:hover { filter:brightness(1.25); }
+.rk-tot { font:600 14px var(--mono); color:#fff; text-align:right; font-variant-numeric:tabular-nums; }
+.rk-det { margin:2px 8px 10px 76px; display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:8px; }
+.rk-det .d { border:1px solid var(--ln); border-left:3px solid var(--c); border-radius:8px; padding:9px 11px; background:rgba(5,10,22,.85); }
+.rk-det .d h4 { margin:0 0 6px; font:600 10.5px var(--mono); letter-spacing:.2em; text-transform:uppercase; color:var(--c); display:flex; justify-content:space-between; }
+.rk-det .d h4 span { color:var(--mu); letter-spacing:.04em; }
+.rk-det .d .m { display:grid; grid-template-columns:repeat(5,1fr); gap:4px; text-align:center; }
+.rk-det .d .m b { display:block; font:600 13px var(--mono); color:#fff; }
+.rk-det .d .m small { font-size:8.5px; color:var(--mu); text-transform:uppercase; letter-spacing:.06em; }
+.rk-det .d a { display:inline-block; margin-top:7px; color:#bfe9ff; font:600 10.5px var(--mono); letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
+.rk-mais { display:block; margin:10px auto 0; }
+@media (max-width:640px) { .rk-row { grid-template-columns: 22px 34px 1fr 56px; } .rk-row .rk-bar { grid-column: 2 / -1; grid-row: 2; } .rk-cap { width:34px; height:42px; } .rk-det { margin-left:8px; } }
 .tip { position:absolute; pointer-events:none; background:#07101f; border:1px solid rgba(37,244,238,.55); color:#fff; border-radius:8px; padding:7px 10px; font: 12px var(--mono); white-space:nowrap; opacity:0; }
 .filtros { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px; }
 .chip { font: 600 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:8px 12px; border-radius:999px; cursor:pointer; color: var(--mu); background: transparent; border:1px solid var(--ln); }
@@ -173,8 +204,15 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <h2>Canais</h2>
     <div class="grid" id="canais"></div>
     <h2>Visualizações por corte</h2>
-    <div class="box"><div class="leg"><span><i style="background:#ff3ea5"></i>Instagram</span><span><i style="background:#25f4ee"></i>TikTok</span><span><i style="background:#ff4b4b"></i>YouTube</span></div>
-      <div class="chart" id="barras"></div></div>
+    <div class="box">
+      <div class="rk-ctl">
+        <div class="rk-grp" id="rk-redes" aria-label="Redes no gráfico"></div>
+        <div class="rk-grp" id="rk-ord" aria-label="Ordem"></div>
+        <div class="rk-grp" id="rk-qtd" aria-label="Quantos cortes"></div>
+        <input id="rk-busca" type="search" placeholder="Buscar corte (código ou título)" aria-label="Buscar corte">
+      </div>
+      <div class="rk-info" id="rk-info"></div>
+      <div class="chart rk" id="barras"></div></div>
   </section>
 
   <section class="painel" data-painel="posts" hidden>
@@ -224,7 +262,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     <div class="tabwrap"><table class="tab" id="gav-tab"></table></div>
   </section>
 
-  <p class="rodape">Números do Instagram e TikTok (Supermetrics) e do YouTube (Windsor.ai), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
+  <p class="rodape">Números do Instagram, TikTok e YouTube vindos do Windsor.ai (Supermetrics como reserva), atualizados de hora em hora. A página confere se há dados novos a cada minuto.</p>
 </main>
 
 <script>
@@ -290,30 +328,68 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
     }
   }
 
+  const RK = { redes: { Instagram: true, TikTok: true, YouTube: true }, ord: 'views', qtd: 15, busca: '', aberto: null, pronto: false };
   function barras() {
-    const el = $('#barras'); el.replaceChildren();
-    const rows = D.cortes || []; if (!rows.length) { el.append(mk('div', 'vazio', 'Nenhum corte na agenda ainda.')); return; }
-    const W = Math.max(320, el.clientWidth), H = 250, m = { t: 10, r: 10, b: 46, l: 48 };
-    const ch = [['ig_views', '#ff3ea5', 'Instagram'], ['tt_views', '#25f4ee', 'TikTok'], ['yt_views', '#ff4b4b', 'YouTube']];
-    const max = Math.max(10, ...rows.flatMap((r) => ch.map((c) => +r[c[0]] || 0)));
-    const topo = Math.pow(10, Math.ceil(Math.log10(max))) * (max <= Math.pow(10, Math.ceil(Math.log10(max))) / 2 ? 0.5 : 1);
-    const y = (v) => H - m.b - (H - m.t - m.b) * (v / topo);
-    const gw = (W - m.l - m.r) / rows.length, bw = Math.min(46, gw * 0.7 / 3);
-    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Visualizações de cada corte por rede');
-    const add = (tag, at) => { const e = document.createElementNS(ns, tag); for (const k in at) e.setAttribute(k, at[k]); svg.append(e); return e; };
-    for (let i = 0; i <= 4; i++) { const v = topo * i / 4, yy = y(v); add('line', { x1: m.l, x2: W - m.r, y1: yy, y2: yy, stroke: 'rgba(90,200,255,.12)' }); add('text', { x: m.l - 6, y: yy + 4, 'text-anchor': 'end' }).textContent = fmt(v); }
-    const tip = mk('div', 'tip'); el.append(svg, tip);
-    rows.forEach((r, i) => {
-      const x0 = m.l + gw * i + (gw - bw * 3 - 8) / 2;
-      ch.forEach((c, j) => {
-        const v = +r[c[0]] || 0, rect = add('rect', { x: x0 + j * (bw + 4), width: bw, rx: 3, y: y(0), height: 0, fill: c[1], style: 'transition:y 1.1s cubic-bezier(.2,.8,.2,1),height 1.1s cubic-bezier(.2,.8,.2,1)' });
-        requestAnimationFrame(() => requestAnimationFrame(() => { rect.setAttribute('y', y(v)); rect.setAttribute('height', Math.max(1, y(0) - y(v))); }));
-        rect.addEventListener('pointermove', (ev) => { const b = el.getBoundingClientRect(); tip.style.opacity = 1; tip.style.left = Math.min(ev.clientX - b.left + 12, b.width - 180) + 'px'; tip.style.top = (ev.clientY - b.top - 10) + 'px'; tip.textContent = `${c[2]}: ${fmt(v)} views`; });
-        rect.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
-      });
-      const t = r.titulo || r.post; add('text', { x: m.l + gw * i + gw / 2, y: H - m.b + 18, 'text-anchor': 'middle' }).textContent = t.length > 30 ? t.slice(0, 29) + '…' : t;
+    const el = $('#barras'), info = $('#rk-info');
+    const ch = [['ig_views', 'Instagram'], ['tt_views', 'TikTok'], ['yt_views', 'YouTube']];
+    if (!RK.pronto) {
+      RK.pronto = true;
+      const grupo = (id, itens) => { const g = $(id); for (const [rot, cor, fn, ativo] of itens) { const b = mk('button', 'chip', rot); b.type = 'button'; if (cor) b.style.setProperty('--c', cor); b.addEventListener('click', () => { fn(b); barras(); }); b._ativo = ativo; g.append(b); } };
+      grupo('#rk-redes', ch.map(([, n]) => [n, cores[n], () => { RK.redes[n] = !RK.redes[n]; if (!Object.values(RK.redes).some(Boolean)) RK.redes[n] = true; }, () => RK.redes[n]]));
+      grupo('#rk-ord', [['Mais vistos', null, () => { RK.ord = 'views'; }, () => RK.ord === 'views'], ['Por código', null, () => { RK.ord = 'cod'; }, () => RK.ord === 'cod']]);
+      grupo('#rk-qtd', [['Top 10', null, () => { RK.qtd = 10; }, () => RK.qtd === 10], ['Top 15', null, () => { RK.qtd = 15; }, () => RK.qtd === 15], ['Todos', null, () => { RK.qtd = 0; }, () => RK.qtd === 0]]);
+      $('#rk-busca').addEventListener('input', (e) => { RK.busca = e.target.value; barras(); });
+    }
+    for (const b of document.querySelectorAll('.rk-ctl .chip')) { const on = b._ativo(); const ehRede = b.parentNode.id === 'rk-redes'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('off', ehRede && !on); }
+    el.replaceChildren();
+    const ativos = ch.filter(([, n]) => RK.redes[n]);
+    const soma = (r) => ativos.reduce((s, [k]) => s + (+r[k] || 0), 0);
+    const norm = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let rows = (D.cortes || []).map((r) => ({ ...r, _t: soma(r) }));
+    if (!rows.length) { el.append(mk('div', 'vazio', 'Nenhum corte na agenda ainda.')); info.textContent = ''; return; }
+    const q = norm(RK.busca.trim());
+    if (q) rows = rows.filter((r) => norm(r.post).includes(q) || norm(r.titulo).includes(q));
+    const codNum = (c) => { const m = String(c).match(/^([A-Za-z-]*)(\d+)/); return m ? [m[1], +m[2]] : [String(c), 0]; };
+    rows.sort(RK.ord === 'views' ? (a, b) => b._t - a._t : (a, b) => { const x = codNum(a.post), y = codNum(b.post); return x[0].localeCompare(y[0]) || x[1] - y[1]; });
+    const total = rows.length, totV = rows.reduce((s, r) => s + r._t, 0);
+    const lista = RK.qtd && !q ? rows.slice(0, RK.qtd) : rows;
+    const max = Math.max(1, ...rows.map((r) => r._t));
+    info.textContent = `${fmt(total)} cortes${q ? ' encontrados' : ''} · ${fmt(totV)} views em ${ativos.map(([, n]) => n).join(' + ')}${lista.length < total ? ` · mostrando ${lista.length}` : ''} · toque num corte para ver cada post`;
+    const tip = mk('div', 'tip'); el.append(tip);
+    const posTip = (ev, txt) => { const b = el.getBoundingClientRect(); tip.textContent = txt; tip.style.opacity = 1; tip.style.left = Math.max(0, Math.min(ev.clientX - b.left + 12, b.width - tip.offsetWidth - 4)) + 'px'; tip.style.top = (ev.clientY - b.top - 34) + 'px'; };
+    const posts = (cod) => (D.feed || []).filter((p) => p.capa === 'thumbs/' + cod + '.jpg' || (cod === 'teste-01' && /teste-01/.test(p.capa)));
+    lista.forEach((r) => {
+      const pos = rows.indexOf(r) + 1;
+      const row = mk('div', 'rk-row' + (RK.aberto === r.post ? ' aberto' : '')); row.tabIndex = 0; row.setAttribute('role', 'button'); row.setAttribute('aria-expanded', RK.aberto === r.post ? 'true' : 'false');
+      const img = mk('img', 'rk-cap'); img.loading = 'lazy'; img.alt = ''; img.src = r.post === 'teste-01' ? 'capa-teste-01.jpg' : 'thumbs/' + r.post + '.jpg'; img.onerror = () => { img.style.visibility = 'hidden'; };
+      const tit = mk('div', 'rk-tit'); tit.append(mk('b', null, r.post), mk('span', null, r.titulo || r.post)); tit.title = r.titulo || r.post;
+      const bar = mk('div', 'rk-bar');
+      for (const [k, n] of ativos) {
+        const v = +r[k] || 0, seg = mk('i'); seg.style.background = cores[n];
+        bar.append(seg); requestAnimationFrame(() => requestAnimationFrame(() => { seg.style.width = (100 * v / max) + '%'; }));
+        seg.addEventListener('pointermove', (ev) => posTip(ev, `${n}: ${fmt(v)} views (${r._t ? Math.round(100 * v / r._t) : 0}%)`));
+        seg.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
+      }
+      row.append(mk('div', 'rk-pos', RK.ord === 'views' ? pos + 'º' : ''), img, tit, bar, mk('div', 'rk-tot', fmt(r._t)));
+      const alterna = () => { RK.aberto = RK.aberto === r.post ? null : r.post; barras(); };
+      row.addEventListener('click', alterna); row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alterna(); } });
+      el.append(row);
+      if (RK.aberto === r.post) {
+        const det = mk('div', 'rk-det'); const ps = posts(r.post).filter((p) => RK.redes[p.rede]);
+        if (!ps.length) det.append(mk('div', 'vazio', 'Sem posts deste corte nas redes escolhidas.'));
+        for (const p of ps) {
+          const d = mk('div', 'd'); d.style.setProperty('--c', cores[p.rede]);
+          const h = mk('h4', null, p.rede); h.append(mk('span', null, String(p.quando || '').slice(8, 10) + '/' + String(p.quando || '').slice(5, 7) + ' ' + String(p.quando || '').slice(11))); d.append(h);
+          const m = mk('div', 'm');
+          for (const [kk, rot] of [['views', 'views'], ['curtidas', 'curt.'], ['comentarios', 'coment.'], ['compart', 'compart.'], ['salvos', 'salv.']]) { const c = mk('div'); c.append(mk('b', null, fmtN(p[kk])), mk('small', null, rot)); m.append(c); }
+          d.append(m);
+          if (p.link) { const a = mk('a', null, 'Abrir post ↗'); a.href = p.link; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', (e) => e.stopPropagation()); d.append(a); }
+          det.append(d);
+        }
+        el.append(det);
+      }
     });
+    if (lista.length < total) { const b = mk('button', 'chip rk-mais', `Ver todos os ${total} cortes`); b.type = 'button'; b.addEventListener('click', () => { RK.qtd = 0; barras(); }); el.append(b); }
   }
 
   function linhas() {
