@@ -456,16 +456,16 @@
     "V180",
     "V181",
     "V182",
-    "V183"
+    "V183",
+    "V132",
+    "V133",
+    "V178"
   ],
   "titulo_yt_especial": {
     "C05": "O medo de falar em público tem outra causa | Tathi Deândhela #shorts"
   },
   "em_ajuste": {
     "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00.",
-    "V132": "Eudes 19/12 (lista única): Áudio ruim chiando",
-    "V133": "Eudes 19/12 (lista única): O áudio está ruim porque o vídeo está em baixa ou porque está chiando mesmo",
-    "V178": "Eudes 20/12 (lista única): a fala esta cortada",
     "V184": "Eudes 20/12 (lista única): vc engoliu a palavra vc dele",
     "V40": "Eudes 20/12 (lista única): A trilha parece está acelerada e não está bacana — já agendado (17/01 06:00), continua na fila (regra 19/12); se corrigir antes, sai corrigido"
   },
@@ -965,7 +965,7 @@
   "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora.",
   "regra_texto_igual": "Pedido do Eudes 12/12/2026: todo post sai IGUAL em todas as redes (mesmo vídeo e mesmo texto). Usar o campo 'texto' de fila-meta.json como legenda do Instagram, legenda do TikTok e descrição do YouTube; o título do YouTube é o campo 'yt'. Modelo do texto: frase de abertura do corte + '✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct.' + '#tathideandhela #palestrante #oratoria #cortes'. Aplicado em 12/12 aos posts C44, C50, C30, C37, C42, C47, C28, C31, C43 (TikTok já editado no Buffer). Cortes novos já entram assim.",
   "aprovados_sem_arquivo": {
-    "atualizado": "2026-12-21T08:40",
+    "atualizado": "2026-12-21T14:30",
     "cortes": [
       "V34",
       "V35",
@@ -1027,7 +1027,10 @@
       "V180",
       "V181",
       "V182",
-      "V183"
+      "V183",
+      "V132",
+      "V133",
+      "V178"
     ],
     "depoimentos": [],
     "motivo": "Aprovados e já na fila; arquivo leve sendo hospedado aos poucos (I:\\SOCIAL MEDIA THATI\\web). Ordem da fila conta."
