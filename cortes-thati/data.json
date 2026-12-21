@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-21T20:05:57Z",
+ "atualizado": "2026-12-21T21:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 30,
-   "visualizacoes": 3598,
+   "visualizacoes": 3606,
    "curtidas": 98,
    "comentarios": 2,
    "compartilhamentos": 4,
@@ -16,21 +16,21 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 8845,
+   "visualizacoes": 9000,
    "curtidas": 213,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
-   "posts": 58
+   "posts": 59
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12968,
+   "visualizacoes": 12942,
    "curtidas": 270,
    "comentarios": 2,
-   "compartilhamentos": 10,
+   "compartilhamentos": 9,
    "salvamentos": null,
    "posts": 61
   }
@@ -62,7 +62,7 @@
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 87,
    "tt_views": 125,
-   "yt_views": 1060
+   "yt_views": 1057
   },
   {
    "post": "C48",
@@ -76,7 +76,7 @@
    "titulo": "Ele ficou milionário vendendo pipa",
    "ig_views": 63,
    "tt_views": 99,
-   "yt_views": 734
+   "yt_views": 725
   },
   {
    "post": "C12",
@@ -170,18 +170,18 @@
    "yt_views": 189
   },
   {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 240,
+   "tt_views": 151,
+   "yt_views": 33
+  },
+  {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
    "ig_views": 53,
    "tt_views": 160,
    "yt_views": 210
-  },
-  {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 240,
-   "tt_views": 136,
-   "yt_views": 38
   },
   {
    "post": "V01",
@@ -247,6 +247,13 @@
    "yt_views": 81
   },
   {
+   "post": "V05",
+   "titulo": "O antídoto para se sentir incapaz",
+   "ig_views": 104,
+   "tt_views": 205,
+   "yt_views": 29
+  },
+  {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
@@ -254,18 +261,18 @@
    "yt_views": 4
   },
   {
-   "post": "V05",
-   "titulo": "O antídoto para se sentir incapaz",
-   "ig_views": 104,
-   "tt_views": 189,
-   "yt_views": 29
-  },
-  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 16
+  },
+  {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 64,
+   "tt_views": 136,
+   "yt_views": 90
   },
   {
    "post": "C34",
@@ -294,13 +301,6 @@
    "ig_views": 76,
    "tt_views": 130,
    "yt_views": 76
-  },
-  {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 64,
-   "tt_views": 129,
-   "yt_views": 89
   },
   {
    "post": "C51",
@@ -366,6 +366,20 @@
    "yt_views": 4
   },
   {
+   "post": "V09",
+   "titulo": "Um capítulo na frente dos alunos",
+   "ig_views": 41,
+   "tt_views": 111,
+   "yt_views": 15
+  },
+  {
+   "post": "V03",
+   "titulo": "Já palestrei até com blackout",
+   "ig_views": 20,
+   "tt_views": 112,
+   "yt_views": 26
+  },
+  {
    "post": "D08",
    "titulo": "D08",
    "ig_views": 0,
@@ -385,20 +399,6 @@
    "ig_views": 13,
    "tt_views": 119,
    "yt_views": 16
-  },
-  {
-   "post": "V03",
-   "titulo": "Já palestrei até com blackout",
-   "ig_views": 20,
-   "tt_views": 102,
-   "yt_views": 26
-  },
-  {
-   "post": "V09",
-   "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 35,
-   "tt_views": 90,
-   "yt_views": 23
   },
   {
    "post": "C53",
@@ -422,10 +422,17 @@
    "yt_views": 0
   },
   {
+   "post": "D19",
+   "titulo": "13 anos e já palestrante",
+   "ig_views": 17,
+   "tt_views": 84,
+   "yt_views": 0
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 85,
+   "tt_views": 87,
    "yt_views": 3
   },
   {
@@ -447,7 +454,7 @@
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 46
+   "yt_views": 44
   },
   {
    "post": "L04",
@@ -457,21 +464,33 @@
    "yt_views": 24
   },
   {
-   "post": "D19",
-   "titulo": "13 anos e já palestrante",
-   "ig_views": 15,
-   "tt_views": 0,
-   "yt_views": 0
-  },
-  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "V10",
+   "titulo": "Palestra nunca é sobre nós",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-21 18:03",
+   "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
+   "capa": "thumbs/V10.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-21 12:08",
@@ -490,7 +509,7 @@
    "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César.",
    "link": "https://www.instagram.com/reel/DhNwuSozufR/",
    "capa": "thumbs/D19.jpg",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -502,7 +521,7 @@
    "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721773691809418503",
    "capa": "thumbs/D19.jpg",
-   "views": 0,
+   "views": 84,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -514,7 +533,7 @@
    "texto": "Um capítulo na frente dos alunos | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/-31PlRJPOjU",
    "capa": "thumbs/V09.jpg",
-   "views": 23,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -526,7 +545,7 @@
    "texto": "Um capítulo na frente dos alunos",
    "link": "https://www.instagram.com/reel/DhNHh8HMe1-/",
    "capa": "thumbs/V09.jpg",
-   "views": 35,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -538,7 +557,7 @@
    "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
    "capa": "thumbs/V09.jpg",
-   "views": 90,
+   "views": 111,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -550,7 +569,7 @@
    "texto": "O silêncio dos bons | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/VO-mN2j-IXE",
    "capa": "thumbs/V07.jpg",
-   "views": 38,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -574,7 +593,7 @@
    "texto": "O silêncio dos bons ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
    "capa": "thumbs/V07.jpg",
-   "views": 136,
+   "views": 151,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -610,7 +629,7 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 85,
+   "views": 87,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -646,7 +665,7 @@
    "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
    "capa": "thumbs/V05.jpg",
-   "views": 189,
+   "views": 205,
    "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
@@ -658,7 +677,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/vbiEgbecA_M",
    "capa": "thumbs/V04.jpg",
-   "views": 89,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -682,7 +701,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 129,
+   "views": 136,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -754,7 +773,7 @@
    "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
    "capa": "thumbs/V03.jpg",
-   "views": 102,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -886,7 +905,7 @@
    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
-   "views": 734,
+   "views": 725,
    "curtidas": 24,
    "comentarios": 0,
    "compart": 0,
@@ -1006,7 +1025,7 @@
    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
-   "views": 1060,
+   "views": 1057,
    "curtidas": 22,
    "comentarios": 0,
    "compart": 0,
@@ -1222,10 +1241,10 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 46,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": 2,
+   "compart": 1,
    "salvos": null
   },
   {
@@ -3009,11 +3028,11 @@
  ],
  "totais": {
   "seguidores": 82,
-  "visualizacoes": 25411,
-  "interacoes": 613,
-  "compartilhamentos": 14,
+  "visualizacoes": 25548,
+  "interacoes": 612,
+  "compartilhamentos": 13,
   "salvamentos": 14,
-  "posts": 176
+  "posts": 177
  },
  "canal2": {
   "canais": [
@@ -3022,7 +3041,7 @@
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
     "seguidores": 1,
-    "visualizacoes": 72,
+    "visualizacoes": 62,
     "curtidas": 0,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -3088,7 +3107,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNcJ4_pBid/",
     "capa": "thumbs/C55.jpg",
-    "views": 28,
+    "views": 24,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3114,7 +3133,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNaDIZh79L/",
     "capa": "thumbs/C55.jpg",
-    "views": 44,
+    "views": 38,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3344,7 +3363,7 @@
   ],
   "totais": {
    "seguidores": 3,
-   "visualizacoes": 74,
+   "visualizacoes": 64,
    "posts": 20
   }
  },
@@ -3356,7 +3375,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:07",
-      "views": 1060,
+      "views": 1057,
       "curtidas": 22,
       "comentarios": 0,
       "compart": 0,
@@ -3405,7 +3424,7 @@
      },
      "c2": {
       "quando": "2026-12-21 08:49",
-      "views": 44,
+      "views": 38,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -3554,10 +3573,10 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-14 18:55",
-      "views": 46,
+      "views": 44,
       "curtidas": 2,
       "comentarios": 0,
-      "compart": 2,
+      "compart": 1,
       "salvos": null,
       "link": "https://youtu.be/Ocgzgj0sNTI"
      },
@@ -3729,10 +3748,11 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C28",
    "C30",
+   "V04",
    "C21",
    "C18",
    "C44",
@@ -3743,13 +3763,20 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 17:06",
+  "calculado": "2026-12-21 18:05",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.45,
-    "views": 1269,
+    "nota": 5.46,
+    "views": 1272,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V07",
+    "titulo": "O silêncio dos bons",
+    "nota": 4.58,
+    "views": 414,
     "semana": "2026-S51"
    },
    {
@@ -3762,15 +3789,8 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.09,
-    "views": 887,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V07",
-    "titulo": "O silêncio dos bons",
-    "nota": 3.75,
-    "views": 355,
+    "nota": 4.12,
+    "views": 896,
     "semana": "2026-S51"
    },
    {
@@ -3865,10 +3885,24 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.76,
+    "views": 148,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.62,
     "views": 501,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.52,
+    "views": 356,
     "semana": "2026-S51"
    },
    {
@@ -3884,13 +3918,6 @@
     "nota": 1.52,
     "views": 525,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
    },
    {
     "corte": "C28",
@@ -3910,7 +3937,7 @@
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
     "nota": 1.39,
-    "views": 283,
+    "views": 282,
     "semana": "2026-S51"
    },
    {
@@ -3928,13 +3955,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
@@ -3942,18 +3962,18 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 393,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "V02",
     "titulo": "Eu me sentia o chulé da barata",
     "nota": 1.23,
     "views": 261,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.23,
-    "views": 114,
-    "semana": "2026-S52"
    },
    {
     "corte": "C42",
@@ -3984,18 +4004,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -4005,18 +4025,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.79,
-    "views": 153,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C06",
     "titulo": "O médico que não pode fazer propaganda",
     "nota": 0.79,
     "views": 282,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
+    "nota": 0.79,
+    "views": 153,
+    "semana": "2026-S51"
    },
    {
     "corte": "D01",
