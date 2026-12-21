@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T00:05:06Z",
+ "atualizado": "2026-12-21T21:55:10Z",
  "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
  "videos": [
   {
@@ -27,7 +27,7 @@
    "dur": "11:39",
    "fonte": "Live jan/2025 (dias 2, 3 e 4)",
    "link": "https://youtu.be/Ocgzgj0sNTI",
-   "views": 44,
+   "views": 46,
    "curtidas": 2,
    "comentarios": 0,
    "direcao": "Gancho: 'Tati, tô travado' → quebra-cabeça (desespero e primeira vitória) → convite para professora substituta por estar em movimento → contrato fechado no restaurante → 12 editoras recusaram Harry Potter → 'aconteça o que acontecer, continue em movimento' → chamada final. Thumb: ENTRE EM / MOVIMENTO (dourado).",
@@ -106,8 +106,8 @@
    "id": "L05",
    "titulo": "Não comece assim",
    "thumb": "yt-longo/L05.jpg",
-   "status": "pronto",
-   "quando": "2026-12-21 18:53",
+   "status": "publicado",
+   "quando": "2026-12-21 18:55",
    "dur": "11:10",
    "fonte": "Live jan/2025 (dia 4)",
    "views": 0,
@@ -130,7 +130,10 @@
    ],
    "descricao": "Criatividade não é inspiração, é transpiração. Nesta aula, Tathi Deândhela mostra como sair da folha em branco, como montar repertório para ter ideias de palestra e de post, o que Steve Jobs fazia antes de cada apresentação e por que a abertura é o momento mais importante da sua fala: o erro que faz o público desligar nos primeiros segundos e por que você deve treinar a abertura dez vezes mais do que o resto da palestra.\n\n00:00 Não existe falta de inspiração\n01:10 A folha em branco: comece a escrever\n02:18 Repertório: como nascem as ideias\n04:25 O que Steve Jobs fazia antes de cada apresentação\n07:38 O primeiro passo: a abertura impactante\n08:23 O erro que faz o público desligar\n09:53 Treine a abertura 10 vezes mais\n\n#TathiDeandhela #Palestrante #Oratoria #FalarEmPublico #Palestra",
    "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L05.mp4",
-   "aviso": "Feito 18/12; prévia na página de aprovação (lista única). Se o Eudes marcar Ajustar, segurar a postagem."
+   "aviso": "Feito 18/12; prévia na página de aprovação (lista única). Se o Eudes marcar Ajustar, segurar a postagem.",
+   "link": "https://youtu.be/KshXpaYYooQ",
+   "video_id": "KshXpaYYooQ",
+   "thumb_ok": true
   },
   {
    "id": "L06",
