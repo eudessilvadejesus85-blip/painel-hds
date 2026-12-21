@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T12:05:16Z",
+ "atualizado": "2026-12-21T13:05:46Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -93,18 +93,18 @@
    "yt_views": 426
   },
   {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 98,
-   "tt_views": 304,
-   "yt_views": 320
-  },
-  {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 163,
    "tt_views": 314,
    "yt_views": 245
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 98,
+   "tt_views": 304,
+   "yt_views": 320
   },
   {
    "post": "C50",
@@ -275,18 +275,18 @@
    "yt_views": 106
   },
   {
-   "post": "C16",
-   "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 68,
-   "tt_views": 119,
-   "yt_views": 98
-  },
-  {
    "post": "C35",
    "titulo": "Ninguém te contrata? Olha a sua bio",
    "ig_views": 32,
    "tt_views": 169,
    "yt_views": 84
+  },
+  {
+   "post": "C16",
+   "titulo": "Palestrei depois de uma celebridade",
+   "ig_views": 68,
+   "tt_views": 119,
+   "yt_views": 98
   },
   {
    "post": "C06",
@@ -317,18 +317,18 @@
    "yt_views": 158
   },
   {
-   "post": "V02",
-   "titulo": "Eu me sentia o chulé da barata",
-   "ig_views": 79,
-   "tt_views": 98,
-   "yt_views": 84
-  },
-  {
    "post": "C02",
    "titulo": "Seu medo não é de fracassar",
    "ig_views": 78,
    "tt_views": 3,
    "yt_views": 180
+  },
+  {
+   "post": "V02",
+   "titulo": "Eu me sentia o chulé da barata",
+   "ig_views": 79,
+   "tt_views": 98,
+   "yt_views": 84
   },
   {
    "post": "C20",
@@ -3637,9 +3637,8 @@
   }
  ],
  "canal2_fila": {
-  "proximo": "C55",
+  "proximo": "C60",
   "gaveta": [
-   "C55",
    "C60",
    "V01",
    "C13",
@@ -3648,21 +3647,21 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
+   "C52",
    "C28",
    "C30",
    "C21",
    "C18",
    "C44",
    "V02",
-   "C42",
    "C31",
+   "C42",
    "C51",
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 09:05",
+  "calculado": "2026-12-21 10:06",
   "notas": [
    {
     "corte": "C55",
@@ -3682,7 +3681,14 @@
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.09,
-    "views": 885,
+    "views": 886,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V07",
+    "titulo": "O silêncio dos bons",
+    "nota": 3.75,
+    "views": 355,
     "semana": "2026-S51"
    },
    {
@@ -3700,13 +3706,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V07",
-    "titulo": "O silêncio dos bons",
-    "nota": 3.27,
-    "views": 326,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 3.16,
@@ -3716,7 +3715,7 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.97,
+    "nota": 2.96,
     "views": 481,
     "semana": "2026-S51"
    },
@@ -3791,11 +3790,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -3805,11 +3804,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C28",
@@ -3828,8 +3827,8 @@
    {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.38,
-    "views": 276,
+    "nota": 1.39,
+    "views": 280,
     "semana": "2026-S51"
    },
    {
@@ -3847,13 +3846,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
@@ -3861,17 +3853,17 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "V02",
-    "titulo": "Eu me sentia o chulé da barata",
-    "nota": 1.24,
-    "views": 261,
-    "semana": "2026-S51"
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 393,
+    "semana": "2026-S50"
    },
    {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.18,
-    "views": 357,
+    "corte": "V02",
+    "titulo": "Eu me sentia o chulé da barata",
+    "nota": 1.23,
+    "views": 261,
     "semana": "2026-S51"
    },
    {
@@ -3879,6 +3871,13 @@
     "titulo": "15 anos com a mesma palestra",
     "nota": 1.18,
     "views": 266,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 1.18,
+    "views": 357,
     "semana": "2026-S51"
    },
    {
@@ -3896,18 +3895,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -3917,9 +3916,16 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 0.8,
+    "views": 85,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C43",
     "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.8,
+    "nota": 0.79,
     "views": 153,
     "semana": "2026-S51"
    },
@@ -3936,13 +3942,6 @@
     "nota": 0.77,
     "views": 147,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "D03",
-    "titulo": "D03",
-    "nota": 0.74,
-    "views": 243,
-    "semana": "2026-S49"
    }
   ]
  }
