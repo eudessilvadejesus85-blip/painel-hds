@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T13:05:46Z",
+ "atualizado": "2026-12-21T14:05:30Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 8820,
-   "curtidas": 210,
+   "visualizacoes": 8845,
+   "curtidas": 212,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
@@ -226,18 +226,18 @@
    "yt_views": 211
   },
   {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 186,
+   "tt_views": 136,
+   "yt_views": 35
+  },
+  {
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 9,
    "tt_views": 187,
    "yt_views": 160
-  },
-  {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 186,
-   "tt_views": 134,
-   "yt_views": 35
   },
   {
    "post": "C28",
@@ -289,18 +289,18 @@
    "yt_views": 98
   },
   {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 64,
+   "tt_views": 129,
+   "yt_views": 90
+  },
+  {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
    "tt_views": 130,
    "yt_views": 76
-  },
-  {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 64,
-   "tt_views": 126,
-   "yt_views": 90
   },
   {
    "post": "C51",
@@ -390,7 +390,7 @@
    "post": "V03",
    "titulo": "Já palestrei até com blackout",
    "ig_views": 18,
-   "tt_views": 101,
+   "tt_views": 102,
    "yt_views": 26
   },
   {
@@ -415,6 +415,13 @@
    "yt_views": 0
   },
   {
+   "post": "V09",
+   "titulo": "Um capítulo na frente dos alunos",
+   "ig_views": 9,
+   "tt_views": 90,
+   "yt_views": 5
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
@@ -427,13 +434,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 89
-  },
-  {
-   "post": "V09",
-   "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 9,
-   "tt_views": 71,
-   "yt_views": 5
   },
   {
    "post": "L01",
@@ -495,8 +495,8 @@
    "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
    "capa": "thumbs/V09.jpg",
-   "views": 71,
-   "curtidas": 1,
+   "views": 90,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -531,7 +531,7 @@
    "texto": "O silêncio dos bons ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
    "capa": "thumbs/V07.jpg",
-   "views": 134,
+   "views": 136,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -639,7 +639,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 126,
+   "views": 129,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -711,7 +711,7 @@
    "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
    "capa": "thumbs/V03.jpg",
-   "views": 101,
+   "views": 102,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2966,8 +2966,8 @@
  ],
  "totais": {
   "seguidores": 78,
-  "visualizacoes": 25249,
-  "interacoes": 604,
+  "visualizacoes": 25274,
+  "interacoes": 606,
   "compartilhamentos": 13,
   "salvamentos": 13,
   "posts": 173
@@ -3647,21 +3647,21 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C28",
    "C30",
    "C21",
    "C18",
    "C44",
    "V02",
-   "C31",
    "C42",
+   "C31",
    "C51",
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 10:06",
+  "calculado": "2026-12-21 11:05",
   "notas": [
    {
     "corte": "C55",
@@ -3790,11 +3790,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C08",
@@ -3804,11 +3804,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C28",
@@ -3867,17 +3867,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 1.18,
-    "views": 266,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C42",
     "titulo": "Não existe história ruim. Existe história mal contada",
     "nota": 1.18,
     "views": 357,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.18,
+    "views": 266,
     "semana": "2026-S51"
    },
    {
@@ -3895,18 +3895,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
     "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.02,
+    "views": 261,
+    "semana": "2026-S48"
    },
    {
     "corte": "C17",
