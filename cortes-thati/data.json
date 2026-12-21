@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T18:06:13Z",
+ "atualizado": "2026-12-21T19:06:03Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -2998,12 +2998,12 @@
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
     "seguidores": 1,
-    "visualizacoes": 0,
+    "visualizacoes": 62,
     "curtidas": 0,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 0,
-    "posts": 4
+    "posts": 5
    },
    {
     "canal": "TikTok",
@@ -3058,6 +3058,19 @@
     "salvos": 0
    },
    {
+    "rede": "Instagram",
+    "corte": "C55",
+    "quando": "2026-12-21 09:07",
+    "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
+    "link": "https://www.instagram.com/reel/DhNcJ4_pBid/",
+    "capa": "thumbs/C55.jpg",
+    "views": 24,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
     "rede": "YouTube",
     "corte": "C55",
     "quando": "2026-12-21 08:50",
@@ -3077,7 +3090,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNaDIZh79L/",
     "capa": "thumbs/C55.jpg",
-    "views": 0,
+    "views": 38,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3307,8 +3320,8 @@
   ],
   "totais": {
    "seguidores": 3,
-   "visualizacoes": 2,
-   "posts": 19
+   "visualizacoes": 64,
+   "posts": 20
   }
  },
  "comparacao": [
@@ -3368,7 +3381,7 @@
      },
      "c2": {
       "quando": "2026-12-21 08:49",
-      "views": 0,
+      "views": 38,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -3706,7 +3719,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 15:06",
+  "calculado": "2026-12-21 16:06",
   "notas": [
    {
     "corte": "C55",
@@ -3835,18 +3848,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 525,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
     "views": 356,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 525,
+    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -3905,18 +3918,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.23,
-    "views": 114,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V02",
     "titulo": "Eu me sentia o chulé da barata",
     "nota": 1.23,
     "views": 261,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.23,
+    "views": 114,
+    "semana": "2026-S52"
    },
    {
     "corte": "C31",
