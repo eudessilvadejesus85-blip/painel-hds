@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:05:54Z",
+ "atualizado": "2026-12-21T16:05:53Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12928,
-   "curtidas": 269,
+   "visualizacoes": 12942,
+   "curtidas": 270,
    "comentarios": 2,
    "compartilhamentos": 9,
    "salvamentos": null,
-   "posts": 60
+   "posts": 61
   }
  ],
  "cortes": [
@@ -76,7 +76,7 @@
    "titulo": "Ele ficou milionário vendendo pipa",
    "ig_views": 63,
    "tt_views": 99,
-   "yt_views": 724
+   "yt_views": 725
   },
   {
    "post": "C12",
@@ -93,18 +93,18 @@
    "yt_views": 426
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 163,
-   "tt_views": 314,
-   "yt_views": 245
-  },
-  {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
    "ig_views": 98,
    "tt_views": 304,
    "yt_views": 320
+  },
+  {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 163,
+   "tt_views": 314,
+   "yt_views": 245
   },
   {
    "post": "C50",
@@ -226,18 +226,18 @@
    "yt_views": 211
   },
   {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 186,
-   "tt_views": 136,
-   "yt_views": 35
-  },
-  {
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 9,
    "tt_views": 187,
    "yt_views": 160
+  },
+  {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 186,
+   "tt_views": 136,
+   "yt_views": 33
   },
   {
    "post": "C28",
@@ -258,14 +258,14 @@
    "titulo": "O antídoto para se sentir incapaz",
    "ig_views": 104,
    "tt_views": 189,
-   "yt_views": 28
+   "yt_views": 29
   },
   {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
    "tt_views": 276,
-   "yt_views": 15
+   "yt_views": 16
   },
   {
    "post": "C34",
@@ -275,18 +275,18 @@
    "yt_views": 106
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 32,
-   "tt_views": 169,
-   "yt_views": 84
-  },
-  {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 68,
    "tt_views": 119,
    "yt_views": 98
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 32,
+   "tt_views": 169,
+   "yt_views": 84
   },
   {
    "post": "V04",
@@ -317,18 +317,18 @@
    "yt_views": 158
   },
   {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 78,
-   "tt_views": 3,
-   "yt_views": 180
-  },
-  {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 79,
    "tt_views": 98,
    "yt_views": 84
+  },
+  {
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 78,
+   "tt_views": 3,
+   "yt_views": 180
   },
   {
    "post": "C20",
@@ -384,7 +384,7 @@
    "titulo": "Da depressão e falência ao palco para mil pessoas",
    "ig_views": 13,
    "tt_views": 119,
-   "yt_views": 15
+   "yt_views": 16
   },
   {
    "post": "V03",
@@ -405,7 +405,7 @@
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 11,
    "tt_views": 97,
-   "yt_views": 17
+   "yt_views": 18
   },
   {
    "post": "D07",
@@ -419,7 +419,7 @@
    "titulo": "Um capítulo na frente dos alunos",
    "ig_views": 9,
    "tt_views": 90,
-   "yt_views": 5
+   "yt_views": 15
   },
   {
    "post": "D17",
@@ -454,7 +454,7 @@
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 23
+   "yt_views": 24
   },
   {
    "post": "teste-01",
@@ -462,17 +462,36 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "D19",
+   "titulo": "13 anos e já palestrante",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-21 12:08",
+   "texto": "13 anos e já palestrante | Depoimento | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/7oboIwCan9c",
+   "capa": "thumbs/D19.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-21 06:08",
    "texto": "Um capítulo na frente dos alunos | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/-31PlRJPOjU",
    "capa": "thumbs/V09.jpg",
-   "views": 5,
-   "curtidas": 0,
+   "views": 15,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -507,7 +526,7 @@
    "texto": "O silêncio dos bons | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/VO-mN2j-IXE",
    "capa": "thumbs/V07.jpg",
-   "views": 35,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -579,7 +598,7 @@
    "texto": "O antídoto para se sentir incapaz | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/BqWpbooV7pg",
    "capa": "thumbs/V05.jpg",
-   "views": 28,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -663,7 +682,7 @@
    "texto": "22 anos na aviação, longe do filho: a virada | Depoimento #shorts",
    "link": "https://youtube.com/shorts/DCHsDZ74m2o",
    "capa": "thumbs/D15.jpg",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -723,7 +742,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 1,
@@ -771,7 +790,7 @@
    "texto": "Da depressão e falência ao palco para mil pessoas | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Bj_DdhJH3lE",
    "capa": "thumbs/D01.jpg",
-   "views": 15,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -843,7 +862,7 @@
    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
-   "views": 724,
+   "views": 725,
    "curtidas": 24,
    "comentarios": 0,
    "compart": 0,
@@ -1575,7 +1594,7 @@
    "texto": "15 milhões de dívida não me definiram | Depoimento #shorts",
    "link": "https://youtube.com/shorts/t2bp6sKB_Wg",
    "capa": "thumbs/D12.jpg",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -2966,11 +2985,11 @@
  ],
  "totais": {
   "seguidores": 78,
-  "visualizacoes": 25274,
-  "interacoes": 606,
+  "visualizacoes": 25288,
+  "interacoes": 607,
   "compartilhamentos": 13,
   "salvamentos": 13,
-  "posts": 173
+  "posts": 174
  },
  "canal2": {
   "canais": [
@@ -2996,7 +3015,7 @@
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 0,
-    "posts": 5
+    "posts": 6
    },
    {
     "canal": "YouTube",
@@ -3008,10 +3027,36 @@
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": null,
-    "posts": 8
+    "posts": 9
    }
   ],
   "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "C55",
+    "quando": "2026-12-21 09:09",
+    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/QjgcJZdgPtc",
+    "capa": "thumbs/C55.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": null
+   },
+   {
+    "rede": "TikTok",
+    "corte": "C55",
+    "quando": "2026-12-21 09:08",
+    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721727957944913160",
+    "capa": "thumbs/C55.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
    {
     "rede": "YouTube",
     "corte": "C55",
@@ -3263,7 +3308,7 @@
   "totais": {
    "seguidores": 3,
    "visualizacoes": 2,
-   "posts": 17
+   "posts": 19
   }
  },
  "comparacao": [
@@ -3291,26 +3336,6 @@
       "link": "https://youtube.com/shorts/zFuv_lqzA4k"
      }
     },
-    "Instagram": {
-     "c1": {
-      "quando": "2026-12-16 18:06",
-      "views": 87,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.instagram.com/reel/DhBh52bK_Fn/"
-     },
-     "c2": {
-      "quando": "2026-12-21 08:49",
-      "views": 0,
-      "curtidas": 0,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.instagram.com/reel/DhNaDIZh79L/"
-     }
-    },
     "TikTok": {
      "c1": {
       "quando": "2026-12-16 18:03",
@@ -3329,6 +3354,26 @@
       "compart": 0,
       "salvos": 0,
       "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567"
+     }
+    },
+    "Instagram": {
+     "c1": {
+      "quando": "2026-12-16 18:06",
+      "views": 87,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.instagram.com/reel/DhBh52bK_Fn/"
+     },
+     "c2": {
+      "quando": "2026-12-21 08:49",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.instagram.com/reel/DhNaDIZh79L/"
      }
     }
    }
@@ -3647,8 +3692,8 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C28",
    "C30",
    "C21",
@@ -3661,7 +3706,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 12:05",
+  "calculado": "2026-12-21 13:06",
   "notas": [
    {
     "corte": "C55",
@@ -3790,18 +3835,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
     "views": 356,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -3895,18 +3940,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
     "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.02,
+    "views": 261,
+    "semana": "2026-S48"
    },
    {
     "corte": "C17",
