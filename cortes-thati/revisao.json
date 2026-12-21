@@ -388,6 +388,144 @@
       "obs": "começa em \"Eu apoiei ele no início\" sem dizer quem é \"ele\" (só depois aparece \"amor\"/pipa) (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
       "ruido_db": "-55.504536",
       "pausas": []
+    },
+    "V65": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "fala, contexto e fim ok; começa com \"E aí\" mas já na fala forte",
+      "ruido_db": "-60.272599",
+      "pausas": []
+    },
+    "V68": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa no meio (\"esses bens materiais / esses perrengues aí que você está falando\") sem dizer do que fala; última frase cortada antes do convite final",
+      "ruido_db": "-52.740796",
+      "pausas": [
+        [
+          12.4,
+          1.1
+        ],
+        [
+          70.8,
+          1.0
+        ]
+      ]
+    },
+    "V69": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começo forte, contexto e fim ok",
+      "ruido_db": "-54.443689",
+      "pausas": [
+        [
+          19.9,
+          1.3
+        ],
+        [
+          73.4,
+          1.3
+        ]
+      ]
+    },
+    "V71": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "história completa; pausa de 2,8 s em ~72 s parece de efeito (pergunta quanto faturou)",
+      "ruido_db": "-54.309514",
+      "pausas": [
+        [
+          34.9,
+          1.2
+        ],
+        [
+          71.6,
+          2.8
+        ],
+        [
+          75.5,
+          1.2
+        ],
+        [
+          84.0,
+          1.2
+        ],
+        [
+          87.2,
+          1.1
+        ]
+      ]
+    },
+    "V72": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começa já na pergunta forte, contexto e fim ok",
+      "ruido_db": "-57.015498",
+      "pausas": [
+        [
+          7.7,
+          1.0
+        ]
+      ]
+    },
+    "V76": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "história completa (Cadu e o autógrafo), sem palavra cortada",
+      "ruido_db": "-57.548753",
+      "pausas": [
+        [
+          9.0,
+          1.3
+        ],
+        [
+          38.3,
+          1.0
+        ],
+        [
+          59.0,
+          1.5
+        ]
+      ]
+    },
+    "V77": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "história do elevador completa; pausa de 1,2 s logo no começo (~2 s)",
+      "ruido_db": "-54.428640",
+      "pausas": [
+        [
+          2.0,
+          1.2
+        ],
+        [
+          74.2,
+          1.2
+        ]
+      ]
+    },
+    "V83": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "ok",
+      "obs": "começo forte, contexto e fim ok",
+      "ruido_db": "-55.343835",
+      "pausas": []
+    },
+    "V84": {
+      "data": "2026-12-20",
+      "arquivo_data": "2026-12-19",
+      "resultado": "problema",
+      "obs": "começa com \"Isso aqui eu lembro que uma vez o Fábio viu meu pitch\" — \"isso aqui\" sem dizer o quê e o Fábio sem apresentar",
+      "ruido_db": "-45.203476",
+      "pausas": []
     }
   }
 }
