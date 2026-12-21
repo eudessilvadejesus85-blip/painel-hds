@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T14:05:30Z",
+ "atualizado": "2026-12-21T15:05:54Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3647,8 +3647,8 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
+   "C52",
    "C28",
    "C30",
    "C21",
@@ -3661,7 +3661,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 11:05",
+  "calculado": "2026-12-21 12:05",
   "notas": [
    {
     "corte": "C55",
@@ -3688,7 +3688,7 @@
     "corte": "V07",
     "titulo": "O silêncio dos bons",
     "nota": 3.75,
-    "views": 355,
+    "views": 357,
     "semana": "2026-S51"
    },
    {
@@ -3790,6 +3790,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
@@ -3802,13 +3809,6 @@
     "nota": 1.52,
     "views": 525,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
    },
    {
     "corte": "C28",
@@ -3828,7 +3828,7 @@
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
     "nota": 1.39,
-    "views": 280,
+    "views": 283,
     "semana": "2026-S51"
    },
    {
@@ -3895,18 +3895,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
@@ -3919,15 +3919,8 @@
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 0.8,
-    "views": 85,
+    "views": 104,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.79,
-    "views": 153,
-    "semana": "2026-S51"
    },
    {
     "corte": "C06",
@@ -3935,6 +3928,13 @@
     "nota": 0.79,
     "views": 282,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
+    "nota": 0.79,
+    "views": 153,
+    "semana": "2026-S51"
    },
    {
     "corte": "D01",
