@@ -97,6 +97,60 @@
    "buffer_post": "6b27c198cdca2b4c2a7f95dd",
    "capa": true,
    "capa_ms": 18900
+  },
+  {
+   "corte": "C55",
+   "rede": "Instagram",
+   "quando": "2026-12-21 08:49",
+   "media_id": "18123074603050570",
+   "link": "https://www.instagram.com/reel/DhNaDIZh79L/",
+   "capa": null,
+   "obs": "postado por outra rotina (não gravou no repositório); capa não verificada"
+  },
+  {
+   "corte": "C55",
+   "rede": "TikTok",
+   "quando": "2026-12-21 08:51",
+   "buffer_post": "6b291258757db72e6df6a3df",
+   "capa": true,
+   "capa_ms": 20880,
+   "obs": "postado por outra rotina (não gravou no repositório)"
+  },
+  {
+   "corte": "C55",
+   "rede": "YouTube",
+   "quando": "2026-12-21 08:50",
+   "video_id": "zFuv_lqzA4k",
+   "link": "https://youtu.be/zFuv_lqzA4k",
+   "capa": null,
+   "obs": "postado por outra rotina (não gravou no repositório)"
+  },
+  {
+   "corte": "C55",
+   "rede": "Instagram",
+   "quando": "2026-12-21 09:07",
+   "media_id": "18136540360691373",
+   "link": "https://www.instagram.com/reel/DhNcJ4_pBid/",
+   "capa": true,
+   "obs": "DUPLICADO: outra rotina já tinha postado o C55 às 08:49-08:51 sem gravar no repositório; esta execução (09:07) não viu registro e postou de novo. Nada apagado (regra). Eudes decide qual remover."
+  },
+  {
+   "corte": "C55",
+   "rede": "TikTok",
+   "quando": "2026-12-21 09:08",
+   "buffer_post": "6b2916a65697d6cc92158f1b",
+   "capa": true,
+   "capa_ms": 20880,
+   "obs": "DUPLICADO: outra rotina já tinha postado o C55 às 08:49-08:51 sem gravar no repositório; esta execução (09:07) não viu registro e postou de novo. Nada apagado (regra). Eudes decide qual remover."
+  },
+  {
+   "corte": "C55",
+   "rede": "YouTube",
+   "quando": "2026-12-21 09:07",
+   "video_id": "QjgcJZdgPtc",
+   "link": "https://youtu.be/QjgcJZdgPtc",
+   "capa": true,
+   "obs": "DUPLICADO: outra rotina já tinha postado o C55 às 08:49-08:51 sem gravar no repositório; esta execução (09:07) não viu registro e postou de novo. Nada apagado (regra). Eudes decide qual remover."
   }
  ],
  "agendados_yt": [
@@ -164,9 +218,9 @@
   {
    "corte": "C60",
    "nota": 4.09,
-   "views": 885,
+   "views": 886,
    "redes": {
-    "YouTube": 723,
+    "YouTube": 724,
     "Instagram": 63,
     "TikTok": 99
    },
@@ -174,6 +228,20 @@
    "semana": "2026-S51",
    "horas": 87,
    "titulo": "Ele ficou milionário vendendo pipa"
+  },
+  {
+   "corte": "V07",
+   "nota": 3.75,
+   "views": 355,
+   "redes": {
+    "YouTube": 35,
+    "Instagram": 186,
+    "TikTok": 134
+   },
+   "no_ar": "2026-12-20 18:02",
+   "semana": "2026-S51",
+   "horas": 15,
+   "titulo": "O silêncio dos bons"
   },
   {
    "corte": "V01",
@@ -204,20 +272,6 @@
    "titulo": "Travou? Entre em movimento"
   },
   {
-   "corte": "V07",
-   "nota": 3.27,
-   "views": 326,
-   "redes": {
-    "YouTube": 35,
-    "Instagram": 164,
-    "TikTok": 127
-   },
-   "no_ar": "2026-12-20 18:02",
-   "semana": "2026-S51",
-   "horas": 15,
-   "titulo": "O silêncio dos bons"
-  },
-  {
    "corte": "C11",
    "nota": 3.16,
    "views": 1557,
@@ -233,7 +287,7 @@
   },
   {
    "corte": "C47",
-   "nota": 2.97,
+   "nota": 2.96,
    "views": 481,
    "redes": {
     "YouTube": 112,
@@ -386,18 +440,18 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?"
   },
   {
-   "corte": "C52",
+   "corte": "C38",
    "nota": 1.52,
-   "views": 356,
+   "views": 459,
    "redes": {
-    "YouTube": 160,
-    "Instagram": 9,
-    "TikTok": 187
+    "Instagram": 194,
+    "YouTube": 115,
+    "TikTok": 150
    },
-   "no_ar": "2026-12-16 12:06",
-   "semana": "2026-S51",
-   "horas": 117,
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
+   "no_ar": "2026-12-12 12:00",
+   "semana": "2026-S50",
+   "horas": 213,
+   "titulo": "Eu perdi 1,3 milhão em um ano"
   },
   {
    "corte": "C08",
@@ -414,18 +468,18 @@
    "titulo": "Quanto ganha um palestrante iniciante"
   },
   {
-   "corte": "C38",
+   "corte": "C52",
    "nota": 1.52,
-   "views": 459,
+   "views": 356,
    "redes": {
-    "Instagram": 194,
-    "YouTube": 115,
-    "TikTok": 150
+    "YouTube": 160,
+    "Instagram": 9,
+    "TikTok": 187
    },
-   "no_ar": "2026-12-12 12:00",
-   "semana": "2026-S50",
-   "horas": 213,
-   "titulo": "Eu perdi 1,3 milhão em um ano"
+   "no_ar": "2026-12-16 12:06",
+   "semana": "2026-S51",
+   "horas": 117,
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
   },
   {
    "corte": "C28",
@@ -457,12 +511,12 @@
   },
   {
    "corte": "V04",
-   "nota": 1.38,
-   "views": 276,
+   "nota": 1.39,
+   "views": 280,
    "redes": {
     "YouTube": 90,
     "Instagram": 64,
-    "TikTok": 122
+    "TikTok": 126
    },
    "no_ar": "2026-12-19 18:02",
    "semana": "2026-S51",
@@ -527,7 +581,7 @@
   },
   {
    "corte": "V02",
-   "nota": 1.24,
+   "nota": 1.23,
    "views": 261,
    "redes": {
     "YouTube": 84,
@@ -538,20 +592,6 @@
    "semana": "2026-S51",
    "horas": 63,
    "titulo": "Eu me sentia o chulé da barata"
-  },
-  {
-   "corte": "C42",
-   "nota": 1.18,
-   "views": 357,
-   "redes": {
-    "YouTube": 211,
-    "Instagram": 11,
-    "TikTok": 135
-   },
-   "no_ar": "2026-12-14 06:01",
-   "semana": "2026-S51",
-   "horas": 171,
-   "titulo": "Não existe história ruim. Existe história mal contada"
   },
   {
    "corte": "C31",
@@ -566,6 +606,20 @@
    "semana": "2026-S51",
    "horas": 147,
    "titulo": "15 anos com a mesma palestra"
+  },
+  {
+   "corte": "C42",
+   "nota": 1.18,
+   "views": 357,
+   "redes": {
+    "YouTube": 211,
+    "Instagram": 11,
+    "TikTok": 135
+   },
+   "no_ar": "2026-12-14 06:01",
+   "semana": "2026-S51",
+   "horas": 171,
+   "titulo": "Não existe história ruim. Existe história mal contada"
   },
   {
    "corte": "C51",
@@ -596,20 +650,6 @@
    "titulo": "Palestrei depois de uma celebridade"
   },
   {
-   "corte": "C03",
-   "nota": 1.02,
-   "views": 423,
-   "redes": {
-    "Instagram": 53,
-    "TikTok": 160,
-    "YouTube": 210
-   },
-   "no_ar": "2026-12-03 06:00",
-   "semana": "2026-S49",
-   "horas": 435,
-   "titulo": "Eu fiz o trabalho. Ela levou o emprego."
-  },
-  {
    "corte": "C02",
    "nota": 1.02,
    "views": 261,
@@ -622,6 +662,20 @@
    "semana": "2026-S48",
    "horas": 569,
    "titulo": "Seu medo não é de fracassar"
+  },
+  {
+   "corte": "C03",
+   "nota": 1.02,
+   "views": 423,
+   "redes": {
+    "Instagram": 53,
+    "TikTok": 160,
+    "YouTube": 210
+   },
+   "no_ar": "2026-12-03 06:00",
+   "semana": "2026-S49",
+   "horas": 435,
+   "titulo": "Eu fiz o trabalho. Ela levou o emprego."
   },
   {
    "corte": "C17",
@@ -638,18 +692,18 @@
    "titulo": "Quer escrever um livro? Comece pelo palco"
   },
   {
-   "corte": "C43",
+   "corte": "V09",
    "nota": 0.8,
-   "views": 153,
+   "views": 85,
    "redes": {
-    "Instagram": 10,
-    "YouTube": 52,
-    "TikTok": 91
+    "YouTube": 5,
+    "Instagram": 9,
+    "TikTok": 71
    },
-   "no_ar": "2026-12-15 12:05",
-   "semana": "2026-S51",
-   "horas": 141,
-   "titulo": "Riram de mim até eu ter resultado"
+   "no_ar": "2026-12-21 06:02",
+   "semana": "2026-S52",
+   "horas": 3,
+   "titulo": "Um capítulo na frente dos alunos"
   },
   {
    "corte": "C06",
@@ -664,6 +718,20 @@
    "semana": "2026-S48",
    "horas": 541,
    "titulo": "O médico que não pode fazer propaganda"
+  },
+  {
+   "corte": "C43",
+   "nota": 0.79,
+   "views": 153,
+   "redes": {
+    "Instagram": 10,
+    "YouTube": 52,
+    "TikTok": 91
+   },
+   "no_ar": "2026-12-15 12:05",
+   "semana": "2026-S51",
+   "horas": 141,
+   "titulo": "Riram de mim até eu ter resultado"
   },
   {
    "corte": "D01",
@@ -736,20 +804,6 @@
    "titulo": "Palestra de graça atrapalha"
   },
   {
-   "corte": "C19",
-   "nota": 0.7,
-   "views": 334,
-   "redes": {
-    "TikTok": 133,
-    "Instagram": 44,
-    "YouTube": 4
-   },
-   "no_ar": "2026-12-10 18:00",
-   "semana": "2026-S50",
-   "horas": 255,
-   "titulo": "O maior inimigo está na sua cabeça"
-  },
-  {
    "corte": "C53",
    "nota": 0.7,
    "views": 136,
@@ -762,6 +816,20 @@
    "semana": "2026-S51",
    "horas": 93,
    "titulo": "Aqueles cursos que você nunca abriu"
+  },
+  {
+   "corte": "C19",
+   "nota": 0.7,
+   "views": 334,
+   "redes": {
+    "TikTok": 133,
+    "Instagram": 44,
+    "YouTube": 4
+   },
+   "no_ar": "2026-12-10 18:00",
+   "semana": "2026-S50",
+   "horas": 255,
+   "titulo": "O maior inimigo está na sua cabeça"
   },
   {
    "corte": "C33",
@@ -835,11 +903,11 @@
   {
    "corte": "V03",
    "nota": 0.55,
-   "views": 143,
+   "views": 145,
    "redes": {
     "YouTube": 26,
     "Instagram": 18,
-    "TikTok": 99
+    "TikTok": 101
    },
    "no_ar": "2026-12-19 06:02",
    "semana": "2026-S51",
@@ -889,20 +957,6 @@
    "titulo": "Cirurgião, de terno, no palco da Tathi"
   },
   {
-   "corte": "V09",
-   "nota": 0.33,
-   "views": 21,
-   "redes": {
-    "YouTube": 0,
-    "Instagram": 0,
-    "TikTok": 21
-   },
-   "no_ar": "2026-12-21 06:02",
-   "semana": "2026-S52",
-   "horas": 3,
-   "titulo": "Um capítulo na frente dos alunos"
-  },
-  {
    "corte": "D07",
    "nota": 0.3,
    "views": 122,
@@ -927,22 +981,21 @@
   "C12",
   "C26",
   "C45",
-  "C52",
   "C38",
+  "C52",
   "C28",
   "C30",
   "C21",
   "C18",
   "C44",
   "V02",
-  "C42",
   "C31",
+  "C42",
   "C51",
   "C16"
  ],
  "reserva": [
-  "C17",
-  "C43"
+  "C17"
  ],
  "proximo": "C55",
  "longo_da_semana": {
@@ -952,7 +1005,7 @@
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L04.mp4",
   "thumb": "yt-longo/L04.jpg"
  },
- "calculado": "2026-12-21 09:05",
+ "calculado": "2026-12-21 09:06",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
