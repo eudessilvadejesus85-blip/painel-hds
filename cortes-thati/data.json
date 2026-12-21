@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T17:05:27Z",
+ "atualizado": "2026-12-21T18:06:13Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3700,13 +3700,13 @@
    "C18",
    "C44",
    "V02",
-   "C42",
    "C31",
+   "C42",
    "C51",
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 14:06",
+  "calculado": "2026-12-21 15:06",
   "notas": [
    {
     "corte": "C55",
@@ -3891,18 +3891,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 372,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 393,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 372,
+    "semana": "2026-S48"
    },
    {
     "corte": "V09",
@@ -3919,17 +3919,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.18,
-    "views": 357,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
     "nota": 1.18,
     "views": 266,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 1.18,
+    "views": 357,
     "semana": "2026-S51"
    },
    {
@@ -3947,18 +3947,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.02,
     "views": 261,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 423,
+    "semana": "2026-S49"
    },
    {
     "corte": "C17",
