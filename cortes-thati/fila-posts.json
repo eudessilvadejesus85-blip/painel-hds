@@ -322,10 +322,19 @@
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
       "tt_buffer": "6b247271c0c7ba1de1622283",
       "capa": true
+    },
+    {
+      "id": "V09",
+      "quando": "2026-12-21T06:00",
+      "ig": "https://www.instagram.com/reel/DhNHh8HMe1-/",
+      "ig_media_id": "18128897326932182",
+      "yt": "https://www.youtube.com/watch?v=-31PlRJPOjU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
+      "tt_buffer": "6b25c3ed0f5247b3d59c1590",
+      "capa": true
     }
   ],
   "proximos": [
-    "V09",
     "V10",
     "V12",
     "V14",
@@ -697,6 +706,12 @@
     "V07": {
       "video": "VO-mN2j-IXE",
       "quando": "2026-12-20T18:05-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V09": {
+      "video": "-31PlRJPOjU",
+      "quando": "2026-12-21T06:08-03:00",
       "com_trilha": true,
       "capa": true
     }
