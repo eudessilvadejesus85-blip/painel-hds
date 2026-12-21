@@ -526,6 +526,44 @@
       "obs": "começa com \"Isso aqui eu lembro que uma vez o Fábio viu meu pitch\" — \"isso aqui\" sem dizer o quê e o Fábio sem apresentar",
       "ruido_db": "-45.203476",
       "pausas": []
+    },
+    "V18": {
+      "data": "2026-12-21",
+      "resultado": "problema",
+      "obs": "começa com \"Mas, geralmente...\" (palavra solta) e trecho embolado no meio (\"Isso aqui eu não sei como... Vou falar primeiro\")",
+      "ruido_db": "-52.322918",
+      "pausas": [
+        [
+          38.1,
+          1.1
+        ],
+        [
+          52.0,
+          1.0
+        ],
+        [
+          88.9,
+          1.5
+        ],
+        [
+          106.8,
+          1.1
+        ]
+      ]
+    },
+    "D23": {
+      "data": "2026-12-21",
+      "resultado": "problema",
+      "obs": "no meio responde a entrevistadora (\"Você falou que... Ah, entendi. Que é sumiria e...\"); resto ok, começo forte",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V19": {
+      "data": "2026-12-21",
+      "resultado": "problema",
+      "obs": "começa \"Esse dia...\" com áudio baixo no início (-52 dB): primeira palavra (\"Nesse\") pode estar cortada; conteúdo fecha bem",
+      "ruido_db": "-51.674198",
+      "pausas": []
     }
   }
 }
