@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T10:05:41Z",
+ "atualizado": "2026-12-21T11:05:38Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3551,39 +3551,39 @@
    "C18",
    "C44",
    "V02",
-   "C42",
    "C31",
+   "C42",
    "C51",
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 07:05",
+  "calculado": "2026-12-21 08:05",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.46,
+    "nota": 5.45,
     "views": 1269,
     "semana": "2026-S51"
    },
    {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 4.1,
-    "views": 1060,
+    "nota": 4.13,
+    "views": 1092,
     "semana": "2026-S51"
    },
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.09,
-    "views": 883,
+    "views": 885,
     "semana": "2026-S51"
    },
    {
     "corte": "V01",
     "titulo": "Em uma hora dava para ganhar 5 mil",
-    "nota": 3.59,
+    "nota": 3.57,
     "views": 396,
     "semana": "2026-S51"
    },
@@ -3595,6 +3595,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V07",
+    "titulo": "O silêncio dos bons",
+    "nota": 3.27,
+    "views": 326,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 3.16,
@@ -3604,7 +3611,7 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.99,
+    "nota": 2.97,
     "views": 481,
     "semana": "2026-S51"
    },
@@ -3623,18 +3630,18 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V05",
+    "titulo": "O antídoto para se sentir incapaz",
+    "nota": 2.2,
+    "views": 321,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.17,
     "views": 883,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V07",
-    "titulo": "O silêncio dos bons",
-    "nota": 2.17,
-    "views": 227,
-    "semana": "2026-S51"
    },
    {
     "corte": "C37",
@@ -3672,32 +3679,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V05",
-    "titulo": "O antídoto para se sentir incapaz",
-    "nota": 1.88,
-    "views": 267,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.64,
+    "nota": 1.62,
     "views": 501,
     "semana": "2026-S51"
    },
    {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.54,
+    "nota": 1.52,
     "views": 356,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 525,
-    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -3707,9 +3700,16 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 525,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.48,
+    "nota": 1.46,
     "views": 340,
     "semana": "2026-S51"
    },
@@ -3723,8 +3723,8 @@
    {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.36,
-    "views": 264,
+    "nota": 1.38,
+    "views": 276,
     "semana": "2026-S51"
    },
    {
@@ -3763,23 +3763,23 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C42",
-    "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.19,
-    "views": 357,
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.18,
+    "views": 266,
     "semana": "2026-S51"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 1.19,
-    "views": 266,
+    "corte": "C42",
+    "titulo": "Não existe história ruim. Existe história mal contada",
+    "nota": 1.18,
+    "views": 357,
     "semana": "2026-S51"
    },
    {
     "corte": "C51",
     "titulo": "A pandemia cancelou todas as minhas palestras",
-    "nota": 1.14,
+    "nota": 1.13,
     "views": 274,
     "semana": "2026-S51"
    },
@@ -3791,18 +3791,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
     "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.02,
+    "views": 261,
+    "semana": "2026-S48"
    },
    {
     "corte": "C17",
@@ -3814,7 +3814,7 @@
    {
     "corte": "C43",
     "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.81,
+    "nota": 0.8,
     "views": 153,
     "semana": "2026-S51"
    },
@@ -3828,7 +3828,7 @@
    {
     "corte": "D01",
     "titulo": "Da depressão e falência ao palco para mil pessoas",
-    "nota": 0.78,
+    "nota": 0.77,
     "views": 147,
     "semana": "2026-S51"
    },
