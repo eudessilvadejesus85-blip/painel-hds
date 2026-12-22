@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T18:17:57Z",
+ "atualizado": "2026-12-22T19:17:02Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -575,7 +575,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
+   "texto": "Vídeo longo · Não comece assim",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 14,
@@ -911,7 +911,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
+   "texto": "Vídeo longo · Cobre o seu valor",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 26,
@@ -1139,7 +1139,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 94,
@@ -3460,7 +3460,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "texto": "Vídeo longo · Como ser lembrada",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 1,
@@ -3994,10 +3994,10 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
-   "C28",
+   "C38",
    "C30",
+   "C28",
    "V04",
    "C21",
    "C18",
@@ -4009,7 +4009,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 15:18",
+  "calculado": "2026-12-22 16:17",
   "notas": [
    {
     "corte": "C55",
@@ -4159,6 +4159,13 @@
     "semana": "2026-S52"
    },
    {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.52,
+    "views": 356,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
@@ -4173,11 +4180,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 443,
+    "semana": "2026-S50"
    },
    {
     "corte": "C28",
@@ -4185,13 +4192,6 @@
     "nota": 1.46,
     "views": 340,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 443,
-    "semana": "2026-S50"
    },
    {
     "corte": "V04",
@@ -4285,11 +4285,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C06",
-    "titulo": "O médico que não pode fazer propaganda",
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
     "nota": 0.79,
-    "views": 282,
-    "semana": "2026-S48"
+    "views": 153,
+    "semana": "2026-S51"
    }
   ]
  }
