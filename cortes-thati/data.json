@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T17:15:21Z",
+ "atualizado": "2026-12-22T18:17:57Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3994,8 +3994,8 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
+   "C52",
    "C28",
    "C30",
    "V04",
@@ -4009,7 +4009,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 14:15",
+  "calculado": "2026-12-22 15:18",
   "notas": [
    {
     "corte": "C55",
@@ -4103,18 +4103,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
     "views": 724,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
    },
    {
     "corte": "C26",
@@ -4159,13 +4159,6 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
@@ -4178,6 +4171,13 @@
     "nota": 1.52,
     "views": 525,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.52,
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C28",
