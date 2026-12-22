@@ -1,33 +1,33 @@
 {
- "atualizado": "2026-12-21T23:19:02Z",
+ "atualizado": "2026-12-22T00:05:43Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 30,
-   "visualizacoes": 3606,
+   "visualizacoes": 3629,
    "curtidas": 98,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": 9,
-   "posts": 57
+   "posts": 58
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9094,
-   "curtidas": 215,
+   "visualizacoes": 9118,
+   "curtidas": 216,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 5,
+   "salvamentos": 4,
    "posts": 59
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 36,
-   "visualizacoes": 12985,
+   "visualizacoes": 12991,
    "curtidas": 270,
    "comentarios": 2,
    "compartilhamentos": 10,
@@ -172,7 +172,7 @@
   {
    "post": "V07",
    "titulo": "O silêncio dos bons",
-   "ig_views": 240,
+   "ig_views": 241,
    "tt_views": 161,
    "yt_views": 38
   },
@@ -352,18 +352,18 @@
    "yt_views": 94
   },
   {
+   "post": "V09",
+   "titulo": "Um capítulo na frente dos alunos",
+   "ig_views": 49,
+   "tt_views": 122,
+   "yt_views": 28
+  },
+  {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
    "yt_views": 59
-  },
-  {
-   "post": "V09",
-   "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 41,
-   "tt_views": 118,
-   "yt_views": 28
   },
   {
    "post": "D11",
@@ -424,9 +424,16 @@
   {
    "post": "D19",
    "titulo": "13 anos e já palestrante",
-   "ig_views": 17,
+   "ig_views": 21,
    "tt_views": 89,
    "yt_views": 0
+  },
+  {
+   "post": "V10",
+   "titulo": "Palestra nunca é sobre nós",
+   "ig_views": 10,
+   "tt_views": 79,
+   "yt_views": 7
   },
   {
    "post": "D17",
@@ -441,13 +448,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 90
-  },
-  {
-   "post": "V10",
-   "titulo": "Palestra nunca é sobre nós",
-   "ig_views": 0,
-   "tt_views": 59,
-   "yt_views": 1
   },
   {
    "post": "L01",
@@ -499,12 +499,24 @@
    "salvos": null
   },
   {
+   "rede": "Instagram",
+   "quando": "2026-12-21 18:07",
+   "texto": "Palestra nunca é sobre nós",
+   "link": "https://www.instagram.com/reel/DhOZ6ztvH3L/",
+   "capa": "thumbs/V10.jpg",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-21 18:07",
    "texto": "Palestra nunca é sobre nós | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/A4zkLtZmtHo",
    "capa": "thumbs/V10.jpg",
-   "views": 1,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -516,8 +528,8 @@
    "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
    "capa": "thumbs/V10.jpg",
-   "views": 59,
-   "curtidas": 1,
+   "views": 79,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -540,7 +552,7 @@
    "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César.",
    "link": "https://www.instagram.com/reel/DhNwuSozufR/",
    "capa": "thumbs/D19.jpg",
-   "views": 17,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -576,7 +588,7 @@
    "texto": "Um capítulo na frente dos alunos",
    "link": "https://www.instagram.com/reel/DhNHh8HMe1-/",
    "capa": "thumbs/V09.jpg",
-   "views": 41,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -588,7 +600,7 @@
    "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
    "capa": "thumbs/V09.jpg",
-   "views": 118,
+   "views": 122,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -612,7 +624,7 @@
    "texto": "O silêncio dos bons",
    "link": "https://www.instagram.com/reel/DhL1A1SAu0n/",
    "capa": "thumbs/V07.jpg",
-   "views": 240,
+   "views": 241,
    "curtidas": 9,
    "comentarios": 1,
    "compart": 0,
@@ -2536,7 +2548,7 @@
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3059,11 +3071,11 @@
  ],
  "totais": {
   "seguidores": 82,
-  "visualizacoes": 25685,
+  "visualizacoes": 25738,
   "interacoes": 615,
   "compartilhamentos": 14,
-  "salvamentos": 14,
-  "posts": 179
+  "salvamentos": 13,
+  "posts": 180
  },
  "canal2": {
   "canais": [
@@ -3072,8 +3084,8 @@
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
     "seguidores": 1,
-    "visualizacoes": 62,
-    "curtidas": 0,
+    "visualizacoes": 151,
+    "curtidas": 1,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 0,
@@ -3138,7 +3150,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNcJ4_pBid/",
     "capa": "thumbs/C55.jpg",
-    "views": 24,
+    "views": 40,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3164,8 +3176,8 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNaDIZh79L/",
     "capa": "thumbs/C55.jpg",
-    "views": 38,
-    "curtidas": 0,
+    "views": 111,
+    "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -3394,7 +3406,7 @@
   ],
   "totais": {
    "seguidores": 3,
-   "visualizacoes": 64,
+   "visualizacoes": 153,
    "posts": 20
   }
  },
@@ -3455,8 +3467,8 @@
      },
      "c2": {
       "quando": "2026-12-21 08:49",
-      "views": 38,
-      "curtidas": 0,
+      "views": 111,
+      "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -3779,8 +3791,8 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
+   "C52",
    "C28",
    "C30",
    "V04",
@@ -3794,8 +3806,15 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 20:19",
+  "calculado": "2026-12-21 21:05",
   "notas": [
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 7.87,
+    "views": 187,
+    "semana": "2026-S52"
+   },
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
@@ -3806,8 +3825,8 @@
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.67,
-    "views": 436,
+    "nota": 4.68,
+    "views": 439,
     "semana": "2026-S51"
    },
    {
@@ -3820,8 +3839,8 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.12,
-    "views": 896,
+    "nota": 4.13,
+    "views": 899,
     "semana": "2026-S51"
    },
    {
@@ -3860,18 +3879,18 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V05",
+    "titulo": "O antídoto para se sentir incapaz",
+    "nota": 2.25,
+    "views": 347,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.24,
     "views": 1279,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V05",
-    "titulo": "O antídoto para se sentir incapaz",
-    "nota": 2.24,
-    "views": 346,
-    "semana": "2026-S51"
    },
    {
     "corte": "C12",
@@ -3916,18 +3935,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.8,
-    "views": 178,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.62,
     "views": 501,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -3942,13 +3961,6 @@
     "nota": 1.52,
     "views": 356,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
    },
    {
     "corte": "C28",
@@ -3967,8 +3979,8 @@
    {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.4,
-    "views": 289,
+    "nota": 1.41,
+    "views": 291,
     "semana": "2026-S51"
    },
    {
@@ -3986,18 +3998,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
     "views": 372,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 393,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
@@ -4035,18 +4047,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.03,
+    "views": 263,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
     "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.02,
-    "views": 261,
-    "semana": "2026-S48"
    },
    {
     "corte": "C17",
