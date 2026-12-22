@@ -578,6 +578,32 @@
       "obs": "versão refeita: abre em \"Então eu faço essas gafes\", conteúdo fecha em \"é o Ayrton Senna da atualidade\", sem pausa longa, ruído baixo",
       "ruido_db": "-52.254468",
       "pausas": []
+    },
+    "V20": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "começa no meio da história (\"esses feedbacks\", \"minha nota\") sem dizer de que feedback/nota fala; áudio ok",
+      "ruido_db": "-51.568141",
+      "pausas": []
+    },
+    "D25": {
+      "data": "2026-12-22",
+      "resultado": "ok",
+      "obs": "começa forte, sem voz da entrevistadora, fim fecha; 1,8 s de silêncio no final (só o fim do vídeo)",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          51.3,
+          1.8
+        ]
+      ]
+    },
+    "V21": {
+      "data": "2026-12-22",
+      "resultado": "ok",
+      "obs": "começa em frase completa (\"Eu não tenho o trabalho de ficar confeccionando a palestra\"), começo e fim ok; áudio do 1º segundo baixo (-50 dB), sem ruído nem estouro",
+      "ruido_db": "-51.501894",
+      "pausas": []
     }
   }
 }
