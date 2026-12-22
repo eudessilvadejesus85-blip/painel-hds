@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T14:15:18Z",
+ "atualizado": "2026-12-22T15:15:26Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3885,8 +3885,8 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C30",
    "C28",
    "V04",
@@ -3900,7 +3900,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 11:15",
+  "calculado": "2026-12-22 12:15",
   "notas": [
    {
     "corte": "C55",
@@ -3917,17 +3917,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C48",
-    "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 4.13,
-    "views": 1092,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.13,
     "views": 899,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C48",
+    "titulo": "Eu invisto 1 milhão por ano em mim",
+    "nota": 4.13,
+    "views": 1092,
     "semana": "2026-S51"
    },
    {
@@ -4024,7 +4024,7 @@
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.87,
+    "nota": 1.86,
     "views": 266,
     "semana": "2026-S52"
    },
@@ -4036,11 +4036,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
-    "views": 525,
-    "semana": "2026-S48"
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C38",
@@ -4050,11 +4050,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
+    "views": 525,
+    "semana": "2026-S48"
    },
    {
     "corte": "C30",
@@ -4073,8 +4073,8 @@
    {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.41,
-    "views": 294,
+    "nota": 1.42,
+    "views": 296,
     "semana": "2026-S51"
    },
    {
@@ -4099,18 +4099,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
     "views": 372,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 393,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
