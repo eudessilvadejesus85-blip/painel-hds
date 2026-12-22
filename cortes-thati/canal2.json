@@ -151,6 +151,30 @@
    "link": "https://youtu.be/QjgcJZdgPtc",
    "capa": true,
    "obs": "DUPLICADO: outra rotina já tinha postado o C55 às 08:49-08:51 sem gravar no repositório; esta execução (09:07) não viu registro e postou de novo. Nada apagado (regra). Eudes decide qual remover."
+  },
+  {
+   "corte": "C60",
+   "rede": "Instagram",
+   "quando": "2026-12-22 09:07",
+   "media_id": "18162842023518538",
+   "link": "https://www.instagram.com/reel/DhQA7CthSEb/",
+   "capa": true
+  },
+  {
+   "corte": "C60",
+   "rede": "TikTok",
+   "quando": "2026-12-22 09:07",
+   "buffer_post": "6b2a680d567320170e751dca",
+   "capa": true,
+   "capa_ms": 46150
+  },
+  {
+   "corte": "C60",
+   "rede": "YouTube",
+   "quando": "2026-12-22 09:07",
+   "video_id": "EOeDPn_Co6Y",
+   "link": "https://youtu.be/EOeDPn_Co6Y",
+   "capa": true
   }
  ],
  "agendados_yt": [
@@ -216,20 +240,6 @@
    "titulo": "O silêncio dos bons"
   },
   {
-   "corte": "C48",
-   "nota": 4.13,
-   "views": 1092,
-   "redes": {
-    "YouTube": 674,
-    "Instagram": 121,
-    "TikTok": 297
-   },
-   "no_ar": "2026-12-16 06:02",
-   "semana": "2026-S51",
-   "horas": 147,
-   "titulo": "Eu invisto 1 milhão por ano em mim"
-  },
-  {
    "corte": "C60",
    "nota": 4.13,
    "views": 899,
@@ -242,6 +252,20 @@
    "semana": "2026-S51",
    "horas": 111,
    "titulo": "Ele ficou milionário vendendo pipa"
+  },
+  {
+   "corte": "C48",
+   "nota": 4.13,
+   "views": 1092,
+   "redes": {
+    "YouTube": 674,
+    "Instagram": 121,
+    "TikTok": 297
+   },
+   "no_ar": "2026-12-16 06:02",
+   "semana": "2026-S51",
+   "horas": 147,
+   "titulo": "Eu invisto 1 milhão por ano em mim"
   },
   {
    "corte": "V01",
@@ -454,20 +478,6 @@
    "titulo": "10 anos de medicina ou 1 hora de palestra?"
   },
   {
-   "corte": "C08",
-   "nota": 1.52,
-   "views": 525,
-   "redes": {
-    "Instagram": 7,
-    "TikTok": 119,
-    "YouTube": 399
-   },
-   "no_ar": "2026-11-29 20:00",
-   "semana": "2026-S48",
-   "horas": 541,
-   "titulo": "Quanto ganha um palestrante iniciante"
-  },
-  {
    "corte": "C38",
    "nota": 1.52,
    "views": 459,
@@ -494,6 +504,20 @@
    "semana": "2026-S51",
    "horas": 141,
    "titulo": "Eu tinha 7 palestras. Por isso não vendia"
+  },
+  {
+   "corte": "C08",
+   "nota": 1.52,
+   "views": 525,
+   "redes": {
+    "Instagram": 7,
+    "TikTok": 119,
+    "YouTube": 399
+   },
+   "no_ar": "2026-11-29 20:00",
+   "semana": "2026-S48",
+   "horas": 541,
+   "titulo": "Quanto ganha um palestrante iniciante"
   },
   {
    "corte": "C28",
@@ -762,20 +786,6 @@
    "titulo": "Da depressão e falência ao palco para mil pessoas"
   },
   {
-   "corte": "D03",
-   "nota": 0.74,
-   "views": 243,
-   "redes": {
-    "YouTube": 64,
-    "Instagram": 64,
-    "TikTok": 115
-   },
-   "no_ar": "2026-12-05 12:05",
-   "semana": "2026-S49",
-   "horas": 405,
-   "titulo": "D03"
-  },
-  {
    "corte": "C34",
    "nota": 0.74,
    "views": 286,
@@ -804,6 +814,20 @@
    "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
+   "corte": "D03",
+   "nota": 0.74,
+   "views": 243,
+   "redes": {
+    "YouTube": 64,
+    "Instagram": 64,
+    "TikTok": 115
+   },
+   "no_ar": "2026-12-05 12:05",
+   "semana": "2026-S49",
+   "horas": 405,
+   "titulo": "D03"
+  },
+  {
    "corte": "C20",
    "nota": 0.73,
    "views": 247,
@@ -816,20 +840,6 @@
    "semana": "2026-S50",
    "horas": 267,
    "titulo": "Palestra de graça atrapalha"
-  },
-  {
-   "corte": "C53",
-   "nota": 0.7,
-   "views": 136,
-   "redes": {
-    "YouTube": 33,
-    "Instagram": 19,
-    "TikTok": 84
-   },
-   "no_ar": "2026-12-17 12:06",
-   "semana": "2026-S51",
-   "horas": 117,
-   "titulo": "Aqueles cursos que você nunca abriu"
   },
   {
    "corte": "C19",
@@ -846,18 +856,18 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C33",
-   "nota": 0.69,
-   "views": 376,
+   "corte": "C53",
+   "nota": 0.7,
+   "views": 136,
    "redes": {
-    "Instagram": 3,
-    "TikTok": 175,
-    "YouTube": 198
+    "YouTube": 33,
+    "Instagram": 19,
+    "TikTok": 84
    },
-   "no_ar": "2026-12-02 18:00",
-   "semana": "2026-S49",
-   "horas": 471,
-   "titulo": "Sua palestra vende? Faça esse teste"
+   "no_ar": "2026-12-17 12:06",
+   "semana": "2026-S51",
+   "horas": 117,
+   "titulo": "Aqueles cursos que você nunca abriu"
   },
   {
    "corte": "C07",
@@ -874,32 +884,18 @@
    "titulo": "O bilionário que quer palestrar de graça"
   },
   {
-   "corte": "D12",
-   "nota": 0.6,
-   "views": 295,
+   "corte": "C33",
+   "nota": 0.69,
+   "views": 376,
    "redes": {
-    "YouTube": 16,
     "Instagram": 3,
-    "TikTok": 276
+    "TikTok": 175,
+    "YouTube": 198
    },
-   "no_ar": "2026-12-11 12:03",
-   "semana": "2026-S50",
-   "horas": 261,
-   "titulo": "15 milhões de dívida não me definiram"
-  },
-  {
-   "corte": "V12",
-   "nota": 0.6,
-   "views": 69,
-   "redes": {
-    "YouTube": 25,
-    "Instagram": 2,
-    "TikTok": 42
-   },
-   "no_ar": "2026-12-22 06:02",
-   "semana": "2026-S52",
-   "horas": 3,
-   "titulo": "Nunca que eu vou estar na TV"
+   "no_ar": "2026-12-02 18:00",
+   "semana": "2026-S49",
+   "horas": 471,
+   "titulo": "Sua palestra vende? Faça esse teste"
   },
   {
    "corte": "V03",
@@ -916,17 +912,32 @@
    "titulo": "Já palestrei até com blackout"
   },
   {
-   "corte": "D08",
-   "nota": 0.58,
-   "views": 157,
+   "corte": "V12",
+   "nota": 0.6,
+   "views": 69,
    "redes": {
-    "TikTok": 89,
-    "YouTube": 68
+    "YouTube": 25,
+    "Instagram": 2,
+    "TikTok": 42
    },
-   "no_ar": "2026-12-07 12:00",
+   "no_ar": "2026-12-22 06:02",
+   "semana": "2026-S52",
+   "horas": 3,
+   "titulo": "Nunca que eu vou estar na TV"
+  },
+  {
+   "corte": "D12",
+   "nota": 0.6,
+   "views": 295,
+   "redes": {
+    "YouTube": 16,
+    "Instagram": 3,
+    "TikTok": 276
+   },
+   "no_ar": "2026-12-11 12:03",
    "semana": "2026-S50",
-   "horas": 357,
-   "titulo": "D08"
+   "horas": 261,
+   "titulo": "15 milhões de dívida não me definiram"
   },
   {
    "corte": "C01",
@@ -941,6 +952,19 @@
    "semana": "2026-S49",
    "horas": 447,
    "titulo": "O segredo para ficar rico"
+  },
+  {
+   "corte": "D08",
+   "nota": 0.58,
+   "views": 157,
+   "redes": {
+    "TikTok": 89,
+    "YouTube": 68
+   },
+   "no_ar": "2026-12-07 12:00",
+   "semana": "2026-S50",
+   "horas": 357,
+   "titulo": "D08"
   },
   {
    "corte": "D19",
