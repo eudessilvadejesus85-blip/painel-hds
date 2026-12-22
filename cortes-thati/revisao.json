@@ -564,6 +564,20 @@
       "obs": "começa \"Esse dia...\" com áudio baixo no início (-52 dB): primeira palavra (\"Nesse\") pode estar cortada; conteúdo fecha bem",
       "ruido_db": "-51.674198",
       "pausas": []
+    },
+    "V48": {
+      "data": "2026-12-21",
+      "resultado": "problema",
+      "obs": "arquivo hospedado ainda é a versão antiga: começa com \"boa,\" solto. A versão refeita aprovada (abre em \"Ele entrou cantando\") precisa ser hospedada. Resto ok: fala inteira, fecha em \"ali foi a minha inspiração\", sem pausa longa",
+      "ruido_db": "-50.547891",
+      "pausas": []
+    },
+    "V58": {
+      "data": "2026-12-21",
+      "resultado": "ok",
+      "obs": "versão refeita: abre em \"Então eu faço essas gafes\", conteúdo fecha em \"é o Ayrton Senna da atualidade\", sem pausa longa, ruído baixo",
+      "ruido_db": "-52.254468",
+      "pausas": []
     }
   }
 }
