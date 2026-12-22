@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T13:05:11Z",
+ "atualizado": "2026-12-22T14:15:18Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9219,
+   "visualizacoes": 9252,
    "curtidas": 217,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 37,
+   "seguidores": 36,
    "visualizacoes": 13111,
    "curtidas": 277,
    "comentarios": 2,
@@ -261,18 +261,18 @@
    "yt_views": 4
   },
   {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 64,
+   "tt_views": 143,
+   "yt_views": 89
+  },
+  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 16
-  },
-  {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 64,
-   "tt_views": 141,
-   "yt_views": 89
   },
   {
    "post": "C34",
@@ -404,7 +404,7 @@
    "post": "D19",
    "titulo": "13 anos e já palestrante",
    "ig_views": 53,
-   "tt_views": 99,
+   "tt_views": 100,
    "yt_views": 0
   },
   {
@@ -436,6 +436,13 @@
    "yt_views": 0
   },
   {
+   "post": "V12",
+   "titulo": "Nunca que eu vou estar na TV",
+   "ig_views": 2,
+   "tt_views": 72,
+   "yt_views": 25
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
@@ -448,13 +455,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 92
-  },
-  {
-   "post": "V12",
-   "titulo": "Nunca que eu vou estar na TV",
-   "ig_views": 2,
-   "tt_views": 42,
-   "yt_views": 25
   },
   {
    "post": "L01",
@@ -523,7 +523,7 @@
    "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
    "capa": "thumbs/V12.jpg",
-   "views": 42,
+   "views": 72,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -607,7 +607,7 @@
    "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721773691809418503",
    "capa": "thumbs/D19.jpg",
-   "views": 99,
+   "views": 100,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -787,7 +787,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 141,
+   "views": 143,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2815,7 +2815,7 @@
    "data": "2026-12-22",
    "instagram": 31,
    "tiktok": 16,
-   "youtube": 37
+   "youtube": 36
   }
  ],
  "analise": [
@@ -3119,8 +3119,8 @@
   }
  ],
  "totais": {
-  "seguidores": 84,
-  "visualizacoes": 26112,
+  "seguidores": 83,
+  "visualizacoes": 26145,
   "interacoes": 627,
   "compartilhamentos": 14,
   "salvamentos": 14,
@@ -3150,7 +3150,7 @@
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 0,
-    "posts": 6
+    "posts": 7
    },
    {
     "canal": "YouTube",
@@ -3166,6 +3166,19 @@
    }
   ],
   "feed": [
+   {
+    "rede": "TikTok",
+    "corte": "C60",
+    "quando": "2026-12-22 09:07",
+    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924",
+    "capa": "thumbs/C60.jpg",
+    "views": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
    {
     "rede": "YouTube",
     "corte": "C55",
@@ -3462,10 +3475,36 @@
   "totais": {
    "seguidores": 4,
    "visualizacoes": 245,
-   "posts": 20
+   "posts": 21
   }
  },
  "comparacao": [
+  {
+   "corte": "C60",
+   "titulo": "Ele ficou milionário vendendo pipa",
+   "redes": {
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-17 18:04",
+      "views": 99,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466"
+     },
+     "c2": {
+      "quando": "2026-12-22 09:07",
+      "views": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924"
+     }
+    }
+   }
+  },
   {
    "corte": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
@@ -3848,8 +3887,8 @@
    "C45",
    "C38",
    "C52",
-   "C28",
    "C30",
+   "C28",
    "V04",
    "C21",
    "C18",
@@ -3861,7 +3900,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 10:05",
+  "calculado": "2026-12-22 11:15",
   "notas": [
    {
     "corte": "C55",
@@ -3997,18 +4036,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.52,
     "views": 525,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -4018,18 +4057,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.46,
-    "views": 340,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
     "views": 443,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.46,
+    "views": 340,
+    "semana": "2026-S51"
    },
    {
     "corte": "V04",
@@ -4130,18 +4169,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.79,
-    "views": 153,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C06",
     "titulo": "O médico que não pode fazer propaganda",
     "nota": 0.79,
     "views": 282,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C43",
+    "titulo": "Riram de mim até eu ter resultado",
+    "nota": 0.79,
+    "views": 153,
+    "semana": "2026-S51"
    }
   ]
  }
