@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T12:05:16Z",
+ "atualizado": "2026-12-22T13:05:11Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 36,
+   "seguidores": 37,
    "visualizacoes": 13111,
    "curtidas": 277,
    "comentarios": 2,
@@ -2815,7 +2815,7 @@
    "data": "2026-12-22",
    "instagram": 31,
    "tiktok": 16,
-   "youtube": 36
+   "youtube": 37
   }
  ],
  "analise": [
@@ -3119,7 +3119,7 @@
   }
  ],
  "totais": {
-  "seguidores": 83,
+  "seguidores": 84,
   "visualizacoes": 26112,
   "interacoes": 627,
   "compartilhamentos": 14,
@@ -3836,9 +3836,8 @@
   }
  ],
  "canal2_fila": {
-  "proximo": "C60",
+  "proximo": "V01",
   "gaveta": [
-   "C60",
    "V01",
    "C13",
    "C47",
@@ -3862,7 +3861,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 09:05",
+  "calculado": "2026-12-22 10:05",
   "notas": [
    {
     "corte": "C55",
@@ -3998,18 +3997,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 525,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 525,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -4061,18 +4060,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 372,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 393,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 372,
+    "semana": "2026-S48"
    },
    {
     "corte": "V02",
