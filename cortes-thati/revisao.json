@@ -604,6 +604,25 @@
       "obs": "começa em frase completa (\"Eu não tenho o trabalho de ficar confeccionando a palestra\"), começo e fim ok; áudio do 1º segundo baixo (-50 dB), sem ruído nem estouro",
       "ruido_db": "-51.501894",
       "pausas": []
+    },
+    "V44": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "abre com som cheio no quadro 0: 1ª palavra (\"Tathi,\") pode estar cortada — ouvir o 1º segundo; abre no meio de um diálogo (\"ele\" só vira \"meu líder\" depois); áudio limpo, fim fecha bem",
+      "ruido_db": "-46.582602",
+      "pausas": [
+        [
+          115.6,
+          1.1
+        ]
+      ]
+    },
+    "V46": {
+      "data": "2026-12-22",
+      "resultado": "ok",
+      "obs": "começa com \"Então, eu era uma pessoa anônima\" (conector leve), conteúdo fecha sozinho; ruído -43 dB, sem estouro, sem pausa longa",
+      "ruido_db": "-42.867896",
+      "pausas": []
     }
   }
 }
