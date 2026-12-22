@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T22:17:34Z",
+ "atualizado": "2026-12-22T23:18:14Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3995,8 +3995,8 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C30",
    "C28",
    "V04",
@@ -4010,7 +4010,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 19:17",
+  "calculado": "2026-12-22 20:18",
   "notas": [
    {
     "corte": "C55",
@@ -4027,17 +4027,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C48",
-    "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 4.13,
-    "views": 1092,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.13,
     "views": 900,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C48",
+    "titulo": "Eu invisto 1 milhão por ano em mim",
+    "nota": 4.13,
+    "views": 1092,
     "semana": "2026-S51"
    },
    {
@@ -4099,7 +4099,7 @@
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.18,
+    "nota": 2.17,
     "views": 883,
     "semana": "2026-S49"
    },
@@ -4127,7 +4127,7 @@
    {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.96,
+    "nota": 1.95,
     "views": 744,
     "semana": "2026-S49"
    },
@@ -4160,13 +4160,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
@@ -4176,9 +4169,16 @@
    {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.49,
+    "nota": 1.52,
     "views": 526,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C30",
@@ -4225,15 +4225,8 @@
    {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.29,
+    "nota": 1.32,
     "views": 373,
-    "semana": "2026-S48"
-   },
-   {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.25,
-    "views": 264,
     "semana": "2026-S48"
    },
    {
@@ -4272,25 +4265,32 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.03,
+    "views": 264,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.03,
+    "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
    },
    {
     "corte": "C17",
     "titulo": "Quer escrever um livro? Comece pelo palco",
-    "nota": 0.98,
+    "nota": 0.97,
     "views": 374,
     "semana": "2026-S49"
    },
    {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
+    "corte": "C06",
+    "titulo": "O médico que não pode fazer propaganda",
     "nota": 0.79,
-    "views": 153,
-    "semana": "2026-S51"
+    "views": 282,
+    "semana": "2026-S48"
    }
   ]
  }
