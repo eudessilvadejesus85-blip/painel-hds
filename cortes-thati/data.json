@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:05:09Z",
+ "atualizado": "2026-12-22T02:05:01Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9134,
-   "curtidas": 216,
+   "visualizacoes": 9151,
+   "curtidas": 217,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
@@ -61,7 +61,7 @@
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 87,
-   "tt_views": 125,
+   "tt_views": 126,
    "yt_views": 1060
   },
   {
@@ -89,15 +89,8 @@
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 113,
-   "tt_views": 203,
+   "tt_views": 205,
    "yt_views": 426
-  },
-  {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 163,
-   "tt_views": 314,
-   "yt_views": 245
   },
   {
    "post": "C37",
@@ -105,6 +98,13 @@
    "ig_views": 98,
    "tt_views": 304,
    "yt_views": 320
+  },
+  {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 163,
+   "tt_views": 314,
+   "yt_views": 245
   },
   {
    "post": "C50",
@@ -271,7 +271,7 @@
    "post": "V04",
    "titulo": "Deu branco no palco? Ria de si mesmo",
    "ig_views": 64,
-   "tt_views": 138,
+   "tt_views": 139,
    "yt_views": 89
   },
   {
@@ -282,18 +282,18 @@
    "yt_views": 106
   },
   {
-   "post": "C35",
-   "titulo": "Ninguém te contrata? Olha a sua bio",
-   "ig_views": 32,
-   "tt_views": 169,
-   "yt_views": 84
-  },
-  {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
    "ig_views": 68,
    "tt_views": 119,
    "yt_views": 98
+  },
+  {
+   "post": "C35",
+   "titulo": "Ninguém te contrata? Olha a sua bio",
+   "ig_views": 32,
+   "tt_views": 169,
+   "yt_views": 84
   },
   {
    "post": "C06",
@@ -352,18 +352,18 @@
    "yt_views": 94
   },
   {
+   "post": "V09",
+   "titulo": "Um capítulo na frente dos alunos",
+   "ig_views": 41,
+   "tt_views": 129,
+   "yt_views": 28
+  },
+  {
    "post": "C07",
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
    "yt_views": 59
-  },
-  {
-   "post": "V09",
-   "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 41,
-   "tt_views": 125,
-   "yt_views": 28
   },
   {
    "post": "D11",
@@ -376,7 +376,7 @@
    "post": "V03",
    "titulo": "Já palestrei até com blackout",
    "ig_views": 20,
-   "tt_views": 116,
+   "tt_views": 118,
    "yt_views": 26
   },
   {
@@ -432,14 +432,14 @@
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 10,
-   "tt_views": 86,
+   "tt_views": 90,
    "yt_views": 7
   },
   {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 89,
+   "tt_views": 92,
    "yt_views": 3
   },
   {
@@ -528,7 +528,7 @@
    "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
    "capa": "thumbs/V10.jpg",
-   "views": 86,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -600,7 +600,7 @@
    "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
    "capa": "thumbs/V09.jpg",
-   "views": 125,
+   "views": 129,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -672,7 +672,7 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 89,
+   "views": 92,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -744,7 +744,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 138,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -816,7 +816,7 @@
    "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
    "capa": "thumbs/V03.jpg",
-   "views": 116,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1092,8 +1092,8 @@
    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
    "capa": "thumbs/C55.jpg",
-   "views": 125,
-   "curtidas": 5,
+   "views": 126,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": 1
@@ -2256,7 +2256,7 @@
    "texto": "Ninguém dá carona estando a pé 🚗 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
    "capa": "thumbs/C10.jpg",
-   "views": 203,
+   "views": 205,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -3071,8 +3071,8 @@
  ],
  "totais": {
   "seguidores": 82,
-  "visualizacoes": 25741,
-  "interacoes": 616,
+  "visualizacoes": 25758,
+  "interacoes": 617,
   "compartilhamentos": 14,
   "salvamentos": 14,
   "posts": 180
@@ -3083,8 +3083,8 @@
     "canal": "Instagram",
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
-    "seguidores": 1,
-    "visualizacoes": 62,
+    "seguidores": 2,
+    "visualizacoes": 72,
     "curtidas": 0,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -3150,7 +3150,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNcJ4_pBid/",
     "capa": "thumbs/C55.jpg",
-    "views": 24,
+    "views": 28,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3176,7 +3176,7 @@
     "texto": "Um pai a rejeitou. O outro foi assassinado. Aos 11 anos, ela decidiu dar certo na vida. 🙏",
     "link": "https://www.instagram.com/reel/DhNaDIZh79L/",
     "capa": "thumbs/C55.jpg",
-    "views": 38,
+    "views": 44,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3399,14 +3399,14 @@
    },
    {
     "data": "2026-12-21",
-    "instagram": 1,
+    "instagram": 2,
     "tiktok": 0,
     "youtube": 2
    }
   ],
   "totais": {
-   "seguidores": 3,
-   "visualizacoes": 64,
+   "seguidores": 4,
+   "visualizacoes": 74,
    "posts": 20
   }
  },
@@ -3438,8 +3438,8 @@
     "TikTok": {
      "c1": {
       "quando": "2026-12-16 18:03",
-      "views": 125,
-      "curtidas": 5,
+      "views": 126,
+      "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
       "salvos": 1,
@@ -3467,7 +3467,7 @@
      },
      "c2": {
       "quando": "2026-12-21 08:49",
-      "views": 38,
+      "views": 44,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -3800,13 +3800,13 @@
    "C18",
    "C44",
    "V02",
-   "C31",
    "C42",
+   "C31",
    "C51",
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-21 22:05",
+  "calculado": "2026-12-21 23:05",
   "notas": [
    {
     "corte": "C55",
@@ -3818,8 +3818,8 @@
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.69,
-    "views": 440,
+    "nota": 4.68,
+    "views": 439,
     "semana": "2026-S51"
    },
    {
@@ -3867,8 +3867,8 @@
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.3,
-    "views": 199,
+    "nota": 2.31,
+    "views": 194,
     "semana": "2026-S52"
    },
    {
@@ -3942,13 +3942,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 525,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
@@ -3961,6 +3954,13 @@
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 525,
+    "semana": "2026-S48"
    },
    {
     "corte": "C28",
@@ -3998,18 +3998,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 372,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 393,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.26,
-    "views": 372,
-    "semana": "2026-S48"
    },
    {
     "corte": "V02",
@@ -4019,17 +4019,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
-    "nota": 1.18,
-    "views": 266,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C42",
     "titulo": "Não existe história ruim. Existe história mal contada",
     "nota": 1.18,
     "views": 357,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.18,
+    "views": 266,
     "semana": "2026-S51"
    },
    {
