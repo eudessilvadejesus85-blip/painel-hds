@@ -781,7 +781,12 @@
       "quando": "2026-12-22T12:00-03:00",
       "com_trilha": true
     },
-    "V14": "fRg0gPTp-zg"
+    "V14": {
+      "video": "fRg0gPTp-zg",
+      "quando": "2026-12-22T18:24-03:00",
+      "com_trilha": true,
+      "capa": true
+    }
   },
   "sem_tiktok": [],
   "tiktok_buffer": [
