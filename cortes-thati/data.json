@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:05:04Z",
+ "atualizado": "2026-12-22T12:05:16Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 37,
+   "seguidores": 36,
    "visualizacoes": 13111,
    "curtidas": 277,
    "comentarios": 2,
@@ -2815,7 +2815,7 @@
    "data": "2026-12-22",
    "instagram": 31,
    "tiktok": 16,
-   "youtube": 37
+   "youtube": 36
   }
  ],
  "analise": [
@@ -3119,7 +3119,7 @@
   }
  ],
  "totais": {
-  "seguidores": 84,
+  "seguidores": 83,
   "visualizacoes": 26112,
   "interacoes": 627,
   "compartilhamentos": 14,
@@ -3300,8 +3300,8 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
-    "link": "https://youtube.com/shorts/7oTM2GtFENY",
+    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 0,
     "curtidas": 0,
@@ -3378,8 +3378,8 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
-    "link": "https://youtube.com/shorts/pCaPNPsUdN4",
+    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 0,
     "curtidas": 0,
@@ -3685,7 +3685,7 @@
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
-      "link": "https://youtube.com/shorts/7oTM2GtFENY"
+      "link": "https://youtu.be/7oTM2GtFENY"
      }
     }
    }
@@ -3777,7 +3777,7 @@
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
-      "link": "https://youtube.com/shorts/pCaPNPsUdN4"
+      "link": "https://youtu.be/pCaPNPsUdN4"
      }
     }
    }
@@ -3847,10 +3847,10 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
-   "C30",
+   "C52",
    "C28",
+   "C30",
    "V04",
    "C21",
    "C18",
@@ -3862,7 +3862,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 08:05",
+  "calculado": "2026-12-22 09:05",
   "notas": [
    {
     "corte": "C55",
@@ -3874,7 +3874,7 @@
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.69,
+    "nota": 4.74,
     "views": 440,
     "semana": "2026-S51"
    },
@@ -3916,16 +3916,9 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.96,
-    "views": 481,
+    "nota": 2.97,
+    "views": 482,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.5,
-    "views": 259,
-    "semana": "2026-S52"
    },
    {
     "corte": "C14",
@@ -3963,6 +3956,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.96,
+    "views": 440,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
@@ -3984,24 +3984,17 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.88,
-    "views": 440,
-    "semana": "2026-S50"
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.87,
+    "views": 266,
+    "semana": "2026-S52"
    },
    {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.62,
     "views": 501,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
-    "views": 356,
     "semana": "2026-S51"
    },
    {
@@ -4019,18 +4012,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.5,
-    "views": 225,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 443,
-    "semana": "2026-S50"
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.52,
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C28",
@@ -4040,11 +4026,25 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 443,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
     "nota": 1.41,
     "views": 294,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.4,
+    "views": 248,
+    "semana": "2026-S52"
    },
    {
     "corte": "C21",
@@ -4061,18 +4061,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
     "views": 372,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 393,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
@@ -4131,18 +4131,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C06",
-    "titulo": "O médico que não pode fazer propaganda",
-    "nota": 0.79,
-    "views": 282,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C43",
     "titulo": "Riram de mim até eu ter resultado",
     "nota": 0.79,
     "views": 153,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C06",
+    "titulo": "O médico que não pode fazer propaganda",
+    "nota": 0.79,
+    "views": 282,
+    "semana": "2026-S48"
    }
   ]
  }

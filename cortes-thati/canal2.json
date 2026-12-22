@@ -198,12 +198,12 @@
    },
    "no_ar": "2026-12-16 18:03",
    "semana": "2026-S51",
-   "horas": 134,
+   "horas": 135,
    "titulo": "Perdi os dois pais e decidi dar certo"
   },
   {
    "corte": "V07",
-   "nota": 4.69,
+   "nota": 4.74,
    "views": 440,
    "redes": {
     "YouTube": 38,
@@ -212,7 +212,7 @@
    },
    "no_ar": "2026-12-20 18:02",
    "semana": "2026-S51",
-   "horas": 38,
+   "horas": 39,
    "titulo": "O silêncio dos bons"
   },
   {
@@ -226,7 +226,7 @@
    },
    "no_ar": "2026-12-16 06:02",
    "semana": "2026-S51",
-   "horas": 146,
+   "horas": 147,
    "titulo": "Eu invisto 1 milhão por ano em mim"
   },
   {
@@ -240,7 +240,7 @@
    },
    "no_ar": "2026-12-17 18:04",
    "semana": "2026-S51",
-   "horas": 110,
+   "horas": 111,
    "titulo": "Ele ficou milionário vendendo pipa"
   },
   {
@@ -254,7 +254,7 @@
    },
    "no_ar": "2026-12-18 06:02",
    "semana": "2026-S51",
-   "horas": 98,
+   "horas": 99,
    "titulo": "Em uma hora dava para ganhar 5 mil"
   },
   {
@@ -268,7 +268,7 @@
    },
    "no_ar": "2026-12-06 06:00",
    "semana": "2026-S49",
-   "horas": 386,
+   "horas": 387,
    "titulo": "Travou? Entre em movimento"
   },
   {
@@ -282,36 +282,22 @@
    },
    "no_ar": "2026-12-04 12:00",
    "semana": "2026-S49",
-   "horas": 428,
+   "horas": 429,
    "titulo": "Nunca é sobre você"
   },
   {
    "corte": "C47",
-   "nota": 2.96,
-   "views": 481,
+   "nota": 2.97,
+   "views": 482,
    "redes": {
     "YouTube": 112,
-    "Instagram": 145,
+    "Instagram": 146,
     "TikTok": 224
    },
    "no_ar": "2026-12-14 12:05",
    "semana": "2026-S51",
-   "horas": 188,
+   "horas": 189,
    "titulo": "O gênio que não conseguia ensinar"
-  },
-  {
-   "corte": "V09",
-   "nota": 2.5,
-   "views": 259,
-   "redes": {
-    "YouTube": 61,
-    "Instagram": 58,
-    "TikTok": 140
-   },
-   "no_ar": "2026-12-21 06:02",
-   "semana": "2026-S52",
-   "horas": 26,
-   "titulo": "Um capítulo na frente dos alunos"
   },
   {
    "corte": "C14",
@@ -324,7 +310,7 @@
    },
    "no_ar": "2026-12-06 18:00",
    "semana": "2026-S49",
-   "horas": 374,
+   "horas": 375,
    "titulo": "Tem mercado para tanto palestrante?"
   },
   {
@@ -338,7 +324,7 @@
    },
    "no_ar": "2026-12-20 06:01",
    "semana": "2026-S51",
-   "horas": 50,
+   "horas": 51,
    "titulo": "O antídoto para se sentir incapaz"
   },
   {
@@ -352,7 +338,7 @@
    },
    "no_ar": "2026-12-04 18:00",
    "semana": "2026-S49",
-   "horas": 422,
+   "horas": 423,
    "titulo": "Esqueça o \"vai com medo mesmo\""
   },
   {
@@ -366,7 +352,7 @@
    },
    "no_ar": "2026-12-05 18:06",
    "semana": "2026-S49",
-   "horas": 398,
+   "horas": 399,
    "titulo": "Sua pior fase pode virar sua melhor palestra"
   },
   {
@@ -380,8 +366,22 @@
    },
    "no_ar": "2026-12-13 18:01",
    "semana": "2026-S50",
-   "horas": 206,
+   "horas": 207,
    "titulo": "Do Celtinha ao primeiro milhão"
+  },
+  {
+   "corte": "C26",
+   "nota": 1.96,
+   "views": 440,
+   "redes": {
+    "TikTok": 166,
+    "YouTube": 189,
+    "Instagram": 85
+   },
+   "no_ar": "2026-12-12 06:05",
+   "semana": "2026-S50",
+   "horas": 243,
+   "titulo": "O que você está fazendo diferente?"
   },
   {
    "corte": "C10",
@@ -394,7 +394,7 @@
    },
    "no_ar": "2026-12-04 06:00",
    "semana": "2026-S49",
-   "horas": 434,
+   "horas": 435,
    "titulo": "Ninguém dá carona estando a pé"
   },
   {
@@ -408,7 +408,7 @@
    },
    "no_ar": "2026-12-13 06:01",
    "semana": "2026-S50",
-   "horas": 218,
+   "horas": 219,
    "titulo": "83 anos e começando a palestrar"
   },
   {
@@ -422,22 +422,22 @@
    },
    "no_ar": "2026-12-07 06:00",
    "semana": "2026-S50",
-   "horas": 362,
+   "horas": 363,
    "titulo": "A fama não vem antes. Ela vem depois"
   },
   {
-   "corte": "C26",
-   "nota": 1.88,
-   "views": 440,
+   "corte": "V09",
+   "nota": 1.87,
+   "views": 266,
    "redes": {
-    "TikTok": 166,
-    "YouTube": 189,
-    "Instagram": 85
+    "YouTube": 67,
+    "Instagram": 58,
+    "TikTok": 141
    },
-   "no_ar": "2026-12-12 06:05",
-   "semana": "2026-S50",
-   "horas": 242,
-   "titulo": "O que você está fazendo diferente?"
+   "no_ar": "2026-12-21 06:02",
+   "semana": "2026-S52",
+   "horas": 27,
+   "titulo": "Um capítulo na frente dos alunos"
   },
   {
    "corte": "C45",
@@ -450,22 +450,8 @@
    },
    "no_ar": "2026-12-15 18:02",
    "semana": "2026-S51",
-   "horas": 158,
+   "horas": 159,
    "titulo": "10 anos de medicina ou 1 hora de palestra?"
-  },
-  {
-   "corte": "C52",
-   "nota": 1.52,
-   "views": 356,
-   "redes": {
-    "YouTube": 160,
-    "Instagram": 9,
-    "TikTok": 187
-   },
-   "no_ar": "2026-12-16 12:06",
-   "semana": "2026-S51",
-   "horas": 140,
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
   },
   {
    "corte": "C08",
@@ -478,7 +464,7 @@
    },
    "no_ar": "2026-11-29 20:00",
    "semana": "2026-S48",
-   "horas": 540,
+   "horas": 541,
    "titulo": "Quanto ganha um palestrante iniciante"
   },
   {
@@ -492,36 +478,22 @@
    },
    "no_ar": "2026-12-12 12:00",
    "semana": "2026-S50",
-   "horas": 236,
+   "horas": 237,
    "titulo": "Eu perdi 1,3 milhão em um ano"
   },
   {
-   "corte": "V10",
-   "nota": 1.5,
-   "views": 225,
+   "corte": "C52",
+   "nota": 1.52,
+   "views": 356,
    "redes": {
-    "Instagram": 98,
-    "YouTube": 35,
-    "TikTok": 92
+    "YouTube": 160,
+    "Instagram": 9,
+    "TikTok": 187
    },
-   "no_ar": "2026-12-21 18:03",
-   "semana": "2026-S52",
-   "horas": 14,
-   "titulo": "Palestra nunca é sobre nós"
-  },
-  {
-   "corte": "C30",
-   "nota": 1.46,
-   "views": 443,
-   "redes": {
-    "Instagram": 117,
-    "YouTube": 46,
-    "TikTok": 280
-   },
-   "no_ar": "2026-12-13 12:02",
-   "semana": "2026-S50",
-   "horas": 212,
-   "titulo": "A palestra que eu mais vendo para empresas"
+   "no_ar": "2026-12-16 12:06",
+   "semana": "2026-S51",
+   "horas": 141,
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
   },
   {
    "corte": "C28",
@@ -534,8 +506,22 @@
    },
    "no_ar": "2026-12-14 18:03",
    "semana": "2026-S51",
-   "horas": 182,
+   "horas": 183,
    "titulo": "Nem Jesus agradou todo mundo"
+  },
+  {
+   "corte": "C30",
+   "nota": 1.46,
+   "views": 443,
+   "redes": {
+    "Instagram": 117,
+    "YouTube": 46,
+    "TikTok": 280
+   },
+   "no_ar": "2026-12-13 12:02",
+   "semana": "2026-S50",
+   "horas": 213,
+   "titulo": "A palestra que eu mais vendo para empresas"
   },
   {
    "corte": "V04",
@@ -548,8 +534,22 @@
    },
    "no_ar": "2026-12-19 18:02",
    "semana": "2026-S51",
-   "horas": 62,
+   "horas": 63,
    "titulo": "Deu branco no palco? Ria de si mesmo"
+  },
+  {
+   "corte": "V10",
+   "nota": 1.4,
+   "views": 248,
+   "redes": {
+    "Instagram": 119,
+    "YouTube": 36,
+    "TikTok": 93
+   },
+   "no_ar": "2026-12-21 18:03",
+   "semana": "2026-S52",
+   "horas": 15,
+   "titulo": "Palestra nunca é sobre nós"
   },
   {
    "corte": "C21",
@@ -562,7 +562,7 @@
    },
    "no_ar": "2026-12-11 18:02",
    "semana": "2026-S50",
-   "horas": 254,
+   "horas": 255,
    "titulo": "Por que quem ganha na loteria fica pobre"
   },
   {
@@ -576,22 +576,8 @@
    },
    "no_ar": "2026-12-10 10:45",
    "semana": "2026-S50",
-   "horas": 285,
+   "horas": 286,
    "titulo": "O truque dos 7 minutos"
-  },
-  {
-   "corte": "C44",
-   "nota": 1.32,
-   "views": 393,
-   "redes": {
-    "Instagram": 132,
-    "YouTube": 58,
-    "TikTok": 203
-   },
-   "no_ar": "2026-12-12 18:00",
-   "semana": "2026-S50",
-   "horas": 230,
-   "titulo": "15 mil reais por hora?"
   },
   {
    "corte": "C04",
@@ -604,8 +590,22 @@
    },
    "no_ar": "2026-11-28 12:00",
    "semana": "2026-S48",
-   "horas": 572,
+   "horas": 573,
    "titulo": "Treine até falarem que você tem talento"
+  },
+  {
+   "corte": "C44",
+   "nota": 1.32,
+   "views": 393,
+   "redes": {
+    "Instagram": 132,
+    "YouTube": 58,
+    "TikTok": 203
+   },
+   "no_ar": "2026-12-12 18:00",
+   "semana": "2026-S50",
+   "horas": 231,
+   "titulo": "15 mil reais por hora?"
   },
   {
    "corte": "V02",
@@ -618,7 +618,7 @@
    },
    "no_ar": "2026-12-18 18:02",
    "semana": "2026-S51",
-   "horas": 86,
+   "horas": 87,
    "titulo": "Eu me sentia o chulé da barata"
   },
   {
@@ -632,7 +632,7 @@
    },
    "no_ar": "2026-12-15 06:02",
    "semana": "2026-S51",
-   "horas": 170,
+   "horas": 171,
    "titulo": "15 anos com a mesma palestra"
   },
   {
@@ -646,7 +646,7 @@
    },
    "no_ar": "2026-12-14 06:01",
    "semana": "2026-S51",
-   "horas": 194,
+   "horas": 195,
    "titulo": "Não existe história ruim. Existe história mal contada"
   },
   {
@@ -660,7 +660,7 @@
    },
    "no_ar": "2026-12-17 06:03",
    "semana": "2026-S51",
-   "horas": 122,
+   "horas": 123,
    "titulo": "A pandemia cancelou todas as minhas palestras"
   },
   {
@@ -674,7 +674,7 @@
    },
    "no_ar": "2026-12-07 18:00",
    "semana": "2026-S50",
-   "horas": 350,
+   "horas": 351,
    "titulo": "Palestrei depois de uma celebridade"
   },
   {
@@ -688,7 +688,7 @@
    },
    "no_ar": "2026-11-27 16:00",
    "semana": "2026-S48",
-   "horas": 592,
+   "horas": 593,
    "titulo": "Seu medo não é de fracassar"
   },
   {
@@ -702,7 +702,7 @@
    },
    "no_ar": "2026-12-03 06:00",
    "semana": "2026-S49",
-   "horas": 458,
+   "horas": 459,
    "titulo": "Eu fiz o trabalho. Ela levou o emprego."
   },
   {
@@ -716,22 +716,8 @@
    },
    "no_ar": "2026-12-05 15:22",
    "semana": "2026-S49",
-   "horas": 401,
+   "horas": 402,
    "titulo": "Quer escrever um livro? Comece pelo palco"
-  },
-  {
-   "corte": "C06",
-   "nota": 0.79,
-   "views": 282,
-   "redes": {
-    "Instagram": 76,
-    "TikTok": 130,
-    "YouTube": 76
-   },
-   "no_ar": "2026-11-28 20:00",
-   "semana": "2026-S48",
-   "horas": 564,
-   "titulo": "O médico que não pode fazer propaganda"
   },
   {
    "corte": "C43",
@@ -744,8 +730,22 @@
    },
    "no_ar": "2026-12-15 12:05",
    "semana": "2026-S51",
-   "horas": 164,
+   "horas": 165,
    "titulo": "Riram de mim até eu ter resultado"
+  },
+  {
+   "corte": "C06",
+   "nota": 0.79,
+   "views": 282,
+   "redes": {
+    "Instagram": 76,
+    "TikTok": 130,
+    "YouTube": 76
+   },
+   "no_ar": "2026-11-28 20:00",
+   "semana": "2026-S48",
+   "horas": 565,
+   "titulo": "O médico que não pode fazer propaganda"
   },
   {
    "corte": "D01",
@@ -758,7 +758,7 @@
    },
    "no_ar": "2026-12-18 12:05",
    "semana": "2026-S51",
-   "horas": 92,
+   "horas": 93,
    "titulo": "Da depressão e falência ao palco para mil pessoas"
   },
   {
@@ -772,7 +772,7 @@
    },
    "no_ar": "2026-12-05 12:05",
    "semana": "2026-S49",
-   "horas": 404,
+   "horas": 405,
    "titulo": "D03"
   },
   {
@@ -786,7 +786,7 @@
    },
    "no_ar": "2026-12-02 06:03",
    "semana": "2026-S49",
-   "horas": 482,
+   "horas": 483,
    "titulo": "Pobreza não é sobre dinheiro"
   },
   {
@@ -800,7 +800,7 @@
    },
    "no_ar": "2026-12-02 12:00",
    "semana": "2026-S49",
-   "horas": 476,
+   "horas": 477,
    "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
@@ -814,7 +814,7 @@
    },
    "no_ar": "2026-12-11 06:01",
    "semana": "2026-S50",
-   "horas": 266,
+   "horas": 267,
    "titulo": "Palestra de graça atrapalha"
   },
   {
@@ -828,7 +828,7 @@
    },
    "no_ar": "2026-12-17 12:06",
    "semana": "2026-S51",
-   "horas": 116,
+   "horas": 117,
    "titulo": "Aqueles cursos que você nunca abriu"
   },
   {
@@ -842,22 +842,8 @@
    },
    "no_ar": "2026-12-10 18:00",
    "semana": "2026-S50",
-   "horas": 278,
+   "horas": 279,
    "titulo": "O maior inimigo está na sua cabeça"
-  },
-  {
-   "corte": "C07",
-   "nota": 0.69,
-   "views": 196,
-   "redes": {
-    "Instagram": 20,
-    "TikTok": 117,
-    "YouTube": 59
-   },
-   "no_ar": "2026-11-29 12:00",
-   "semana": "2026-S48",
-   "horas": 548,
-   "titulo": "O bilionário que quer palestrar de graça"
   },
   {
    "corte": "C33",
@@ -870,8 +856,22 @@
    },
    "no_ar": "2026-12-02 18:00",
    "semana": "2026-S49",
-   "horas": 470,
+   "horas": 471,
    "titulo": "Sua palestra vende? Faça esse teste"
+  },
+  {
+   "corte": "C07",
+   "nota": 0.69,
+   "views": 196,
+   "redes": {
+    "Instagram": 20,
+    "TikTok": 117,
+    "YouTube": 59
+   },
+   "no_ar": "2026-11-29 12:00",
+   "semana": "2026-S48",
+   "horas": 549,
+   "titulo": "O bilionário que quer palestrar de graça"
   },
   {
    "corte": "D12",
@@ -884,8 +884,22 @@
    },
    "no_ar": "2026-12-11 12:03",
    "semana": "2026-S50",
-   "horas": 260,
+   "horas": 261,
    "titulo": "15 milhões de dívida não me definiram"
+  },
+  {
+   "corte": "V12",
+   "nota": 0.6,
+   "views": 69,
+   "redes": {
+    "YouTube": 25,
+    "Instagram": 2,
+    "TikTok": 42
+   },
+   "no_ar": "2026-12-22 06:02",
+   "semana": "2026-S52",
+   "horas": 3,
+   "titulo": "Nunca que eu vou estar na TV"
   },
   {
    "corte": "V03",
@@ -898,7 +912,7 @@
    },
    "no_ar": "2026-12-19 06:02",
    "semana": "2026-S51",
-   "horas": 74,
+   "horas": 75,
    "titulo": "Já palestrei até com blackout"
   },
   {
@@ -911,7 +925,7 @@
    },
    "no_ar": "2026-12-07 12:00",
    "semana": "2026-S50",
-   "horas": 356,
+   "horas": 357,
    "titulo": "D08"
   },
   {
@@ -925,7 +939,7 @@
    },
    "no_ar": "2026-12-03 18:00",
    "semana": "2026-S49",
-   "horas": 446,
+   "horas": 447,
    "titulo": "O segredo para ficar rico"
   },
   {
@@ -939,7 +953,7 @@
    },
    "no_ar": "2026-12-21 12:05",
    "semana": "2026-S52",
-   "horas": 20,
+   "horas": 21,
    "titulo": "13 anos e já palestrante"
   },
   {
@@ -953,7 +967,7 @@
    },
    "no_ar": "2026-12-10 12:00",
    "semana": "2026-S50",
-   "horas": 284,
+   "horas": 285,
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento"
   },
   {
@@ -967,7 +981,7 @@
    },
    "no_ar": "2026-12-19 12:04",
    "semana": "2026-S51",
-   "horas": 68,
+   "horas": 69,
    "titulo": "22 anos na aviação, longe do filho: a virada"
   },
   {
@@ -981,7 +995,7 @@
    },
    "no_ar": "2026-12-20 12:04",
    "semana": "2026-S51",
-   "horas": 44,
+   "horas": 45,
    "titulo": "Cirurgião, de terno, no palco da Tathi"
   },
   {
@@ -995,22 +1009,8 @@
    },
    "no_ar": "2026-12-06 12:00",
    "semana": "2026-S49",
-   "horas": 380,
+   "horas": 381,
    "titulo": "D07"
-  },
-  {
-   "corte": "V12",
-   "nota": 0.05,
-   "views": 20,
-   "redes": {
-    "YouTube": 0,
-    "Instagram": 0,
-    "TikTok": 20
-   },
-   "no_ar": "2026-12-22 06:02",
-   "semana": "2026-S52",
-   "horas": 2,
-   "titulo": "Nunca que eu vou estar na TV"
   }
  ],
  "gaveta": [
@@ -1023,10 +1023,10 @@
   "C12",
   "C26",
   "C45",
-  "C52",
   "C38",
-  "C30",
+  "C52",
   "C28",
+  "C30",
   "V04",
   "C21",
   "C18",
@@ -1048,7 +1048,7 @@
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L04.mp4",
   "thumb": "yt-longo/L04.jpg"
  },
- "calculado": "2026-12-22 08:05",
+ "calculado": "2026-12-22 09:05",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
