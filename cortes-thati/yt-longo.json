@@ -390,6 +390,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-08 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L26.mp4"
+    },
+    {
+      "id": "L27",
+      "titulo": "Visão de atleta vence",
+      "thumb": "yt-longo/L27.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-10 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L27.mp4"
     }
   ]
 }
