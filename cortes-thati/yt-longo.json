@@ -462,6 +462,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-03-01 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L35.mp4"
+    },
+    {
+      "id": "L36",
+      "titulo": "Contrate devagar, demita rápido",
+      "thumb": "yt-longo/L36.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-03-03 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L36.mp4"
     }
   ]
 }
