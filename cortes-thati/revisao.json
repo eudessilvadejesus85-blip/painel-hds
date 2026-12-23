@@ -711,6 +711,13 @@
           3.2
         ]
       ]
+    },
+    "V22": {
+      "data": "2026-12-23",
+      "resultado": "problema",
+      "obs": "começa com \"E aí, algumas pessoas falam, sempre tem algo novo\" (pedaço solto, sem dizer de quê); sentido vem depois com o exemplo do livro; áudio ok",
+      "ruido_db": "-50.377868",
+      "pausas": []
     }
   }
 }
