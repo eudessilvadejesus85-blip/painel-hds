@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T13:14:37Z",
+ "atualizado": "2026-12-23T14:05:06Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9639,
+   "visualizacoes": 9619,
    "curtidas": 224,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -226,18 +226,18 @@
    "yt_views": 133
   },
   {
-   "post": "V12",
-   "titulo": "Nunca que eu vou estar na TV",
-   "ig_views": 12,
-   "tt_views": 121,
-   "yt_views": 241
-  },
-  {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
    "ig_views": 132,
    "tt_views": 131,
    "yt_views": 110
+  },
+  {
+   "post": "V12",
+   "titulo": "Nunca que eu vou estar na TV",
+   "ig_views": 12,
+   "tt_views": 118,
+   "yt_views": 241
   },
   {
    "post": "C42",
@@ -457,18 +457,18 @@
    "yt_views": 0
   },
   {
-   "post": "V15",
-   "titulo": "Cobrar barato espanta o cliente",
-   "ig_views": 24,
-   "tt_views": 62,
-   "yt_views": 26
-  },
-  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
    "tt_views": 100,
    "yt_views": 3
+  },
+  {
+   "post": "V15",
+   "titulo": "Cobrar barato espanta o cliente",
+   "ig_views": 24,
+   "tt_views": 45,
+   "yt_views": 26
   },
   {
    "post": "L03",
@@ -544,7 +544,7 @@
    "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
    "capa": "thumbs/V15.jpg",
-   "views": 62,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -652,7 +652,7 @@
    "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
    "capa": "thumbs/V12.jpg",
-   "views": 121,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -3255,7 +3255,7 @@
  ],
  "totais": {
   "seguidores": 85,
-  "visualizacoes": 27269,
+  "visualizacoes": 27249,
   "interacoes": 660,
   "compartilhamentos": 15,
   "salvamentos": 14,
@@ -4108,7 +4108,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-23 10:14",
+  "calculado": "2026-12-23 11:05",
   "notas": [
    {
     "corte": "C55",
@@ -4321,18 +4321,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
     "views": 373,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
@@ -4384,11 +4384,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C17",
-    "titulo": "Quer escrever um livro? Comece pelo palco",
+    "corte": "D21",
+    "titulo": "A gente ensina o que a gente é",
     "nota": 0.97,
-    "views": 375,
-    "semana": "2026-S49"
+    "views": 188,
+    "semana": "2026-S52"
    }
   ]
  }
