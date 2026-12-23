@@ -366,6 +366,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-01 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L23.mp4"
+    },
+    {
+      "id": "L24",
+      "titulo": "Lançamento pago ou grátis?",
+      "thumb": "yt-longo/L24.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-03 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L24.mp4"
     }
   ]
 }
