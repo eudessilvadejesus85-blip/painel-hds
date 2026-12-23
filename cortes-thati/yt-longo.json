@@ -414,6 +414,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-15 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L29.mp4"
+    },
+    {
+      "id": "L30",
+      "titulo": "100 mil numa caixa de sapato",
+      "thumb": "yt-longo/L30.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-17 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L30.mp4"
     }
   ]
 }
