@@ -718,6 +718,18 @@
       "obs": "começa com \"E aí, algumas pessoas falam, sempre tem algo novo\" (pedaço solto, sem dizer de quê); sentido vem depois com o exemplo do livro; áudio ok",
       "ruido_db": "-50.377868",
       "pausas": []
+    },
+    "D30": {
+      "data": "2026-12-23",
+      "resultado": "ok",
+      "obs": "começa forte (\"Uma palestra de R$ 5.000, que depois gerou um contrato de R$ 100.000...\"), sem voz da entrevistadora, fim fecha no agradecimento; sem ruído nem estouro; 1,6 s de silêncio só no fim do vídeo",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          79.3,
+          1.6
+        ]
+      ]
     }
   }
 }
