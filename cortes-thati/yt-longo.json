@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T15:15:26Z",
+  "atualizado": "2026-12-23T03:00:00Z",
   "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
   "videos": [
     {
@@ -259,7 +259,7 @@
       "id": "L10",
       "titulo": "Dobrei o time, e agora?",
       "thumb": "yt-longo/L10.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-01 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L10.mp4"
     },
@@ -267,7 +267,7 @@
       "id": "L11",
       "titulo": "Vai ser um ano perdido?",
       "thumb": "yt-longo/L11.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-04 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L11.mp4"
     },
@@ -275,7 +275,7 @@
       "id": "L12",
       "titulo": "Processo antes de pessoas",
       "thumb": "yt-longo/L12.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-06 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L12.mp4"
     },

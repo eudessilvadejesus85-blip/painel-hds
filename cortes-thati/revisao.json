@@ -623,6 +623,94 @@
       "obs": "começa com \"Então, eu era uma pessoa anônima\" (conector leve), conteúdo fecha sozinho; ruído -43 dB, sem estouro, sem pausa longa",
       "ruido_db": "-42.867896",
       "pausas": []
+    },
+    "V55": {
+      "data": "2026-12-22",
+      "resultado": "ok",
+      "obs": "versão refeita (1:43) hospedada; abre em \"Porque eu tinha feito uma lista de 50 itens\" (abre com \"Porque\", mas a ideia fica clara); sem voz de entrevistador; história com começo, meio e fim; ruído -43 dB (perto do limite)",
+      "ruido_db": "-43.4",
+      "pausas": [
+        [
+          70.7,
+          1.3
+        ],
+        [
+          75.5,
+          1.1
+        ]
+      ]
+    },
+    "V64": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "arquivo hospedado ainda é a versão ANTIGA: começa com \"isso.\" antes de \"Quando eu estava conversando com o Marcelo Serrado\"; subir a refeita antes de 09/01 06:00",
+      "ruido_db": "-58.8",
+      "pausas": [
+        [
+          55.4,
+          1.1
+        ]
+      ]
+    },
+    "V66": {
+      "data": "2026-12-22",
+      "resultado": "ok",
+      "obs": "versão refeita (1:58) hospedada; começa em \"Eu me lembro, a primeira vez\", história do Marcos Marques completa e fecha em \"repita muito\"; ruído -51 dB",
+      "ruido_db": "-51.0",
+      "pausas": [
+        [
+          10.3,
+          1.0
+        ]
+      ]
+    },
+    "L10": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "começa em \"Então a gente precisa ter, tipo...\" (continuação, sem gancho forte); áudio limpo, fim fecha",
+      "ruido_db": "-49.5",
+      "pausas": [
+        [
+          253.6,
+          2.4
+        ]
+      ]
+    },
+    "L11": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "começo forte e fim ok; ouvir 9:31–9:49: buracos de 2,5/2,9/4,3 s sem fala da Tathi (tem som, pode ser outra voz ou plateia)",
+      "ruido_db": "-51.0",
+      "pausas": [
+        [
+          559.4,
+          2.5
+        ],
+        [
+          571.3,
+          2.9
+        ],
+        [
+          584.6,
+          4.3
+        ]
+      ]
+    },
+    "L12": {
+      "data": "2026-12-22",
+      "resultado": "problema",
+      "obs": "começa em \"E, gente, tudo que tem escala faz parte, viu?\" sem contexto; pausa de 6,6 s em 5:29 e 3,2 s em 6:09",
+      "ruido_db": "-47.1",
+      "pausas": [
+        [
+          328.8,
+          6.6
+        ],
+        [
+          369.0,
+          3.2
+        ]
+      ]
     }
   }
 }
