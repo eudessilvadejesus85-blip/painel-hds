@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-23T10:23:17Z",
+ "atualizado": "2026-12-23T11:23:17Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 32,
-   "visualizacoes": 3964,
-   "curtidas": 109,
+   "visualizacoes": 3978,
+   "curtidas": 110,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": 9,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9592,
+   "visualizacoes": 9619,
    "curtidas": 224,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 37,
-   "visualizacoes": 13624,
-   "curtidas": 292,
+   "visualizacoes": 13652,
+   "curtidas": 293,
    "comentarios": 2,
    "compartilhamentos": 11,
    "salvamentos": null,
@@ -236,8 +236,8 @@
    "post": "V12",
    "titulo": "Nunca que eu vou estar na TV",
    "ig_views": 12,
-   "tt_views": 117,
-   "yt_views": 239
+   "tt_views": 118,
+   "yt_views": 241
   },
   {
    "post": "C42",
@@ -355,7 +355,7 @@
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
    "ig_views": 120,
-   "tt_views": 109,
+   "tt_views": 111,
    "yt_views": 21
   },
   {
@@ -387,18 +387,18 @@
    "yt_views": 59
   },
   {
+   "post": "D21",
+   "titulo": "A gente ensina o que a gente é",
+   "ig_views": 20,
+   "tt_views": 119,
+   "yt_views": 49
+  },
+  {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 4
-  },
-  {
-   "post": "D21",
-   "titulo": "A gente ensina o que a gente é",
-   "ig_views": 20,
-   "tt_views": 116,
-   "yt_views": 48
   },
   {
    "post": "V03",
@@ -464,6 +464,13 @@
    "yt_views": 3
   },
   {
+   "post": "V15",
+   "titulo": "Cobrar barato espanta o cliente",
+   "ig_views": 24,
+   "tt_views": 45,
+   "yt_views": 26
+  },
+  {
    "post": "L03",
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
@@ -483,13 +490,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 49
-  },
-  {
-   "post": "V15",
-   "titulo": "Cobrar barato espanta o cliente",
-   "ig_views": 10,
-   "tt_views": 24,
-   "yt_views": 1
   },
   {
    "post": "L04",
@@ -520,8 +520,8 @@
    "texto": "Cobrar barato espanta o cliente | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/inKFh7yQeq8",
    "capa": "thumbs/V15.jpg",
-   "views": 1,
-   "curtidas": 0,
+   "views": 26,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -532,8 +532,8 @@
    "texto": "Cobrar barato espanta o cliente",
    "link": "https://www.instagram.com/reel/DhSS3pNIk0o/",
    "capa": "thumbs/V15.jpg",
-   "views": 10,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -544,7 +544,7 @@
    "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
    "capa": "thumbs/V15.jpg",
-   "views": 24,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -580,7 +580,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
    "capa": "thumbs/V14.jpg",
-   "views": 109,
+   "views": 111,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -592,7 +592,7 @@
    "texto": "A gente ensina o que a gente é | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/12vygO5ew94",
    "capa": "thumbs/D21.jpg",
-   "views": 48,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -616,7 +616,7 @@
    "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722144671903829256",
    "capa": "thumbs/D21.jpg",
-   "views": 116,
+   "views": 119,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -628,7 +628,7 @@
    "texto": "Nunca que eu vou estar na TV | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/PEKgJOHlmrI",
    "capa": "thumbs/V12.jpg",
-   "views": 239,
+   "views": 241,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -652,7 +652,7 @@
    "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
    "capa": "thumbs/V12.jpg",
-   "views": 117,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -661,7 +661,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
+   "texto": "Vídeo longo · Não comece assim",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 24,
@@ -997,7 +997,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
+   "texto": "Vídeo longo · Cobre o seu valor",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 29,
@@ -1225,7 +1225,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 95,
@@ -3255,8 +3255,8 @@
  ],
  "totais": {
   "seguidores": 85,
-  "visualizacoes": 27180,
-  "interacoes": 658,
+  "visualizacoes": 27249,
+  "interacoes": 660,
   "compartilhamentos": 15,
   "salvamentos": 14,
   "posts": 192
@@ -4085,9 +4085,9 @@
   "proximo": "V07",
   "gaveta": [
    "V07",
+   "V09",
    "V01",
    "C13",
-   "V09",
    "C47",
    "C14",
    "V05",
@@ -4109,35 +4109,49 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-23 07:23",
+  "calculado": "2026-12-23 08:23",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.36,
-    "views": 1273,
+    "nota": 5.44,
+    "views": 1274,
     "semana": "2026-S51"
    },
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
     "nota": 4.8,
-    "views": 445,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C60",
-    "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.13,
-    "views": 900,
+    "views": 446,
     "semana": "2026-S51"
    },
    {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 4.13,
-    "views": 1092,
+    "nota": 4.09,
+    "views": 1093,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C60",
+    "titulo": "Ele ficou milionário vendendo pipa",
+    "nota": 4.08,
+    "views": 900,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 3.81,
+    "views": 448,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 3.61,
+    "views": 368,
+    "semana": "2026-S52"
    },
    {
     "corte": "V01",
@@ -4157,35 +4171,28 @@
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 3.16,
-    "views": 1557,
+    "views": 1558,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.98,
-    "views": 393,
-    "semana": "2026-S52"
    },
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.97,
+    "nota": 2.96,
     "views": 482,
     "semana": "2026-S51"
    },
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
-    "views": 722,
+    "nota": 2.29,
+    "views": 724,
     "semana": "2026-S49"
    },
    {
     "corte": "V05",
     "titulo": "O antídoto para se sentir incapaz",
-    "nota": 2.25,
-    "views": 350,
+    "nota": 2.26,
+    "views": 351,
     "semana": "2026-S51"
    },
    {
@@ -4210,20 +4217,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.1,
-    "views": 240,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 2.04,
-    "views": 278,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.96,
@@ -4240,8 +4233,8 @@
    {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
-    "nota": 1.91,
-    "views": 703,
+    "nota": 1.92,
+    "views": 704,
     "semana": "2026-S50"
    },
    {
@@ -4254,16 +4247,16 @@
    {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.62,
+    "nota": 1.6,
     "views": 501,
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 526,
-    "semana": "2026-S48"
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.57,
+    "views": 296,
+    "semana": "2026-S52"
    },
    {
     "corte": "C38",
@@ -4273,11 +4266,25 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
+    "nota": 1.51,
     "views": 356,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "nota": 1.5,
+    "views": 250,
+    "semana": "2026-S52"
    },
    {
     "corte": "C30",
@@ -4289,15 +4296,15 @@
    {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.46,
+    "nota": 1.45,
     "views": 340,
     "semana": "2026-S51"
    },
    {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.42,
-    "views": 296,
+    "nota": 1.41,
+    "views": 297,
     "semana": "2026-S51"
    },
    {
@@ -4310,15 +4317,8 @@
    {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
-    "nota": 1.34,
-    "views": 380,
-    "semana": "2026-S50"
-   },
-   {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 393,
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
@@ -4329,30 +4329,44 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "V02",
     "titulo": "Eu me sentia o chulé da barata",
     "nota": 1.23,
-    "views": 261,
+    "views": 263,
     "semana": "2026-S51"
    },
    {
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
-    "nota": 1.19,
-    "views": 269,
+    "nota": 1.18,
+    "views": 270,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "D21",
+    "titulo": "A gente ensina o que a gente é",
+    "nota": 1.17,
+    "views": 184,
+    "semana": "2026-S52"
    },
    {
     "corte": "C42",
     "titulo": "Não existe história ruim. Existe história mal contada",
-    "nota": 1.18,
+    "nota": 1.16,
     "views": 357,
     "semana": "2026-S51"
    },
    {
     "corte": "C51",
     "titulo": "A pandemia cancelou todas as minhas palestras",
-    "nota": 1.13,
+    "nota": 1.12,
     "views": 274,
     "semana": "2026-S51"
    },
@@ -4360,7 +4374,7 @@
     "corte": "C16",
     "titulo": "Palestrei depois de uma celebridade",
     "nota": 1.07,
-    "views": 285,
+    "views": 287,
     "semana": "2026-S50"
    },
    {
@@ -4376,20 +4390,6 @@
     "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "C17",
-    "titulo": "Quer escrever um livro? Comece pelo palco",
-    "nota": 0.97,
-    "views": 374,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C43",
-    "titulo": "Riram de mim até eu ter resultado",
-    "nota": 0.79,
-    "views": 153,
-    "semana": "2026-S51"
    }
   ]
  }
