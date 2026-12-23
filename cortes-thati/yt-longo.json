@@ -270,6 +270,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-04 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L11.mp4"
+    },
+    {
+      "id": "L12",
+      "titulo": "Processo antes de pessoas",
+      "thumb": "yt-longo/L12.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-06 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L12.mp4"
     }
   ]
 }
