@@ -454,6 +454,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-26 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L34.mp4"
+    },
+    {
+      "id": "L35",
+      "titulo": "Autógrafos da Fórmula 1 na ousadia",
+      "thumb": "yt-longo/L35.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-03-01 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L35.mp4"
     }
   ]
 }
