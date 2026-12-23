@@ -406,6 +406,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-12 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L28.mp4"
+    },
+    {
+      "id": "L29",
+      "titulo": "50% de conversão no pitch",
+      "thumb": "yt-longo/L29.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-15 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L29.mp4"
     }
   ]
 }
