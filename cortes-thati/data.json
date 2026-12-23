@@ -1,22 +1,22 @@
 {
- "atualizado": "2026-12-23T19:06:13Z",
+ "atualizado": "2026-12-23T20:05:37Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 32,
-   "visualizacoes": 3978,
-   "curtidas": 110,
+   "visualizacoes": 4035,
+   "curtidas": 111,
    "comentarios": 2,
    "compartilhamentos": 4,
    "salvamentos": 9,
-   "posts": 62
+   "posts": 63
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9699,
+   "visualizacoes": 9746,
    "curtidas": 224,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -27,10 +27,10 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 39,
-   "visualizacoes": 13796,
-   "curtidas": 300,
+   "visualizacoes": 13858,
+   "curtidas": 302,
    "comentarios": 2,
-   "compartilhamentos": 11,
+   "compartilhamentos": 12,
    "salvamentos": null,
    "posts": 68
   }
@@ -93,18 +93,18 @@
    "yt_views": 426
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 163,
-   "tt_views": 314,
-   "yt_views": 247
-  },
-  {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
    "ig_views": 98,
    "tt_views": 304,
    "yt_views": 322
+  },
+  {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 163,
+   "tt_views": 314,
+   "yt_views": 247
   },
   {
    "post": "C50",
@@ -149,18 +149,18 @@
    "yt_views": 115
   },
   {
-   "post": "C21",
-   "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 6,
-   "tt_views": 183,
-   "yt_views": 260
-  },
-  {
    "post": "V09",
    "titulo": "Um capítulo na frente dos alunos",
    "ig_views": 58,
    "tt_views": 161,
    "yt_views": 230
+  },
+  {
+   "post": "C21",
+   "titulo": "Por que quem ganha na loteria fica pobre",
+   "ig_views": 6,
+   "tt_views": 183,
+   "yt_views": 260
   },
   {
    "post": "V07",
@@ -209,7 +209,7 @@
    "titulo": "Nunca que eu vou estar na TV",
    "ig_views": 12,
    "tt_views": 125,
-   "yt_views": 252
+   "yt_views": 253
   },
   {
    "post": "C18",
@@ -275,18 +275,18 @@
    "yt_views": 4
   },
   {
-   "post": "V10",
-   "titulo": "Palestra nunca é sobre nós",
-   "ig_views": 139,
-   "tt_views": 107,
-   "yt_views": 52
+   "post": "V15",
+   "titulo": "Cobrar barato espanta o cliente",
+   "ig_views": 68,
+   "tt_views": 78,
+   "yt_views": 181
   },
   {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 3,
-   "tt_views": 276,
-   "yt_views": 18
+   "post": "V10",
+   "titulo": "Palestra nunca é sobre nós",
+   "ig_views": 140,
+   "tt_views": 107,
+   "yt_views": 52
   },
   {
    "post": "V04",
@@ -294,6 +294,13 @@
    "ig_views": 64,
    "tt_views": 143,
    "yt_views": 90
+  },
+  {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 3,
+   "tt_views": 276,
+   "yt_views": 18
   },
   {
    "post": "C16",
@@ -324,6 +331,13 @@
    "yt_views": 76
   },
   {
+   "post": "V14",
+   "titulo": "Esteja em grandes palcos para ficar famoso",
+   "ig_views": 131,
+   "tt_views": 123,
+   "yt_views": 22
+  },
+  {
    "post": "C51",
    "titulo": "A pandemia cancelou todas as minhas palestras",
    "ig_views": 30,
@@ -352,13 +366,6 @@
    "yt_views": 86
   },
   {
-   "post": "V14",
-   "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 120,
-   "tt_views": 117,
-   "yt_views": 21
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
@@ -373,18 +380,11 @@
    "yt_views": 64
   },
   {
-   "post": "V15",
-   "titulo": "Cobrar barato espanta o cliente",
-   "ig_views": 24,
-   "tt_views": 70,
-   "yt_views": 136
-  },
-  {
    "post": "D21",
    "titulo": "A gente ensina o que a gente é",
-   "ig_views": 20,
+   "ig_views": 21,
    "tt_views": 124,
-   "yt_views": 56
+   "yt_views": 57
   },
   {
    "post": "C01",
@@ -478,11 +478,18 @@
    "yt_views": 95
   },
   {
+   "post": "D22",
+   "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
+   "ig_views": 0,
+   "tt_views": 70,
+   "yt_views": 8
+  },
+  {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 55
+   "yt_views": 56
   },
   {
    "post": "L02",
@@ -492,11 +499,11 @@
    "yt_views": 49
   },
   {
-   "post": "D22",
-   "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
+   "post": "L05",
+   "titulo": "Vídeo longo · Não comece assim",
    "ig_views": 0,
-   "tt_views": 37,
-   "yt_views": 4
+   "tt_views": 0,
+   "yt_views": 36
   },
   {
    "post": "L04",
@@ -504,13 +511,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 31
-  },
-  {
-   "post": "L05",
-   "titulo": "Vídeo longo · Não comece assim",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 27
   },
   {
    "post": "teste-01",
@@ -522,12 +522,24 @@
  ],
  "feed": [
   {
+   "rede": "Instagram",
+   "quando": "2026-12-23 12:06",
+   "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤",
+   "link": "https://www.instagram.com/reel/DhS6K9LBNCw/",
+   "capa": "thumbs/D22.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-23 12:06",
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/VIez0PkStq8",
    "capa": "thumbs/D22.jpg",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -539,7 +551,7 @@
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722515881133165842",
    "capa": "thumbs/D22.jpg",
-   "views": 37,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -551,8 +563,8 @@
    "texto": "Cobrar barato espanta o cliente | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/inKFh7yQeq8",
    "capa": "thumbs/V15.jpg",
-   "views": 136,
-   "curtidas": 5,
+   "views": 181,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -563,8 +575,8 @@
    "texto": "Cobrar barato espanta o cliente",
    "link": "https://www.instagram.com/reel/DhSS3pNIk0o/",
    "capa": "thumbs/V15.jpg",
-   "views": 24,
-   "curtidas": 1,
+   "views": 68,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -575,7 +587,7 @@
    "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
    "capa": "thumbs/V15.jpg",
-   "views": 70,
+   "views": 78,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -587,7 +599,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/fRg0gPTp-zg",
    "capa": "thumbs/V14.jpg",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -599,7 +611,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://www.instagram.com/reel/DhRAhaNR31c/",
    "capa": "thumbs/V14.jpg",
-   "views": 120,
+   "views": 131,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -611,7 +623,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
    "capa": "thumbs/V14.jpg",
-   "views": 117,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -623,7 +635,7 @@
    "texto": "A gente ensina o que a gente é | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/12vygO5ew94",
    "capa": "thumbs/D21.jpg",
-   "views": 56,
+   "views": 57,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -635,7 +647,7 @@
    "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes.",
    "link": "https://www.instagram.com/reel/DhQVYv5BeyS/",
    "capa": "thumbs/D21.jpg",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -659,7 +671,7 @@
    "texto": "Nunca que eu vou estar na TV | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/PEKgJOHlmrI",
    "capa": "thumbs/V12.jpg",
-   "views": 252,
+   "views": 253,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -695,8 +707,8 @@
    "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
-   "views": 27,
-   "curtidas": 0,
+   "views": 36,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -707,7 +719,7 @@
    "texto": "Palestra nunca é sobre nós",
    "link": "https://www.instagram.com/reel/DhOZ6ztvH3L/",
    "capa": "thumbs/V10.jpg",
-   "views": 139,
+   "views": 140,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1490,7 +1502,7 @@
    "views": 49,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": 2,
+   "compart": 3,
    "salvos": null
   },
   {
@@ -1871,7 +1883,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 55,
+   "views": 56,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 2,
@@ -3286,11 +3298,11 @@
  ],
  "totais": {
   "seguidores": 87,
-  "visualizacoes": 27473,
-  "interacoes": 667,
-  "compartilhamentos": 15,
+  "visualizacoes": 27639,
+  "interacoes": 671,
+  "compartilhamentos": 16,
   "salvamentos": 14,
-  "posts": 194
+  "posts": 195
  },
  "canal2": {
   "canais": [
@@ -4023,7 +4035,7 @@
       "views": 49,
       "curtidas": 2,
       "comentarios": 0,
-      "compart": 2,
+      "compart": 3,
       "salvos": null,
       "link": "https://youtu.be/Ocgzgj0sNTI"
      },
@@ -4210,8 +4222,8 @@
    "C51",
    "C16"
   ],
-  "longo": "L04",
-  "calculado": "2026-12-23 16:06",
+  "longo": "L05",
+  "calculado": "2026-12-23 17:05",
   "notas": [
    {
     "corte": "C55",
@@ -4279,7 +4291,7 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
+    "nota": 2.29,
     "views": 724,
     "semana": "2026-S49"
    },
@@ -4300,7 +4312,7 @@
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.18,
+    "nota": 2.17,
     "views": 883,
     "semana": "2026-S49"
    },
@@ -4328,7 +4340,7 @@
    {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.96,
+    "nota": 1.95,
     "views": 744,
     "semana": "2026-S49"
    },
@@ -4375,18 +4387,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.51,
     "views": 356,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.49,
-    "views": 527,
-    "semana": "2026-S48"
    },
    {
     "corte": "C30",
@@ -4433,15 +4445,8 @@
    {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.29,
+    "nota": 1.32,
     "views": 373,
-    "semana": "2026-S48"
-   },
-   {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.25,
-    "views": 264,
     "semana": "2026-S48"
    },
    {
@@ -4487,9 +4492,16 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.03,
+    "views": 264,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C03",
     "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.03,
+    "nota": 1.02,
     "views": 423,
     "semana": "2026-S49"
    }
