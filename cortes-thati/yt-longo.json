@@ -262,6 +262,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-01 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L10.mp4"
+    },
+    {
+      "id": "L11",
+      "titulo": "Vai ser um ano perdido?",
+      "thumb": "yt-longo/L11.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-04 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L11.mp4"
     }
   ]
 }
