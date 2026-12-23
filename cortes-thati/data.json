@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T14:05:06Z",
+ "atualizado": "2026-12-23T15:04:59Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4108,7 +4108,7 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-23 11:05",
+  "calculado": "2026-12-23 12:05",
   "notas": [
    {
     "corte": "C55",
@@ -4177,7 +4177,7 @@
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
     "nota": 2.6,
-    "views": 374,
+    "views": 371,
     "semana": "2026-S52"
    },
    {
@@ -4202,18 +4202,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
     "views": 724,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
    },
    {
     "corte": "C26",
@@ -4258,18 +4258,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.52,
     "views": 527,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -4384,11 +4384,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "D21",
-    "titulo": "A gente ensina o que a gente é",
+    "corte": "C17",
+    "titulo": "Quer escrever um livro? Comece pelo palco",
     "nota": 0.97,
-    "views": 188,
-    "semana": "2026-S52"
+    "views": 375,
+    "semana": "2026-S49"
    }
   ]
  }
