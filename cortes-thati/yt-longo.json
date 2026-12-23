@@ -382,6 +382,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-05 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L25.mp4"
+    },
+    {
+      "id": "L26",
+      "titulo": "O mundo é dos mais rápidos",
+      "thumb": "yt-longo/L26.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-08 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L26.mp4"
     }
   ]
 }
