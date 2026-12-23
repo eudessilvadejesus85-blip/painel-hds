@@ -334,6 +334,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-22 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L19.mp4"
+    },
+    {
+      "id": "L20",
+      "titulo": "Meu primeiro evento para 800 pessoas",
+      "thumb": "yt-longo/L20.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-25 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L20.mp4"
     }
   ]
 }
