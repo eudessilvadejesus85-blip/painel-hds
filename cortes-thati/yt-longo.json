@@ -302,6 +302,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-13 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L15.mp4"
+    },
+    {
+      "id": "L16",
+      "titulo": "Já fui pobre também",
+      "thumb": "yt-longo/L16.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-15 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L16.mp4"
     }
   ]
 }
