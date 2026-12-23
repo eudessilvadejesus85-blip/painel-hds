@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T17:30:00Z",
+  "atualizado": "2026-12-23T18:40:00Z",
   "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
   "videos": [
     {
@@ -319,185 +319,208 @@
       "id": "L17",
       "titulo": "Do que você tem raiva?",
       "thumb": "yt-longo/L17.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-18 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L17.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L17.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L18",
       "titulo": "1 milhão num evento de 50 pessoas",
       "thumb": "yt-longo/L18.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-20 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L18.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L18.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L19",
       "titulo": "O mesmo golpe mil vezes",
       "thumb": "yt-longo/L19.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-22 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L19.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L19.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L20",
       "titulo": "Meu primeiro evento para 800 pessoas",
       "thumb": "yt-longo/L20.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-25 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L20.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L20.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L21",
       "titulo": "Minha máquina de vendas",
       "thumb": "yt-longo/L21.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-27 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L21.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L21.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L22",
       "titulo": "Pare de vender assim",
       "thumb": "yt-longo/L22.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-29 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L22.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L22.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L23",
       "titulo": "100 mil e ROI zero",
       "thumb": "yt-longo/L23.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-01 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L23.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L23.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L24",
       "titulo": "Lançamento pago ou grátis?",
       "thumb": "yt-longo/L24.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-03 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L24.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L24.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L25",
       "titulo": "O jogo da internet é raso",
       "thumb": "yt-longo/L25.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-05 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L25.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L25.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L26",
       "titulo": "O mundo é dos mais rápidos",
       "thumb": "yt-longo/L26.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-08 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L26.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L26.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L27",
       "titulo": "Visão de atleta vence",
       "thumb": "yt-longo/L27.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-10 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L27.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L27.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L28",
       "titulo": "Um dia que lota a turma",
       "thumb": "yt-longo/L28.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-12 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L28.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L28.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L29",
       "titulo": "50% de conversão no pitch",
       "thumb": "yt-longo/L29.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-15 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L29.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L29.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L30",
       "titulo": "100 mil numa caixa de sapato",
       "thumb": "yt-longo/L30.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-17 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L30.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L30.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L31",
       "titulo": "Antes do pitch ninguém fala comigo",
       "thumb": "yt-longo/L31.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-19 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L31.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L31.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L32",
       "titulo": "Nunca tive burnout trabalhando muito",
       "thumb": "yt-longo/L32.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-22 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L32.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L32.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L33",
       "titulo": "No meu pitch tudo é intencional",
       "thumb": "yt-longo/L33.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-24 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L33.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L33.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L34",
       "titulo": "Larguei 50 mil por mês para empreender",
       "thumb": "yt-longo/L34.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-02-26 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L34.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L34.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L35",
       "titulo": "Autógrafos da Fórmula 1 na ousadia",
       "thumb": "yt-longo/L35.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-03-01 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L35.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L35.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L36",
       "titulo": "Contrate devagar, demita rápido",
       "thumb": "yt-longo/L36.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-03-03 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L36.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L36.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L37",
       "titulo": "Tripliquei o faturamento na pandemia",
       "thumb": "yt-longo/L37.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-03-05 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L37.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L37.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L38",
       "titulo": "Vai com medo mesmo",
       "thumb": "yt-longo/L38.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-03-08 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L38.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L38.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     },
     {
       "id": "L39",
       "titulo": "Faturamento é métrica de vaidade",
       "thumb": "yt-longo/L39.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-03-10 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L39.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L39.mp4",
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
     }
   ]
 }
