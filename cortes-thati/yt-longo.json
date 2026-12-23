@@ -342,6 +342,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-25 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L20.mp4"
+    },
+    {
+      "id": "L21",
+      "titulo": "Minha máquina de vendas",
+      "thumb": "yt-longo/L21.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-27 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L21.mp4"
     }
   ]
 }
