@@ -326,6 +326,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-20 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L18.mp4"
+    },
+    {
+      "id": "L19",
+      "titulo": "O mesmo golpe mil vezes",
+      "thumb": "yt-longo/L19.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-01-22 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L19.mp4"
     }
   ]
 }
