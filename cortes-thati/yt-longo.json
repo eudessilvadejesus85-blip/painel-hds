@@ -358,6 +358,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-01-29 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L22.mp4"
+    },
+    {
+      "id": "L23",
+      "titulo": "100 mil e ROI zero",
+      "thumb": "yt-longo/L23.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-01 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L23.mp4"
     }
   ]
 }
