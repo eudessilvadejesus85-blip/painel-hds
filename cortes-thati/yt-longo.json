@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T03:00:00Z",
+  "atualizado": "2026-12-23T17:30:00Z",
   "regra": "Vídeos longos na horizontal (8 a 12 min) no YouTube @cortes.thatideandhela: segunda, quarta e sexta às 19:00. Thumb: rosto à esquerda, 2–3 palavras grandes à direita com a palavra-chave em dourado. Título: Promessa | Tathi Deândhela.",
   "videos": [
     {
@@ -283,33 +283,37 @@
       "id": "L13",
       "titulo": "Sem medo de ouvir um não",
       "thumb": "yt-longo/L13.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-08 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L13.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L13.mp4",
+      "aprovado": "Eudes aprovou na lista única (agendado em 23/12/2026)"
     },
     {
       "id": "L14",
       "titulo": "Faturar não é lucrar",
       "thumb": "yt-longo/L14.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-11 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L14.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L14.mp4",
+      "aprovado": "Eudes aprovou na lista única (agendado em 23/12/2026)"
     },
     {
       "id": "L15",
       "titulo": "Caráter não se negocia",
       "thumb": "yt-longo/L15.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-13 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L15.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L15.mp4",
+      "aprovado": "Eudes aprovou na lista única (agendado em 23/12/2026)"
     },
     {
       "id": "L16",
       "titulo": "Já fui pobre também",
       "thumb": "yt-longo/L16.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "pronto",
       "quando": "2027-01-15 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L16.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L16.mp4",
+      "aprovado": "Eudes aprovou na lista única (agendado em 23/12/2026)"
     },
     {
       "id": "L17",

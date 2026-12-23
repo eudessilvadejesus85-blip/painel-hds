@@ -730,6 +730,85 @@
           1.6
         ]
       ]
+    },
+    "V25": {
+      "data": "2026-12-23",
+      "resultado": "ok",
+      "obs": "começa forte (\"Eu nunca vi alguém saindo da loja da Ferrari chorando de tristeza\"), ideia de cobrar valor de grife fecha sozinha, fala final da Tathi; ruído -44,5 dB, sem estouro, sem pausa longa",
+      "ruido_db": "-44.512379",
+      "pausas": []
+    },
+    "L13": {
+      "data": "2026-12-23",
+      "resultado": "ok",
+      "obs": "começa forte (\"Lá atrás eu tinha um sentimento de inferioridade gigante\"), confiança/ousadia com começo, meio e fim, fecha em \"o segredo é confiança\" + fala final; ruído -52 dB; só pausas curtas (até 1,8 s)",
+      "ruido_db": "-51.962022",
+      "pausas": [
+        [
+          7.7,
+          1.8
+        ],
+        [
+          186.0,
+          1.8
+        ]
+      ]
+    },
+    "L14": {
+      "data": "2026-12-23",
+      "resultado": "ok",
+      "obs": "começa em \"É que eu investi, esse ano, uma média de 1 milhão por mês em tráfego pago\" (\"É que\" leve, ideia clara); fecha na fala final; ruído -46 dB; maior pausa 2,7 s em 5:19",
+      "ruido_db": "-46.355282",
+      "pausas": [
+        [
+          56.9,
+          2.2
+        ],
+        [
+          319.1,
+          2.7
+        ]
+      ]
+    },
+    "L15": {
+      "data": "2026-12-23",
+      "resultado": "problema",
+      "obs": "começa solto: \"É plantar e ter ousadia... anda firme ele\" — fala do Cadu sem dizer quem é; entre 5:16 e 5:42 há buracos de 3 a 6 s (homenagem ao Murilo com aplausos/presente) que podem soar parados; fim ok, ruído -51 dB",
+      "ruido_db": "-50.801043",
+      "pausas": [
+        [
+          316.6,
+          3.0
+        ],
+        [
+          323.0,
+          3.5
+        ],
+        [
+          332.8,
+          6.1
+        ],
+        [
+          370.6,
+          3.0
+        ]
+      ]
+    },
+    "L16": {
+      "data": "2026-12-23",
+      "resultado": "ok",
+      "obs": "começa forte (\"Quando vocês verem o evento lotado, 800 pessoas, meu primeiro evento em 2015\"), história de traições/agência e \"força do ódio\", fecha na fala final; cita imagens na tela (\"tem isso aqui\"); ruído -53 dB; maior pausa 3 s em 4:30",
+      "ruido_db": "-52.977984",
+      "pausas": [
+        [
+          270.1,
+          3.0
+        ],
+        [
+          545.1,
+          2.1
+        ]
+      ]
     }
   }
 }
