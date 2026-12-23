@@ -394,15 +394,24 @@
     {
       "id": "D22",
       "quando": "2026-12-23T12:00",
-      "ig": "(link pendente — media_id 17921943882520688)",
+      "ig": "https://www.instagram.com/reel/DhS6K9LBNCw/",
       "ig_media_id": "17921943882520688",
       "yt": "https://www.youtube.com/watch?v=VIez0PkStq8",
       "tt_buffer": "6b2866ec544619e16047720d",
       "capa": true
+    },
+    {
+      "id": "V17",
+      "quando": "2026-12-23T18:00",
+      "ig": "https://www.instagram.com/reel/DhTjhqXgyUj/",
+      "ig_media_id": "18128171302978790",
+      "yt": "https://www.youtube.com/watch?v=I8WXXZsCBC4",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
+      "tt_buffer": "6b2866ec69ca630ae25bc10b",
+      "capa": true
     }
   ],
   "proximos": [
-    "V17",
     "V18",
     "V19",
     "V20",
@@ -814,6 +823,11 @@
       "video": "VIez0PkStq8",
       "quando": "2026-12-23T12:05-03:00",
       "com_trilha": true,
+      "capa": true
+    },
+    "V17": {
+      "video": "I8WXXZsCBC4",
+      "quando": "2026-12-23T18:00-03:00",
       "capa": true
     }
   },
