@@ -340,11 +340,11 @@
   {
    "corte": "V12",
    "nota": 2.6,
-   "views": 371,
+   "views": 374,
    "redes": {
     "YouTube": 241,
     "Instagram": 12,
-    "TikTok": 118
+    "TikTok": 121
    },
    "no_ar": "2026-12-22 06:02",
    "semana": "2026-S52",
@@ -604,20 +604,6 @@
    "titulo": "Deu branco no palco? Ria de si mesmo"
   },
   {
-   "corte": "C21",
-   "nota": 1.35,
-   "views": 449,
-   "redes": {
-    "YouTube": 260,
-    "Instagram": 6,
-    "TikTok": 183
-   },
-   "no_ar": "2026-12-11 18:02",
-   "semana": "2026-S50",
-   "horas": 279,
-   "titulo": "Por que quem ganha na loteria fica pobre"
-  },
-  {
    "corte": "C18",
    "nota": 1.35,
    "views": 381,
@@ -630,6 +616,20 @@
    "semana": "2026-S50",
    "horas": 311,
    "titulo": "O truque dos 7 minutos"
+  },
+  {
+   "corte": "C21",
+   "nota": 1.35,
+   "views": 449,
+   "redes": {
+    "YouTube": 260,
+    "Instagram": 6,
+    "TikTok": 183
+   },
+   "no_ar": "2026-12-11 18:02",
+   "semana": "2026-S50",
+   "horas": 279,
+   "titulo": "Por que quem ganha na loteria fica pobre"
   },
   {
    "corte": "C44",
@@ -758,20 +758,6 @@
    "titulo": "Eu fiz o trabalho. Ela levou o emprego."
   },
   {
-   "corte": "D21",
-   "nota": 0.97,
-   "views": 188,
-   "redes": {
-    "YouTube": 49,
-    "Instagram": 20,
-    "TikTok": 119
-   },
-   "no_ar": "2026-12-22 12:05",
-   "semana": "2026-S52",
-   "horas": 21,
-   "titulo": "A gente ensina o que a gente é"
-  },
-  {
    "corte": "C17",
    "nota": 0.97,
    "views": 375,
@@ -784,6 +770,20 @@
    "semana": "2026-S49",
    "horas": 426,
    "titulo": "Quer escrever um livro? Comece pelo palco"
+  },
+  {
+   "corte": "D21",
+   "nota": 0.97,
+   "views": 188,
+   "redes": {
+    "YouTube": 49,
+    "Instagram": 20,
+    "TikTok": 119
+   },
+   "no_ar": "2026-12-22 12:05",
+   "semana": "2026-S52",
+   "horas": 21,
+   "titulo": "A gente ensina o que a gente é"
   },
   {
    "corte": "C43",
@@ -842,20 +842,6 @@
    "titulo": "D03"
   },
   {
-   "corte": "C34",
-   "nota": 0.74,
-   "views": 286,
-   "redes": {
-    "YouTube": 106,
-    "Instagram": 32,
-    "TikTok": 148
-   },
-   "no_ar": "2026-12-02 06:03",
-   "semana": "2026-S49",
-   "horas": 507,
-   "titulo": "Pobreza não é sobre dinheiro"
-  },
-  {
    "corte": "C35",
    "nota": 0.74,
    "views": 285,
@@ -868,6 +854,20 @@
    "semana": "2026-S49",
    "horas": 501,
    "titulo": "Ninguém te contrata? Olha a sua bio"
+  },
+  {
+   "corte": "C34",
+   "nota": 0.74,
+   "views": 286,
+   "redes": {
+    "YouTube": 106,
+    "Instagram": 32,
+    "TikTok": 148
+   },
+   "no_ar": "2026-12-02 06:03",
+   "semana": "2026-S49",
+   "horas": 507,
+   "titulo": "Pobreza não é sobre dinheiro"
   },
   {
    "corte": "C20",
@@ -912,20 +912,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "C07",
-   "nota": 0.69,
-   "views": 196,
-   "redes": {
-    "Instagram": 20,
-    "TikTok": 117,
-    "YouTube": 59
-   },
-   "no_ar": "2026-11-29 12:00",
-   "semana": "2026-S48",
-   "horas": 573,
-   "titulo": "O bilionário que quer palestrar de graça"
-  },
-  {
    "corte": "C33",
    "nota": 0.69,
    "views": 376,
@@ -938,6 +924,20 @@
    "semana": "2026-S49",
    "horas": 495,
    "titulo": "Sua palestra vende? Faça esse teste"
+  },
+  {
+   "corte": "C07",
+   "nota": 0.69,
+   "views": 196,
+   "redes": {
+    "Instagram": 20,
+    "TikTok": 117,
+    "YouTube": 59
+   },
+   "no_ar": "2026-11-29 12:00",
+   "semana": "2026-S48",
+   "horas": 573,
+   "titulo": "O bilionário que quer palestrar de graça"
   },
   {
    "corte": "D12",
@@ -995,6 +995,20 @@
    "titulo": "O segredo para ficar rico"
   },
   {
+   "corte": "V15",
+   "nota": 0.56,
+   "views": 112,
+   "redes": {
+    "YouTube": 26,
+    "Instagram": 24,
+    "TikTok": 62
+   },
+   "no_ar": "2026-12-23 06:01",
+   "semana": "2026-S52",
+   "horas": 3,
+   "titulo": "Cobrar barato espanta o cliente"
+  },
+  {
    "corte": "D19",
    "nota": 0.55,
    "views": 158,
@@ -1007,20 +1021,6 @@
    "semana": "2026-S52",
    "horas": 45,
    "titulo": "13 anos e já palestrante"
-  },
-  {
-   "corte": "V15",
-   "nota": 0.52,
-   "views": 95,
-   "redes": {
-    "YouTube": 26,
-    "Instagram": 24,
-    "TikTok": 45
-   },
-   "no_ar": "2026-12-23 06:01",
-   "semana": "2026-S52",
-   "horas": 3,
-   "titulo": "Cobrar barato espanta o cliente"
   },
   {
    "corte": "D11",
@@ -1095,8 +1095,8 @@
   "C30",
   "C28",
   "V04",
-  "C21",
   "C18",
+  "C21",
   "C44",
   "V02",
   "C31",
@@ -1115,7 +1115,7 @@
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L04.mp4",
   "thumb": "yt-longo/L04.jpg"
  },
- "calculado": "2026-12-23 09:21",
+ "calculado": "2026-12-23 09:22",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
