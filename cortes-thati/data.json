@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T00:18:02Z",
+ "atualizado": "2026-12-23T01:19:01Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,11 +16,11 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9487,
-   "curtidas": 221,
+   "visualizacoes": 9445,
+   "curtidas": 220,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 5,
+   "salvamentos": 4,
    "posts": 62
   },
   {
@@ -313,7 +313,7 @@
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 139,
-   "tt_views": 99,
+   "tt_views": 97,
    "yt_views": 42
   },
   {
@@ -345,13 +345,6 @@
    "yt_views": 84
   },
   {
-   "post": "V12",
-   "titulo": "Nunca que eu vou estar na TV",
-   "ig_views": 7,
-   "tt_views": 100,
-   "yt_views": 150
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 14,
@@ -364,6 +357,13 @@
    "ig_views": 64,
    "tt_views": 115,
    "yt_views": 64
+  },
+  {
+   "post": "V12",
+   "titulo": "Nunca que eu vou estar na TV",
+   "ig_views": 7,
+   "tt_views": 83,
+   "yt_views": 150
   },
   {
    "post": "C01",
@@ -429,13 +429,6 @@
    "yt_views": 33
   },
   {
-   "post": "D21",
-   "titulo": "A gente ensina o que a gente é",
-   "ig_views": 14,
-   "tt_views": 95,
-   "yt_views": 18
-  },
-  {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 11,
@@ -450,10 +443,17 @@
    "yt_views": 0
   },
   {
+   "post": "D21",
+   "titulo": "A gente ensina o que a gente é",
+   "ig_views": 14,
+   "tt_views": 74,
+   "yt_views": 18
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 96,
+   "tt_views": 94,
    "yt_views": 3
   },
   {
@@ -561,8 +561,8 @@
    "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722144671903829256",
    "capa": "thumbs/D21.jpg",
-   "views": 95,
-   "curtidas": 2,
+   "views": 74,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -597,7 +597,7 @@
    "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
    "capa": "thumbs/V12.jpg",
-   "views": 100,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -645,7 +645,7 @@
    "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
    "capa": "thumbs/V10.jpg",
-   "views": 99,
+   "views": 97,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -789,7 +789,7 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 96,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1213,7 +1213,7 @@
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3194,10 +3194,10 @@
  ],
  "totais": {
   "seguidores": 84,
-  "visualizacoes": 26711,
-  "interacoes": 646,
+  "visualizacoes": 26669,
+  "interacoes": 644,
   "compartilhamentos": 15,
-  "salvamentos": 14,
+  "salvamentos": 13,
   "posts": 188
  },
  "canal2": {
@@ -3676,7 +3676,7 @@
       "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
-      "salvos": 1,
+      "salvos": 0,
       "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893"
      },
      "c2": {
@@ -4026,8 +4026,8 @@
    "C12",
    "C26",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "C28",
    "C30",
    "V04",
@@ -4041,12 +4041,12 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 21:18",
+  "calculado": "2026-12-22 22:19",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.36,
+    "nota": 5.51,
     "views": 1273,
     "semana": "2026-S51"
    },
@@ -4102,7 +4102,7 @@
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.8,
+    "nota": 2.81,
     "views": 393,
     "semana": "2026-S52"
    },
@@ -4128,13 +4128,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
@@ -4142,10 +4135,17 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.06,
-    "views": 239,
+    "nota": 2.08,
+    "views": 257,
     "semana": "2026-S52"
    },
    {
@@ -4163,6 +4163,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.95,
+    "views": 280,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
     "nota": 1.91,
@@ -4177,17 +4184,17 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.67,
-    "views": 278,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.62,
     "views": 501,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.52,
+    "views": 356,
     "semana": "2026-S51"
    },
    {
@@ -4203,13 +4210,6 @@
     "nota": 1.52,
     "views": 526,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
    },
    {
     "corte": "C28",
@@ -4247,18 +4247,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 373,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 393,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 372,
+    "semana": "2026-S48"
    },
    {
     "corte": "V02",
