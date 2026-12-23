@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T22:05:43Z",
+ "atualizado": "2026-12-23T23:05:13Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 40,
+   "seguidores": 39,
    "visualizacoes": 13858,
    "curtidas": 302,
    "comentarios": 2,
@@ -3012,7 +3012,7 @@
    "data": "2026-12-23",
    "instagram": 32,
    "tiktok": 16,
-   "youtube": 40
+   "youtube": 39
   }
  ],
  "analise": [
@@ -3316,7 +3316,7 @@
   }
  ],
  "totais": {
-  "seguidores": 88,
+  "seguidores": 87,
   "visualizacoes": 27670,
   "interacoes": 672,
   "compartilhamentos": 16,
@@ -4243,7 +4243,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-23 19:05",
+  "calculado": "2026-12-23 20:05",
   "notas": [
    {
     "corte": "C55",
@@ -4304,7 +4304,7 @@
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.37,
+    "nota": 2.52,
     "views": 449,
     "semana": "2026-S52"
    },
@@ -4346,7 +4346,7 @@
    {
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.05,
+    "nota": 2.1,
     "views": 390,
     "semana": "2026-S52"
    },
@@ -4381,15 +4381,22 @@
    {
     "corte": "V15",
     "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.73,
+    "views": 329,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 1.72,
-    "views": 327,
+    "views": 282,
     "semana": "2026-S52"
    },
    {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.61,
-    "views": 299,
+    "nota": 1.69,
+    "views": 300,
     "semana": "2026-S52"
    },
    {
@@ -4400,11 +4407,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V14",
-    "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.59,
-    "views": 276,
-    "semana": "2026-S52"
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -4412,13 +4419,6 @@
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -4463,18 +4463,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
     "views": 373,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
@@ -4512,18 +4512,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "D21",
+    "titulo": "A gente ensina o que a gente é",
+    "nota": 1.05,
+    "views": 202,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.03,
     "views": 264,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C03",
-    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-    "nota": 1.02,
-    "views": 423,
-    "semana": "2026-S49"
    }
   ]
  }
