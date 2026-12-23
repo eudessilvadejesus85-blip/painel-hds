@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:05:40Z",
+ "atualizado": "2026-12-23T22:05:43Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,17 +16,17 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9746,
-   "curtidas": 224,
+   "visualizacoes": 9777,
+   "curtidas": 225,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 5,
-   "posts": 64
+   "posts": 65
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 39,
+   "seguidores": 40,
    "visualizacoes": 13858,
    "curtidas": 302,
    "comentarios": 2,
@@ -93,18 +93,18 @@
    "yt_views": 426
   },
   {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 98,
-   "tt_views": 304,
-   "yt_views": 322
-  },
-  {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 163,
    "tt_views": 314,
    "yt_views": 247
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 98,
+   "tt_views": 304,
+   "yt_views": 322
   },
   {
    "post": "C50",
@@ -149,18 +149,18 @@
    "yt_views": 115
   },
   {
-   "post": "V09",
-   "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 58,
-   "tt_views": 161,
-   "yt_views": 230
-  },
-  {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
    "ig_views": 6,
    "tt_views": 183,
    "yt_views": 260
+  },
+  {
+   "post": "V09",
+   "titulo": "Um capítulo na frente dos alunos",
+   "ig_views": 58,
+   "tt_views": 161,
+   "yt_views": 230
   },
   {
    "post": "V07",
@@ -278,22 +278,15 @@
    "post": "V15",
    "titulo": "Cobrar barato espanta o cliente",
    "ig_views": 68,
-   "tt_views": 78,
+   "tt_views": 80,
    "yt_views": 181
   },
   {
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 140,
-   "tt_views": 107,
+   "tt_views": 108,
    "yt_views": 52
-  },
-  {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 64,
-   "tt_views": 143,
-   "yt_views": 90
   },
   {
    "post": "D12",
@@ -301,6 +294,13 @@
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 18
+  },
+  {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 64,
+   "tt_views": 143,
+   "yt_views": 90
   },
   {
    "post": "C16",
@@ -334,7 +334,7 @@
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
    "ig_views": 131,
-   "tt_views": 123,
+   "tt_views": 129,
    "yt_views": 22
   },
   {
@@ -467,7 +467,7 @@
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 100,
+   "tt_views": 101,
    "yt_views": 3
   },
   {
@@ -481,7 +481,7 @@
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
    "ig_views": 0,
-   "tt_views": 70,
+   "tt_views": 73,
    "yt_views": 8
   },
   {
@@ -513,6 +513,13 @@
    "yt_views": 31
   },
   {
+   "post": "V17",
+   "titulo": "Perfeição não existe",
+   "ig_views": 0,
+   "tt_views": 18,
+   "yt_views": 0
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
@@ -521,6 +528,18 @@
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-23 18:03",
+   "texto": "Perfeição não existe ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
+   "capa": "thumbs/V17.jpg",
+   "views": 18,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-23 12:06",
@@ -551,7 +570,7 @@
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722515881133165842",
    "capa": "thumbs/D22.jpg",
-   "views": 70,
+   "views": 73,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -587,7 +606,7 @@
    "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
    "capa": "thumbs/V15.jpg",
-   "views": 78,
+   "views": 80,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -623,7 +642,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
    "capa": "thumbs/V14.jpg",
-   "views": 123,
+   "views": 129,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -743,7 +762,7 @@
    "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
    "capa": "thumbs/V10.jpg",
-   "views": 107,
+   "views": 108,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -887,7 +906,7 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 100,
+   "views": 101,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -2993,7 +3012,7 @@
    "data": "2026-12-23",
    "instagram": 32,
    "tiktok": 16,
-   "youtube": 39
+   "youtube": 40
   }
  ],
  "analise": [
@@ -3297,12 +3316,12 @@
   }
  ],
  "totais": {
-  "seguidores": 87,
-  "visualizacoes": 27639,
-  "interacoes": 671,
+  "seguidores": 88,
+  "visualizacoes": 27670,
+  "interacoes": 672,
   "compartilhamentos": 16,
   "salvamentos": 14,
-  "posts": 195
+  "posts": 196
  },
  "canal2": {
   "canais": [
@@ -4214,8 +4233,8 @@
    "C30",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
@@ -4224,7 +4243,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-23 18:05",
+  "calculado": "2026-12-23 19:05",
   "notas": [
    {
     "corte": "C55",
@@ -4311,18 +4330,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
     "views": 724,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
    },
    {
     "corte": "V12",
@@ -4388,18 +4407,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -4430,6 +4449,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
@@ -4437,10 +4463,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
     "semana": "2026-S50"
    },
    {
@@ -4449,13 +4475,6 @@
     "nota": 1.32,
     "views": 373,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
-    "semana": "2026-S50"
    },
    {
     "corte": "V02",
