@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-23T01:19:01Z",
+ "atualizado": "2026-12-23T02:16:58Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 31,
-   "visualizacoes": 3833,
+   "visualizacoes": 3834,
    "curtidas": 105,
    "comentarios": 2,
    "compartilhamentos": 4,
@@ -228,7 +228,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 131,
+   "ig_views": 132,
    "tt_views": 131,
    "yt_views": 110
   },
@@ -2613,7 +2613,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 131,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -3194,7 +3194,7 @@
  ],
  "totais": {
   "seguidores": 84,
-  "visualizacoes": 26669,
+  "visualizacoes": 26670,
   "interacoes": 644,
   "compartilhamentos": 15,
   "salvamentos": 13,
@@ -4026,10 +4026,10 @@
    "C12",
    "C26",
    "C45",
-   "C52",
    "C38",
-   "C28",
+   "C52",
    "C30",
+   "C28",
    "V04",
    "C21",
    "C18",
@@ -4041,12 +4041,12 @@
    "C16"
   ],
   "longo": "L04",
-  "calculado": "2026-12-22 22:19",
+  "calculado": "2026-12-22 23:17",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.51,
+    "nota": 5.36,
     "views": 1273,
     "semana": "2026-S51"
    },
@@ -4093,18 +4093,18 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 2.98,
+    "views": 393,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
     "nota": 2.97,
     "views": 482,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.81,
-    "views": 393,
-    "semana": "2026-S52"
    },
    {
     "corte": "C14",
@@ -4144,8 +4144,15 @@
    {
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.08,
-    "views": 257,
+    "nota": 2.1,
+    "views": 240,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 2.04,
+    "views": 278,
     "semana": "2026-S52"
    },
    {
@@ -4161,13 +4168,6 @@
     "nota": 1.95,
     "views": 744,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.95,
-    "views": 280,
-    "semana": "2026-S52"
    },
    {
     "corte": "C50",
@@ -4191,11 +4191,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.52,
-    "views": 356,
-    "semana": "2026-S51"
+    "views": 526,
+    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -4205,17 +4205,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.52,
-    "views": 526,
-    "semana": "2026-S48"
-   },
-   {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.46,
-    "views": 340,
+    "views": 356,
     "semana": "2026-S51"
    },
    {
@@ -4224,6 +4217,13 @@
     "nota": 1.46,
     "views": 443,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.46,
+    "views": 340,
+    "semana": "2026-S51"
    },
    {
     "corte": "V04",
