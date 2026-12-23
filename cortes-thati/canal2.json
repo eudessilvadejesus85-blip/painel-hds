@@ -175,6 +175,44 @@
    "video_id": "EOeDPn_Co6Y",
    "link": "https://youtu.be/EOeDPn_Co6Y",
    "capa": true
+  },
+  {
+   "corte": "V07",
+   "capa": true,
+   "rede": "Instagram",
+   "quando": "2026-12-23 09:33",
+   "media_id": "17983155576152557",
+   "link": "https://www.instagram.com/reel/DhSox8dhfV9/",
+   "versao": "c2-ig",
+   "arquivo": "videos/c2/V07-ig.mp4",
+   "duracao_s": 112.4,
+   "gancho": "O problema é o silêncio dos bons.",
+   "capa_ms": 27000
+  },
+  {
+   "corte": "V07",
+   "capa": true,
+   "rede": "TikTok",
+   "quando": "2026-12-23 09:35",
+   "buffer_post": "6b2bbffbb215087c462abb54",
+   "versao": "c2-tt",
+   "arquivo": "videos/c2/V07-tt.mp4",
+   "duracao_s": 113.133,
+   "gancho": "Do que adianta você ter tanto conhecimento, ter tanta bagagem?",
+   "capa_ms": 60100
+  },
+  {
+   "corte": "V07",
+   "capa": true,
+   "rede": "YouTube",
+   "quando": "2026-12-23 09:34",
+   "video_id": "u2dDiLVQyFc",
+   "link": "https://youtu.be/u2dDiLVQyFc",
+   "versao": "c2-yt",
+   "arquivo": "videos/c2/V07-yt.mp4",
+   "duracao_s": 114.933,
+   "gancho": "O mundo está carente de pessoas que realmente têm conhecimento.",
+   "capa_ms": 77900
   }
  ],
  "agendados_yt": [
