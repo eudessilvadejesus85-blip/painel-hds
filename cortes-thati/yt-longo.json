@@ -422,6 +422,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-17 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L30.mp4"
+    },
+    {
+      "id": "L31",
+      "titulo": "Antes do pitch ninguém fala comigo",
+      "thumb": "yt-longo/L31.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-19 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L31.mp4"
     }
   ]
 }
