@@ -430,6 +430,14 @@
       "status": "aguardando_aprovacao",
       "quando": "2027-02-19 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L31.mp4"
+    },
+    {
+      "id": "L32",
+      "titulo": "Nunca tive burnout trabalhando muito",
+      "thumb": "yt-longo/L32.jpg",
+      "status": "aguardando_aprovacao",
+      "quando": "2027-02-22 18:53",
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L32.mp4"
     }
   ]
 }
