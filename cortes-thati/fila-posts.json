@@ -839,7 +839,11 @@
       "quando": "2026-12-23T18:00-03:00",
       "capa": true
     },
-    "V18": "gQL7h9Dd1r4"
+    "V18": {
+      "video": "gQL7h9Dd1r4",
+      "quando": "2026-12-24T06:00-03:00",
+      "capa": true
+    }
   },
   "sem_tiktok": [],
   "tiktok_buffer": [
