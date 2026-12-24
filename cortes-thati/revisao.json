@@ -809,6 +809,41 @@
           2.1
         ]
       ]
+    },
+    "V26": {
+      "data": "2026-12-24",
+      "resultado": "problema",
+      "obs": "pausa de 1,6 s perto de 1:01 e fala com alguém fora do vídeo (\"né, amor?\"); começo forte, áudio limpo, conteúdo fecha",
+      "ruido_db": "-52.154986",
+      "pausas": [
+        [
+          9.5,
+          1.3
+        ],
+        [
+          60.8,
+          1.6
+        ]
+      ]
+    },
+    "D38": {
+      "data": "2026-12-24",
+      "resultado": "problema",
+      "obs": "primeira frase confusa (\"Eu não tenho uma placa de clientes cá\"), conferir se o começo está cortado; 1,4 s de silêncio no fim; resto ok",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          115.3,
+          1.4
+        ]
+      ]
+    },
+    "V27": {
+      "data": "2026-12-24",
+      "resultado": "ok",
+      "obs": "começa já na ideia (\"existem os perfeccionistas de plantão\"), sem pausas, áudio limpo, fecha com começo, meio e fim",
+      "ruido_db": "-48.70145",
+      "pausas": []
     }
   }
 }
