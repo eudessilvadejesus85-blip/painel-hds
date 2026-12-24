@@ -483,54 +483,60 @@
       "id": "L35",
       "titulo": "Autógrafos da Fórmula 1 na ousadia",
       "thumb": "yt-longo/L35.jpg",
-      "status": "pronto",
+      "status": "suspenso_repetido",
       "quando": "2027-03-01 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L35.mp4",
-      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     },
     {
       "id": "L36",
       "titulo": "Contrate devagar, demita rápido",
       "thumb": "yt-longo/L36.jpg",
-      "status": "pronto",
+      "status": "suspenso_repetido",
       "quando": "2027-03-03 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L36.mp4",
-      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     },
     {
       "id": "L37",
       "titulo": "Tripliquei o faturamento na pandemia",
       "thumb": "yt-longo/L37.jpg",
-      "status": "pronto",
+      "status": "suspenso_repetido",
       "quando": "2027-03-05 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L37.mp4",
-      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     },
     {
       "id": "L38",
       "titulo": "Vai com medo mesmo",
       "thumb": "yt-longo/L38.jpg",
-      "status": "pronto",
+      "status": "suspenso_repetido",
       "quando": "2027-03-08 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L38.mp4",
-      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     },
     {
       "id": "L39",
       "titulo": "Faturamento é métrica de vaidade",
       "thumb": "yt-longo/L39.jpg",
-      "status": "pronto",
+      "status": "suspenso_repetido",
       "quando": "2027-03-10 18:53",
       "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L39.mp4",
-      "aprovado": "Eudes aprovou todos os longos em 23/12/2026"
+      "aprovado": "Eudes aprovou todos os longos em 23/12/2026",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     },
     {
       "id": "L40",
       "titulo": "Gratidão por uma cadeira",
       "thumb": "yt-longo/L40.jpg",
-      "status": "aguardando_aprovacao",
+      "status": "suspenso_repetido",
       "quando": "2027-03-12 18:53",
-      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L40.mp4"
+      "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L40.mp4",
+      "obs": "Trecho já usado em L10–L15 (Império nov/25). Não postar."
     }
   ]
 }
