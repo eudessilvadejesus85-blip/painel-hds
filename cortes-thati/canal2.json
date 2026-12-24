@@ -213,6 +213,44 @@
    "duracao_s": 114.933,
    "gancho": "O mundo está carente de pessoas que realmente têm conhecimento.",
    "capa_ms": 77900
+  },
+  {
+   "corte": "V01",
+   "rede": "Instagram",
+   "quando": "2026-12-24 09:19",
+   "media_id": "18119004455238982",
+   "link": "https://www.instagram.com/reel/DhVL9KVpHBm/",
+   "capa": true,
+   "versao": "c2-ig",
+   "arquivo": "videos/c2/V01-ig.mp4",
+   "duracao_s": 100.4,
+   "gancho": "Você sabia que um palestrante ganha R$ 5.000 na hora?",
+   "capa_ms": 28000
+  },
+  {
+   "corte": "V01",
+   "rede": "TikTok",
+   "quando": "2026-12-24 09:20",
+   "buffer_post": "6b2d0e2019ced2050ab3a1b2",
+   "capa": true,
+   "versao": "c2-tt",
+   "arquivo": "videos/c2/V01-tt.mp4",
+   "duracao_s": 98.567,
+   "gancho": "De repente, as pessoas me falaram que em uma hora dava para ganhar R$ 5.000.",
+   "capa_ms": 52000
+  },
+  {
+   "corte": "V01",
+   "rede": "YouTube",
+   "quando": "2026-12-24 09:20",
+   "video_id": "6jP8P7hui9w",
+   "link": "https://youtu.be/6jP8P7hui9w",
+   "capa": true,
+   "versao": "c2-yt",
+   "arquivo": "videos/c2/V01-yt.mp4",
+   "duracao_s": 100.3,
+   "gancho": "Gente, eu me matava de trabalhar como professora de pós-graduação.",
+   "capa_ms": 76000
   }
  ],
  "agendados_yt": [
@@ -265,11 +303,11 @@
   },
   {
    "corte": "V07",
-   "nota": 4.8,
-   "views": 446,
+   "nota": 4.94,
+   "views": 451,
    "redes": {
     "YouTube": 44,
-    "Instagram": 241,
+    "Instagram": 246,
     "TikTok": 161
    },
    "no_ar": "2026-12-20 18:02",
@@ -391,7 +429,7 @@
   },
   {
    "corte": "V15",
-   "nota": 2.25,
+   "nota": 2.24,
    "views": 468,
    "redes": {
     "YouTube": 259,
@@ -419,7 +457,7 @@
   },
   {
    "corte": "V09",
-   "nota": 2.2,
+   "nota": 2.19,
    "views": 450,
    "redes": {
     "YouTube": 231,
@@ -461,7 +499,7 @@
   },
   {
    "corte": "V14",
-   "nota": 2.14,
+   "nota": 2.13,
    "views": 337,
    "redes": {
     "YouTube": 26,
@@ -531,10 +569,10 @@
   },
   {
    "corte": "V17",
-   "nota": 1.91,
-   "views": 354,
+   "nota": 1.92,
+   "views": 355,
    "redes": {
-    "Instagram": 28,
+    "Instagram": 29,
     "YouTube": 227,
     "TikTok": 99
    },
@@ -559,7 +597,7 @@
   },
   {
    "corte": "V10",
-   "nota": 1.87,
+   "nota": 1.86,
    "views": 317,
    "redes": {
     "Instagram": 140,
@@ -852,20 +890,6 @@
    "titulo": "Quer escrever um livro? Comece pelo palco"
   },
   {
-   "corte": "C43",
-   "nota": 0.79,
-   "views": 153,
-   "redes": {
-    "Instagram": 10,
-    "YouTube": 52,
-    "TikTok": 91
-   },
-   "no_ar": "2026-12-15 12:05",
-   "semana": "2026-S51",
-   "horas": 213,
-   "titulo": "Riram de mim até eu ter resultado"
-  },
-  {
    "corte": "C06",
    "nota": 0.79,
    "views": 282,
@@ -878,6 +902,20 @@
    "semana": "2026-S48",
    "horas": 613,
    "titulo": "O médico que não pode fazer propaganda"
+  },
+  {
+   "corte": "C43",
+   "nota": 0.79,
+   "views": 153,
+   "redes": {
+    "Instagram": 10,
+    "YouTube": 52,
+    "TikTok": 91
+   },
+   "no_ar": "2026-12-15 12:05",
+   "semana": "2026-S51",
+   "horas": 213,
+   "titulo": "Riram de mim até eu ter resultado"
   },
   {
    "corte": "D01",
@@ -894,18 +932,18 @@
    "titulo": "Da depressão e falência ao palco para mil pessoas"
   },
   {
-   "corte": "C35",
+   "corte": "D03",
    "nota": 0.74,
-   "views": 285,
+   "views": 243,
    "redes": {
-    "Instagram": 32,
-    "TikTok": 169,
-    "YouTube": 84
+    "YouTube": 64,
+    "Instagram": 64,
+    "TikTok": 115
    },
-   "no_ar": "2026-12-02 12:00",
+   "no_ar": "2026-12-05 12:05",
    "semana": "2026-S49",
-   "horas": 525,
-   "titulo": "Ninguém te contrata? Olha a sua bio"
+   "horas": 453,
+   "titulo": "D03"
   },
   {
    "corte": "C34",
@@ -922,18 +960,18 @@
    "titulo": "Pobreza não é sobre dinheiro"
   },
   {
-   "corte": "D03",
+   "corte": "C35",
    "nota": 0.74,
-   "views": 243,
+   "views": 285,
    "redes": {
-    "YouTube": 64,
-    "Instagram": 64,
-    "TikTok": 115
+    "Instagram": 32,
+    "TikTok": 169,
+    "YouTube": 84
    },
-   "no_ar": "2026-12-05 12:05",
+   "no_ar": "2026-12-02 12:00",
    "semana": "2026-S49",
-   "horas": 453,
-   "titulo": "D03"
+   "horas": 525,
+   "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
    "corte": "C20",
@@ -1020,6 +1058,20 @@
    "titulo": "13 anos e já palestrante"
   },
   {
+   "corte": "V18",
+   "nota": 0.62,
+   "views": 75,
+   "redes": {
+    "YouTube": 23,
+    "Instagram": 7,
+    "TikTok": 45
+   },
+   "no_ar": "2026-12-24 06:02",
+   "semana": "2026-S52",
+   "horas": 3,
+   "titulo": "O feedback que mudou meu jogo"
+  },
+  {
    "corte": "D12",
    "nota": 0.61,
    "views": 299,
@@ -1032,20 +1084,6 @@
    "semana": "2026-S50",
    "horas": 309,
    "titulo": "15 milhões de dívida não me definiram"
-  },
-  {
-   "corte": "V18",
-   "nota": 0.61,
-   "views": 74,
-   "redes": {
-    "YouTube": 23,
-    "Instagram": 6,
-    "TikTok": 45
-   },
-   "no_ar": "2026-12-24 06:02",
-   "semana": "2026-S52",
-   "horas": 3,
-   "titulo": "O feedback que mudou meu jogo"
   },
   {
    "corte": "V03",
@@ -1103,20 +1141,6 @@
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento"
   },
   {
-   "corte": "D22",
-   "nota": 0.47,
-   "views": 107,
-   "redes": {
-    "Instagram": 3,
-    "YouTube": 22,
-    "TikTok": 82
-   },
-   "no_ar": "2026-12-23 12:05",
-   "semana": "2026-S52",
-   "horas": 21,
-   "titulo": "Se a Tathi estivesse no Japão, eu ia atrás"
-  },
-  {
    "corte": "D17",
    "nota": 0.47,
    "views": 110,
@@ -1129,6 +1153,20 @@
    "semana": "2026-S51",
    "horas": 93,
    "titulo": "Cirurgião, de terno, no palco da Tathi"
+  },
+  {
+   "corte": "D22",
+   "nota": 0.47,
+   "views": 107,
+   "redes": {
+    "Instagram": 3,
+    "YouTube": 22,
+    "TikTok": 82
+   },
+   "no_ar": "2026-12-23 12:05",
+   "semana": "2026-S52",
+   "horas": 21,
+   "titulo": "Se a Tathi estivesse no Japão, eu ia atrás"
   },
   {
    "corte": "D15",
