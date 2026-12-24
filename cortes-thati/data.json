@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T00:05:32Z",
+ "atualizado": "2026-12-24T01:05:23Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,18 +16,18 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 16,
-   "visualizacoes": 9777,
-   "curtidas": 225,
+   "visualizacoes": 9896,
+   "curtidas": 227,
    "comentarios": 0,
    "compartilhamentos": 0,
-   "salvamentos": 5,
+   "salvamentos": 6,
    "posts": 65
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 39,
-   "visualizacoes": 14055,
+   "seguidores": 40,
+   "visualizacoes": 14062,
    "curtidas": 307,
    "comentarios": 2,
    "compartilhamentos": 12,
@@ -194,7 +194,7 @@
    "post": "V12",
    "titulo": "Nunca que eu vou estar na TV",
    "ig_views": 12,
-   "tt_views": 125,
+   "tt_views": 131,
    "yt_views": 277
   },
   {
@@ -222,7 +222,7 @@
    "post": "V15",
    "titulo": "Cobrar barato espanta o cliente",
    "ig_views": 79,
-   "tt_views": 80,
+   "tt_views": 82,
    "yt_views": 219
   },
   {
@@ -285,8 +285,15 @@
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 140,
-   "tt_views": 108,
+   "tt_views": 114,
    "yt_views": 58
+  },
+  {
+   "post": "V14",
+   "titulo": "Esteja em grandes palcos para ficar famoso",
+   "ig_views": 134,
+   "tt_views": 151,
+   "yt_views": 24
   },
   {
    "post": "D12",
@@ -299,7 +306,7 @@
    "post": "V04",
    "titulo": "Deu branco no palco? Ria de si mesmo",
    "ig_views": 64,
-   "tt_views": 143,
+   "tt_views": 144,
    "yt_views": 90
   },
   {
@@ -308,13 +315,6 @@
    "ig_views": 68,
    "tt_views": 119,
    "yt_views": 100
-  },
-  {
-   "post": "V14",
-   "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 134,
-   "tt_views": 129,
-   "yt_views": 24
   },
   {
    "post": "C34",
@@ -383,7 +383,7 @@
    "post": "D21",
    "titulo": "A gente ensina o que a gente é",
    "ig_views": 21,
-   "tt_views": 124,
+   "tt_views": 127,
    "yt_views": 61
   },
   {
@@ -406,6 +406,13 @@
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 6
+  },
+  {
+   "post": "V17",
+   "titulo": "Perfeição não existe",
+   "ig_views": 0,
+   "tt_views": 93,
+   "yt_views": 92
   },
   {
    "post": "V03",
@@ -464,17 +471,10 @@
    "yt_views": 0
   },
   {
-   "post": "V17",
-   "titulo": "Perfeição não existe",
-   "ig_views": 0,
-   "tt_views": 18,
-   "yt_views": 92
-  },
-  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
-   "tt_views": 101,
+   "tt_views": 102,
    "yt_views": 5
   },
   {
@@ -482,13 +482,13 @@
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 95
+   "yt_views": 97
   },
   {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
    "ig_views": 1,
-   "tt_views": 73,
+   "tt_views": 76,
    "yt_views": 15
   },
   {
@@ -496,7 +496,7 @@
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 57
+   "yt_views": 60
   },
   {
    "post": "L02",
@@ -531,7 +531,7 @@
    "titulo": "Vídeo longo · Conte sua história",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 1
+   "yt_views": 3
   }
  ],
  "feed": [
@@ -541,7 +541,7 @@
    "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -562,7 +562,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:07",
-   "texto": "Perfeição não existe | Tathi Deândhela #shorts",
+   "texto": "Perfeição não existe",
    "link": "https://youtube.com/shorts/I8WXXZsCBC4",
    "capa": "thumbs/V17.jpg",
    "views": 92,
@@ -577,11 +577,11 @@
    "texto": "Perfeição não existe ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
    "capa": "thumbs/V17.jpg",
-   "views": 18,
-   "curtidas": 1,
+   "views": 93,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "Instagram",
@@ -598,7 +598,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 12:06",
-   "texto": "Se a Tathi estivesse no Japão, eu ia atrás | Depoimento | Tathi Deândhela #shorts",
+   "texto": "Se a Tathi estivesse no Japão, eu ia atrás",
    "link": "https://youtube.com/shorts/VIez0PkStq8",
    "capa": "thumbs/D22.jpg",
    "views": 15,
@@ -613,7 +613,7 @@
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722515881133165842",
    "capa": "thumbs/D22.jpg",
-   "views": 73,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -622,7 +622,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 06:23",
-   "texto": "Cobrar barato espanta o cliente | Tathi Deândhela #shorts",
+   "texto": "Cobrar barato espanta o cliente",
    "link": "https://youtube.com/shorts/inKFh7yQeq8",
    "capa": "thumbs/V15.jpg",
    "views": 219,
@@ -649,7 +649,7 @@
    "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
    "capa": "thumbs/V15.jpg",
-   "views": 80,
+   "views": 82,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -658,7 +658,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-22 18:24",
-   "texto": "Esteja em grandes palcos para ficar famoso | Tathi Deândhela #shorts",
+   "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://youtube.com/shorts/fRg0gPTp-zg",
    "capa": "thumbs/V14.jpg",
    "views": 24,
@@ -685,7 +685,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
    "capa": "thumbs/V14.jpg",
-   "views": 129,
+   "views": 151,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -694,7 +694,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-22 12:07",
-   "texto": "A gente ensina o que a gente é | Depoimento | Tathi Deândhela #shorts",
+   "texto": "A gente ensina o que a gente é",
    "link": "https://youtube.com/shorts/12vygO5ew94",
    "capa": "thumbs/D21.jpg",
    "views": 61,
@@ -721,7 +721,7 @@
    "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722144671903829256",
    "capa": "thumbs/D21.jpg",
-   "views": 124,
+   "views": 127,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -730,7 +730,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-22 06:07",
-   "texto": "Nunca que eu vou estar na TV | Tathi Deândhela #shorts",
+   "texto": "Nunca que eu vou estar na TV",
    "link": "https://youtube.com/shorts/PEKgJOHlmrI",
    "capa": "thumbs/V12.jpg",
    "views": 277,
@@ -757,7 +757,7 @@
    "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
    "capa": "thumbs/V12.jpg",
-   "views": 125,
+   "views": 131,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -790,7 +790,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:07",
-   "texto": "Palestra nunca é sobre nós | Tathi Deândhela #shorts",
+   "texto": "Palestra nunca é sobre nós",
    "link": "https://youtube.com/shorts/A4zkLtZmtHo",
    "capa": "thumbs/V10.jpg",
    "views": 58,
@@ -805,7 +805,7 @@
    "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
    "capa": "thumbs/V10.jpg",
-   "views": 108,
+   "views": 114,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -814,7 +814,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 12:08",
-   "texto": "13 anos e já palestrante | Depoimento | Tathi Deândhela #shorts",
+   "texto": "13 anos e já palestrante",
    "link": "https://youtube.com/shorts/7oboIwCan9c",
    "capa": "thumbs/D19.jpg",
    "views": 0,
@@ -850,7 +850,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 06:08",
-   "texto": "Um capítulo na frente dos alunos | Tathi Deândhela #shorts",
+   "texto": "Um capítulo na frente dos alunos",
    "link": "https://youtube.com/shorts/-31PlRJPOjU",
    "capa": "thumbs/V09.jpg",
    "views": 231,
@@ -886,7 +886,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-20 18:07",
-   "texto": "O silêncio dos bons | Tathi Deândhela #shorts",
+   "texto": "O silêncio dos bons",
    "link": "https://youtube.com/shorts/VO-mN2j-IXE",
    "capa": "thumbs/V07.jpg",
    "views": 44,
@@ -922,7 +922,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-20 12:07",
-   "texto": "Cirurgião, de terno, no palco da Tathi | Depoimento | Tathi Deândhela #shorts",
+   "texto": "Cirurgião, de terno, no palco da Tathi",
    "link": "https://youtube.com/shorts/1wufOybz_R8",
    "capa": "thumbs/D17.jpg",
    "views": 5,
@@ -949,7 +949,7 @@
    "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
    "capa": "thumbs/D17.jpg",
-   "views": 101,
+   "views": 102,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -958,7 +958,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-20 06:07",
-   "texto": "O antídoto para se sentir incapaz | Tathi Deândhela #shorts",
+   "texto": "O antídoto para se sentir incapaz",
    "link": "https://youtube.com/shorts/BqWpbooV7pg",
    "capa": "thumbs/V05.jpg",
    "views": 34,
@@ -994,7 +994,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-19 18:16",
-   "texto": "Deu branco no palco? Ria de si mesmo | Tathi Deândhela #shorts",
+   "texto": "Deu branco no palco? Ria de si mesmo",
    "link": "https://youtube.com/shorts/vbiEgbecA_M",
    "capa": "thumbs/V04.jpg",
    "views": 90,
@@ -1021,7 +1021,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
    "capa": "thumbs/V04.jpg",
-   "views": 143,
+   "views": 144,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1042,7 +1042,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-19 12:17",
-   "texto": "22 anos na aviação, longe do filho: a virada | Depoimento #shorts",
+   "texto": "22 anos na aviação, longe do filho: a virada",
    "link": "https://youtube.com/shorts/DCHsDZ74m2o",
    "capa": "thumbs/D15.jpg",
    "views": 18,
@@ -1066,7 +1066,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-19 06:16",
-   "texto": "Já palestrei até com blackout | Tathi Deândhela #shorts",
+   "texto": "Já palestrei até com blackout",
    "link": "https://youtube.com/shorts/-XJhvJcLbrk",
    "capa": "thumbs/V03.jpg",
    "views": 26,
@@ -1114,7 +1114,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:07",
-   "texto": "Eu me sentia o chulé da barata | Tathi Deândhela #shorts",
+   "texto": "Eu me sentia o chulé da barata",
    "link": "https://youtube.com/shorts/Lq6NoXcuxt0",
    "capa": "thumbs/V02.jpg",
    "views": 86,
@@ -1150,7 +1150,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 12:07",
-   "texto": "Da depressão e falência ao palco para mil pessoas | Depoimento | Tathi Deândhela #shorts",
+   "texto": "Da depressão e falência ao palco para mil pessoas",
    "link": "https://youtube.com/shorts/Bj_DdhJH3lE",
    "capa": "thumbs/D01.jpg",
    "views": 17,
@@ -1198,7 +1198,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 06:06",
-   "texto": "Em uma hora dava para ganhar 5 mil | Tathi Deândhela #shorts",
+   "texto": "Em uma hora dava para ganhar 5 mil",
    "link": "https://youtube.com/shorts/27de_9N1Lbo",
    "capa": "thumbs/V01.jpg",
    "views": 37,
@@ -1222,7 +1222,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-17 18:14",
-   "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
+   "texto": "Milhões vendendo pipa",
    "link": "https://youtube.com/shorts/GcTy9iypM3Y",
    "capa": "thumbs/C60.jpg",
    "views": 739,
@@ -1258,7 +1258,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-17 12:08",
-   "texto": "Transforme cursos em dinheiro | Tathi Deândhela #shorts",
+   "texto": "Transforme cursos em dinheiro",
    "link": "https://youtube.com/shorts/HqdG6TUHDXY",
    "capa": "thumbs/C53.jpg",
    "views": 33,
@@ -1294,7 +1294,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-17 06:08",
-   "texto": "Na crise, acelere | Tathi Deândhela #shorts",
+   "texto": "Na crise, acelere",
    "link": "https://youtube.com/shorts/kN-j6W6W9zg",
    "capa": "thumbs/C51.jpg",
    "views": 150,
@@ -1333,7 +1333,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 95,
+   "views": 97,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 2,
@@ -1342,7 +1342,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:07",
-   "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
+   "texto": "Eu decidi dar certo",
    "link": "https://youtube.com/shorts/1jg0Sqe1Jcg",
    "capa": "thumbs/C55.jpg",
    "views": 1064,
@@ -1378,7 +1378,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 12:09",
-   "texto": "Foque em um tema | Tathi Deândhela #shorts",
+   "texto": "Foque em um tema",
    "link": "https://youtube.com/shorts/zfRL0yqhAM4",
    "capa": "thumbs/C52.jpg",
    "views": 160,
@@ -1414,7 +1414,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 06:07",
-   "texto": "1 milhão por ano em mim | Tathi Deândhela #shorts",
+   "texto": "1 milhão por ano em mim",
    "link": "https://youtube.com/shorts/qTX5MTm9IiY",
    "capa": "thumbs/C48.jpg",
    "views": 678,
@@ -1462,7 +1462,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-15 18:06",
-   "texto": "10 anos de medicina vs 1 hora | Tathi Deândhela #shorts",
+   "texto": "10 anos de medicina vs 1 hora",
    "link": "https://youtube.com/shorts/Slx8I00YzS4",
    "capa": "thumbs/C45.jpg",
    "views": 298,
@@ -1498,7 +1498,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-15 12:08",
-   "texto": "Do riso ao aplauso | Tathi Deândhela #shorts",
+   "texto": "Do riso ao aplauso",
    "link": "https://youtube.com/shorts/2ySzrTdHr5Y",
    "capa": "thumbs/C43.jpg",
    "views": 52,
@@ -1534,7 +1534,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-15 06:06",
-   "texto": "15 anos com a mesma palestra | Tathi Deândhela #shorts",
+   "texto": "15 anos com a mesma palestra",
    "link": "https://youtube.com/shorts/ep1NnanOyAU",
    "capa": "thumbs/C31.jpg",
    "views": 163,
@@ -1570,7 +1570,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-14 18:06",
-   "texto": "Você não vai agradar todo mundo | Tathi Deândhela #shorts",
+   "texto": "Você não vai agradar todo mundo",
    "link": "https://youtube.com/shorts/mJSqck-PseI",
    "capa": "thumbs/C28.jpg",
    "views": 81,
@@ -1606,7 +1606,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-14 12:07",
-   "texto": "O gênio que não sabia ensinar | Tathi Deândhela #shorts",
+   "texto": "O gênio que não sabia ensinar",
    "link": "https://youtube.com/shorts/xvMNQ5w2m_Y",
    "capa": "thumbs/C47.jpg",
    "views": 112,
@@ -1642,7 +1642,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-14 06:06",
-   "texto": "Existe história mal contada | Tathi Deândhela #shorts",
+   "texto": "Existe história mal contada",
    "link": "https://youtube.com/shorts/cDKD5ANkTwo",
    "capa": "thumbs/C42.jpg",
    "views": 211,
@@ -1678,7 +1678,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-13 18:09",
-   "texto": "Do Celtinha ao milhão | Tathi Deândhela #shorts",
+   "texto": "Do Celtinha ao milhão",
    "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
    "capa": "thumbs/C37.jpg",
    "views": 322,
@@ -1726,7 +1726,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-13 12:07",
-   "texto": "O tema que as empresas compram | Tathi Deândhela #shorts",
+   "texto": "O tema que as empresas compram",
    "link": "https://youtube.com/shorts/4tSOav35iRI",
    "capa": "thumbs/C30.jpg",
    "views": 46,
@@ -1762,7 +1762,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-13 06:06",
-   "texto": "83 anos e começando | Tathi Deândhela #shorts",
+   "texto": "83 anos e começando",
    "link": "https://youtube.com/shorts/_Li4JOEDfTE",
    "capa": "thumbs/C50.jpg",
    "views": 316,
@@ -1798,7 +1798,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-12 18:07",
-   "texto": "15 mil reais por hora? | Tathi Deândhela #shorts",
+   "texto": "15 mil reais por hora?",
    "link": "https://youtube.com/shorts/lHAiUKHGU14",
    "capa": "thumbs/C44.jpg",
    "views": 58,
@@ -1834,7 +1834,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-12 12:08",
-   "texto": "Perdi 1,3 milhão | Tathi Deândhela #shorts",
+   "texto": "Perdi 1,3 milhão",
    "link": "https://youtube.com/shorts/mP7XJHFVFIc",
    "capa": "thumbs/C38.jpg",
    "views": 115,
@@ -1882,7 +1882,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-12 06:06",
-   "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
+   "texto": "Pare de fazer sempre igual",
    "link": "https://youtube.com/shorts/vRq1JJ-DB_s",
    "capa": "thumbs/C26.jpg",
    "views": 189,
@@ -1906,7 +1906,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-11 18:05",
-   "texto": "Riqueza é comportamento | Tathi Deândhela #shorts",
+   "texto": "Riqueza é comportamento",
    "link": "https://youtube.com/shorts/bBdvErry2_A",
    "capa": "thumbs/C21.jpg",
    "views": 260,
@@ -1945,7 +1945,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 57,
+   "views": 60,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 2,
@@ -1954,7 +1954,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-11 12:05",
-   "texto": "15 milhões de dívida não me definiram | Depoimento #shorts",
+   "texto": "15 milhões de dívida não me definiram",
    "link": "https://youtube.com/shorts/t2bp6sKB_Wg",
    "capa": "thumbs/D12.jpg",
    "views": 19,
@@ -2002,7 +2002,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-11 06:04",
-   "texto": "Por que você deve cobrar pela palestra | Thati Deandhela #shorts",
+   "texto": "Por que você deve cobrar pela palestra",
    "link": "https://youtube.com/shorts/yO0cIPn79BI",
    "capa": "thumbs/C20.jpg",
    "views": 100,
@@ -2050,7 +2050,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-10 18:00",
-   "texto": "Nunca desista de você | Thati Deandhela #shorts",
+   "texto": "Nunca desista de você",
    "link": "https://youtube.com/shorts/AddoCGGJh5g",
    "capa": "thumbs/C19.jpg",
    "views": 4,
@@ -2086,7 +2086,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-10 12:00",
-   "texto": "Em 10 dias, 32 mil só com o meu conhecimento | Depoimento #shorts",
+   "texto": "Em 10 dias, 32 mil só com o meu conhecimento",
    "link": "https://youtube.com/shorts/POEWvcWfTfY",
    "capa": "thumbs/D11.jpg",
    "views": 6,
@@ -2122,7 +2122,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-10 10:45",
-   "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
+   "texto": "O truque dos 7 minutos na palestra",
    "link": "https://youtube.com/shorts/7JYNKNSZ_1E",
    "capa": "thumbs/C18.jpg",
    "views": 154,
@@ -2158,7 +2158,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-07 18:00",
-   "texto": "Palestrei depois de uma celebridade | Thati Deandhela #shorts",
+   "texto": "Palestrei depois de uma celebridade",
    "link": "https://youtube.com/shorts/_2Ff0iHy6Yk",
    "capa": "thumbs/C16.jpg",
    "views": 100,
@@ -2182,7 +2182,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-07 12:00",
-   "texto": "Pai solo de dois filhos: a história que virou palestra | Depoimento #shorts",
+   "texto": "Pai solo de dois filhos: a história que virou palestra",
    "link": "https://youtube.com/shorts/ZhunFkFZics",
    "capa": "thumbs/D08.jpg",
    "views": 69,
@@ -2218,7 +2218,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-07 06:00",
-   "texto": "A fama não vem antes. Ela vem depois | Thati Deandhela #shorts",
+   "texto": "A fama não vem antes. Ela vem depois",
    "link": "https://youtube.com/shorts/owCa4lk7dzU",
    "capa": "thumbs/C15.jpg",
    "views": 420,
@@ -2254,7 +2254,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-06 18:00",
-   "texto": "Tem mercado para tanto palestrante? | Thati Deandhela #shorts",
+   "texto": "Tem mercado para tanto palestrante?",
    "link": "https://youtube.com/shorts/ojxZgTEBSRM",
    "capa": "thumbs/C14.jpg",
    "views": 247,
@@ -2290,7 +2290,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-06 12:00",
-   "texto": "Nem começou a palestrar e já mudou a palestra de alguém | Depoimento #shorts",
+   "texto": "Nem começou a palestrar e já mudou a palestra de alguém",
    "link": "https://youtube.com/shorts/ZyYtjeXs87U",
    "capa": "thumbs/D07.jpg",
    "views": 0,
@@ -2326,7 +2326,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-06 06:00",
-   "texto": "Travou? Entre em movimento | Thati Deandhela #shorts",
+   "texto": "Travou? Entre em movimento",
    "link": "https://youtube.com/shorts/dzrTHeEO6dw",
    "capa": "thumbs/C13.jpg",
    "views": 1207,
@@ -2338,7 +2338,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-06 05:07",
-   "texto": "Sua pior fase pode virar sua melhor palestra | Thati Deandhela #shorts",
+   "texto": "Sua pior fase pode virar sua melhor palestra",
    "link": "https://youtube.com/shorts/lT3bK3HRatw",
    "capa": "thumbs/C12.jpg",
    "views": 616,
@@ -2374,7 +2374,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-05 15:25",
-   "texto": "82 anos e campeão entre 80 palestrantes | Depoimento #shorts",
+   "texto": "82 anos e campeão entre 80 palestrantes",
    "link": "https://youtube.com/shorts/U_zT6LZsD1M",
    "capa": "thumbs/D03.jpg",
    "views": 64,
@@ -2386,7 +2386,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-05 15:25",
-   "texto": "Quer escrever um livro? Comece pelo palco | Thati Deandhela #shorts",
+   "texto": "Quer escrever um livro? Comece pelo palco",
    "link": "https://youtube.com/shorts/UJV0NPmx8qI",
    "capa": "thumbs/C17.jpg",
    "views": 133,
@@ -2470,7 +2470,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-04 18:00",
-   "texto": "Esqueça o \"vai com medo mesmo\" | Thati Deandhela #shorts",
+   "texto": "Esqueça o \"vai com medo mesmo\"",
    "link": "https://youtube.com/shorts/-IL8ZqlYq6A",
    "capa": "thumbs/C09.jpg",
    "views": 1159,
@@ -2506,7 +2506,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-04 12:00",
-   "texto": "Nunca é sobre você | Thati Deandhela #shorts",
+   "texto": "Nunca é sobre você",
    "link": "https://youtube.com/shorts/tUWOdLGN6qg",
    "capa": "thumbs/C11.jpg",
    "views": 1151,
@@ -2542,7 +2542,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-04 06:00",
-   "texto": "Ninguém dá carona estando a pé | Thati Deandhela #shorts",
+   "texto": "Ninguém dá carona estando a pé",
    "link": "https://youtube.com/shorts/jTRrPdtoqIM",
    "capa": "thumbs/C10.jpg",
    "views": 426,
@@ -2578,7 +2578,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 18:00",
-   "texto": "O segredo para ficar rico | Thati Deandhela #shorts",
+   "texto": "O segredo para ficar rico",
    "link": "https://youtube.com/shorts/KUHYywFdQys",
    "capa": "thumbs/C01.jpg",
    "views": 94,
@@ -2614,7 +2614,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 06:00",
-   "texto": "Eu fiz o trabalho. Ela levou o emprego. | Thati Deandhela #shorts",
+   "texto": "Eu fiz o trabalho. Ela levou o emprego.",
    "link": "https://youtube.com/shorts/1ZDz95_YeMs",
    "capa": "thumbs/C03.jpg",
    "views": 212,
@@ -2626,7 +2626,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-03 05:07",
-   "texto": "Pobreza não é sobre dinheiro | Thati Deandhela #shorts",
+   "texto": "Pobreza não é sobre dinheiro",
    "link": "https://youtube.com/shorts/KSN4DYUYjrw",
    "capa": "thumbs/C34.jpg",
    "views": 106,
@@ -2662,7 +2662,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-02 18:00",
-   "texto": "Sua palestra vende? Faça esse teste | Thati Deandhela #shorts",
+   "texto": "Sua palestra vende? Faça esse teste",
    "link": "https://youtube.com/shorts/K15sTmg9iVs",
    "capa": "thumbs/C33.jpg",
    "views": 198,
@@ -2698,7 +2698,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-02 12:00",
-   "texto": "Ninguém te contrata? Olha a sua bio | Thati Deandhela #shorts",
+   "texto": "Ninguém te contrata? Olha a sua bio",
    "link": "https://youtube.com/shorts/7yt8gZrCmng",
    "capa": "thumbs/C35.jpg",
    "views": 84,
@@ -2830,7 +2830,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
-   "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
+   "texto": "Quanto ganha um palestrante iniciante",
    "link": "https://youtube.com/shorts/05bDwi3T2Fo",
    "capa": "thumbs/C08.jpg",
    "views": 401,
@@ -2842,7 +2842,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-29 12:00",
-   "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
+   "texto": "Por que esse bilionário palestra de graça",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
    "views": 59,
@@ -2854,7 +2854,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 20:00",
-   "texto": "A propaganda que não parece propaganda | Thati Deandhela #shorts",
+   "texto": "A propaganda que não parece propaganda",
    "link": "https://youtube.com/shorts/yro-NOevD_k",
    "capa": "thumbs/C06.jpg",
    "views": 76,
@@ -2866,7 +2866,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-28 12:00",
-   "texto": "Treine até falarem que você tem talento | Thati Deandhela #shorts",
+   "texto": "Treine até falarem que você tem talento",
    "link": "https://youtube.com/shorts/l9SUPSuL5Qs",
    "capa": "thumbs/C04.jpg",
    "views": 110,
@@ -2878,7 +2878,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-11-27 20:31",
-   "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
+   "texto": "Por que você tem medo de falar em público?",
    "link": "https://youtube.com/shorts/6gXCE7Z3pkQ",
    "capa": "thumbs/C02.jpg",
    "views": 184,
@@ -3055,7 +3055,7 @@
    "data": "2026-12-23",
    "instagram": 34,
    "tiktok": 16,
-   "youtube": 39
+   "youtube": 40
   }
  ],
  "analise": [
@@ -3359,11 +3359,11 @@
   }
  ],
  "totais": {
-  "seguidores": 89,
-  "visualizacoes": 27882,
-  "interacoes": 677,
+  "seguidores": 90,
+  "visualizacoes": 28008,
+  "interacoes": 680,
   "compartilhamentos": 16,
-  "salvamentos": 14,
+  "salvamentos": 15,
   "posts": 199
  },
  "canal2": {
@@ -3423,7 +3423,7 @@
     "rede": "YouTube",
     "corte": "V07",
     "quando": "2026-12-23 09:35",
-    "texto": "O mundo precisa de quem tem conhecimento | Tathi Deândhela #shorts",
+    "texto": "O mundo precisa de quem tem conhecimento",
     "link": "https://youtube.com/shorts/u2dDiLVQyFc",
     "capa": "thumbs/V07.jpg",
     "views": 0,
@@ -3449,7 +3449,7 @@
     "rede": "YouTube",
     "corte": "C60",
     "quando": "2026-12-22 09:08",
-    "texto": "Milhões vendendo pipa | Tathi Deândhela #shorts",
+    "texto": "Milhões vendendo pipa",
     "link": "https://youtube.com/shorts/EOeDPn_Co6Y",
     "capa": "thumbs/C60.jpg",
     "views": 0,
@@ -3488,7 +3488,7 @@
     "rede": "YouTube",
     "corte": "C55",
     "quando": "2026-12-21 09:09",
-    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
+    "texto": "Eu decidi dar certo",
     "link": "https://youtube.com/shorts/QjgcJZdgPtc",
     "capa": "thumbs/C55.jpg",
     "views": 3,
@@ -3527,7 +3527,7 @@
     "rede": "YouTube",
     "corte": "C55",
     "quando": "2026-12-21 08:50",
-    "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
+    "texto": "Eu decidi dar certo",
     "link": "https://youtube.com/shorts/zFuv_lqzA4k",
     "capa": "thumbs/C55.jpg",
     "views": 0,
@@ -3566,7 +3566,7 @@
     "rede": "YouTube",
     "corte": "C50",
     "quando": "2026-12-20 18:30",
-    "texto": "83 anos e começando a palestrar | Tathi Deândhela #shorts",
+    "texto": "83 anos e começando a palestrar",
     "link": "https://youtube.com/shorts/v7S_wSGG09Y",
     "capa": "thumbs/C50.jpg",
     "views": 2,
@@ -3605,7 +3605,7 @@
     "rede": "YouTube",
     "corte": "C15",
     "quando": "2026-12-19 18:30",
-    "texto": "A fama vem depois, não antes | Tathi Deândhela #shorts",
+    "texto": "A fama vem depois, não antes",
     "link": "https://youtube.com/shorts/cTkIGdmxn5U",
     "capa": "thumbs/C15.jpg",
     "views": 0,
@@ -3657,7 +3657,7 @@
     "rede": "YouTube",
     "corte": "C48",
     "quando": "2026-12-18 18:30",
-    "texto": "Eu invisto 1 milhão por ano em mim | Tathi Deândhela #shorts",
+    "texto": "Eu invisto 1 milhão por ano em mim",
     "link": "https://youtube.com/shorts/zMFYMgr6bZg",
     "capa": "thumbs/C48.jpg",
     "views": 0,
@@ -3722,7 +3722,7 @@
     "rede": "YouTube",
     "corte": "C12",
     "quando": "2026-12-17 18:30",
-    "texto": "Sua pior fase pode virar sua melhor palestra | Tathi Deândhela #shorts",
+    "texto": "Sua pior fase pode virar sua melhor palestra",
     "link": "https://youtube.com/shorts/793LA0R6ZyY",
     "capa": "thumbs/C12.jpg",
     "views": 5,
@@ -3735,7 +3735,7 @@
     "rede": "YouTube",
     "corte": "C13",
     "quando": "2026-12-16 18:30",
-    "texto": "Travou? Entre em movimento | Tathi Deândhela #shorts",
+    "texto": "Travou? Entre em movimento",
     "link": "https://youtube.com/shorts/hJK7UNyNLM4",
     "capa": "thumbs/C13.jpg",
     "views": 0,
@@ -4219,7 +4219,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 95,
+      "views": 97,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 2,
@@ -4297,8 +4297,8 @@
    "V01",
    "C13",
    "C47",
-   "V09",
    "C14",
+   "V09",
    "V05",
    "C12",
    "C26",
@@ -4309,8 +4309,8 @@
    "C30",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
@@ -4319,13 +4319,13 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-23 21:05",
+  "calculado": "2026-12-23 22:06",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
     "nota": 5.45,
-    "views": 1275,
+    "views": 1277,
     "semana": "2026-S51"
    },
    {
@@ -4346,7 +4346,7 @@
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.08,
-    "views": 900,
+    "views": 901,
     "semana": "2026-S51"
    },
    {
@@ -4359,14 +4359,14 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.48,
+    "nota": 3.47,
     "views": 1485,
     "semana": "2026-S49"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.16,
+    "nota": 3.15,
     "views": 1558,
     "semana": "2026-S49"
    },
@@ -4378,18 +4378,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.52,
-    "views": 449,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.29,
+    "nota": 2.28,
     "views": 724,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 2.28,
+    "views": 450,
+    "semana": "2026-S52"
    },
    {
     "corte": "V05",
@@ -4402,7 +4402,7 @@
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.24,
-    "views": 1279,
+    "views": 1281,
     "semana": "2026-S49"
    },
    {
@@ -4418,13 +4418,6 @@
     "nota": 2.17,
     "views": 724,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.1,
-    "views": 390,
-    "semana": "2026-S52"
    },
    {
     "corte": "C26",
@@ -4448,6 +4441,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 1.91,
+    "views": 414,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.89,
@@ -4455,39 +4455,32 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
-    "nota": 1.73,
-    "views": 329,
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "nota": 1.75,
+    "views": 287,
     "semana": "2026-S52"
    },
    {
-    "corte": "V14",
-    "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.72,
-    "views": 282,
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.75,
+    "views": 378,
     "semana": "2026-S52"
    },
    {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.69,
-    "views": 300,
+    "nota": 1.73,
+    "views": 306,
     "semana": "2026-S52"
    },
    {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.6,
-    "views": 501,
+    "views": 502,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -4495,6 +4488,13 @@
     "nota": 1.52,
     "views": 527,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -4525,13 +4525,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
@@ -4539,10 +4532,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
@@ -4551,6 +4544,13 @@
     "nota": 1.32,
     "views": 373,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
@@ -4562,8 +4562,8 @@
    {
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
-    "nota": 1.18,
-    "views": 270,
+    "nota": 1.19,
+    "views": 271,
     "semana": "2026-S51"
    },
    {
@@ -4588,18 +4588,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "D21",
-    "titulo": "A gente ensina o que a gente é",
-    "nota": 1.05,
-    "views": 202,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C02",
     "titulo": "Seu medo não é de fracassar",
     "nota": 1.03,
-    "views": 264,
+    "views": 265,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C03",
+    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
+    "nota": 1.02,
+    "views": 425,
+    "semana": "2026-S49"
    }
   ]
  }
