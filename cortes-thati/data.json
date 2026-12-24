@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-24T14:06:16Z",
+ "atualizado": "2026-12-24T15:06:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 34,
-   "visualizacoes": 4133,
-   "curtidas": 117,
+   "visualizacoes": 4140,
+   "curtidas": 118,
    "comentarios": 3,
    "compartilhamentos": 4,
    "salvamentos": 9,
@@ -163,6 +163,13 @@
    "yt_views": 115
   },
   {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 246,
+   "tt_views": 161,
+   "yt_views": 44
+  },
+  {
    "post": "V09",
    "titulo": "Um capítulo na frente dos alunos",
    "ig_views": 58,
@@ -175,13 +182,6 @@
    "ig_views": 6,
    "tt_views": 183,
    "yt_views": 260
-  },
-  {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 241,
-   "tt_views": 161,
-   "yt_views": 44
   },
   {
    "post": "C30",
@@ -254,18 +254,18 @@
    "yt_views": 211
   },
   {
+   "post": "V17",
+   "titulo": "Perfeição não existe",
+   "ig_views": 29,
+   "tt_views": 101,
+   "yt_views": 227
+  },
+  {
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 9,
    "tt_views": 187,
    "yt_views": 160
-  },
-  {
-   "post": "V17",
-   "titulo": "Perfeição não existe",
-   "ig_views": 28,
-   "tt_views": 101,
-   "yt_views": 227
   },
   {
    "post": "V05",
@@ -487,7 +487,7 @@
   {
    "post": "V18",
    "titulo": "O feedback que mudou meu jogo",
-   "ig_views": 6,
+   "ig_views": 7,
    "tt_views": 74,
    "yt_views": 23
   },
@@ -560,7 +560,7 @@
    "texto": "O feedback que mudou meu jogo",
    "link": "https://www.instagram.com/reel/DhU12IJt1ZS/",
    "capa": "thumbs/V18.jpg",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -596,7 +596,7 @@
    "texto": "Perfeição não existe",
    "link": "https://www.instagram.com/reel/DhTjhqXgyUj/",
    "capa": "thumbs/V17.jpg",
-   "views": 28,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -944,8 +944,8 @@
    "texto": "O silêncio dos bons",
    "link": "https://www.instagram.com/reel/DhL1A1SAu0n/",
    "capa": "thumbs/V07.jpg",
-   "views": 241,
-   "curtidas": 9,
+   "views": 246,
+   "curtidas": 10,
    "comentarios": 1,
    "compart": 0,
    "salvos": 4
@@ -3409,8 +3409,8 @@
  ],
  "totais": {
   "seguidores": 93,
-  "visualizacoes": 28519,
-  "interacoes": 695,
+  "visualizacoes": 28526,
+  "interacoes": 696,
   "compartilhamentos": 16,
   "salvamentos": 15,
   "posts": 202
@@ -3931,8 +3931,8 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-20 18:06",
-      "views": 241,
-      "curtidas": 9,
+      "views": 246,
+      "curtidas": 10,
       "comentarios": 1,
       "compart": 0,
       "salvos": 4,
@@ -4403,17 +4403,18 @@
    "C30",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
    "C42",
    "C51",
-   "C16"
+   "C16",
+   "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-24 11:07",
+  "calculado": "2026-12-24 12:06",
   "notas": [
    {
     "corte": "C55",
@@ -4425,8 +4426,8 @@
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.94,
-    "views": 451,
+    "nota": 4.8,
+    "views": 446,
     "semana": "2026-S51"
    },
    {
@@ -4486,6 +4487,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 2.25,
+    "views": 468,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.24,
@@ -4493,16 +4501,9 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
-    "nota": 2.24,
-    "views": 468,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.19,
+    "nota": 2.2,
     "views": 450,
     "semana": "2026-S52"
    },
@@ -4523,15 +4524,15 @@
    {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 2.13,
-    "views": 337,
+    "nota": 2.15,
+    "views": 342,
     "semana": "2026-S52"
    },
    {
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
-    "nota": 1.99,
-    "views": 461,
+    "nota": 2.0,
+    "views": 463,
     "semana": "2026-S52"
    },
    {
@@ -4559,7 +4560,7 @@
     "corte": "V17",
     "titulo": "Perfeição não existe",
     "nota": 1.92,
-    "views": 355,
+    "views": 356,
     "semana": "2026-S52"
    },
    {
@@ -4572,7 +4573,7 @@
    {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.86,
+    "nota": 1.87,
     "views": 317,
     "semana": "2026-S52"
    },
@@ -4626,17 +4627,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
