@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-24T16:33:23Z",
+ "atualizado": "2026-12-24T17:23:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 34,
-   "visualizacoes": 4138,
+   "visualizacoes": 4133,
    "curtidas": 117,
-   "comentarios": 2,
+   "comentarios": 3,
    "compartilhamentos": 4,
    "salvamentos": 9,
    "posts": 65
@@ -26,9 +26,9 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 43,
-   "visualizacoes": 14442,
-   "curtidas": 312,
+   "seguidores": 44,
+   "visualizacoes": 14472,
+   "curtidas": 313,
    "comentarios": 5,
    "compartilhamentos": 12,
    "salvamentos": null,
@@ -137,7 +137,7 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 146,
+   "ig_views": 148,
    "tt_views": 224,
    "yt_views": 112
   },
@@ -146,7 +146,7 @@
    "titulo": "Cobrar barato espanta o cliente",
    "ig_views": 123,
    "tt_views": 86,
-   "yt_views": 266
+   "yt_views": 275
   },
   {
    "post": "V12",
@@ -163,13 +163,6 @@
    "yt_views": 115
   },
   {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 246,
-   "tt_views": 161,
-   "yt_views": 44
-  },
-  {
    "post": "V09",
    "titulo": "Um capítulo na frente dos alunos",
    "ig_views": 58,
@@ -182,6 +175,13 @@
    "ig_views": 6,
    "tt_views": 183,
    "yt_views": 260
+  },
+  {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 241,
+   "tt_views": 161,
+   "yt_views": 44
   },
   {
    "post": "C30",
@@ -228,7 +228,7 @@
   {
    "post": "V17",
    "titulo": "Perfeição não existe",
-   "ig_views": 29,
+   "ig_views": 28,
    "tt_views": 101,
    "yt_views": 249
   },
@@ -408,18 +408,18 @@
    "yt_views": 59
   },
   {
+   "post": "V18",
+   "titulo": "O feedback que mudou meu jogo",
+   "ig_views": 6,
+   "tt_views": 74,
+   "yt_views": 108
+  },
+  {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
    "tt_views": 164,
    "yt_views": 6
-  },
-  {
-   "post": "V18",
-   "titulo": "O feedback que mudou meu jogo",
-   "ig_views": 7,
-   "tt_views": 74,
-   "yt_views": 87
   },
   {
    "post": "V03",
@@ -567,8 +567,8 @@
    "texto": "O feedback que mudou meu jogo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/gQL7h9Dd1r4",
    "capa": "thumbs/V18.jpg",
-   "views": 87,
-   "curtidas": 3,
+   "views": 108,
+   "curtidas": 4,
    "comentarios": 3,
    "compart": 0,
    "salvos": null
@@ -579,7 +579,7 @@
    "texto": "O feedback que mudou meu jogo",
    "link": "https://www.instagram.com/reel/DhU12IJt1ZS/",
    "capa": "thumbs/V18.jpg",
-   "views": 7,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -615,7 +615,7 @@
    "texto": "Perfeição não existe",
    "link": "https://www.instagram.com/reel/DhTjhqXgyUj/",
    "capa": "thumbs/V17.jpg",
-   "views": 29,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -687,7 +687,7 @@
    "texto": "Cobrar barato espanta o cliente | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/inKFh7yQeq8",
    "capa": "thumbs/V15.jpg",
-   "views": 266,
+   "views": 275,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -963,8 +963,8 @@
    "texto": "O silêncio dos bons",
    "link": "https://www.instagram.com/reel/DhL1A1SAu0n/",
    "capa": "thumbs/V07.jpg",
-   "views": 246,
-   "curtidas": 10,
+   "views": 241,
+   "curtidas": 9,
    "comentarios": 1,
    "compart": 0,
    "salvos": 4
@@ -1683,9 +1683,9 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 146,
-   "curtidas": 3,
-   "comentarios": 1,
+   "views": 148,
+   "curtidas": 4,
+   "comentarios": 2,
    "compart": 0,
    "salvos": 0
   },
@@ -3123,7 +3123,7 @@
    "data": "2026-12-24",
    "instagram": 34,
    "tiktok": 16,
-   "youtube": 43
+   "youtube": 44
   }
  ],
  "analise": [
@@ -3427,9 +3427,9 @@
   }
  ],
  "totais": {
-  "seguidores": 93,
-  "visualizacoes": 28642,
-  "interacoes": 697,
+  "seguidores": 94,
+  "visualizacoes": 28667,
+  "interacoes": 699,
   "compartilhamentos": 16,
   "salvamentos": 15,
   "posts": 203
@@ -3465,7 +3465,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 5,
-    "visualizacoes": 245,
+    "visualizacoes": 258,
     "curtidas": 8,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -3481,7 +3481,7 @@
     "texto": "De professora a palestrante: R$ 5 mil em uma hora | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/6jP8P7hui9w",
     "capa": "thumbs/V01.jpg",
-    "views": 52,
+    "views": 61,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -3520,7 +3520,7 @@
     "texto": "O mundo precisa de quem tem conhecimento | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/u2dDiLVQyFc",
     "capa": "thumbs/V07.jpg",
-    "views": 86,
+    "views": 90,
     "curtidas": 5,
     "comentarios": 0,
     "compart": 0,
@@ -3712,7 +3712,7 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 3,
@@ -3790,7 +3790,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 2,
@@ -3885,7 +3885,7 @@
   ],
   "totais": {
    "seguidores": 8,
-   "visualizacoes": 505,
+   "visualizacoes": 518,
    "posts": 28
   }
  },
@@ -3906,7 +3906,7 @@
      },
      "c2": {
       "quando": "2026-12-24 09:21",
-      "views": 52,
+      "views": 61,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -3972,7 +3972,7 @@
      },
      "c2": {
       "quando": "2026-12-23 09:35",
-      "views": 86,
+      "views": 90,
       "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
@@ -3983,8 +3983,8 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-20 18:06",
-      "views": 246,
-      "curtidas": 10,
+      "views": 241,
+      "curtidas": 9,
       "comentarios": 1,
       "compart": 0,
       "salvos": 4,
@@ -4444,10 +4444,10 @@
    "C47",
    "C14",
    "V05",
-   "V09",
    "C12",
-   "V12",
+   "V09",
    "C26",
+   "V12",
    "V10",
    "C45",
    "C38",
@@ -4455,18 +4455,17 @@
    "C30",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
    "C42",
    "C51",
-   "C16",
-   "D21"
+   "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-24 13:33",
+  "calculado": "2026-12-24 14:23",
   "notas": [
    {
     "corte": "C55",
@@ -4483,17 +4482,17 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C60",
+    "titulo": "Ele ficou milionário vendendo pipa",
+    "nota": 4.14,
+    "views": 903,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
     "nota": 4.09,
     "views": 1096,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "C60",
-    "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.08,
-    "views": 901,
     "semana": "2026-S51"
    },
    {
@@ -4511,18 +4510,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.28,
-    "views": 484,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 3.15,
     "views": 1558,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.96,
+    "views": 482,
+    "semana": "2026-S51"
    },
    {
     "corte": "C14",
@@ -4548,23 +4547,9 @@
    {
     "corte": "V15",
     "titulo": "Cobrar barato espanta o cliente",
-    "nota": 2.24,
-    "views": 468,
+    "nota": 2.2,
+    "views": 475,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.19,
-    "views": 450,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C37",
-    "titulo": "Do Celtinha ao primeiro milhão",
-    "nota": 2.17,
-    "views": 724,
-    "semana": "2026-S50"
    },
    {
     "corte": "C12",
@@ -4574,17 +4559,24 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.17,
+    "views": 724,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 2.14,
-    "views": 342,
+    "views": 344,
     "semana": "2026-S52"
    },
    {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 2.0,
-    "views": 463,
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 2.14,
+    "views": 450,
     "semana": "2026-S52"
    },
    {
@@ -4604,8 +4596,8 @@
    {
     "corte": "V17",
     "titulo": "Perfeição não existe",
-    "nota": 1.92,
-    "views": 357,
+    "nota": 1.94,
+    "views": 379,
     "semana": "2026-S52"
    },
    {
@@ -4614,6 +4606,13 @@
     "nota": 1.92,
     "views": 704,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 1.92,
+    "views": 463,
+    "semana": "2026-S52"
    },
    {
     "corte": "C15",
@@ -4625,7 +4624,7 @@
    {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.86,
+    "nota": 1.84,
     "views": 317,
     "semana": "2026-S52"
    },
@@ -4661,7 +4660,7 @@
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
-    "views": 443,
+    "views": 444,
     "semana": "2026-S50"
    },
    {
@@ -4679,6 +4678,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
@@ -4686,10 +4692,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
     "semana": "2026-S50"
    },
    {
@@ -4698,13 +4704,6 @@
     "nota": 1.32,
     "views": 373,
     "semana": "2026-S48"
-   },
-   {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
-    "semana": "2026-S50"
    },
    {
     "corte": "V02",
