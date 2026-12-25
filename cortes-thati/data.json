@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-25T14:21:39Z",
+ "atualizado": "2026-12-25T15:20:17Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 38,
-   "visualizacoes": 4374,
+   "visualizacoes": 4373,
    "curtidas": 123,
    "comentarios": 4,
    "compartilhamentos": 4,
@@ -15,13 +15,13 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 16,
-   "visualizacoes": 10354,
-   "curtidas": 235,
+   "seguidores": 17,
+   "visualizacoes": 10423,
+   "curtidas": 237,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 7,
-   "posts": 69
+   "posts": 70
   },
   {
    "canal": "YouTube",
@@ -89,7 +89,7 @@
    "post": "V19",
    "titulo": "Eu não vou deixar de ser eu",
    "ig_views": 112,
-   "tt_views": 91,
+   "tt_views": 92,
    "yt_views": 557
   },
   {
@@ -149,18 +149,18 @@
    "yt_views": 292
   },
   {
+   "post": "V17",
+   "titulo": "Perfeição não existe",
+   "ig_views": 45,
+   "tt_views": 152,
+   "yt_views": 303
+  },
+  {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
    "ig_views": 148,
    "tt_views": 224,
    "yt_views": 112
-  },
-  {
-   "post": "V17",
-   "titulo": "Perfeição não existe",
-   "ig_views": 45,
-   "tt_views": 133,
-   "yt_views": 303
   },
   {
    "post": "V12",
@@ -256,9 +256,16 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 133,
+   "ig_views": 132,
    "tt_views": 131,
    "yt_views": 110
+  },
+  {
+   "post": "V18",
+   "titulo": "O feedback que mudou meu jogo",
+   "ig_views": 51,
+   "tt_views": 86,
+   "yt_views": 224
   },
   {
    "post": "C42",
@@ -273,13 +280,6 @@
    "ig_views": 9,
    "tt_views": 187,
    "yt_views": 160
-  },
-  {
-   "post": "V18",
-   "titulo": "O feedback que mudou meu jogo",
-   "ig_views": 51,
-   "tt_views": 80,
-   "yt_views": 224
   },
   {
    "post": "V05",
@@ -499,6 +499,13 @@
    "yt_views": 0
   },
   {
+   "post": "V20",
+   "titulo": "Linguagem técnica não conecta",
+   "ig_views": 8,
+   "tt_views": 94,
+   "yt_views": 12
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 1,
@@ -511,13 +518,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 102
-  },
-  {
-   "post": "V20",
-   "titulo": "Linguagem técnica não conecta",
-   "ig_views": 8,
-   "tt_views": 52,
-   "yt_views": 12
   },
   {
    "post": "L01",
@@ -560,9 +560,28 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
+  },
+  {
+   "post": "D25",
+   "titulo": "Ano passado eu imaginei estar no palco",
+   "ig_views": 0,
+   "tt_views": 1,
+   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-25 12:04",
+   "texto": "Ano passado eu imaginei estar no palco 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
+   "capa": "thumbs/D25.jpg",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "Instagram",
    "quando": "2026-12-25 06:19",
@@ -593,7 +612,7 @@
    "texto": "Linguagem técnica não conecta ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
    "capa": "thumbs/V20.jpg",
-   "views": 52,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -629,7 +648,7 @@
    "texto": "Eu não vou deixar de ser eu ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722979061940751636",
    "capa": "thumbs/V19.jpg",
-   "views": 91,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -701,7 +720,7 @@
    "texto": "O feedback que mudou meu jogo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722793461803470081",
    "capa": "thumbs/V18.jpg",
-   "views": 80,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -710,7 +729,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
+   "texto": "Vídeo longo · Conte sua história",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 37,
@@ -749,8 +768,8 @@
    "texto": "Perfeição não existe ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
    "capa": "thumbs/V17.jpg",
-   "views": 133,
-   "curtidas": 5,
+   "views": 152,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": 2
@@ -938,7 +957,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
+   "texto": "Vídeo longo · Não comece assim",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 55,
@@ -1274,7 +1293,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
+   "texto": "Vídeo longo · Cobre o seu valor",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 38,
@@ -1502,7 +1521,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 102,
@@ -2945,7 +2964,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 133,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -3238,7 +3257,7 @@
   {
    "data": "2026-12-25",
    "instagram": 38,
-   "tiktok": 16,
+   "tiktok": 17,
    "youtube": 48
   }
  ],
@@ -3543,12 +3562,12 @@
   }
  ],
  "totais": {
-  "seguidores": 102,
-  "visualizacoes": 30087,
-  "interacoes": 745,
+  "seguidores": 103,
+  "visualizacoes": 30155,
+  "interacoes": 747,
   "compartilhamentos": 23,
   "salvamentos": 16,
-  "posts": 211
+  "posts": 212
  },
  "canal2": {
   "canais": [
@@ -4622,7 +4641,7 @@
    "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-25 11:22",
+  "calculado": "2026-12-25 12:20",
   "notas": [
    {
     "corte": "C55",
@@ -4723,18 +4742,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C37",
-    "titulo": "Do Celtinha ao primeiro milhão",
-    "nota": 2.17,
-    "views": 724,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.17,
     "views": 883,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.17,
+    "views": 724,
+    "semana": "2026-S50"
    },
    {
     "corte": "V14",
