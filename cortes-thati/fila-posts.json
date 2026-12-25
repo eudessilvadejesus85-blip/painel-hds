@@ -459,10 +459,19 @@
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
       "tt_buffer": "6b2b0ca026d3a0dbe54c7096",
       "capa": true
+    },
+    {
+      "id": "V21",
+      "quando": "2026-12-25T18:00",
+      "ig": null,
+      "ig_media_id": "18118452827146844",
+      "yt": "https://www.youtube.com/watch?v=DpRbSG2n9KE",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
+      "tt_buffer": "6b2b0ca0a30292cd8330d65f",
+      "capa": true
     }
   ],
   "proximos": [
-    "V21",
     "V22",
     "V25",
     "V26",
@@ -901,7 +910,8 @@
       "quando": "2026-12-25T12:20-03:00",
       "com_trilha": true,
       "capa": true
-    }
+    },
+    "V21": "DpRbSG2n9KE"
   },
   "sem_tiktok": [],
   "tiktok_buffer": [
