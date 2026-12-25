@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T18:17:40Z",
+ "atualizado": "2026-12-25T19:17:03Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 48,
+   "seguidores": 49,
    "visualizacoes": 15917,
    "curtidas": 349,
    "comentarios": 6,
@@ -3282,7 +3282,7 @@
    "data": "2026-12-25",
    "instagram": 38,
    "tiktok": 17,
-   "youtube": 48
+   "youtube": 49
   }
  ],
  "analise": [
@@ -3586,7 +3586,7 @@
   }
  ],
  "totais": {
-  "seguidores": 103,
+  "seguidores": 104,
   "visualizacoes": 30890,
   "interacoes": 758,
   "compartilhamentos": 23,
@@ -3623,7 +3623,7 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 5,
+    "seguidores": 6,
     "visualizacoes": 400,
     "curtidas": 13,
     "comentarios": 0,
@@ -4084,11 +4084,11 @@
     "data": "2026-12-25",
     "instagram": 4,
     "tiktok": 0,
-    "youtube": 5
+    "youtube": 6
    }
   ],
   "totais": {
-   "seguidores": 9,
+   "seguidores": 10,
    "visualizacoes": 711,
    "posts": 31
   }
@@ -4711,9 +4711,9 @@
   "proximo": "C13",
   "gaveta": [
    "C13",
-   "V09",
-   "C14",
    "V05",
+   "C14",
+   "V09",
    "C12",
    "V14",
    "V15",
@@ -4737,21 +4737,28 @@
    "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-25 15:17",
+  "calculado": "2026-12-25 16:17",
   "notas": [
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.45,
-    "views": 1277,
+    "nota": 5.46,
+    "views": 1279,
     "semana": "2026-S51"
    },
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.94,
-    "views": 451,
+    "nota": 4.81,
+    "views": 449,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V19",
+    "titulo": "Eu não vou deixar de ser eu",
+    "nota": 4.77,
+    "views": 1210,
+    "semana": "2026-S52"
    },
    {
     "corte": "C60",
@@ -4778,7 +4785,7 @@
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
     "nota": 3.47,
-    "views": 1485,
+    "views": 1486,
     "semana": "2026-S49"
    },
    {
@@ -4789,17 +4796,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V19",
-    "titulo": "Eu não vou deixar de ser eu",
-    "nota": 3.26,
-    "views": 761,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V17",
     "titulo": "Perfeição não existe",
-    "nota": 3.23,
-    "views": 500,
+    "nota": 3.18,
+    "views": 525,
     "semana": "2026-S52"
    },
    {
@@ -4810,11 +4810,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.28,
-    "views": 450,
-    "semana": "2026-S52"
+    "corte": "V05",
+    "titulo": "O antídoto para se sentir incapaz",
+    "nota": 2.31,
+    "views": 353,
+    "semana": "2026-S51"
    },
    {
     "corte": "C14",
@@ -4824,25 +4824,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V05",
-    "titulo": "O antídoto para se sentir incapaz",
-    "nota": 2.26,
-    "views": 353,
-    "semana": "2026-S51"
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 2.25,
+    "views": 450,
+    "semana": "2026-S52"
    },
    {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
-    "views": 1281,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 2.18,
+    "views": 395,
+    "semana": "2026-S52"
    },
    {
     "corte": "C37",
@@ -4852,9 +4845,23 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.16,
+    "views": 1281,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 2.16,
+    "nota": 2.12,
     "views": 348,
     "semana": "2026-S52"
    },
@@ -4862,22 +4869,8 @@
     "corte": "V15",
     "titulo": "Cobrar barato espanta o cliente",
     "nota": 2.1,
-    "views": 501,
+    "views": 503,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 2.02,
-    "views": 361,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.96,
-    "views": 440,
-    "semana": "2026-S50"
    },
    {
     "corte": "C10",
@@ -4894,13 +4887,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 1.9,
-    "views": 463,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.89,
@@ -4908,10 +4894,31 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.88,
+    "views": 440,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 1.84,
+    "views": 463,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.87,
-    "views": 319,
+    "nota": 1.82,
+    "views": 320,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "D23",
+    "titulo": "Não tem desculpa para quem quer",
+    "nota": 1.62,
+    "views": 257,
     "semana": "2026-S52"
    },
    {
@@ -4922,11 +4929,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "D23",
-    "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.55,
-    "views": 224,
-    "semana": "2026-S52"
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -4934,13 +4941,6 @@
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -4985,18 +4985,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 373,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
     "views": 394,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 374,
+    "semana": "2026-S48"
    },
    {
     "corte": "V02",
