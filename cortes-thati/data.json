@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T13:18:59Z",
+ "atualizado": "2026-12-25T14:21:39Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -3841,8 +3841,8 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
-    "link": "https://youtube.com/shorts/7oTM2GtFENY",
+    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 3,
     "curtidas": 0,
@@ -3919,8 +3919,8 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
-    "link": "https://youtube.com/shorts/pCaPNPsUdN4",
+    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 2,
     "curtidas": 0,
@@ -4442,7 +4442,7 @@
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
-      "link": "https://youtube.com/shorts/7oTM2GtFENY"
+      "link": "https://youtu.be/7oTM2GtFENY"
      }
     }
    }
@@ -4534,7 +4534,7 @@
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
-      "link": "https://youtube.com/shorts/pCaPNPsUdN4"
+      "link": "https://youtu.be/pCaPNPsUdN4"
      }
     }
    }
@@ -4611,8 +4611,8 @@
    "C30",
    "C28",
    "V04",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V02",
    "C31",
@@ -4622,7 +4622,7 @@
    "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-25 10:18",
+  "calculado": "2026-12-25 11:22",
   "notas": [
    {
     "corte": "C55",
@@ -4856,13 +4856,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
@@ -4870,10 +4863,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
     "semana": "2026-S50"
    },
    {
@@ -4882,6 +4875,13 @@
     "nota": 1.32,
     "views": 374,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
    },
    {
     "corte": "V02",
