@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T15:20:17Z",
+ "atualizado": "2026-12-25T16:19:47Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 17,
+   "seguidores": 16,
    "visualizacoes": 10423,
    "curtidas": 237,
    "comentarios": 0,
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 48,
+   "seguidores": 49,
    "visualizacoes": 15359,
    "curtidas": 338,
    "comentarios": 6,
@@ -729,7 +729,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Conte sua história",
+   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 37,
@@ -957,7 +957,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Não comece assim",
+   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 55,
@@ -1293,7 +1293,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor",
+   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 38,
@@ -1521,7 +1521,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 102,
@@ -3257,8 +3257,8 @@
   {
    "data": "2026-12-25",
    "instagram": 38,
-   "tiktok": 17,
-   "youtube": 48
+   "tiktok": 16,
+   "youtube": 49
   }
  ],
  "analise": [
@@ -3575,7 +3575,7 @@
     "canal": "Instagram",
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
-    "seguidores": 3,
+    "seguidores": 4,
     "visualizacoes": 260,
     "curtidas": 8,
     "comentarios": 0,
@@ -3599,7 +3599,7 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 5,
+    "seguidores": 6,
     "visualizacoes": 298,
     "curtidas": 9,
     "comentarios": 0,
@@ -4032,13 +4032,13 @@
    },
    {
     "data": "2026-12-25",
-    "instagram": 3,
+    "instagram": 4,
     "tiktok": 0,
-    "youtube": 5
+    "youtube": 6
    }
   ],
   "totais": {
-   "seguidores": 8,
+   "seguidores": 10,
    "visualizacoes": 558,
    "posts": 29
   }
@@ -4630,8 +4630,8 @@
    "C30",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
@@ -4641,7 +4641,7 @@
    "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-25 12:20",
+  "calculado": "2026-12-25 13:20",
   "notas": [
    {
     "corte": "C55",
@@ -4696,7 +4696,14 @@
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 3.26,
-    "views": 760,
+    "views": 761,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 3.23,
+    "views": 500,
     "semana": "2026-S52"
    },
    {
@@ -4705,13 +4712,6 @@
     "nota": 3.15,
     "views": 1558,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 2.99,
-    "views": 481,
-    "semana": "2026-S52"
    },
    {
     "corte": "V09",
@@ -4772,8 +4772,8 @@
    {
     "corte": "V18",
     "titulo": "O feedback que mudou meu jogo",
-    "nota": 2.01,
-    "views": 355,
+    "nota": 2.02,
+    "views": 361,
     "semana": "2026-S52"
    },
    {
@@ -4875,13 +4875,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
@@ -4889,10 +4882,17 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
-    "views": 374,
+    "views": 373,
     "semana": "2026-S48"
    },
    {
