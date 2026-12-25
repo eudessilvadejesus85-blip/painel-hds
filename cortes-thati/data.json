@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T01:20:13Z",
+ "atualizado": "2026-12-25T02:18:07Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4549,8 +4549,8 @@
    "V09",
    "C26",
    "V10",
-   "V12",
    "C45",
+   "V12",
    "C38",
    "C52",
    "C30",
@@ -4566,7 +4566,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-24 22:20",
+  "calculado": "2026-12-24 23:18",
   "notas": [
    {
     "corte": "C55",
@@ -4578,8 +4578,8 @@
    {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 4.8,
-    "views": 446,
+    "nota": 4.94,
+    "views": 451,
     "semana": "2026-S51"
    },
    {
@@ -4646,18 +4646,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
     "views": 724,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
    },
    {
     "corte": "V14",
@@ -4669,22 +4669,15 @@
    {
     "corte": "V15",
     "titulo": "Cobrar barato espanta o cliente",
-    "nota": 2.13,
+    "nota": 2.02,
     "views": 496,
     "semana": "2026-S52"
    },
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 2.1,
-    "views": 450,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
     "nota": 2.01,
-    "views": 443,
+    "views": 450,
     "semana": "2026-S52"
    },
    {
@@ -4704,7 +4697,7 @@
    {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.93,
+    "nota": 1.92,
     "views": 317,
     "semana": "2026-S52"
    },
@@ -4723,10 +4716,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 1.67,
-    "views": 463,
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.89,
+    "views": 444,
     "semana": "2026-S52"
    },
    {
@@ -4737,11 +4730,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 1.54,
+    "views": 463,
+    "semana": "2026-S52"
    },
    {
     "corte": "C38",
@@ -4749,6 +4742,13 @@
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -4779,13 +4779,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 1.4,
-    "views": 282,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
@@ -4800,6 +4793,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 394,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
@@ -4807,11 +4807,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 394,
-    "semana": "2026-S50"
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 1.3,
+    "views": 280,
+    "semana": "2026-S52"
    },
    {
     "corte": "V02",
@@ -4824,7 +4824,7 @@
     "corte": "C31",
     "titulo": "15 anos com a mesma palestra",
     "nota": 1.19,
-    "views": 272,
+    "views": 271,
     "semana": "2026-S51"
    },
    {
