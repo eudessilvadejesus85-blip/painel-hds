@@ -802,7 +802,7 @@
    },
    "no_ar": "2026-12-10 10:45",
    "semana": "2026-S50",
-   "horas": 359,
+   "horas": 360,
    "titulo": "O truque dos 7 minutos"
   },
   {
@@ -956,22 +956,8 @@
    },
    "no_ar": "2026-12-05 15:22",
    "semana": "2026-S49",
-   "horas": 474,
+   "horas": 475,
    "titulo": "Quer escrever um livro? Comece pelo palco"
-  },
-  {
-   "corte": "C43",
-   "nota": 0.79,
-   "views": 153,
-   "redes": {
-    "Instagram": 10,
-    "YouTube": 52,
-    "TikTok": 91
-   },
-   "no_ar": "2026-12-15 12:05",
-   "semana": "2026-S51",
-   "horas": 238,
-   "titulo": "Riram de mim até eu ter resultado"
   },
   {
    "corte": "C06",
@@ -986,6 +972,20 @@
    "semana": "2026-S48",
    "horas": 638,
    "titulo": "O médico que não pode fazer propaganda"
+  },
+  {
+   "corte": "C43",
+   "nota": 0.79,
+   "views": 153,
+   "redes": {
+    "Instagram": 10,
+    "YouTube": 52,
+    "TikTok": 91
+   },
+   "no_ar": "2026-12-15 12:05",
+   "semana": "2026-S51",
+   "horas": 238,
+   "titulo": "Riram de mim até eu ter resultado"
   },
   {
    "corte": "D01",
@@ -1016,20 +1016,6 @@
    "titulo": "D03"
   },
   {
-   "corte": "C35",
-   "nota": 0.74,
-   "views": 285,
-   "redes": {
-    "Instagram": 32,
-    "TikTok": 169,
-    "YouTube": 84
-   },
-   "no_ar": "2026-12-02 12:00",
-   "semana": "2026-S49",
-   "horas": 550,
-   "titulo": "Ninguém te contrata? Olha a sua bio"
-  },
-  {
    "corte": "C34",
    "nota": 0.74,
    "views": 286,
@@ -1042,6 +1028,20 @@
    "semana": "2026-S49",
    "horas": 556,
    "titulo": "Pobreza não é sobre dinheiro"
+  },
+  {
+   "corte": "C35",
+   "nota": 0.74,
+   "views": 285,
+   "redes": {
+    "Instagram": 32,
+    "TikTok": 169,
+    "YouTube": 84
+   },
+   "no_ar": "2026-12-02 12:00",
+   "semana": "2026-S49",
+   "horas": 550,
+   "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
    "corte": "C20",
@@ -1155,20 +1155,6 @@
    "titulo": "D08"
   },
   {
-   "corte": "D19",
-   "nota": 0.58,
-   "views": 159,
-   "redes": {
-    "YouTube": 1,
-    "Instagram": 54,
-    "TikTok": 104
-   },
-   "no_ar": "2026-12-21 12:05",
-   "semana": "2026-S52",
-   "horas": 94,
-   "titulo": "13 anos e já palestrante"
-  },
-  {
    "corte": "C01",
    "nota": 0.58,
    "views": 199,
@@ -1195,6 +1181,20 @@
    "semana": "2026-S52",
    "horas": 46,
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás"
+  },
+  {
+   "corte": "D19",
+   "nota": 0.58,
+   "views": 159,
+   "redes": {
+    "YouTube": 1,
+    "Instagram": 54,
+    "TikTok": 104
+   },
+   "no_ar": "2026-12-21 12:05",
+   "semana": "2026-S52",
+   "horas": 94,
+   "titulo": "13 anos e já palestrante"
   },
   {
    "corte": "D11",
@@ -1305,7 +1305,7 @@
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L05.mp4",
   "thumb": "yt-longo/L05.jpg"
  },
- "calculado": "2026-12-25 09:39",
+ "calculado": "2026-12-25 10:18",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
