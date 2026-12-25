@@ -131,15 +131,12 @@
       ]
     },
     "L08": {
+      "id": "L08",
       "data": "2026-12-25",
       "resultado": "ok",
-      "obs": "revisado de novo: o \"isso.\" solto do começo saiu, agora abre em \"Deixa eu trazer um negócio aqui pra você\"; pausas de 2,5 s perto de 7:35 são de efeito (\"o que você faz em dois segundos? ... Passou\"); áudio limpo, fecha com a chamada",
+      "obs": "começa direto na história (\"Deixa eu trazer um negócio aqui pra você...\"), sem voz de fora, fecha com a chamada final; pausas de 2,5–2,7 s perto de 7:35–7:44 são de efeito (pergunta do pitstop: \"o que você faz em dois segundos? Passou.\"); ruído -44 dB, sem estouro; 91 MB (abaixo de 100 MB). Obs.: na parte do pitstop ela pergunta \"quanto tempo dura?\" e a resposta (2 segundos) não é dita, mas dá para entender",
       "ruido_db": "-44.213157",
       "pausas": [
-        [
-          219.1,
-          1.2
-        ],
         [
           455.2,
           2.7
@@ -837,5 +834,5 @@
       ]
     }
   },
-  "atualizado": "2026-12-25T11:55"
+  "atualizado": "2026-12-25T20:45"
 }
