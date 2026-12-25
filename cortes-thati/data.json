@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:19:47Z",
+ "atualizado": "2026-12-25T17:17:10Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 16,
+   "seguidores": 17,
    "visualizacoes": 10423,
    "curtidas": 237,
    "comentarios": 0,
@@ -729,7 +729,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
+   "texto": "Vídeo longo · Conte sua história",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 37,
@@ -957,7 +957,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
+   "texto": "Vídeo longo · Não comece assim",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 55,
@@ -1293,7 +1293,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
+   "texto": "Vídeo longo · Cobre o seu valor",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 38,
@@ -1521,7 +1521,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 102,
@@ -3257,7 +3257,7 @@
   {
    "data": "2026-12-25",
    "instagram": 38,
-   "tiktok": 16,
+   "tiktok": 17,
    "youtube": 49
   }
  ],
@@ -3562,7 +3562,7 @@
   }
  ],
  "totais": {
-  "seguidores": 103,
+  "seguidores": 104,
   "visualizacoes": 30155,
   "interacoes": 747,
   "compartilhamentos": 23,
@@ -4630,8 +4630,8 @@
    "C30",
    "C28",
    "V04",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V02",
    "C31",
@@ -4641,7 +4641,7 @@
    "D21"
   ],
   "longo": "L05",
-  "calculado": "2026-12-25 13:20",
+  "calculado": "2026-12-25 14:17",
   "notas": [
    {
     "corte": "C55",
@@ -4875,17 +4875,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
     "views": 381,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
     "semana": "2026-S50"
    },
    {
