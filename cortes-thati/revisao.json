@@ -844,6 +844,38 @@
       "obs": "começa já na ideia (\"existem os perfeccionistas de plantão\"), sem pausas, áudio limpo, fecha com começo, meio e fim",
       "ruido_db": "-48.70145",
       "pausas": []
+    },
+    "V28": {
+      "data": "2026-12-25",
+      "resultado": "ok",
+      "obs": "começa forte (\"Quantas vezes você não conheceu alguém...\"), sem pausas, sem voz de fora, ideia completa e fecha com a chamada; áudio limpo",
+      "ruido_db": "-48.810452",
+      "pausas": []
+    },
+    "V29": {
+      "data": "2026-12-25",
+      "resultado": "problema",
+      "obs": "pausa de 1,3 s logo no começo (perto de 0:03, depois de \"Palestra exige ali, você pensar.\") e abre com \"E palestra, gente...\" (\"E\" solto no início); resto ok, áudio limpo, fecha bem com a frase dos pássaros",
+      "ruido_db": "-47.089172",
+      "pausas": [
+        [
+          2.8,
+          1.3
+        ]
+      ]
+    },
+    "D02": {
+      "data": "2026-12-25",
+      "resultado": "ok",
+      "obs": "começa forte (\"Eu olhei para a cadeira que eu estava sentado no ano passado\"), sem voz da entrevistadora, história com começo, meio e fim; 1,7 s de silêncio só no final",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          106.1,
+          1.4
+        ]
+      ]
     }
-  }
+  },
+  "atualizado": "2026-12-25T08:45"
 }
