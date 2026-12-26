@@ -951,7 +951,12 @@
       "com_trilha": true,
       "capa": true
     },
-    "V25": "uvs5uu_5_ls"
+    "V25": {
+      "video": "uvs5uu_5_ls",
+      "quando": "2026-12-26T18:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    }
   },
   "sem_tiktok": [],
   "tiktok_buffer": [
