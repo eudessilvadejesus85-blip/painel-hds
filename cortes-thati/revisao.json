@@ -832,7 +832,14 @@
           1.4
         ]
       ]
+    },
+    "V31": {
+      "data": "2026-12-26",
+      "resultado": "problema",
+      "obs": "começa sem nenhum respiro, já no meio da frase (\"eu queria tanto o aniversário de 15 anos...\") — pode ter palavra cortada no início; emenda brusca em \"insignificante, com as técnicas certas\"; resto ok: sem voz de entrevistador, sem pausa longa, ruído -48 dB, fim fecha com chamada",
+      "ruido_db": "-48.087342",
+      "pausas": []
     }
   },
-  "atualizado": "2026-12-25T20:45"
+  "atualizado": "2026-12-26T08:45"
 }
