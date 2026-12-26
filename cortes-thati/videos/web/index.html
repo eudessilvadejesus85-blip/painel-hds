@@ -44,7 +44,7 @@ const fmt=q=>{const m=/(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(q||"");return m?`
  ids.sort((a,b)=>{const s=x=>ag[x]?0:1;return s(a)-s(b)||(ag[a]&&ag[b]?ag[b].localeCompare(ag[a]):0)||((prox.indexOf(a)+1||999)-(prox.indexOf(b)+1||999))||a.localeCompare(b)});
  let nP=0,nF=0;const g=document.getElementById("g");g.replaceChildren();
  for(const id of ids){
-  const url=new URL(id+".mp4",location.href).href;
+  const url=`https://raw.githubusercontent.com/${REPO}/main/cortes-thati/videos/web/${id}.mp4`;
   let s,c;
   if(ag[id]){s="Postado "+fmt(ag[id]);c="post";nP++}
   else if(aj[id]){s="Em ajuste";c="aj"}

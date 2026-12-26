@@ -1,0 +1,15 @@
+# Painel dos HDs / Cortes Tathi — GitHub Pages
+# O site passou de 12 GB por causa dos vídeos e o GitHub Pages parou de publicar (limite de 1 GB).
+# Os vídeos continuam no repositório (as rotinas usam o endereço raw.githubusercontent.com),
+# mas ficam fora do site publicado. Páginas, JSON e imagens continuam no site.
+exclude:
+  - "*.mp4"
+  - "*.mov"
+  - cortes-thati/posts
+  - cortes-thati/yt-longo-c2
+  - cortes-thati/videos/c2
+  - cortes-thati/videos/c2-src
+  - cortes-thati/videos/v3
+  - cortes-thati/videos/yt
+  - cortes-thati/videos/canal2
+  - ao-vivo/worker
