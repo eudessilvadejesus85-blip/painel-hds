@@ -1,38 +1,38 @@
 {
- "atualizado": "2026-12-26T17:19:00Z",
+ "atualizado": "2026-12-26T18:17:28Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 40,
-   "visualizacoes": 4687,
+   "visualizacoes": 4633,
    "curtidas": 130,
    "comentarios": 4,
    "compartilhamentos": 4,
    "salvamentos": 9,
-   "posts": 72
+   "posts": 71
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 17,
-   "visualizacoes": 10998,
+   "visualizacoes": 11091,
    "curtidas": 259,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 5,
+   "salvamentos": 7,
    "posts": 73
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 60,
-   "visualizacoes": 16835,
-   "curtidas": 374,
+   "seguidores": 62,
+   "visualizacoes": 16998,
+   "curtidas": 375,
    "comentarios": 6,
    "compartilhamentos": 18,
    "salvamentos": null,
-   "posts": 78
+   "posts": 79
   }
  ],
  "cortes": [
@@ -55,7 +55,7 @@
    "titulo": "Eu não vou deixar de ser eu",
    "ig_views": 116,
    "tt_views": 113,
-   "yt_views": 1083
+   "yt_views": 1091
   },
   {
    "post": "C09",
@@ -172,9 +172,9 @@
   {
    "post": "V21",
    "titulo": "A mesma palestra 500 vezes",
-   "ig_views": 109,
-   "tt_views": 119,
-   "yt_views": 251
+   "ig_views": 91,
+   "tt_views": 121,
+   "yt_views": 266
   },
   {
    "post": "V12",
@@ -184,18 +184,18 @@
    "yt_views": 296
   },
   {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 246,
-   "tt_views": 163,
-   "yt_views": 50
-  },
-  {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 194,
    "tt_views": 150,
    "yt_views": 115
+  },
+  {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 246,
+   "tt_views": 163,
+   "yt_views": 50
   },
   {
    "post": "V09",
@@ -233,18 +233,18 @@
    "yt_views": 212
   },
   {
-   "post": "V01",
-   "titulo": "Em uma hora dava para ganhar 5 mil",
-   "ig_views": 236,
-   "tt_views": 123,
-   "yt_views": 37
-  },
-  {
    "post": "C44",
    "titulo": "15 mil reais por hora?",
    "ig_views": 132,
    "tt_views": 206,
    "yt_views": 58
+  },
+  {
+   "post": "V01",
+   "titulo": "Em uma hora dava para ganhar 5 mil",
+   "ig_views": 236,
+   "tt_views": 123,
+   "yt_views": 37
   },
   {
    "post": "C18",
@@ -270,7 +270,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 134,
+   "ig_views": 133,
    "tt_views": 131,
    "yt_views": 110
   },
@@ -289,13 +289,6 @@
    "yt_views": 160
   },
   {
-   "post": "D23",
-   "titulo": "Não tem desculpa para quem quer",
-   "ig_views": 54,
-   "tt_views": 150,
-   "yt_views": 149
-  },
-  {
    "post": "V05",
    "titulo": "O antídoto para se sentir incapaz",
    "ig_views": 104,
@@ -303,9 +296,16 @@
    "yt_views": 36
   },
   {
+   "post": "D23",
+   "titulo": "Não tem desculpa para quem quer",
+   "ig_views": 54,
+   "tt_views": 151,
+   "yt_views": 148
+  },
+  {
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 137,
+   "ig_views": 136,
    "tt_views": 182,
    "yt_views": 31
   },
@@ -324,6 +324,13 @@
    "yt_views": 81
   },
   {
+   "post": "V20",
+   "titulo": "Linguagem técnica não conecta",
+   "ig_views": 113,
+   "tt_views": 152,
+   "yt_views": 71
+  },
+  {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
    "ig_views": 44,
@@ -331,11 +338,11 @@
    "yt_views": 4
   },
   {
-   "post": "V20",
-   "titulo": "Linguagem técnica não conecta",
-   "ig_views": 113,
-   "tt_views": 152,
-   "yt_views": 63
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 3,
+   "tt_views": 276,
+   "yt_views": 21
   },
   {
    "post": "V04",
@@ -343,13 +350,6 @@
    "ig_views": 64,
    "tt_views": 144,
    "yt_views": 92
-  },
-  {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 3,
-   "tt_views": 276,
-   "yt_views": 21
   },
   {
    "post": "C16",
@@ -398,7 +398,7 @@
    "titulo": "Ano passado eu imaginei estar no palco",
    "ig_views": 17,
    "tt_views": 103,
-   "yt_views": 149
+   "yt_views": 152
   },
   {
    "post": "C02",
@@ -429,6 +429,13 @@
    "yt_views": 64
   },
   {
+   "post": "V22",
+   "titulo": "Tem frase que só faz sentido na vigésima vez",
+   "ig_views": 30,
+   "tt_views": 114,
+   "yt_views": 99
+  },
+  {
    "post": "D21",
    "titulo": "A gente ensina o que a gente é",
    "ig_views": 23,
@@ -436,11 +443,11 @@
    "yt_views": 68
   },
   {
-   "post": "V22",
-   "titulo": "Tem frase que só faz sentido na vigésima vez",
-   "ig_views": 63,
-   "tt_views": 99,
-   "yt_views": 67
+   "post": "L07",
+   "titulo": "Vídeo longo · Gênio não basta",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 226
   },
   {
    "post": "C01",
@@ -492,13 +499,6 @@
    "yt_views": 52
   },
   {
-   "post": "L07",
-   "titulo": "Vídeo longo · Gênio não basta",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 153
-  },
-  {
    "post": "D01",
    "titulo": "Da depressão e falência ao palco para mil pessoas",
    "ig_views": 13,
@@ -508,7 +508,7 @@
   {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
-   "ig_views": 5,
+   "ig_views": 4,
    "tt_views": 84,
    "yt_views": 53
   },
@@ -545,35 +545,42 @@
    "titulo": "Vídeo longo · Como ser lembrada",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 103
+   "yt_views": 106
+  },
+  {
+   "post": "D30",
+   "titulo": "Uma palestra de 5 mil virou 300 mil",
+   "ig_views": 0,
+   "tt_views": 79,
+   "yt_views": 7
   },
   {
    "post": "L01",
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 70
+   "yt_views": 72
   },
   {
    "post": "L05",
    "titulo": "Vídeo longo · Não comece assim",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 64
+   "yt_views": 68
   },
   {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 60
+   "yt_views": 61
   },
   {
    "post": "L06",
    "titulo": "Vídeo longo · Conte sua história",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 52
+   "yt_views": 60
   },
   {
    "post": "L04",
@@ -588,27 +595,20 @@
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "D30",
-   "titulo": "Uma palestra de 5 mil virou 300 mil",
-   "ig_views": 0,
-   "tt_views": 4,
-   "yt_views": 0
   }
  ],
  "feed": [
   {
-   "rede": "Instagram",
-   "quando": "2026-12-26 12:18",
-   "texto": "Uma palestra de 5 mil virou 300 mil 🎤 O depoimento de Thaís Guedes.",
-   "link": "https://www.instagram.com/reel/DhaqBN7sPqI/",
+   "rede": "YouTube",
+   "quando": "2026-12-26 12:19",
+   "texto": "Uma palestra de 5 mil virou 300 mil | Depoimento | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/v41haKXoiLo",
    "capa": "thumbs/D30.jpg",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": null
   },
   {
    "rede": "TikTok",
@@ -616,7 +616,7 @@
    "texto": "Uma palestra de 5 mil virou 300 mil 🎤 O depoimento de Thaís Guedes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723628850923457800",
    "capa": "thumbs/D30.jpg",
-   "views": 4,
+   "views": 79,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -628,8 +628,8 @@
    "texto": "Tem frase que só faz sentido na vigésima vez | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/a97rr9Knkyk",
    "capa": "thumbs/V22.jpg",
-   "views": 67,
-   "curtidas": 3,
+   "views": 99,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -640,7 +640,7 @@
    "texto": "Tem frase que só faz sentido na vigésima vez",
    "link": "https://www.instagram.com/reel/DhaA5Q_BDV5/",
    "capa": "thumbs/V22.jpg",
-   "views": 63,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -652,7 +652,7 @@
    "texto": "Tem frase que só faz sentido na vigésima vez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723535419216022792",
    "capa": "thumbs/V22.jpg",
-   "views": 99,
+   "views": 114,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -664,7 +664,7 @@
    "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
-   "views": 153,
+   "views": 226,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -676,7 +676,7 @@
    "texto": "A mesma palestra 500 vezes | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/DpRbSG2n9KE",
    "capa": "thumbs/V21.jpg",
-   "views": 251,
+   "views": 266,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -688,7 +688,7 @@
    "texto": "A mesma palestra 500 vezes",
    "link": "https://www.instagram.com/reel/DhYuYg2BYDq/",
    "capa": "thumbs/V21.jpg",
-   "views": 109,
+   "views": 91,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -700,7 +700,7 @@
    "texto": "A mesma palestra 500 vezes ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
    "capa": "thumbs/V21.jpg",
-   "views": 119,
+   "views": 121,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -712,7 +712,7 @@
    "texto": "Ano passado eu imaginei estar no palco | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/8G06WUww8LQ",
    "capa": "thumbs/D25.jpg",
-   "views": 149,
+   "views": 152,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -760,7 +760,7 @@
    "texto": "Linguagem técnica não conecta | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Fu2uq2ORY3M",
    "capa": "thumbs/V20.jpg",
-   "views": 63,
+   "views": 71,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -784,7 +784,7 @@
    "texto": "Eu não vou deixar de ser eu | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/kjzpCwyAFEU",
    "capa": "thumbs/V19.jpg",
-   "views": 1083,
+   "views": 1091,
    "curtidas": 27,
    "comentarios": 1,
    "compart": 0,
@@ -820,7 +820,7 @@
    "texto": "Não tem desculpa para quem quer | Depoimento #shorts",
    "link": "https://youtube.com/shorts/viIHuCc99W0",
    "capa": "thumbs/D23.jpg",
-   "views": 149,
+   "views": 148,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -844,7 +844,7 @@
    "texto": "Não tem desculpa para quem quer 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722886984523435272",
    "capa": "thumbs/D23.jpg",
-   "views": 150,
+   "views": 151,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 1,
@@ -892,7 +892,7 @@
    "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
-   "views": 52,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -940,7 +940,7 @@
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤",
    "link": "https://www.instagram.com/reel/DhS6K9LBNCw/",
    "capa": "thumbs/D22.jpg",
-   "views": 5,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1024,7 +1024,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://www.instagram.com/reel/DhRAhaNR31c/",
    "capa": "thumbs/V14.jpg",
-   "views": 137,
+   "views": 136,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -1120,7 +1120,7 @@
    "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
-   "views": 64,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 2,
@@ -1684,7 +1684,7 @@
    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
-   "views": 103,
+   "views": 106,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 3,
@@ -1912,7 +1912,7 @@
    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "link": "https://youtu.be/Ocgzgj0sNTI",
    "capa": "thumbs/L02.jpg",
-   "views": 60,
+   "views": 61,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 3,
@@ -2296,7 +2296,7 @@
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 70,
+   "views": 72,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 2,
@@ -2816,7 +2816,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3124,7 +3124,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 134,
+   "views": 133,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -3176,7 +3176,7 @@
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3424,7 +3424,7 @@
    "data": "2026-12-26",
    "instagram": 40,
    "tiktok": 17,
-   "youtube": 60
+   "youtube": 62
   }
  ],
  "analise": [
@@ -3728,11 +3728,11 @@
   }
  ],
  "totais": {
-  "seguidores": 117,
-  "visualizacoes": 32520,
-  "interacoes": 810,
+  "seguidores": 119,
+  "visualizacoes": 32722,
+  "interacoes": 813,
   "compartilhamentos": 23,
-  "salvamentos": 14,
+  "salvamentos": 16,
   "posts": 223
  },
  "canal2": {
@@ -3742,7 +3742,7 @@
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
     "seguidores": 4,
-    "visualizacoes": 394,
+    "visualizacoes": 395,
     "curtidas": 9,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -3765,9 +3765,9 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 7,
-    "visualizacoes": 619,
-    "curtidas": 15,
+    "seguidores": 8,
+    "visualizacoes": 678,
+    "curtidas": 21,
     "comentarios": 1,
     "compartilhamentos": 0,
     "salvamentos": null,
@@ -3782,7 +3782,7 @@
     "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
-    "views": 1,
+    "views": 8,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3795,7 +3795,7 @@
     "texto": "Busca o conhecimento, busca as estratégias… e a capacidade vem. 💪",
     "link": "https://www.instagram.com/reel/DhaWk1jv3Rj/",
     "capa": "thumbs/V05.jpg",
-    "views": 4,
+    "views": 5,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -3808,8 +3808,8 @@
     "texto": "Quanto mais você se capacita, mais capaz se sente | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/eZnkNDS8E2A",
     "capa": "thumbs/V05.jpg",
-    "views": 58,
-    "curtidas": 0,
+    "views": 99,
+    "curtidas": 6,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -3821,7 +3821,7 @@
     "texto": "Einstein era genial, mas ninguém ficou no curso dele | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/oDlVa5oxxpc",
     "capa": "thumbs/C47.jpg",
-    "views": 228,
+    "views": 233,
     "curtidas": 4,
     "comentarios": 1,
     "compart": 0,
@@ -3847,7 +3847,7 @@
     "texto": "De professora a palestrante: R$ 5 mil em uma hora | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/6jP8P7hui9w",
     "capa": "thumbs/V01.jpg",
-    "views": 107,
+    "views": 108,
     "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
@@ -3899,7 +3899,7 @@
     "texto": "O mundo precisa de quem tem conhecimento | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/u2dDiLVQyFc",
     "capa": "thumbs/V07.jpg",
-    "views": 105,
+    "views": 106,
     "curtidas": 6,
     "comentarios": 0,
     "compart": 0,
@@ -3964,7 +3964,7 @@
     "texto": "Eu decidi dar certo | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/QjgcJZdgPtc",
     "capa": "thumbs/C55.jpg",
-    "views": 4,
+    "views": 5,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4042,7 +4042,7 @@
     "texto": "83 anos e começando a palestrar | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/v7S_wSGG09Y",
     "capa": "thumbs/C50.jpg",
-    "views": 4,
+    "views": 5,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4081,7 +4081,7 @@
     "texto": "A fama vem depois, não antes | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/cTkIGdmxn5U",
     "capa": "thumbs/C15.jpg",
-    "views": 2,
+    "views": 3,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4198,7 +4198,7 @@
     "texto": "Sua pior fase pode virar sua melhor palestra | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/793LA0R6ZyY",
     "capa": "thumbs/C12.jpg",
-    "views": 7,
+    "views": 8,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4271,12 +4271,12 @@
     "data": "2026-12-26",
     "instagram": 4,
     "tiktok": 1,
-    "youtube": 7
+    "youtube": 8
    }
   ],
   "totais": {
-   "seguidores": 12,
-   "visualizacoes": 1035,
+   "seguidores": 13,
+   "visualizacoes": 1095,
    "posts": 34
   }
  },
@@ -4288,7 +4288,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-25 19:06",
-      "views": 153,
+      "views": 226,
       "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
@@ -4297,7 +4297,7 @@
      },
      "c2": {
       "quando": "2026-12-26 10:39",
-      "views": 1,
+      "views": 8,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -4323,7 +4323,7 @@
      },
      "c2": {
       "quando": "2026-12-26 09:29",
-      "views": 4,
+      "views": 5,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -4343,8 +4343,8 @@
      },
      "c2": {
       "quando": "2026-12-26 09:29",
-      "views": 58,
-      "curtidas": 0,
+      "views": 99,
+      "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -4369,7 +4369,7 @@
      },
      "c2": {
       "quando": "2026-12-25 09:39",
-      "views": 228,
+      "views": 233,
       "curtidas": 4,
       "comentarios": 1,
       "compart": 0,
@@ -4415,7 +4415,7 @@
      },
      "c2": {
       "quando": "2026-12-24 09:21",
-      "views": 107,
+      "views": 108,
       "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
@@ -4501,7 +4501,7 @@
      },
      "c2": {
       "quando": "2026-12-23 09:35",
-      "views": 105,
+      "views": 106,
       "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
@@ -4679,7 +4679,7 @@
      },
      "c2": {
       "quando": "2026-12-20 18:30",
-      "views": 4,
+      "views": 5,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -4745,7 +4745,7 @@
      },
      "c2": {
       "quando": "2026-12-19 18:30",
-      "views": 2,
+      "views": 3,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -4802,7 +4802,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-14 18:55",
-      "views": 60,
+      "views": 61,
       "curtidas": 3,
       "comentarios": 0,
       "compart": 3,
@@ -4894,7 +4894,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:56",
-      "views": 103,
+      "views": 106,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 3,
@@ -4929,7 +4929,7 @@
      },
      "c2": {
       "quando": "2026-12-17 18:30",
-      "views": 7,
+      "views": 8,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -4987,8 +4987,8 @@
    "D23",
    "V04",
    "V12",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
@@ -4997,7 +4997,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-26 14:19",
+  "calculado": "2026-12-26 15:17",
   "notas": [
    {
     "corte": "C55",
@@ -5084,18 +5084,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
-    "views": 883,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.17,
     "views": 725,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 883,
+    "semana": "2026-S49"
    },
    {
     "corte": "C09",
@@ -5238,17 +5238,17 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
