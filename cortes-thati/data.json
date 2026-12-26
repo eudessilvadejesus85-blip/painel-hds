@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:16:07Z",
+ "atualizado": "2026-12-26T13:16:11Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -20,7 +20,7 @@
    "curtidas": 258,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 5,
+   "salvamentos": 7,
    "posts": 72
   },
   {
@@ -2197,7 +2197,7 @@
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -2785,7 +2785,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3699,9 +3699,9 @@
  "totais": {
   "seguidores": 117,
   "visualizacoes": 32308,
-  "interacoes": 805,
+  "interacoes": 807,
   "compartilhamentos": 23,
-  "salvamentos": 14,
+  "salvamentos": 16,
   "posts": 221
  },
  "canal2": {
@@ -4828,7 +4828,6 @@
   "proximo": "C13",
   "gaveta": [
    "C13",
-   "V05",
    "C14",
    "C12",
    "V17",
@@ -4845,8 +4844,8 @@
    "C28",
    "V04",
    "V12",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V02",
    "C31",
@@ -4855,7 +4854,7 @@
    "C16"
   ],
   "longo": "L07",
-  "calculado": "2026-12-26 09:16",
+  "calculado": "2026-12-26 10:16",
   "notas": [
    {
     "corte": "C55",
@@ -4909,8 +4908,8 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.28,
-    "views": 484,
+    "nota": 3.29,
+    "views": 485,
     "semana": "2026-S51"
    },
    {
@@ -5028,16 +5027,9 @@
    {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.59,
-    "views": 444,
+    "nota": 1.55,
+    "views": 436,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -5045,6 +5037,13 @@
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -5089,17 +5088,17 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.35,
-    "views": 449,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
     "views": 381,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.35,
+    "views": 449,
     "semana": "2026-S50"
    },
    {
@@ -5110,18 +5109,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
-    "views": 373,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "D23",
     "titulo": "Não tem desculpa para quem quer",
     "nota": 1.32,
     "views": 343,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.32,
+    "views": 374,
+    "semana": "2026-S48"
    },
    {
     "corte": "V02",
@@ -5131,11 +5130,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V20",
-    "titulo": "Linguagem técnica não conecta",
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
     "nota": 1.2,
-    "views": 327,
-    "semana": "2026-S52"
+    "views": 273,
+    "semana": "2026-S51"
    }
   ]
  }
