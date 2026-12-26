@@ -839,6 +839,37 @@
       "obs": "começa sem nenhum respiro, já no meio da frase (\"eu queria tanto o aniversário de 15 anos...\") — pode ter palavra cortada no início; emenda brusca em \"insignificante, com as técnicas certas\"; resto ok: sem voz de entrevistador, sem pausa longa, ruído -48 dB, fim fecha com chamada",
       "ruido_db": "-48.087342",
       "pausas": []
+    },
+    "V36": {
+      "data": "2026-12-26",
+      "resultado": "problema",
+      "obs": "pausa de 1,6 s perto de 0:39 (\"11 anos… foi ali que eu comecei\"); começo forte (\"eu preciso vencer a minha timidez\"), fim fecha, áudio limpo",
+      "ruido_db": "-46.470174",
+      "pausas": [
+        [
+          39.0,
+          1.6
+        ]
+      ]
+    },
+    "V39": {
+      "data": "2026-12-26",
+      "resultado": "ok",
+      "obs": "começa forte (\"Toda vez que você estiver vivendo um momento trágico... anota tudo\"), sem pausas, sem voz de fora, fecha em \"É isso que eu quero\"",
+      "ruido_db": "-59.449946",
+      "pausas": []
+    },
+    "D39": {
+      "data": "2026-12-26",
+      "resultado": "problema",
+      "obs": "começa \"Meu maior medo naquele momento, sim,\" sem dizer que momento (parece resposta à entrevistadora); emendas soltas (\"o quanto tu já transformou eu entrei na Império…\", \"Porque é o meu primeiro ano no PPG…\"); pausa 1,3 s perto de 0:41; áudio limpo",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          41.0,
+          1.3
+        ]
+      ]
     }
   },
   "atualizado": "2026-12-26T08:45"
