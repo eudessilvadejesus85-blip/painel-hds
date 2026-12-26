@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T19:18:31Z",
+ "atualizado": "2026-12-26T20:16:56Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,7 +15,7 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 17,
+   "seguidores": 18,
    "visualizacoes": 11091,
    "curtidas": 259,
    "comentarios": 0,
@@ -3423,7 +3423,7 @@
   {
    "data": "2026-12-26",
    "instagram": 40,
-   "tiktok": 17,
+   "tiktok": 18,
    "youtube": 62
   }
  ],
@@ -3728,7 +3728,7 @@
   }
  ],
  "totais": {
-  "seguidores": 119,
+  "seguidores": 120,
   "visualizacoes": 32722,
   "interacoes": 813,
   "compartilhamentos": 23,
@@ -4988,8 +4988,8 @@
    "C21",
    "C18",
    "C44",
-   "D23",
    "V12",
+   "D23",
    "V02",
    "C31",
    "C42",
@@ -4997,7 +4997,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-26 16:18",
+  "calculado": "2026-12-26 17:17",
   "notas": [
    {
     "corte": "C55",
@@ -5175,18 +5175,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.52,
     "views": 459,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.52,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -5245,13 +5245,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "D23",
-    "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.32,
-    "views": 353,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
@@ -5263,6 +5256,13 @@
     "titulo": "Nunca que eu vou estar na TV",
     "nota": 1.32,
     "views": 464,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "D23",
+    "titulo": "Não tem desculpa para quem quer",
+    "nota": 1.32,
+    "views": 353,
     "semana": "2026-S52"
    },
    {
