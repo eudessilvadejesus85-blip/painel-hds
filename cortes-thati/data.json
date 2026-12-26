@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T18:17:28Z",
+ "atualizado": "2026-12-26T19:18:31Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4971,25 +4971,25 @@
   "gaveta": [
    "C13",
    "C14",
-   "V17",
    "C12",
-   "V18",
+   "V17",
    "C26",
+   "V18",
    "V14",
-   "V15",
    "V09",
-   "V10",
+   "V15",
    "C45",
    "C38",
    "C52",
+   "V10",
    "C30",
    "C28",
-   "D23",
    "V04",
-   "V12",
    "C21",
    "C18",
    "C44",
+   "D23",
+   "V12",
    "V02",
    "C31",
    "C42",
@@ -4997,7 +4997,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-26 15:17",
+  "calculado": "2026-12-26 16:18",
   "notas": [
    {
     "corte": "C55",
@@ -5037,8 +5037,8 @@
    {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
-    "nota": 3.54,
-    "views": 1312,
+    "nota": 3.52,
+    "views": 1320,
     "semana": "2026-S52"
    },
    {
@@ -5077,11 +5077,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 2.26,
-    "views": 599,
-    "semana": "2026-S52"
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.24,
+    "views": 1281,
+    "semana": "2026-S49"
    },
    {
     "corte": "C37",
@@ -5098,17 +5098,10 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.16,
-    "views": 1281,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 2.01,
-    "views": 489,
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 2.15,
+    "views": 599,
     "semana": "2026-S52"
    },
    {
@@ -5124,6 +5117,13 @@
     "nota": 1.95,
     "views": 744,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 1.92,
+    "views": 489,
+    "semana": "2026-S52"
    },
    {
     "corte": "C50",
@@ -5142,36 +5142,22 @@
    {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.88,
-    "views": 350,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
-    "nota": 1.72,
-    "views": 506,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V21",
-    "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.7,
-    "views": 479,
+    "nota": 1.67,
+    "views": 349,
     "semana": "2026-S52"
    },
    {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.68,
+    "nota": 1.64,
     "views": 451,
     "semana": "2026-S52"
    },
    {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.65,
-    "views": 344,
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.62,
+    "views": 506,
     "semana": "2026-S52"
    },
    {
@@ -5182,11 +5168,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
+    "corte": "V21",
+    "titulo": "A mesma palestra 500 vezes",
+    "nota": 1.58,
+    "views": 478,
+    "semana": "2026-S52"
    },
    {
     "corte": "C08",
@@ -5196,11 +5182,25 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.51,
     "views": 356,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.51,
+    "views": 344,
+    "semana": "2026-S52"
    },
    {
     "corte": "C30",
@@ -5217,25 +5217,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "D23",
-    "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.43,
-    "views": 353,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V04",
     "titulo": "Deu branco no palco? Ria de si mesmo",
     "nota": 1.42,
     "views": 300,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V12",
-    "titulo": "Nunca que eu vou estar na TV",
-    "nota": 1.35,
-    "views": 464,
-    "semana": "2026-S52"
    },
    {
     "corte": "C21",
@@ -5259,18 +5245,32 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V20",
-    "titulo": "Linguagem técnica não conecta",
-    "nota": 1.33,
-    "views": 328,
+    "corte": "D23",
+    "titulo": "Não tem desculpa para quem quer",
+    "nota": 1.32,
+    "views": 353,
     "semana": "2026-S52"
    },
    {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.26,
-    "views": 375,
+    "nota": 1.32,
+    "views": 374,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "V12",
+    "titulo": "Nunca que eu vou estar na TV",
+    "nota": 1.32,
+    "views": 464,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V20",
+    "titulo": "Linguagem técnica não conecta",
+    "nota": 1.24,
+    "views": 336,
+    "semana": "2026-S52"
    },
    {
     "corte": "V02",
