@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-26T11:16:43Z",
+ "atualizado": "2026-12-26T12:16:07Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 40,
-   "visualizacoes": 4660,
+   "visualizacoes": 4633,
    "curtidas": 130,
    "comentarios": 4,
    "compartilhamentos": 4,
@@ -165,7 +165,7 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 148,
+   "ig_views": 149,
    "tt_views": 224,
    "yt_views": 112
   },
@@ -177,18 +177,18 @@
    "yt_views": 296
   },
   {
-   "post": "V07",
-   "titulo": "O silêncio dos bons",
-   "ig_views": 246,
-   "tt_views": 163,
-   "yt_views": 50
-  },
-  {
    "post": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "ig_views": 194,
    "tt_views": 150,
    "yt_views": 115
+  },
+  {
+   "post": "V07",
+   "titulo": "O silêncio dos bons",
+   "ig_views": 246,
+   "tt_views": 163,
+   "yt_views": 50
   },
   {
    "post": "V09",
@@ -212,18 +212,18 @@
    "yt_views": 47
   },
   {
-   "post": "V21",
-   "titulo": "A mesma palestra 500 vezes",
-   "ig_views": 99,
-   "tt_views": 116,
-   "yt_views": 229
-  },
-  {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 85,
    "tt_views": 166,
    "yt_views": 189
+  },
+  {
+   "post": "V21",
+   "titulo": "A mesma palestra 500 vezes",
+   "ig_views": 91,
+   "tt_views": 116,
+   "yt_views": 229
   },
   {
    "post": "C03",
@@ -233,18 +233,18 @@
    "yt_views": 212
   },
   {
-   "post": "V01",
-   "titulo": "Em uma hora dava para ganhar 5 mil",
-   "ig_views": 236,
-   "tt_views": 123,
-   "yt_views": 37
-  },
-  {
    "post": "C44",
    "titulo": "15 mil reais por hora?",
    "ig_views": 132,
    "tt_views": 206,
    "yt_views": 58
+  },
+  {
+   "post": "V01",
+   "titulo": "Em uma hora dava para ganhar 5 mil",
+   "ig_views": 236,
+   "tt_views": 123,
+   "yt_views": 37
   },
   {
    "post": "C18",
@@ -270,7 +270,7 @@
   {
    "post": "C04",
    "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 132,
+   "ig_views": 133,
    "tt_views": 131,
    "yt_views": 110
   },
@@ -338,18 +338,18 @@
    "yt_views": 62
   },
   {
-   "post": "V04",
-   "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 64,
-   "tt_views": 144,
-   "yt_views": 92
-  },
-  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 3,
    "tt_views": 276,
    "yt_views": 21
+  },
+  {
+   "post": "V04",
+   "titulo": "Deu branco no palco? Ria de si mesmo",
+   "ig_views": 64,
+   "tt_views": 144,
+   "yt_views": 92
   },
   {
    "post": "C16",
@@ -492,13 +492,6 @@
    "yt_views": 19
   },
   {
-   "post": "V22",
-   "titulo": "Tem frase que só faz sentido na vigésima vez",
-   "ig_views": 51,
-   "tt_views": 54,
-   "yt_views": 42
-  },
-  {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
    "ig_views": 4,
@@ -525,6 +518,13 @@
    "ig_views": 11,
    "tt_views": 97,
    "yt_views": 19
+  },
+  {
+   "post": "V22",
+   "titulo": "Tem frase que só faz sentido na vigésima vez",
+   "ig_views": 30,
+   "tt_views": 54,
+   "yt_views": 42
   },
   {
    "post": "D07",
@@ -609,7 +609,7 @@
    "texto": "Tem frase que só faz sentido na vigésima vez",
    "link": "https://www.instagram.com/reel/DhaA5Q_BDV5/",
    "capa": "thumbs/V22.jpg",
-   "views": 51,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -657,7 +657,7 @@
    "texto": "A mesma palestra 500 vezes",
    "link": "https://www.instagram.com/reel/DhYuYg2BYDq/",
    "capa": "thumbs/V21.jpg",
-   "views": 99,
+   "views": 91,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1941,7 +1941,7 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 148,
+   "views": 149,
    "curtidas": 4,
    "comentarios": 2,
    "compart": 0,
@@ -3093,7 +3093,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 132,
+   "views": 133,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -3698,7 +3698,7 @@
  ],
  "totais": {
   "seguidores": 117,
-  "visualizacoes": 32335,
+  "visualizacoes": 32308,
   "interacoes": 805,
   "compartilhamentos": 23,
   "salvamentos": 14,
@@ -4238,7 +4238,7 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-14 12:06",
-      "views": 148,
+      "views": 149,
       "curtidas": 4,
       "comentarios": 2,
       "compart": 0,
@@ -4835,8 +4835,8 @@
    "V18",
    "C26",
    "V09",
-   "V15",
    "V14",
+   "V15",
    "C45",
    "C38",
    "C52",
@@ -4845,8 +4845,8 @@
    "C28",
    "V04",
    "V12",
-   "C18",
    "C21",
+   "C18",
    "C44",
    "V02",
    "C31",
@@ -4855,7 +4855,7 @@
    "C16"
   ],
   "longo": "L07",
-  "calculado": "2026-12-26 08:16",
+  "calculado": "2026-12-26 09:16",
   "notas": [
    {
     "corte": "C55",
@@ -4888,7 +4888,7 @@
    {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
-    "nota": 3.75,
+    "nota": 3.74,
     "views": 1311,
     "semana": "2026-S52"
    },
@@ -4909,8 +4909,8 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.29,
-    "views": 485,
+    "nota": 3.28,
+    "views": 484,
     "semana": "2026-S51"
    },
    {
@@ -4935,25 +4935,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
-    "views": 1281,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.17,
     "views": 883,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 2.17,
-    "views": 599,
-    "semana": "2026-S52"
    },
    {
     "corte": "C37",
@@ -4963,18 +4949,25 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 2.06,
-    "views": 488,
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 2.17,
+    "views": 599,
     "semana": "2026-S52"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.96,
-    "views": 440,
-    "semana": "2026-S50"
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.16,
+    "views": 1281,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 2.05,
+    "views": 488,
+    "semana": "2026-S52"
    },
    {
     "corte": "C10",
@@ -4998,17 +4991,17 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.73,
-    "views": 451,
-    "semana": "2026-S52"
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.88,
+    "views": 440,
+    "semana": "2026-S50"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
-    "nota": 1.67,
-    "views": 506,
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.72,
+    "views": 451,
     "semana": "2026-S52"
    },
    {
@@ -5016,6 +5009,13 @@
     "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 1.67,
     "views": 349,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.67,
+    "views": 506,
     "semana": "2026-S52"
    },
    {
@@ -5028,16 +5028,9 @@
    {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.56,
-    "views": 436,
+    "nota": 1.59,
+    "views": 444,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -5045,6 +5038,13 @@
     "nota": 1.52,
     "views": 527,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.52,
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -5089,17 +5089,17 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
@@ -5113,14 +5113,14 @@
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.32,
-    "views": 374,
+    "views": 373,
     "semana": "2026-S48"
    },
    {
     "corte": "D23",
     "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.31,
-    "views": 341,
+    "nota": 1.32,
+    "views": 343,
     "semana": "2026-S52"
    },
    {
@@ -5131,11 +5131,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C31",
-    "titulo": "15 anos com a mesma palestra",
+    "corte": "V20",
+    "titulo": "Linguagem técnica não conecta",
     "nota": 1.2,
-    "views": 273,
-    "semana": "2026-S51"
+    "views": 327,
+    "semana": "2026-S52"
    }
   ]
  }
