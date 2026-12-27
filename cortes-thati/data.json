@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T12:18:32Z",
+ "atualizado": "2026-12-27T13:17:36Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5040,7 +5040,6 @@
    "V19",
    "C14",
    "C12",
-   "C26",
    "V17",
    "V18",
    "C45",
@@ -5059,14 +5058,14 @@
    "V02",
    "C31",
    "D23",
-   "C42",
    "V12",
+   "C42",
    "C51",
    "V20",
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-27 09:18",
+  "calculado": "2026-12-27 10:18",
   "notas": [
    {
     "corte": "V25",
@@ -5174,6 +5173,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 2.07,
+    "views": 184,
+    "semana": "2026-S48"
+   },
+   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
@@ -5228,13 +5234,6 @@
     "nota": 1.6,
     "views": 502,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C02",
-    "titulo": "Seu medo não é de fracassar",
-    "nota": 1.54,
-    "views": 262,
-    "semana": "2026-S48"
    },
    {
     "corte": "C38",
@@ -5328,13 +5327,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.33,
-    "views": 375,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
     "nota": 1.28,
@@ -5346,6 +5338,13 @@
     "titulo": "Eu me sentia o chulé da barata",
     "nota": 1.23,
     "views": 263,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "C31",
+    "titulo": "15 anos com a mesma palestra",
+    "nota": 1.2,
+    "views": 274,
     "semana": "2026-S51"
    }
   ]
