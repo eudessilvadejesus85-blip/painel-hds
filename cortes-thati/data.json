@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T01:17:10Z",
+ "atualizado": "2026-12-27T02:18:13Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,12 +16,12 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 11245,
+   "visualizacoes": 11242,
    "curtidas": 264,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 7,
-   "posts": 74
+   "posts": 73
   },
   {
    "canal": "YouTube",
@@ -422,18 +422,18 @@
    "yt_views": 164
   },
   {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 78,
-   "tt_views": 3,
-   "yt_views": 184
-  },
-  {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 79,
    "tt_views": 98,
    "yt_views": 86
+  },
+  {
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 78,
+   "tt_views": 0,
+   "yt_views": 184
   },
   {
    "post": "C20",
@@ -3282,18 +3282,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-11-27 21:40",
-   "texto": "Seu medo não é de fracassar… é do que vão falar 👀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #cortes #oratoria #fyp",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
-   "capa": "thumbs/C02.jpg",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "YouTube",
    "quando": "2026-11-27 20:31",
    "texto": "Por que você tem medo de falar em público? | Thati Deandhela #shorts",
@@ -3784,11 +3772,11 @@
  ],
  "totais": {
   "seguidores": 120,
-  "visualizacoes": 33870,
+  "visualizacoes": 33867,
   "interacoes": 845,
   "compartilhamentos": 25,
   "salvamentos": 16,
-  "posts": 227
+  "posts": 226
  },
  "canal2": {
   "canais": [
@@ -5031,15 +5019,15 @@
    "V17",
    "V18",
    "C26",
-   "V14",
    "C45",
+   "V14",
    "V09",
    "V15",
    "C38",
    "C52",
    "C30",
-   "C28",
    "V10",
+   "C28",
    "V04",
    "C21",
    "C18",
@@ -5053,7 +5041,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-26 22:17",
+  "calculado": "2026-12-26 23:18",
   "notas": [
    {
     "corte": "C55",
@@ -5210,18 +5198,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V14",
-    "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.6,
-    "views": 349,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.6,
     "views": 502,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "nota": 1.6,
+    "views": 349,
+    "semana": "2026-S52"
    },
    {
     "corte": "V09",
@@ -5266,18 +5254,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.45,
-    "views": 340,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V10",
     "titulo": "Palestra nunca é sobre nós",
     "nota": 1.45,
     "views": 348,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.45,
+    "views": 340,
+    "semana": "2026-S51"
    },
    {
     "corte": "V04",
