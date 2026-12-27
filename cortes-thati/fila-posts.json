@@ -513,16 +513,26 @@
   {
    "id": "D02",
    "quando": "2026-12-27T12:00",
-   "ig": "(link ainda não saiu no Windsor; media id 18159393259529523)",
+   "ig": "https://www.instagram.com/reel/DhdOsgohU8P/",
    "ig_media_id": "18159393259529523",
    "yt": "https://www.youtube.com/watch?v=bA5lhOl4iic",
    "tt_buffer": "6b312c42463a1e36786d593a",
    "capa": false,
    "obs": "D38 pulado (revisão automática: começo possivelmente cortado). D02 sem capa no Drive/repo: saiu sem capa nas 3 redes."
+  },
+  {
+   "id": "V27",
+   "quando": "2026-12-27T18:00",
+   "ig": "https://www.instagram.com/reel/Dhd4Gsthb6N/",
+   "ig_media_id": "18125407277320789",
+   "yt": "https://www.youtube.com/watch?v=Lzm3KwFS5iA",
+   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
+   "tt_buffer": "6b2db0451190b2fe845f05ff",
+   "capa": true,
+   "obs": "Instagram falhou na 1ª tentativa (erro de processamento), saiu na 2ª."
   }
  ],
  "proximos": [
-  "V27",
   "V28",
   "V29",
   "V31",
@@ -985,6 +995,12 @@
    "quando": "2026-12-27T12:18-03:00",
    "com_trilha": true,
    "capa": false
+  },
+  "V27": {
+   "video": "Lzm3KwFS5iA",
+   "quando": "2026-12-27T18:20-03:00",
+   "com_trilha": true,
+   "capa": true
   }
  },
  "sem_tiktok": [],
