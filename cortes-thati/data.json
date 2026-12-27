@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-27T11:18:18Z",
+ "atualizado": "2026-12-27T12:18:32Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 46,
-   "visualizacoes": 7054,
-   "curtidas": 183,
+   "visualizacoes": 6971,
+   "curtidas": 180,
    "comentarios": 5,
    "compartilhamentos": 8,
    "salvamentos": 9,
-   "posts": 74
+   "posts": 72
   },
   {
    "canal": "TikTok",
@@ -436,13 +436,6 @@
    "yt_views": 86
   },
   {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 78,
-   "tt_views": 0,
-   "yt_views": 184
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 15,
@@ -490,6 +483,13 @@
    "ig_views": 31,
    "tt_views": 108,
    "yt_views": 46
+  },
+  {
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 184
   },
   {
    "post": "V03",
@@ -602,13 +602,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 44
-  },
-  {
-   "post": "teste-01",
-   "titulo": "Por dentro da Imersão Palcos Milionários",
-   "ig_views": 5,
-   "tt_views": 0,
-   "yt_views": 0
   }
  ],
  "feed": [
@@ -3335,30 +3328,6 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": null
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-27 16:00",
-   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤 Por que falar em público assusta mais do que morrer.",
-   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
-   "capa": "thumbs/C02.jpg",
-   "views": 78,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-11-26 23:04",
-   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
-   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
-   "capa": "capa-teste-01.jpg",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
   }
  ],
  "base": [
@@ -3821,11 +3790,11 @@
  ],
  "totais": {
   "seguidores": 126,
-  "visualizacoes": 37229,
-  "interacoes": 909,
+  "visualizacoes": 37146,
+  "interacoes": 906,
   "compartilhamentos": 29,
   "salvamentos": 16,
-  "posts": 229
+  "posts": 227
  },
  "canal2": {
   "canais": [
@@ -5083,27 +5052,27 @@
    "V04",
    "V15",
    "V14",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V10",
    "V02",
    "C31",
    "D23",
-   "V12",
    "C42",
+   "V12",
    "C51",
    "V20",
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-27 08:18",
+  "calculado": "2026-12-27 09:18",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.33,
-    "views": 3483,
+    "nota": 13.4,
+    "views": 3507,
     "semana": "2026-S52"
    },
    {
@@ -5123,8 +5092,8 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.14,
-    "views": 903,
+    "nota": 4.15,
+    "views": 904,
     "semana": "2026-S51"
    },
    {
@@ -5205,18 +5174,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 744,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
     "views": 440,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 744,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5250,7 +5219,7 @@
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
     "nota": 1.65,
-    "views": 585,
+    "views": 587,
     "semana": "2026-S52"
    },
    {
@@ -5275,18 +5244,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.51,
-    "views": 356,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.51,
     "views": 528,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.51,
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "V09",
@@ -5334,21 +5303,21 @@
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.36,
-    "views": 488,
+    "views": 490,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.34,
-    "views": 449,
-    "semana": "2026-S50"
    },
    {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.34,
     "views": 381,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.34,
+    "views": 449,
     "semana": "2026-S50"
    },
    {
@@ -5362,7 +5331,7 @@
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
     "nota": 1.33,
-    "views": 374,
+    "views": 375,
     "semana": "2026-S48"
    },
    {
