@@ -870,7 +870,26 @@
           1.3
         ]
       ]
+    },
+    "D41": {
+      "data": "2026-12-27",
+      "resultado": "problema",
+      "obs": "começo forte (\"Só fazendo esse áudio de três minutos, eu faturei 300 mil reais\"), áudio limpo; mas tem emenda solta perto de 1:20: a frase para no meio (\"isso faz todo...\") e volta com \"Tá, Tati, eu posso te falar...\", com cara de resposta à entrevistadora",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "V43": {
+      "data": "2026-12-27",
+      "resultado": "ok",
+      "obs": "começa forte (\"Por que a gente quer ser um divisor de águas na vida das pessoas?\"), história com começo, meio e fim, sem voz de fora, piso de ruído -51 dB; pausa de 1,2 s perto de 1:23 antes de \"Naquele momento\" é de efeito",
+      "ruido_db": "-50.894753",
+      "pausas": [
+        [
+          83.4,
+          1.2
+        ]
+      ]
     }
   },
-  "atualizado": "2026-12-26T08:45"
+  "atualizado": "2026-12-27T08:45"
 }
