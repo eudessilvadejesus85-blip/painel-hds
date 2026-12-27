@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-27T15:19:44Z",
+ "atualizado": "2026-12-27T16:18:20Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 46,
+   "seguidores": 48,
    "visualizacoes": 6946,
    "curtidas": 178,
    "comentarios": 5,
@@ -3483,7 +3483,7 @@
   },
   {
    "data": "2026-12-27",
-   "instagram": 46,
+   "instagram": 48,
    "tiktok": 18,
    "youtube": 62
   }
@@ -3789,7 +3789,7 @@
   }
  ],
  "totais": {
-  "seguidores": 126,
+  "seguidores": 128,
   "visualizacoes": 37138,
   "interacoes": 902,
   "compartilhamentos": 29,
@@ -5043,8 +5043,8 @@
    "V17",
    "V18",
    "C45",
-   "C38",
    "C52",
+   "C38",
    "V09",
    "C30",
    "C28",
@@ -5058,20 +5058,20 @@
    "V02",
    "C31",
    "D23",
-   "C42",
    "V12",
+   "C42",
    "C51",
    "V20",
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-27 12:19",
+  "calculado": "2026-12-27 13:18",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.4,
-    "views": 3507,
+    "nota": 13.51,
+    "views": 3536,
     "semana": "2026-S52"
    },
    {
@@ -5091,8 +5091,8 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.15,
-    "views": 904,
+    "nota": 4.14,
+    "views": 903,
     "semana": "2026-S51"
    },
    {
@@ -5113,7 +5113,7 @@
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
     "nota": 3.47,
-    "views": 1486,
+    "views": 1487,
     "semana": "2026-S49"
    },
    {
@@ -5133,8 +5133,8 @@
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.18,
-    "views": 1559,
+    "nota": 3.17,
+    "views": 1560,
     "semana": "2026-S49"
    },
    {
@@ -5147,29 +5147,29 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.29,
-    "views": 726,
+    "nota": 2.28,
+    "views": 727,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.24,
-    "views": 1281,
+    "views": 1282,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.17,
-    "views": 883,
+    "views": 884,
     "semana": "2026-S49"
    },
    {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.16,
-    "views": 725,
+    "views": 726,
     "semana": "2026-S50"
    },
    {
@@ -5190,14 +5190,14 @@
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
-    "views": 744,
+    "views": 745,
     "semana": "2026-S49"
    },
    {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
     "nota": 1.91,
-    "views": 706,
+    "views": 707,
     "semana": "2026-S50"
    },
    {
@@ -5211,7 +5211,7 @@
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.88,
-    "views": 626,
+    "views": 627,
     "semana": "2026-S50"
    },
    {
@@ -5225,7 +5225,7 @@
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
     "nota": 1.65,
-    "views": 587,
+    "views": 586,
     "semana": "2026-S52"
    },
    {
@@ -5236,11 +5236,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.51,
+    "views": 356,
+    "semana": "2026-S51"
    },
    {
     "corte": "C08",
@@ -5250,11 +5250,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
-    "views": 356,
-    "semana": "2026-S51"
+    "views": 459,
+    "semana": "2026-S50"
    },
    {
     "corte": "V09",
@@ -5267,7 +5267,7 @@
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
-    "views": 445,
+    "views": 446,
     "semana": "2026-S50"
    },
    {
@@ -5295,7 +5295,7 @@
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.36,
-    "views": 490,
+    "views": 489,
     "semana": "2026-S52"
    },
    {
@@ -5309,7 +5309,7 @@
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.34,
-    "views": 449,
+    "views": 450,
     "semana": "2026-S50"
    },
    {
@@ -5322,7 +5322,7 @@
    {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
-    "nota": 1.33,
+    "nota": 1.32,
     "views": 396,
     "semana": "2026-S50"
    },
