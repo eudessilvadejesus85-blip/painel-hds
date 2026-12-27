@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-26T23:19:50Z",
+ "atualizado": "2026-12-27T00:19:35Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 40,
-   "visualizacoes": 4911,
-   "curtidas": 141,
+   "visualizacoes": 4899,
+   "curtidas": 140,
    "comentarios": 5,
    "compartilhamentos": 4,
    "salvamentos": 9,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 62,
-   "visualizacoes": 17351,
-   "curtidas": 382,
+   "visualizacoes": 17726,
+   "curtidas": 389,
    "comentarios": 6,
    "compartilhamentos": 20,
    "salvamentos": null,
@@ -93,6 +93,13 @@
    "yt_views": 616
   },
   {
+   "post": "V25",
+   "titulo": "Ninguém sai da Ferrari chorando",
+   "ig_views": 199,
+   "tt_views": 61,
+   "yt_views": 513
+  },
+  {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
    "ig_views": 113,
@@ -135,18 +142,18 @@
    "yt_views": 330
   },
   {
+   "post": "V21",
+   "titulo": "A mesma palestra 500 vezes",
+   "ig_views": 109,
+   "tt_views": 134,
+   "yt_views": 285
+  },
+  {
    "post": "C08",
    "titulo": "Quanto ganha um palestrante iniciante",
    "ig_views": 7,
    "tt_views": 119,
    "yt_views": 401
-  },
-  {
-   "post": "V21",
-   "titulo": "A mesma palestra 500 vezes",
-   "ig_views": 109,
-   "tt_views": 134,
-   "yt_views": 284
   },
   {
    "post": "V15",
@@ -175,13 +182,6 @@
    "ig_views": 149,
    "tt_views": 224,
    "yt_views": 112
-  },
-  {
-   "post": "V25",
-   "titulo": "Ninguém sai da Ferrari chorando",
-   "ig_views": 209,
-   "tt_views": 61,
-   "yt_views": 213
   },
   {
    "post": "V12",
@@ -268,13 +268,6 @@
    "yt_views": 198
   },
   {
-   "post": "C04",
-   "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 134,
-   "tt_views": 131,
-   "yt_views": 110
-  },
-  {
    "post": "C17",
    "titulo": "Quer escrever um livro? Comece pelo palco",
    "ig_views": 68,
@@ -282,18 +275,25 @@
    "yt_views": 133
   },
   {
-   "post": "D23",
-   "titulo": "Não tem desculpa para quem quer",
-   "ig_views": 54,
-   "tt_views": 161,
-   "yt_views": 149
+   "post": "C04",
+   "titulo": "Treine até falarem que você tem talento",
+   "ig_views": 133,
+   "tt_views": 131,
+   "yt_views": 110
   },
   {
    "post": "V22",
    "titulo": "Tem frase que só faz sentido na vigésima vez",
    "ig_views": 69,
    "tt_views": 163,
-   "yt_views": 127
+   "yt_views": 141
+  },
+  {
+   "post": "D23",
+   "titulo": "Não tem desculpa para quem quer",
+   "ig_views": 54,
+   "tt_views": 161,
+   "yt_views": 149
   },
   {
    "post": "C42",
@@ -319,7 +319,7 @@
   {
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 137,
+   "ig_views": 136,
    "tt_views": 182,
    "yt_views": 31
   },
@@ -335,7 +335,7 @@
    "titulo": "Linguagem técnica não conecta",
    "ig_views": 114,
    "tt_views": 152,
-   "yt_views": 79
+   "yt_views": 81
   },
   {
    "post": "C28",
@@ -350,6 +350,13 @@
    "ig_views": 44,
    "tt_views": 286,
    "yt_views": 4
+  },
+  {
+   "post": "L07",
+   "titulo": "Vídeo longo · Gênio não basta",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 306
   },
   {
    "post": "D12",
@@ -429,13 +436,6 @@
    "yt_views": 86
   },
   {
-   "post": "L07",
-   "titulo": "Vídeo longo · Gênio não basta",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 260
-  },
-  {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
    "ig_views": 15,
@@ -468,14 +468,14 @@
    "titulo": "O bilionário que quer palestrar de graça",
    "ig_views": 20,
    "tt_views": 117,
-   "yt_views": 60
+   "yt_views": 61
   },
   {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 17,
    "tt_views": 164,
-   "yt_views": 7
+   "yt_views": 8
   },
   {
    "post": "V03",
@@ -527,18 +527,18 @@
    "yt_views": 33
   },
   {
+   "post": "D30",
+   "titulo": "Uma palestra de 5 mil virou 300 mil",
+   "ig_views": 8,
+   "tt_views": 96,
+   "yt_views": 26
+  },
+  {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 11,
    "tt_views": 97,
    "yt_views": 19
-  },
-  {
-   "post": "D30",
-   "titulo": "Uma palestra de 5 mil virou 300 mil",
-   "ig_views": 8,
-   "tt_views": 96,
-   "yt_views": 22
   },
   {
    "post": "D07",
@@ -566,7 +566,7 @@
    "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 75
+   "yt_views": 78
   },
   {
    "post": "L05",
@@ -580,7 +580,7 @@
    "titulo": "Vídeo longo · Conte sua história",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 65
+   "yt_views": 67
   },
   {
    "post": "L02",
@@ -594,7 +594,7 @@
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 42
+   "yt_views": 43
   },
   {
    "post": "teste-01",
@@ -606,8 +606,32 @@
  ],
  "feed": [
   {
+   "rede": "YouTube",
+   "quando": "2026-12-26 18:19",
+   "texto": "Ninguém sai da Ferrari chorando | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/uvs5uu_5_ls",
+   "capa": "thumbs/V25.jpg",
+   "views": 513,
+   "curtidas": 12,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-26 18:18",
+   "texto": "Ninguém sai da Ferrari chorando",
+   "link": "https://www.instagram.com/reel/DhbTQTeTvgV/",
+   "capa": "thumbs/V25.jpg",
+   "views": 199,
+   "curtidas": 10,
+   "comentarios": 1,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "TikTok",
-   "quando": "2026-12-26 21:02",
+   "quando": "2026-12-26 18:02",
    "texto": "Ninguém sai da Ferrari chorando ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723721012889603380",
    "capa": "thumbs/V25.jpg",
@@ -619,47 +643,11 @@
   },
   {
    "rede": "YouTube",
-   "quando": "2026-12-26 18:19",
-   "texto": "Ninguém sai da Ferrari chorando | Tathi Deândhela #shorts",
-   "link": "https://youtube.com/shorts/uvs5uu_5_ls",
-   "capa": "thumbs/V25.jpg",
-   "views": 213,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": null
-  },
-  {
-   "rede": "Instagram",
-   "quando": "2026-12-26 18:18",
-   "texto": "Ninguém sai da Ferrari chorando",
-   "link": "https://www.instagram.com/reel/DhbTQTeTvgV/",
-   "capa": "thumbs/V25.jpg",
-   "views": 209,
-   "curtidas": 11,
-   "comentarios": 1,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-26 15:04",
-   "texto": "Uma palestra de 5 mil virou 300 mil 🎤 O depoimento de Thaís Guedes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723628850923457800",
-   "capa": "thumbs/D30.jpg",
-   "views": 96,
-   "curtidas": 1,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "YouTube",
    "quando": "2026-12-26 12:19",
    "texto": "Uma palestra de 5 mil virou 300 mil | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/v41haKXoiLo",
    "capa": "thumbs/D30.jpg",
-   "views": 22,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -679,12 +667,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-26 09:02",
-   "texto": "Tem frase que só faz sentido na vigésima vez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723535419216022792",
-   "capa": "thumbs/V22.jpg",
-   "views": 163,
-   "curtidas": 2,
+   "quando": "2026-12-26 12:04",
+   "texto": "Uma palestra de 5 mil virou 300 mil 🎤 O depoimento de Thaís Guedes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723628850923457800",
+   "capa": "thumbs/D30.jpg",
+   "views": 96,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -695,7 +683,7 @@
    "texto": "Tem frase que só faz sentido na vigésima vez | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/a97rr9Knkyk",
    "capa": "thumbs/V22.jpg",
-   "views": 127,
+   "views": 141,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -715,12 +703,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-25 21:02",
-   "texto": "A mesma palestra 500 vezes ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
-   "capa": "thumbs/V21.jpg",
-   "views": 134,
-   "curtidas": 4,
+   "quando": "2026-12-26 06:02",
+   "texto": "Tem frase que só faz sentido na vigésima vez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723535419216022792",
+   "capa": "thumbs/V22.jpg",
+   "views": 163,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -731,7 +719,7 @@
    "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
-   "views": 260,
+   "views": 306,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -743,7 +731,7 @@
    "texto": "A mesma palestra 500 vezes | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/DpRbSG2n9KE",
    "capa": "thumbs/V21.jpg",
-   "views": 284,
+   "views": 285,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -763,12 +751,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-25 15:04",
-   "texto": "Ano passado eu imaginei estar no palco 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
-   "capa": "thumbs/D25.jpg",
-   "views": 103,
-   "curtidas": 1,
+   "quando": "2026-12-25 18:02",
+   "texto": "A mesma palestra 500 vezes ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
+   "capa": "thumbs/V21.jpg",
+   "views": 134,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -799,11 +787,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-25 09:03",
-   "texto": "Linguagem técnica não conecta ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
-   "capa": "thumbs/V20.jpg",
-   "views": 152,
+   "quando": "2026-12-25 12:04",
+   "texto": "Ano passado eu imaginei estar no palco 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
+   "capa": "thumbs/D25.jpg",
+   "views": 103,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -827,7 +815,7 @@
    "texto": "Linguagem técnica não conecta | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Fu2uq2ORY3M",
    "capa": "thumbs/V20.jpg",
-   "views": 79,
+   "views": 81,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -835,11 +823,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-24 21:03",
-   "texto": "Eu não vou deixar de ser eu ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722979061940751636",
-   "capa": "thumbs/V19.jpg",
-   "views": 113,
+   "quando": "2026-12-25 06:03",
+   "texto": "Linguagem técnica não conecta ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
+   "capa": "thumbs/V20.jpg",
+   "views": 152,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -871,14 +859,14 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-24 15:05",
-   "texto": "Não tem desculpa para quem quer 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722886984523435272",
-   "capa": "thumbs/D23.jpg",
-   "views": 161,
-   "curtidas": 3,
+   "quando": "2026-12-24 18:03",
+   "texto": "Eu não vou deixar de ser eu ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722979061940751636",
+   "capa": "thumbs/V19.jpg",
+   "views": 113,
+   "curtidas": 1,
    "comentarios": 0,
-   "compart": 1,
+   "compart": 0,
    "salvos": 0
   },
   {
@@ -907,14 +895,14 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-24 09:02",
-   "texto": "O feedback que mudou meu jogo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722793461803470081",
-   "capa": "thumbs/V18.jpg",
-   "views": 99,
-   "curtidas": 2,
+   "quando": "2026-12-24 12:05",
+   "texto": "Não tem desculpa para quem quer 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722886984523435272",
+   "capa": "thumbs/D23.jpg",
+   "views": 161,
+   "curtidas": 3,
    "comentarios": 0,
-   "compart": 0,
+   "compart": 1,
    "salvos": 0
   },
   {
@@ -943,15 +931,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-23 21:03",
-   "texto": "Perfeição não existe ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
-   "capa": "thumbs/V17.jpg",
-   "views": 223,
-   "curtidas": 8,
+   "quando": "2026-12-24 06:02",
+   "texto": "O feedback que mudou meu jogo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722793461803470081",
+   "capa": "thumbs/V18.jpg",
+   "views": 99,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 2
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -959,7 +947,7 @@
    "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
-   "views": 65,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -991,15 +979,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-23 15:05",
-   "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722515881133165842",
-   "capa": "thumbs/D22.jpg",
-   "views": 84,
-   "curtidas": 2,
+   "quando": "2026-12-23 18:03",
+   "texto": "Perfeição não existe ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
+   "capa": "thumbs/V17.jpg",
+   "views": 223,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 2
   },
   {
    "rede": "Instagram",
@@ -1027,12 +1015,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-23 09:01",
-   "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
-   "capa": "thumbs/V15.jpg",
-   "views": 88,
-   "curtidas": 1,
+   "quando": "2026-12-23 12:05",
+   "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722515881133165842",
+   "capa": "thumbs/D22.jpg",
+   "views": 84,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1063,12 +1051,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-22 21:03",
-   "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
-   "capa": "thumbs/V14.jpg",
-   "views": 182,
-   "curtidas": 5,
+   "quando": "2026-12-23 06:01",
+   "texto": "Cobrar barato espanta o cliente ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
+   "capa": "thumbs/V15.jpg",
+   "views": 88,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1091,7 +1079,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://www.instagram.com/reel/DhRAhaNR31c/",
    "capa": "thumbs/V14.jpg",
-   "views": 137,
+   "views": 136,
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
@@ -1099,12 +1087,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-22 15:05",
-   "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722144671903829256",
-   "capa": "thumbs/D21.jpg",
-   "views": 148,
-   "curtidas": 3,
+   "quando": "2026-12-22 18:03",
+   "texto": "Esteja em grandes palcos para ficar famoso ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
+   "capa": "thumbs/V14.jpg",
+   "views": 182,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1135,12 +1123,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-22 09:02",
-   "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
-   "capa": "thumbs/V12.jpg",
-   "views": 156,
-   "curtidas": 2,
+   "quando": "2026-12-22 12:05",
+   "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722144671903829256",
+   "capa": "thumbs/D21.jpg",
+   "views": 148,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1171,12 +1159,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-21 21:03",
-   "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
-   "capa": "thumbs/V10.jpg",
-   "views": 148,
-   "curtidas": 4,
+   "quando": "2026-12-22 06:02",
+   "texto": "Nunca que eu vou estar na TV ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
+   "capa": "thumbs/V12.jpg",
+   "views": 156,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1219,12 +1207,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-21 15:05",
-   "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721773691809418503",
-   "capa": "thumbs/D19.jpg",
-   "views": 105,
-   "curtidas": 1,
+   "quando": "2026-12-21 18:03",
+   "texto": "Palestra nunca é sobre nós ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
+   "capa": "thumbs/V10.jpg",
+   "views": 148,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1255,12 +1243,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-21 09:02",
-   "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
-   "capa": "thumbs/V09.jpg",
-   "views": 162,
-   "curtidas": 5,
+   "quando": "2026-12-21 12:05",
+   "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César. ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721773691809418503",
+   "capa": "thumbs/D19.jpg",
+   "views": 105,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1291,12 +1279,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-20 21:02",
-   "texto": "O silêncio dos bons ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
-   "capa": "thumbs/V07.jpg",
-   "views": 163,
-   "curtidas": 3,
+   "quando": "2026-12-21 06:02",
+   "texto": "Um capítulo na frente dos alunos ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
+   "capa": "thumbs/V09.jpg",
+   "views": 162,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1327,11 +1315,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-20 15:04",
-   "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
-   "capa": "thumbs/D17.jpg",
-   "views": 102,
+   "quando": "2026-12-20 18:02",
+   "texto": "O silêncio dos bons ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
+   "capa": "thumbs/V07.jpg",
+   "views": 163,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1363,12 +1351,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-20 09:01",
-   "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
-   "capa": "thumbs/V05.jpg",
-   "views": 213,
-   "curtidas": 10,
+   "quando": "2026-12-20 12:04",
+   "texto": "Cirurgião, de terno, no palco da Tathi 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
+   "capa": "thumbs/D17.jpg",
+   "views": 102,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1399,12 +1387,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-19 21:02",
-   "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
-   "capa": "thumbs/V04.jpg",
-   "views": 144,
-   "curtidas": 2,
+   "quando": "2026-12-20 06:01",
+   "texto": "O antídoto para se sentir incapaz ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
+   "capa": "thumbs/V05.jpg",
+   "views": 213,
+   "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1435,12 +1423,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-19 15:04",
-   "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
-   "capa": "thumbs/D15.jpg",
-   "views": 97,
-   "curtidas": 0,
+   "quando": "2026-12-19 18:02",
+   "texto": "Deu branco no palco? Ria de si mesmo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
+   "capa": "thumbs/V04.jpg",
+   "views": 144,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1471,12 +1459,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-19 09:02",
-   "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
-   "capa": "thumbs/V03.jpg",
-   "views": 119,
-   "curtidas": 1,
+   "quando": "2026-12-19 12:04",
+   "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
+   "capa": "thumbs/D15.jpg",
+   "views": 97,
+   "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1507,12 +1495,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-18 21:02",
-   "texto": "Eu me sentia o chulé da barata ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
-   "capa": "thumbs/V02.jpg",
-   "views": 98,
-   "curtidas": 0,
+   "quando": "2026-12-19 06:02",
+   "texto": "Já palestrei até com blackout ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
+   "capa": "thumbs/V03.jpg",
+   "views": 119,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1523,7 +1511,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 42,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 3,
@@ -1555,12 +1543,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-18 15:05",
-   "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720660458121825543",
-   "capa": "thumbs/D01.jpg",
-   "views": 119,
-   "curtidas": 3,
+   "quando": "2026-12-18 18:02",
+   "texto": "Eu me sentia o chulé da barata ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
+   "capa": "thumbs/V02.jpg",
+   "views": 98,
+   "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1591,12 +1579,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-18 09:02",
-   "texto": "Em uma hora dava para ganhar 5 mil ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
-   "capa": "thumbs/V01.jpg",
-   "views": 123,
-   "curtidas": 1,
+   "quando": "2026-12-18 12:05",
+   "texto": "Da depressão e da falência ao palco para mil pessoas 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720660458121825543",
+   "capa": "thumbs/D01.jpg",
+   "views": 119,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1627,12 +1615,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-17 21:04",
-   "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
-   "capa": "thumbs/C60.jpg",
-   "views": 99,
-   "curtidas": 0,
+   "quando": "2026-12-18 06:02",
+   "texto": "Em uma hora dava para ganhar 5 mil ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
+   "capa": "thumbs/V01.jpg",
+   "views": 123,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1663,11 +1651,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-17 15:06",
-   "texto": "Aqueles cursos que você nunca abriu 📚 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720289585040952628",
-   "capa": "thumbs/C53.jpg",
-   "views": 84,
+   "quando": "2026-12-17 18:04",
+   "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
+   "capa": "thumbs/C60.jpg",
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1699,11 +1687,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-17 09:03",
-   "texto": "A pandemia cancelou tudo. Triplicamos 🚀 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
-   "capa": "thumbs/C51.jpg",
-   "views": 94,
+   "quando": "2026-12-17 12:06",
+   "texto": "Aqueles cursos que você nunca abriu 📚 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720289585040952628",
+   "capa": "thumbs/C53.jpg",
+   "views": 84,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -1735,15 +1723,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-16 21:03",
-   "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
-   "capa": "thumbs/C55.jpg",
-   "views": 126,
-   "curtidas": 6,
+   "quando": "2026-12-17 06:03",
+   "texto": "A pandemia cancelou tudo. Triplicamos 🚀 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
+   "capa": "thumbs/C51.jpg",
+   "views": 94,
+   "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -1783,15 +1771,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-16 15:06",
-   "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
-   "capa": "thumbs/C52.jpg",
-   "views": 187,
-   "curtidas": 4,
+   "quando": "2026-12-16 18:03",
+   "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
+   "capa": "thumbs/C55.jpg",
+   "views": 126,
+   "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -1819,12 +1807,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-16 09:02",
-   "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
-   "capa": "thumbs/C48.jpg",
-   "views": 297,
-   "curtidas": 1,
+   "quando": "2026-12-16 12:06",
+   "texto": "7 palestras e nenhuma venda 🎯 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677",
+   "capa": "thumbs/C52.jpg",
+   "views": 187,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1855,12 +1843,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-15 21:02",
-   "texto": "Medicina ou palestra? 🩺 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
-   "capa": "thumbs/C45.jpg",
-   "views": 194,
-   "curtidas": 2,
+   "quando": "2026-12-16 06:02",
+   "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
+   "capa": "thumbs/C48.jpg",
+   "views": 297,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1891,11 +1879,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-15 15:05",
-   "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719547243568762133",
-   "capa": "thumbs/C43.jpg",
-   "views": 91,
+   "quando": "2026-12-15 18:02",
+   "texto": "Medicina ou palestra? 🩺 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
+   "capa": "thumbs/C45.jpg",
+   "views": 194,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1927,11 +1915,11 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-15 09:02",
-   "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719453700627909908",
-   "capa": "thumbs/C31.jpg",
-   "views": 93,
+   "quando": "2026-12-15 12:05",
+   "texto": "\"Minha família não me apoia.\" No início riram de mim também, até eu ter resultado. 👏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719547243568762133",
+   "capa": "thumbs/C43.jpg",
+   "views": 91,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1963,12 +1951,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-14 21:03",
-   "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
-   "capa": "thumbs/C28.jpg",
-   "views": 218,
-   "curtidas": 7,
+   "quando": "2026-12-15 06:02",
+   "texto": "Uma palestra só, por 15 anos. Hoje ela vale R$ 60 mil. 🎤 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719453700627909908",
+   "capa": "thumbs/C31.jpg",
+   "views": 93,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2011,12 +1999,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-14 15:05",
-   "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
-   "capa": "thumbs/C47.jpg",
-   "views": 224,
-   "curtidas": 5,
+   "quando": "2026-12-14 18:03",
+   "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719268589429083413",
+   "capa": "thumbs/C28.jpg",
+   "views": 218,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2047,12 +2035,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-14 09:01",
-   "texto": "Não existe história ruim. Existe história mal contada. 📖 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
-   "capa": "thumbs/C42.jpg",
-   "views": 135,
-   "curtidas": 1,
+   "quando": "2026-12-14 12:05",
+   "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719175977246395649",
+   "capa": "thumbs/C47.jpg",
+   "views": 224,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2083,12 +2071,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-13 21:01",
-   "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
-   "capa": "thumbs/C37.jpg",
-   "views": 305,
-   "curtidas": 13,
+   "quando": "2026-12-14 06:01",
+   "texto": "Não existe história ruim. Existe história mal contada. 📖 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719082370946714901",
+   "capa": "thumbs/C42.jpg",
+   "views": 135,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2119,12 +2107,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-13 15:02",
-   "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
-   "capa": "thumbs/C30.jpg",
-   "views": 281,
-   "curtidas": 9,
+   "quando": "2026-12-13 18:01",
+   "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718896699145538837",
+   "capa": "thumbs/C37.jpg",
+   "views": 305,
+   "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2155,12 +2143,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-13 09:01",
-   "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
-   "capa": "thumbs/C50.jpg",
-   "views": 337,
-   "curtidas": 14,
+   "quando": "2026-12-13 12:02",
+   "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718804306161421576",
+   "capa": "thumbs/C30.jpg",
+   "views": 281,
+   "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2191,12 +2179,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-12 21:00",
-   "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
-   "capa": "thumbs/C44.jpg",
-   "views": 206,
-   "curtidas": 9,
+   "quando": "2026-12-13 06:01",
+   "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741",
+   "capa": "thumbs/C50.jpg",
+   "views": 337,
+   "curtidas": 14,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2227,39 +2215,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-12 15:00",
-   "texto": "Perdi 1,3 milhão em um ano 💔 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943",
-   "capa": "thumbs/C38.jpg",
-   "views": 150,
-   "curtidas": 2,
+   "quando": "2026-12-12 18:00",
+   "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718525387986210068",
+   "capa": "thumbs/C44.jpg",
+   "views": 206,
+   "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-12 12:21",
-   "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
-   "capa": "thumbs/C19.jpg",
-   "views": 153,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-12 12:12",
-   "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
-   "capa": "thumbs/C26.jpg",
-   "views": 166,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
   },
   {
    "rede": "Instagram",
@@ -2286,6 +2250,42 @@
    "salvos": null
   },
   {
+   "rede": "TikTok",
+   "quando": "2026-12-12 12:00",
+   "texto": "Perdi 1,3 milhão em um ano 💔 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943",
+   "capa": "thumbs/C38.jpg",
+   "views": 150,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-12 09:21",
+   "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718404696318201094",
+   "capa": "thumbs/C19.jpg",
+   "views": 153,
+   "curtidas": 3,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-12 09:12",
+   "texto": "Resultado diferente pede atitude diferente 🔄 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718389294330547477",
+   "capa": "thumbs/C26.jpg",
+   "views": 166,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-12 06:06",
    "texto": "Pare de fazer sempre igual | Tathi Deândhela #shorts",
@@ -2308,18 +2308,6 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 1
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-11 21:02",
-   "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
-   "capa": "thumbs/C21.jpg",
-   "views": 183,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -2346,28 +2334,28 @@
    "salvos": 0
   },
   {
+   "rede": "TikTok",
+   "quando": "2026-12-11 18:02",
+   "texto": "Ganhou na loteria e ficou pobre de novo? 💰 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718154685982543111",
+   "capa": "thumbs/C21.jpg",
+   "views": 183,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-11 15:44",
    "texto": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "link": "https://youtu.be/CaqU9GgpTuY",
    "capa": "thumbs/L01.jpg",
-   "views": 75,
+   "views": 78,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 2,
    "salvos": null
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-11 15:03",
-   "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
-   "capa": "thumbs/D12.jpg",
-   "views": 276,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -2395,12 +2383,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-11 09:01",
-   "texto": "Pare de fazer palestra de graça 💸 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717968939740925190",
-   "capa": "thumbs/C20.jpg",
-   "views": 133,
-   "curtidas": 4,
+   "quando": "2026-12-11 12:03",
+   "texto": "15 milhões de dívida não definiram quem ela é 🎤 ✂️ Depoimento de aluna da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718062397730065684",
+   "capa": "thumbs/D12.jpg",
+   "views": 276,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2431,7 +2419,19 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-10 21:06",
+   "quando": "2026-12-11 06:01",
+   "texto": "Pare de fazer palestra de graça 💸 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717968939740925190",
+   "capa": "thumbs/C20.jpg",
+   "views": 133,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-10 18:06",
    "texto": "Qualquer um pode desistir de você, menos você 🔥 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717784641112935681",
    "capa": "thumbs/C19.jpg",
@@ -2466,30 +2466,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-10 15:07",
-   "texto": "32 mil em 10 dias só com o próprio conhecimento 💰 Depoimento · Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
-   "capa": "thumbs/D11.jpg",
-   "views": 164,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-10 13:45",
-   "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
-   "capa": "thumbs/C18.jpg",
-   "views": 152,
-   "curtidas": 0,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-10 12:11",
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
@@ -2502,12 +2478,24 @@
    "salvos": 0
   },
   {
+   "rede": "TikTok",
+   "quando": "2026-12-10 12:07",
+   "texto": "32 mil em 10 dias só com o próprio conhecimento 💰 Depoimento · Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717692314709200129",
+   "capa": "thumbs/D11.jpg",
+   "views": 164,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-10 12:00",
    "texto": "Em 10 dias, 32 mil só com o meu conhecimento | Depoimento #shorts",
    "link": "https://youtube.com/shorts/POEWvcWfTfY",
    "capa": "thumbs/D11.jpg",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -2526,6 +2514,18 @@
    "salvos": 1
   },
   {
+   "rede": "TikTok",
+   "quando": "2026-12-10 10:45",
+   "texto": "O truque dos 7 minutos ⏱️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7717671187366563093",
+   "capa": "thumbs/C18.jpg",
+   "views": 152,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-10 10:45",
    "texto": "O truque dos 7 minutos na palestra | Thati Deandhela #shorts",
@@ -2538,18 +2538,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-07 21:07",
-   "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
-   "capa": "thumbs/C16.jpg",
-   "views": 119,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-07 18:07",
    "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
@@ -2557,6 +2545,18 @@
    "capa": "thumbs/C16.jpg",
    "views": 68,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-07 18:07",
+   "texto": "Palestrei depois de uma celebridade e olha o que aconteceu 🌟 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716670207590206726",
+   "capa": "thumbs/C16.jpg",
+   "views": 119,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2575,7 +2575,7 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-07 15:06",
+   "quando": "2026-12-07 12:06",
    "texto": "Pai solo: a dor que virou palestra 👨‍👧‍👦 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716578814154788102",
    "capa": "thumbs/D08.jpg",
@@ -2598,18 +2598,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-07 09:03",
-   "texto": "A fama vem depois, não antes 💊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
-   "capa": "thumbs/C15.jpg",
-   "views": 141,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-07 06:11",
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
@@ -2617,6 +2605,18 @@
    "capa": "thumbs/C15.jpg",
    "views": 65,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-07 06:03",
+   "texto": "A fama vem depois, não antes 💊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325",
+   "capa": "thumbs/C15.jpg",
+   "views": 141,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2634,18 +2634,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-06 21:11",
-   "texto": "O mercado de palestras está saturado? 📊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
-   "capa": "thumbs/C14.jpg",
-   "views": 315,
-   "curtidas": 13,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-06 18:12",
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
@@ -2655,6 +2643,18 @@
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-06 18:11",
+   "texto": "O mercado de palestras está saturado? 📊 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716301613203344648",
+   "capa": "thumbs/C14.jpg",
+   "views": 315,
+   "curtidas": 13,
+   "comentarios": 0,
+   "compart": 0,
    "salvos": 0
   },
   {
@@ -2670,24 +2670,24 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-06 15:18",
-   "texto": "Nem palestrava e já mudou a palestra de alguém 🎤 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
-   "capa": "thumbs/D07.jpg",
-   "views": 112,
-   "curtidas": 1,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-06 12:24",
    "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
    "views": 10,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-06 12:18",
+   "texto": "Nem palestrava e já mudou a palestra de alguém 🎤 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716210689701924116",
+   "capa": "thumbs/D07.jpg",
+   "views": 112,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2706,18 +2706,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-06 09:04",
-   "texto": "Travou? Entre em movimento 🚀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
-   "capa": "thumbs/C13.jpg",
-   "views": 156,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-06 06:07",
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
@@ -2725,6 +2713,18 @@
    "capa": "thumbs/C13.jpg",
    "views": 122,
    "curtidas": 3,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-06 06:04",
+   "texto": "Travou? Entre em movimento 🚀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716114443251272961",
+   "capa": "thumbs/C13.jpg",
+   "views": 156,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2754,36 +2754,24 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-05 21:06",
-   "texto": "Sua pior fase pode virar sua melhor palestra ✍️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
-   "capa": "thumbs/C12.jpg",
-   "views": 149,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-12-05 18:22",
-   "texto": "Primeiro o palco, depois o livro 📚 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
-   "capa": "thumbs/C17.jpg",
-   "views": 174,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-05 18:12",
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
    "views": 118,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-05 18:06",
+   "texto": "Sua pior fase pode virar sua melhor palestra ✍️ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715929366311570708",
+   "capa": "thumbs/C12.jpg",
+   "views": 149,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -2827,12 +2815,12 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-05 15:05",
-   "texto": "82 anos e campeão entre 80 palestrantes 🪂 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
-   "capa": "thumbs/D03.jpg",
-   "views": 115,
-   "curtidas": 2,
+   "quando": "2026-12-05 15:22",
+   "texto": "Primeiro o palco, depois o livro 📚 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715887138776173844",
+   "capa": "thumbs/C17.jpg",
+   "views": 174,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2851,15 +2839,15 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-04 21:13",
-   "texto": "Esqueça o \"vai com medo mesmo\" 💪 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
-   "capa": "thumbs/C09.jpg",
-   "views": 102,
-   "curtidas": 3,
+   "quando": "2026-12-05 12:05",
+   "texto": "82 anos e campeão entre 80 palestrantes 🪂 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715836427891690773",
+   "capa": "thumbs/D03.jpg",
+   "views": 115,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "Instagram",
@@ -2872,6 +2860,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-04 18:13",
+   "texto": "Esqueça o \"vai com medo mesmo\" 💪 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715560111934033153",
+   "capa": "thumbs/C09.jpg",
+   "views": 102,
+   "curtidas": 3,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -2887,7 +2887,7 @@
   },
   {
    "rede": "TikTok",
-   "quando": "2026-12-04 15:37",
+   "quando": "2026-12-04 12:37",
    "texto": "Palestra nunca é sobre você 🎤 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715473426286185735",
    "capa": "thumbs/C11.jpg",
@@ -2922,18 +2922,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-04 09:06",
-   "texto": "Ninguém dá carona estando a pé 🚗 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
-   "capa": "thumbs/C10.jpg",
-   "views": 205,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-04 06:09",
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
@@ -2941,6 +2929,18 @@
    "capa": "thumbs/C10.jpg",
    "views": 113,
    "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-04 06:06",
+   "texto": "Ninguém dá carona estando a pé 🚗 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715372608593595669",
+   "capa": "thumbs/C10.jpg",
+   "views": 205,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -2958,18 +2958,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-03 21:10",
-   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
-   "capa": "thumbs/C01.jpg",
-   "views": 94,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-03 18:18",
    "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
@@ -2980,6 +2968,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 18:10",
+   "texto": "O segredo para ficar rico, segundo a Thati Deandhela 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715188237941148934",
+   "capa": "thumbs/C01.jpg",
+   "views": 94,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -2994,18 +2994,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-03 09:04",
-   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
-   "capa": "thumbs/C03.jpg",
-   "views": 160,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-03 06:12",
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
@@ -3013,6 +3001,18 @@
    "capa": "thumbs/C03.jpg",
    "views": 53,
    "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-03 06:04",
+   "texto": "Não adianta ser bom se ninguém sabe que foi você 🏆 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7715001039392460052",
+   "capa": "thumbs/C03.jpg",
+   "views": 160,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -3042,18 +3042,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 21:10",
-   "texto": "O teste da palestra que vende ✅ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
-   "capa": "thumbs/C33.jpg",
-   "views": 175,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 18:12",
    "texto": "Como saber se a sua palestra tem pegada comercial? A Thati ensina o teste. ✅",
@@ -3061,6 +3049,18 @@
    "capa": "thumbs/C33.jpg",
    "views": 3,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 18:10",
+   "texto": "O teste da palestra que vende ✅ ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714817104918187272",
+   "capa": "thumbs/C33.jpg",
+   "views": 175,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -3078,18 +3078,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 15:08",
-   "texto": "Ninguém te contrata? Olha sua bio 📲 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
-   "capa": "thumbs/C35.jpg",
-   "views": 169,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 12:31",
    "texto": "\"Ninguém me contrata.\" Mas nem a sua bio diz que você é palestrante. 📲",
@@ -3097,6 +3085,18 @@
    "capa": "thumbs/C35.jpg",
    "views": 32,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 12:08",
+   "texto": "Ninguém te contrata? Olha sua bio 📲 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714723891075108117",
+   "capa": "thumbs/C35.jpg",
+   "views": 169,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -3114,18 +3114,6 @@
    "salvos": null
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-12-02 09:03",
-   "texto": "Pobreza não é sobre dinheiro 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
-   "capa": "thumbs/C34.jpg",
-   "views": 148,
-   "curtidas": 3,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-12-02 06:06",
    "texto": "Palestrante quebrado falando de prosperidade é falta de ética? A resposta da Thati. 💰",
@@ -3133,6 +3121,18 @@
    "capa": "thumbs/C34.jpg",
    "views": 32,
    "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-02 06:03",
+   "texto": "Pobreza não é sobre dinheiro 💰 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7714629466827377926",
+   "capa": "thumbs/C34.jpg",
+   "views": 148,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -3162,54 +3162,6 @@
    "salvos": 0
   },
   {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Quanto ganha um palestrante iniciante? 💰 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
-   "capa": "thumbs/C08.jpg",
-   "views": 119,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
-   "capa": "thumbs/C07.jpg",
-   "views": 117,
-   "curtidas": 4,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #marketing #palestrante #fyp",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
-   "capa": "thumbs/C06.jpg",
-   "views": 130,
-   "curtidas": 5,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
-   "rede": "TikTok",
-   "quando": "2026-11-30 01:21",
-   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #oratoria #palestrante #fyp",
-   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
-   "capa": "thumbs/C04.jpg",
-   "views": 131,
-   "curtidas": 7,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 1
-  },
-  {
    "rede": "Instagram",
    "quando": "2026-11-29 23:17",
    "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
@@ -3227,10 +3179,58 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 134,
+   "views": 133,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
+   "salvos": 1
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Quanto ganha um palestrante iniciante? 💰 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+   "capa": "thumbs/C08.jpg",
+   "views": 119,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+   "capa": "thumbs/C07.jpg",
+   "views": 117,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #marketing #palestrante #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+   "capa": "thumbs/C06.jpg",
+   "views": 130,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #oratoria #palestrante #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+   "capa": "thumbs/C04.jpg",
+   "views": 131,
+   "curtidas": 7,
+   "comentarios": 0,
+   "compart": 0,
    "salvos": 1
   },
   {
@@ -3251,7 +3251,7 @@
    "texto": "Por que esse bilionário palestra de graça | Thati Deandhela #shorts",
    "link": "https://youtube.com/shorts/pDhUWrwC38Y",
    "capa": "thumbs/C07.jpg",
-   "views": 60,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -3784,8 +3784,8 @@
  ],
  "totais": {
   "seguidores": 120,
-  "visualizacoes": 33507,
-  "interacoes": 839,
+  "visualizacoes": 33870,
+  "interacoes": 845,
   "compartilhamentos": 25,
   "salvamentos": 16,
   "posts": 227
@@ -3896,19 +3896,6 @@
     "salvos": 0
    },
    {
-    "rede": "TikTok",
-    "corte": "V01",
-    "quando": "2026-12-24 12:20",
-    "texto": "De repente falaram pra ela: em uma hora dá pra ganhar R$ 5 mil 😳 De professora a palestrante: a virada da Tathi Deândhela. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #oratoria #palestra #carreira #fyp",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722844480075812103",
-    "capa": "thumbs/V01.jpg",
-    "views": 2,
-    "curtidas": 2,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
     "rede": "YouTube",
     "corte": "V01",
     "quando": "2026-12-24 09:21",
@@ -3936,8 +3923,21 @@
    },
    {
     "rede": "TikTok",
+    "corte": "V01",
+    "quando": "2026-12-24 09:20",
+    "texto": "De repente falaram pra ela: em uma hora dá pra ganhar R$ 5 mil 😳 De professora a palestrante: a virada da Tathi Deândhela. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #oratoria #palestra #carreira #fyp",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722844480075812103",
+    "capa": "thumbs/V01.jpg",
+    "views": 2,
+    "curtidas": 2,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
+    "rede": "TikTok",
     "corte": "V07",
-    "quando": "2026-12-23 12:35",
+    "quando": "2026-12-23 09:35",
     "texto": "Do que adianta tanto conhecimento se você fica calado? 🎤 Sua mensagem pode mudar a vida de alguém. Até quando vai guardar só para você? ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #falarempublico #oratoria #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722477100300619028",
     "capa": "thumbs/V07.jpg",
@@ -3974,19 +3974,6 @@
     "salvos": 0
    },
    {
-    "rede": "TikTok",
-    "corte": "C60",
-    "quando": "2026-12-22 12:07",
-    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924",
-    "capa": "thumbs/C60.jpg",
-    "views": 3,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
     "rede": "YouTube",
     "corte": "C60",
     "quando": "2026-12-22 09:08",
@@ -4014,24 +4001,11 @@
    },
    {
     "rede": "TikTok",
-    "corte": "C55",
-    "quando": "2026-12-21 12:08",
-    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721727957944913160",
-    "capa": "thumbs/C55.jpg",
-    "views": 4,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
-    "rede": "TikTok",
-    "corte": "C55",
-    "quando": "2026-12-21 11:49",
-    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567",
-    "capa": "thumbs/C55.jpg",
+    "corte": "C60",
+    "quando": "2026-12-22 09:07",
+    "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924",
+    "capa": "thumbs/C60.jpg",
     "views": 3,
     "curtidas": 1,
     "comentarios": 0,
@@ -4050,6 +4024,19 @@
     "comentarios": 0,
     "compart": 0,
     "salvos": null
+   },
+   {
+    "rede": "TikTok",
+    "corte": "C55",
+    "quando": "2026-12-21 09:08",
+    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721727957944913160",
+    "capa": "thumbs/C55.jpg",
+    "views": 4,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
    },
    {
     "rede": "Instagram",
@@ -4091,6 +4078,19 @@
     "salvos": 0
    },
    {
+    "rede": "TikTok",
+    "corte": "C55",
+    "quando": "2026-12-21 08:49",
+    "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567",
+    "capa": "thumbs/C55.jpg",
+    "views": 3,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
     "rede": "YouTube",
     "corte": "C50",
     "quando": "2026-12-20 18:30",
@@ -4104,19 +4104,6 @@
     "salvos": null
    },
    {
-    "rede": "TikTok",
-    "corte": "C50",
-    "quando": "2026-12-20 11:52",
-    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721352925813001524",
-    "capa": "thumbs/C50.jpg",
-    "views": 2,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
     "rede": "Instagram",
     "corte": "C50",
     "quando": "2026-12-20 08:52",
@@ -4124,6 +4111,19 @@
     "link": "https://www.instagram.com/reel/DhK1ofdOhBW/",
     "capa": "thumbs/C50.jpg",
     "views": 1,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
+    "rede": "TikTok",
+    "corte": "C50",
+    "quando": "2026-12-20 08:52",
+    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721352925813001524",
+    "capa": "thumbs/C50.jpg",
+    "views": 2,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4141,19 +4141,6 @@
     "comentarios": 0,
     "compart": 0,
     "salvos": null
-   },
-   {
-    "rede": "TikTok",
-    "corte": "C15",
-    "quando": "2026-12-19 11:52",
-    "texto": "A fama vem depois, não antes 💊 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #cortes #palestrante #oratoria",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720981885026913588",
-    "capa": "thumbs/C15.jpg",
-    "views": 2,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
    },
    {
     "rede": "YouTube",
@@ -4182,6 +4169,19 @@
     "salvos": 0
    },
    {
+    "rede": "TikTok",
+    "corte": "C15",
+    "quando": "2026-12-19 08:52",
+    "texto": "A fama vem depois, não antes 💊 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #cortes #palestrante #oratoria",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720981885026913588",
+    "capa": "thumbs/C15.jpg",
+    "views": 2,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
     "rede": "YouTube",
     "corte": "C48",
     "quando": "2026-12-18 18:30",
@@ -4195,32 +4195,6 @@
     "salvos": null
    },
    {
-    "rede": "TikTok",
-    "corte": "C48",
-    "quando": "2026-12-18 17:58",
-    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704989110258952",
-    "capa": "thumbs/C48.jpg",
-    "views": 2,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
-    "rede": "TikTok",
-    "corte": "C48",
-    "quando": "2026-12-18 17:57",
-    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
-    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704854624046388",
-    "capa": "thumbs/C48.jpg",
-    "views": 2,
-    "curtidas": 1,
-    "comentarios": 0,
-    "compart": 0,
-    "salvos": 0
-   },
-   {
     "rede": "Instagram",
     "corte": "C48",
     "quando": "2026-12-18 14:58",
@@ -4228,6 +4202,19 @@
     "link": "https://www.instagram.com/reel/DhGV68XPHk3/",
     "capa": "thumbs/C48.jpg",
     "views": 1,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
+   {
+    "rede": "TikTok",
+    "corte": "C48",
+    "quando": "2026-12-18 14:58",
+    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704989110258952",
+    "capa": "thumbs/C48.jpg",
+    "views": 2,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4245,6 +4232,19 @@
     "comentarios": 0,
     "compart": 0,
     "salvos": null
+   },
+   {
+    "rede": "TikTok",
+    "corte": "C48",
+    "quando": "2026-12-18 14:57",
+    "texto": "Invisto 1 milhão por ano em mim 📈 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704854624046388",
+    "capa": "thumbs/C48.jpg",
+    "views": 2,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
    },
    {
     "rede": "YouTube",
@@ -4343,7 +4343,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-25 19:06",
-      "views": 260,
+      "views": 306,
       "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
@@ -4458,26 +4458,6 @@
    "corte": "V01",
    "titulo": "Em uma hora dava para ganhar 5 mil",
    "redes": {
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-18 09:02",
-      "views": 123,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780"
-     },
-     "c2": {
-      "quando": "2026-12-24 12:20",
-      "views": 2,
-      "curtidas": 2,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722844480075812103"
-     }
-    },
     "YouTube": {
      "c1": {
       "quando": "2026-12-18 06:06",
@@ -4517,6 +4497,26 @@
       "salvos": 0,
       "link": "https://www.instagram.com/reel/DhVL9KVpHBm/"
      }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-18 06:02",
+      "views": 123,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720566935808789780"
+     },
+     "c2": {
+      "quando": "2026-12-24 09:20",
+      "views": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722844480075812103"
+     }
     }
    }
   },
@@ -4526,7 +4526,7 @@
    "redes": {
     "TikTok": {
      "c1": {
-      "quando": "2026-12-20 21:02",
+      "quando": "2026-12-20 18:02",
       "views": 163,
       "curtidas": 3,
       "comentarios": 0,
@@ -4535,7 +4535,7 @@
       "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7721494441692761396"
      },
      "c2": {
-      "quando": "2026-12-23 12:35",
+      "quando": "2026-12-23 09:35",
       "views": 2,
       "curtidas": 1,
       "comentarios": 0,
@@ -4590,26 +4590,6 @@
    "corte": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
    "redes": {
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-17 21:04",
-      "views": 99,
-      "curtidas": 0,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466"
-     },
-     "c2": {
-      "quando": "2026-12-22 12:07",
-      "views": 3,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924"
-     }
-    },
     "YouTube": {
      "c1": {
       "quando": "2026-12-17 18:14",
@@ -4649,6 +4629,26 @@
       "salvos": 0,
       "link": "https://www.instagram.com/reel/DhQA7CthSEb/"
      }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-17 18:04",
+      "views": 99,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720381725129608466"
+     },
+     "c2": {
+      "quando": "2026-12-22 09:07",
+      "views": 3,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924"
+     }
     }
    }
   },
@@ -4656,26 +4656,6 @@
    "corte": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
    "redes": {
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-16 21:03",
-      "views": 126,
-      "curtidas": 6,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 1,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893"
-     },
-     "c2": {
-      "quando": "2026-12-21 11:49",
-      "views": 3,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567"
-     }
-    },
     "YouTube": {
      "c1": {
       "quando": "2026-12-16 18:07",
@@ -4694,6 +4674,26 @@
       "compart": 0,
       "salvos": null,
       "link": "https://youtube.com/shorts/zFuv_lqzA4k"
+     }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-16 18:03",
+      "views": 126,
+      "curtidas": 6,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 1,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893"
+     },
+     "c2": {
+      "quando": "2026-12-21 08:49",
+      "views": 3,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567"
      }
     },
     "Instagram": {
@@ -4742,26 +4742,6 @@
       "link": "https://youtube.com/shorts/v7S_wSGG09Y"
      }
     },
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-13 09:01",
-      "views": 337,
-      "curtidas": 14,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741"
-     },
-     "c2": {
-      "quando": "2026-12-20 11:52",
-      "views": 2,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721352925813001524"
-     }
-    },
     "Instagram": {
      "c1": {
       "quando": "2026-12-13 06:06",
@@ -4780,6 +4760,26 @@
       "compart": 0,
       "salvos": 0,
       "link": "https://www.instagram.com/reel/DhK1ofdOhBW/"
+     }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-13 06:01",
+      "views": 337,
+      "curtidas": 14,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718711142020926741"
+     },
+     "c2": {
+      "quando": "2026-12-20 08:52",
+      "views": 2,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721352925813001524"
      }
     }
    }
@@ -4808,26 +4808,6 @@
       "link": "https://youtube.com/shorts/cTkIGdmxn5U"
      }
     },
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-07 09:03",
-      "views": 141,
-      "curtidas": 5,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325"
-     },
-     "c2": {
-      "quando": "2026-12-19 11:52",
-      "views": 2,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720981885026913588"
-     }
-    },
     "Instagram": {
      "c1": {
       "quando": "2026-12-07 06:11",
@@ -4846,6 +4826,26 @@
       "compart": 0,
       "salvos": 0,
       "link": "https://www.instagram.com/reel/DhIQ11KvSKV/"
+     }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-07 06:03",
+      "views": 141,
+      "curtidas": 5,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7716485289765506325"
+     },
+     "c2": {
+      "quando": "2026-12-19 08:52",
+      "views": 2,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720981885026913588"
      }
     }
    }
@@ -4900,26 +4900,6 @@
       "link": "https://youtube.com/shorts/zMFYMgr6bZg"
      }
     },
-    "TikTok": {
-     "c1": {
-      "quando": "2026-12-16 09:02",
-      "views": 297,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982"
-     },
-     "c2": {
-      "quando": "2026-12-18 17:57",
-      "views": 2,
-      "curtidas": 1,
-      "comentarios": 0,
-      "compart": 0,
-      "salvos": 0,
-      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704854624046388"
-     }
-    },
     "Instagram": {
      "c1": {
       "quando": "2026-12-16 06:06",
@@ -4938,6 +4918,26 @@
       "compart": 0,
       "salvos": 0,
       "link": "https://www.instagram.com/reel/DhGV68XPHk3/"
+     }
+    },
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-16 06:02",
+      "views": 297,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719824771990686982"
+     },
+     "c2": {
+      "quando": "2026-12-18 14:57",
+      "views": 2,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7720704854624046388"
      }
     }
    }
@@ -5029,23 +5029,23 @@
    "C14",
    "C12",
    "V17",
-   "V18",
    "C26",
-   "V09",
+   "V18",
    "V14",
-   "V15",
    "C45",
+   "V09",
+   "V15",
    "C38",
    "C52",
-   "V10",
    "C30",
+   "V10",
    "C28",
    "V04",
-   "C18",
    "C21",
+   "C18",
    "C44",
-   "V12",
    "D23",
+   "V12",
    "V02",
    "C31",
    "C42",
@@ -5053,7 +5053,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-26 20:19",
+  "calculado": "2026-12-26 21:19",
   "notas": [
    {
     "corte": "C55",
@@ -5084,18 +5084,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V19",
-    "titulo": "Eu não vou deixar de ser eu",
-    "nota": 3.72,
-    "views": 1328,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V01",
     "titulo": "Em uma hora dava para ganhar 5 mil",
     "nota": 3.57,
     "views": 396,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V19",
+    "titulo": "Eu não vou deixar de ser eu",
+    "nota": 3.51,
+    "views": 1328,
+    "semana": "2026-S52"
    },
    {
     "corte": "C13",
@@ -5114,9 +5114,16 @@
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.15,
+    "nota": 3.16,
     "views": 1558,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "V25",
+    "titulo": "Ninguém sai da Ferrari chorando",
+    "nota": 2.53,
+    "views": 483,
+    "semana": "2026-S52"
    },
    {
     "corte": "V05",
@@ -5128,14 +5135,14 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.29,
+    "nota": 2.28,
     "views": 726,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
+    "nota": 2.23,
     "views": 1281,
     "semana": "2026-S49"
    },
@@ -5156,15 +5163,8 @@
    {
     "corte": "V17",
     "titulo": "Perfeição não existe",
-    "nota": 2.13,
+    "nota": 2.06,
     "views": 600,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 2.02,
-    "views": 489,
     "semana": "2026-S52"
    },
    {
@@ -5175,9 +5175,16 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 1.96,
+    "views": 489,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
+    "nota": 1.96,
     "views": 744,
     "semana": "2026-S49"
    },
@@ -5198,29 +5205,15 @@
    {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.72,
-    "views": 520,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.62,
-    "views": 451,
+    "nota": 1.7,
+    "views": 527,
     "semana": "2026-S52"
    },
    {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.61,
-    "views": 349,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
-    "nota": 1.61,
-    "views": 506,
+    "nota": 1.6,
+    "views": 350,
     "semana": "2026-S52"
    },
    {
@@ -5231,11 +5224,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.52,
-    "views": 527,
-    "semana": "2026-S48"
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.58,
+    "views": 451,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.56,
+    "views": 506,
+    "semana": "2026-S52"
    },
    {
     "corte": "C38",
@@ -5252,11 +5252,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.47,
-    "views": 348,
-    "semana": "2026-S52"
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.49,
+    "views": 527,
+    "semana": "2026-S48"
    },
    {
     "corte": "C30",
@@ -5264,6 +5264,13 @@
     "nota": 1.46,
     "views": 445,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.45,
+    "views": 348,
+    "semana": "2026-S52"
    },
    {
     "corte": "C28",
@@ -5280,17 +5287,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 381,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.35,
     "views": 449,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 381,
     "semana": "2026-S50"
    },
    {
@@ -5303,37 +5310,30 @@
    {
     "corte": "C04",
     "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.32,
+    "nota": 1.3,
     "views": 375,
+    "semana": "2026-S48"
+   },
+   {
+    "corte": "D23",
+    "titulo": "Não tem desculpa para quem quer",
+    "nota": 1.28,
+    "views": 364,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "C02",
+    "titulo": "Seu medo não é de fracassar",
+    "nota": 1.26,
+    "views": 265,
     "semana": "2026-S48"
    },
    {
     "corte": "V12",
     "titulo": "Nunca que eu vou estar na TV",
-    "nota": 1.31,
+    "nota": 1.25,
     "views": 462,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "D23",
-    "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.31,
-    "views": 360,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V20",
-    "titulo": "Linguagem técnica não conecta",
-    "nota": 1.25,
-    "views": 345,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V02",
-    "titulo": "Eu me sentia o chulé da barata",
-    "nota": 1.23,
-    "views": 263,
-    "semana": "2026-S51"
    }
   ]
  }
