@@ -550,10 +550,18 @@
       "tt_buffer": "6b327ea09efd29bb471ae742",
       "capa": false,
       "obs": "Vaga 12h: depoimentos D38-D42 com problema na revisão e D38+ sem título/legenda na fila-meta; seguiu regra_12h_temporaria com corte. V44 pulado (revisão: 1ª palavra possivelmente cortada). V45 sem capa no Drive/repo: saiu sem capa nas 3 redes."
+    },
+    {
+      "id": "V29",
+      "quando": "2026-12-28T18:00",
+      "ig": "(link ainda não disponível no Windsor; media id 18668783692050627)",
+      "ig_media_id": "18668783692050627",
+      "yt": "https://www.youtube.com/watch?v=AuEkC13B93k",
+      "tt_buffer": "6b32d2e7342c77b88155c16e",
+      "capa": true
     }
   ],
   "proximos": [
-    "V29",
     "V31",
     "V36",
     "V39",
@@ -1030,6 +1038,12 @@
       "video": "37AKOFhMIpc",
       "quando": "2026-12-28T12:22-03:00",
       "com_trilha": true
+    },
+    "V29": {
+      "video": "AuEkC13B93k",
+      "quando": "2026-12-28T18:21-03:00",
+      "com_trilha": true,
+      "capa": true
     }
   },
   "sem_tiktok": [],
@@ -1330,6 +1344,11 @@
       "id": "V45",
       "quando": "2026-12-28T12:00",
       "buffer_post": "6b327ea09efd29bb471ae742"
+    },
+    {
+      "id": "V29",
+      "quando": "2026-12-28T18:00",
+      "buffer_post": "6b32d2e7342c77b88155c16e"
     }
   ],
   "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
