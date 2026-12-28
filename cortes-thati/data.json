@@ -1,33 +1,33 @@
 {
- "atualizado": "2026-12-28T17:20:51Z",
+ "atualizado": "2026-12-28T18:29:20Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 49,
-   "visualizacoes": 7519,
-   "curtidas": 198,
+   "visualizacoes": 7656,
+   "curtidas": 199,
    "comentarios": 5,
    "compartilhamentos": 9,
    "salvamentos": 9,
-   "posts": 75
+   "posts": 76
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12442,
+   "visualizacoes": 12476,
    "curtidas": 274,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 7,
+   "salvamentos": 5,
    "posts": 78
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 65,
-   "visualizacoes": 19933,
+   "visualizacoes": 19950,
    "curtidas": 424,
    "comentarios": 7,
    "compartilhamentos": 20,
@@ -39,7 +39,7 @@
   {
    "post": "V25",
    "titulo": "Ninguém sai da Ferrari chorando",
-   "ig_views": 2225,
+   "ig_views": 2226,
    "tt_views": 461,
    "yt_views": 1045
   },
@@ -67,8 +67,8 @@
   {
    "post": "V26",
    "titulo": "Palestrante de 250 mil a hora",
-   "ig_views": 317,
-   "tt_views": 133,
+   "ig_views": 318,
+   "tt_views": 134,
    "yt_views": 841
   },
   {
@@ -165,8 +165,8 @@
   {
    "post": "V27",
    "titulo": "Perfeccionistas de plantão",
-   "ig_views": 102,
-   "tt_views": 144,
+   "ig_views": 116,
+   "tt_views": 146,
    "yt_views": 292
   },
   {
@@ -207,7 +207,7 @@
   {
    "post": "V20",
    "titulo": "Linguagem técnica não conecta",
-   "ig_views": 116,
+   "ig_views": 117,
    "tt_views": 271,
    "yt_views": 88
   },
@@ -268,6 +268,13 @@
    "yt_views": 212
   },
   {
+   "post": "V28",
+   "titulo": "A beleza vem do palco",
+   "ig_views": 130,
+   "tt_views": 105,
+   "yt_views": 172
+  },
+  {
    "post": "D23",
    "titulo": "Não tem desculpa para quem quer",
    "ig_views": 56,
@@ -315,13 +322,6 @@
    "ig_views": 134,
    "tt_views": 131,
    "yt_views": 110
-  },
-  {
-   "post": "V28",
-   "titulo": "A beleza vem do palco",
-   "ig_views": 89,
-   "tt_views": 103,
-   "yt_views": 172
   },
   {
    "post": "L07",
@@ -475,7 +475,7 @@
    "titulo": "Uma palestra de 5 mil virou 300 mil",
    "ig_views": 43,
    "tt_views": 122,
-   "yt_views": 63
+   "yt_views": 64
   },
   {
    "post": "C01",
@@ -508,7 +508,7 @@
   {
    "post": "D02",
    "titulo": "Da última fila ao palco: placa de R$ 1 milhão",
-   "ig_views": 20,
+   "ig_views": 21,
    "tt_views": 108,
    "yt_views": 48
   },
@@ -518,6 +518,13 @@
    "ig_views": 20,
    "tt_views": 119,
    "yt_views": 27
+  },
+  {
+   "post": "V45",
+   "titulo": "Só 97? A nota que me fez criar o método",
+   "ig_views": 78,
+   "tt_views": 68,
+   "yt_views": 17
   },
   {
    "post": "D19",
@@ -623,13 +630,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 44
-  },
-  {
-   "post": "V45",
-   "titulo": "Só 97? A nota que me fez criar o método",
-   "ig_views": 0,
-   "tt_views": 39,
-   "yt_views": 1
   }
  ],
  "feed": [
@@ -639,7 +639,7 @@
    "texto": "Só 97? A nota que me fez criar o método ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724375509928398081",
    "capa": "thumbs/V45.jpg",
-   "views": 39,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -651,11 +651,23 @@
    "texto": "Só 97? A nota que me fez criar o método | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/37AKOFhMIpc",
    "capa": "thumbs/V45.jpg",
-   "views": 1,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-28 12:21",
+   "texto": "Só 97? A nota que me fez criar o método",
+   "link": "https://www.instagram.com/reel/Dhfz6ryp_uP/",
+   "capa": "thumbs/V45.jpg",
+   "views": 78,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -675,7 +687,7 @@
    "texto": "A beleza vem do palco",
    "link": "https://www.instagram.com/reel/DhfKdw7zQbn/",
    "capa": "thumbs/V28.jpg",
-   "views": 89,
+   "views": 130,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -687,7 +699,7 @@
    "texto": "A beleza vem do palco ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
    "capa": "thumbs/V28.jpg",
-   "views": 103,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -699,7 +711,7 @@
    "texto": "Perfeccionistas de plantão",
    "link": "https://www.instagram.com/reel/Dhd4Gsthb6N/",
    "capa": "thumbs/V27.jpg",
-   "views": 102,
+   "views": 116,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 1,
@@ -723,7 +735,7 @@
    "texto": "Perfeccionistas de plantão ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
    "capa": "thumbs/V27.jpg",
-   "views": 144,
+   "views": 146,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -759,7 +771,7 @@
    "texto": "Da última fila ao palco: placa de R$ 1 milhão 🏆 O depoimento de Shirley Dantas, de Aracaju (SE).",
    "link": "https://www.instagram.com/reel/DhdOsgohU8P/",
    "capa": "thumbs/D02.jpg",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -783,7 +795,7 @@
    "texto": "Palestrante de 250 mil a hora",
    "link": "https://www.instagram.com/reel/DhclkVrMrE_/",
    "capa": "thumbs/V26.jpg",
-   "views": 317,
+   "views": 318,
    "curtidas": 11,
    "comentarios": 0,
    "compart": 0,
@@ -795,7 +807,7 @@
    "texto": "Palestrante de 250 mil a hora ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723906562296696084",
    "capa": "thumbs/V26.jpg",
-   "views": 133,
+   "views": 134,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -819,7 +831,7 @@
    "texto": "Ninguém sai da Ferrari chorando",
    "link": "https://www.instagram.com/reel/DhbTQTeTvgV/",
    "capa": "thumbs/V25.jpg",
-   "views": 2225,
+   "views": 2226,
    "curtidas": 45,
    "comentarios": 1,
    "compart": 4,
@@ -843,7 +855,7 @@
    "texto": "Uma palestra de 5 mil virou 300 mil | Depoimento | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/v41haKXoiLo",
    "capa": "thumbs/D30.jpg",
-   "views": 63,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -999,7 +1011,7 @@
    "texto": "Linguagem técnica não conecta",
    "link": "https://www.instagram.com/reel/DhXcA1yBsF0/",
    "capa": "thumbs/V20.jpg",
-   "views": 116,
+   "views": 117,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1183,7 +1195,7 @@
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 2
+   "salvos": 0
   },
   {
    "rede": "Instagram",
@@ -3956,11 +3968,11 @@
  ],
  "totais": {
   "seguidores": 132,
-  "visualizacoes": 39894,
-  "interacoes": 954,
+  "visualizacoes": 40082,
+  "interacoes": 953,
   "compartilhamentos": 30,
-  "salvamentos": 16,
-  "posts": 238
+  "salvamentos": 14,
+  "posts": 239
  },
  "canal2": {
   "canais": [
@@ -3993,8 +4005,8 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 10,
-    "visualizacoes": 1373,
-    "curtidas": 34,
+    "visualizacoes": 1402,
+    "curtidas": 35,
     "comentarios": 1,
     "compartilhamentos": 2,
     "salvamentos": null,
@@ -4009,8 +4021,8 @@
     "texto": "Você não fez o básico: 15 mil por hora de palestra | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/kYu3RoAOFJQ",
     "capa": "thumbs/C45.jpg",
-    "views": 154,
-    "curtidas": 3,
+    "views": 182,
+    "curtidas": 4,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -4347,7 +4359,7 @@
     "texto": "A fama vem depois, não antes | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/cTkIGdmxn5U",
     "capa": "thumbs/C15.jpg",
-    "views": 5,
+    "views": 6,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4554,7 +4566,7 @@
   ],
   "totais": {
    "seguidores": 15,
-   "visualizacoes": 1843,
+   "visualizacoes": 1872,
    "posts": 37
   }
  },
@@ -4575,8 +4587,8 @@
      },
      "c2": {
       "quando": "2026-12-28 09:29",
-      "views": 154,
-      "curtidas": 3,
+      "views": 182,
+      "curtidas": 4,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -5095,7 +5107,7 @@
      },
      "c2": {
       "quando": "2026-12-19 18:30",
-      "views": 5,
+      "views": 6,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -5328,13 +5340,13 @@
    "V21",
    "C38",
    "C52",
-   "C30",
    "V22",
+   "C30",
+   "C28",
    "V09",
    "V14",
-   "C28",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V04",
    "V15",
@@ -5349,13 +5361,13 @@
    "V12"
   ],
   "longo": "L05",
-  "calculado": "2026-12-28 14:21",
+  "calculado": "2026-12-28 15:29",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
     "nota": 13.78,
-    "views": 3730,
+    "views": 3731,
     "semana": "2026-S52"
    },
    {
@@ -5368,8 +5380,8 @@
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.05,
-    "views": 904,
+    "nota": 4.04,
+    "views": 903,
     "semana": "2026-S51"
    },
    {
@@ -5390,22 +5402,36 @@
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
     "nota": 3.47,
-    "views": 1486,
+    "views": 1487,
     "semana": "2026-S49"
    },
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.2,
-    "views": 1222,
+    "nota": 3.33,
+    "views": 1291,
     "semana": "2026-S52"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.18,
-    "views": 1559,
+    "nota": 3.17,
+    "views": 1560,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.97,
+    "views": 489,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V19",
+    "titulo": "Eu não vou deixar de ser eu",
+    "nota": 2.93,
+    "views": 1347,
+    "semana": "2026-S52"
    },
    {
     "corte": "V01",
@@ -5415,45 +5441,31 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V19",
-    "titulo": "Eu não vou deixar de ser eu",
-    "nota": 2.93,
-    "views": 1345,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.89,
-    "views": 485,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.29,
-    "views": 726,
+    "nota": 2.28,
+    "views": 727,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.24,
-    "views": 1281,
+    "views": 1282,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.17,
-    "views": 883,
+    "views": 884,
     "semana": "2026-S49"
    },
    {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.16,
-    "views": 725,
+    "views": 726,
     "semana": "2026-S50"
    },
    {
@@ -5474,35 +5486,35 @@
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
-    "views": 440,
+    "views": 441,
     "semana": "2026-S50"
    },
    {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
-    "views": 744,
+    "views": 745,
     "semana": "2026-S49"
    },
    {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
     "nota": 1.91,
-    "views": 706,
+    "views": 707,
     "semana": "2026-S50"
    },
    {
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.88,
-    "views": 626,
+    "views": 627,
     "semana": "2026-S50"
    },
    {
     "corte": "V17",
     "titulo": "Perfeição não existe",
     "nota": 1.78,
-    "views": 601,
+    "views": 602,
     "semana": "2026-S52"
    },
    {
@@ -5522,16 +5534,16 @@
    {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.56,
-    "views": 503,
+    "nota": 1.55,
+    "views": 502,
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.52,
-    "views": 459,
-    "semana": "2026-S50"
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 1.54,
+    "views": 364,
+    "semana": "2026-S53"
    },
    {
     "corte": "C08",
@@ -5541,6 +5553,13 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.51,
+    "views": 460,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.47,
@@ -5548,18 +5567,25 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 445,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.46,
     "views": 571,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.42,
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "V09",
@@ -5576,31 +5602,24 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.4,
-    "views": 340,
-    "semana": "2026-S51"
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 384,
+    "semana": "2026-S50"
    },
    {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.34,
-    "views": 449,
-    "semana": "2026-S50"
-   },
-   {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.34,
-    "views": 381,
+    "views": 450,
     "semana": "2026-S50"
    },
    {
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
-    "nota": 1.33,
-    "views": 396,
+    "nota": 1.32,
+    "views": 397,
     "semana": "2026-S50"
    },
    {
@@ -5621,14 +5640,7 @@
     "corte": "V20",
     "titulo": "Linguagem técnica não conecta",
     "nota": 1.28,
-    "views": 474,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.26,
-    "views": 350,
+    "views": 475,
     "semana": "2026-S52"
    }
   ]
