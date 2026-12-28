@@ -1,1422 +1,1441 @@
 {
- "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música. YouTube COM trilha autorizado pelo Eudes em 05/12 15:22 (enquanto não houver versão sem música). ROTINA (10/12): tarefa agendada 'Postar cortes Thati' roda às 06:00, 12:00 e 18:00 e posta o próximo da fila; o arquivo leve precisa estar em cortes-thati/videos/web/ (deixar sempre 3 dias de folga hospedados). TikTok: Windsor recusa URL do github.io; usar Supermetrics TIKBA enquanto houver acesso, senão registrar em sem_tiktok.",
- "ja_postados_antes": [
-  "C02",
-  "C04",
-  "C06",
-  "C07",
-  "C08"
- ],
- "agendados": [
-  {
-   "id": "C34",
-   "quando": "2026-12-02T06:00"
-  },
-  {
-   "id": "C35",
-   "quando": "2026-12-02T12:00"
-  },
-  {
-   "id": "C33",
-   "quando": "2026-12-02T18:00"
-  },
-  {
-   "id": "C03",
-   "quando": "2026-12-03T06:00"
-  },
-  {
-   "id": "C01",
-   "quando": "2026-12-03T18:00"
-  },
-  {
-   "id": "C10",
-   "quando": "2026-12-04T06:00"
-  },
-  {
-   "id": "C11",
-   "quando": "2026-12-04T12:00"
-  },
-  {
-   "id": "C09",
-   "quando": "2026-12-04T18:00"
-  },
-  {
-   "id": "C12",
-   "quando": "2026-12-05T18:00"
-  },
-  {
-   "id": "D03",
-   "quando": "2026-12-05T12:00"
-  },
-  {
-   "id": "C13",
-   "quando": "2026-12-06T06:00"
-  },
-  {
-   "id": "D07",
-   "quando": "2026-12-06T12:00"
-  },
-  {
-   "id": "C14",
-   "quando": "2026-12-06T18:00"
-  },
-  {
-   "id": "C15",
-   "quando": "2026-12-07T06:00"
-  },
-  {
-   "id": "D08",
-   "quando": "2026-12-07T12:00"
-  },
-  {
-   "id": "C16",
-   "quando": "2026-12-07T18:00"
-  },
-  {
-   "id": "C17",
-   "quando": "2026-12-05T15:25",
-   "nota": "repõe o 06:00 que falhou"
-  },
-  {
-   "id": "C18",
-   "quando": "2026-12-10T10:45",
-   "nota": "repõe o 06:00 de 10/12"
-  },
-  {
-   "id": "D11",
-   "quando": "2026-12-10T12:00"
-  },
-  {
-   "id": "C19",
-   "quando": "2026-12-10T18:00"
-  },
-  {
-   "id": "C20",
-   "quando": "2026-12-11T06:00",
-   "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
-  },
-  {
-   "id": "D12",
-   "quando": "2026-12-11T12:00",
-   "ig": "https://www.instagram.com/reel/Dg0AaV6Nm_6/"
-  },
-  {
-   "id": "C21",
-   "quando": "2026-12-11T18:00",
-   "ig": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
-   "yt": "https://www.youtube.com/watch?v=bBdvErry2_A"
-  },
-  {
-   "id": "C26",
-   "quando": "2026-12-12T06:00",
-   "ig": "https://www.instagram.com/reel/Dg18HnuTH_b/",
-   "yt": "https://www.youtube.com/watch?v=vRq1JJ-DB_s"
-  },
-  {
-   "id": "C38",
-   "quando": "2026-12-12T12:00",
-   "ig": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
-   "yt": "https://www.youtube.com/watch?v=mP7XJHFVFIc",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718432675731655943"
-  },
-  {
-   "id": "C44",
-   "quando": "2026-12-12T18:00",
-   "ig": "https://www.instagram.com/reel/Dg3Oulssqbf/",
-   "yt": "https://www.youtube.com/watch?v=lHAiUKHGU14",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718525387986210068"
-  },
-  {
-   "id": "C50",
-   "quando": "2026-12-13T06:00",
-   "ig": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
-   "yt": "https://www.youtube.com/watch?v=_Li4JOEDfTE",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718711142020926741"
-  },
-  {
-   "id": "C30",
-   "quando": "2026-12-13T12:00",
-   "ig": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
-   "yt": "https://www.youtube.com/watch?v=4tSOav35iRI",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718804306161421576"
-  },
-  {
-   "id": "C37",
-   "quando": "2026-12-13T18:00",
-   "ig": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
-   "yt": "https://www.youtube.com/watch?v=UZM5UJQ8w1A",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718896699145538837"
-  },
-  {
-   "id": "C42",
-   "quando": "2026-12-14T06:00",
-   "ig": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
-   "yt": "https://www.youtube.com/watch?v=cDKD5ANkTwo",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719082370946714901"
-  },
-  {
-   "id": "C47",
-   "quando": "2026-12-14T12:00",
-   "ig": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
-   "yt": "https://www.youtube.com/watch?v=xvMNQ5w2m_Y",
-   "tt_buffer": "6b1d3c9abc9ba00e32651318"
-  },
-  {
-   "id": "C28",
-   "quando": "2026-12-14T18:00",
-   "ig": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
-   "yt": "https://www.youtube.com/watch?v=mJSqck-PseI",
-   "tt_buffer": "6b1d3c9a669944ad5fd14bcb"
-  },
-  {
-   "id": "C31",
-   "quando": "2026-12-15T06:00",
-   "ig": "https://www.instagram.com/reel/Dg9qoEKNz__/",
-   "yt": "https://www.youtube.com/watch?v=ep1NnanOyAU",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719453700627909908"
-  },
-  {
-   "id": "C43",
-   "quando": "2026-12-15T12:00",
-   "ig": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
-   "yt": "https://www.youtube.com/watch?v=2ySzrTdHr5Y",
-   "tt_buffer": "6b1d3c9ce4127730e15ce153"
-  },
-  {
-   "id": "C45",
-   "quando": "2026-12-15T18:00",
-   "ig": "https://www.instagram.com/reel/Dg-9AHetqvI/",
-   "yt": "https://www.youtube.com/watch?v=Slx8I00YzS4",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
-   "tt_buffer": "6b1ddb02576400542845b621"
-  },
-  {
-   "id": "C48",
-   "quando": "2026-12-16T06:00",
-   "ig": "https://www.instagram.com/reel/DhAPgXsxt5l/",
-   "yt": "https://www.youtube.com/watch?v=qTX5MTm9IiY",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
-   "tt_buffer": "6b1f2d464e5641fbccf09ca3"
-  },
-  {
-   "id": "C52",
-   "quando": "2026-12-16T12:00",
-   "ig": "https://www.instagram.com/reel/DhA44ODPojj/",
-   "yt": "https://www.youtube.com/watch?v=zfRL0yqhAM4",
-   "tt_buffer": "6b1f2d47bee0e9daae0e1144"
-  },
-  {
-   "id": "C55",
-   "quando": "2026-12-16T18:00",
-   "ig": "https://www.instagram.com/reel/DhBh52bK_Fn/",
-   "yt": "https://www.youtube.com/watch?v=1jg0Sqe1Jcg",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
-   "tt_buffer": "6b1f2d47bee0e9daae0e1146",
-   "capa": true
-  },
-  {
-   "id": "C51",
-   "quando": "2026-12-17T06:00",
-   "ig": "https://www.instagram.com/reel/DhC0TiKxhVp/",
-   "yt": "https://www.youtube.com/watch?v=kN-j6W6W9zg",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
-   "tt_buffer": "6b207dfede170f7913b961fe",
-   "capa": true
-  },
-  {
-   "id": "C53",
-   "quando": "2026-12-17T12:00",
-   "ig": "https://www.instagram.com/reel/DhDdgAhNoRp/",
-   "yt": "https://www.youtube.com/watch?v=HqdG6TUHDXY",
-   "tt_buffer": "6b207dfef00666398b94eb45",
-   "capa": true
-  },
-  {
-   "id": "C60",
-   "quando": "2026-12-17T18:00",
-   "ig": "https://www.instagram.com/reel/DhEHd43ReoH/",
-   "yt": "https://www.youtube.com/watch?v=GcTy9iypM3Y",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
-   "tt_buffer": "6b207dfff00666398b94eb46",
-   "capa": true
-  },
-  {
-   "id": "V01",
-   "quando": "2026-12-18T06:00",
-   "ig": "https://www.instagram.com/reel/DhFY_dJp0Yq/",
-   "yt": "https://www.youtube.com/watch?v=27de_9N1Lbo",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
-   "tt_buffer": "6b21cf7271a67a0ed8d6edbd",
-   "capa": true
-  },
-  {
-   "id": "D01",
-   "quando": "2026-12-18T12:00",
-   "ig": "https://www.instagram.com/reel/DhGCOjyBD4F/",
-   "yt": "https://www.youtube.com/watch?v=Bj_DdhJH3lE",
-   "tt_buffer": "6b21cf72cb7ccd93779f7fda",
-   "capa": true
-  },
-  {
-   "id": "V02",
-   "quando": "2026-12-18T18:00",
-   "ig": "https://www.instagram.com/reel/DhGra3TsfDt/",
-   "yt": "https://www.youtube.com/watch?v=Lq6NoXcuxt0",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
-   "tt_buffer": "6b21cf7371a67a0ed8d6edc0",
-   "capa": true
-  },
-  {
-   "id": "V03",
-   "quando": "2026-12-19T06:00",
-   "ig": "https://www.instagram.com/reel/DhH-2U9OzOW/",
-   "yt": "https://www.youtube.com/watch?v=-XJhvJcLbrk",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
-   "tt_buffer": "6b23210755ab2eb5f02a7543",
-   "capa": true
-  },
-  {
-   "id": "D15",
-   "quando": "2026-12-19T12:00",
-   "ig": "https://www.instagram.com/reel/DhIoKhThHG4/",
-   "yt": "https://www.youtube.com/watch?v=DCHsDZ74m2o",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
-   "tt_buffer": "6b23210855ab2eb5f02a7544",
-   "capa": true
-  },
-  {
-   "id": "V04",
-   "quando": "2026-12-19T18:00",
-   "ig": "https://www.instagram.com/reel/DhJRS7Bhzuu/",
-   "ig_media_id": "18442193659145158",
-   "yt": "https://www.youtube.com/watch?v=vbiEgbecA_M",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
-   "tt_buffer": "6b2321089d055cc19dabe05f",
-   "capa": true
-  },
-  {
-   "id": "V05",
-   "quando": "2026-12-20T06:00",
-   "ig": "https://www.instagram.com/reel/DhKin20Nqmk/",
-   "yt": "https://www.youtube.com/watch?v=BqWpbooV7pg",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
-   "tt_buffer": "6b2472704487d8c9690a47fd",
-   "capa": true
-  },
-  {
-   "id": "D17",
-   "quando": "2026-12-20T12:00",
-   "ig": "https://www.instagram.com/reel/DhLLyZPqf9X/",
-   "ig_media_id": "18122719720795314",
-   "yt": "https://www.youtube.com/watch?v=1wufOybz_R8",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
-   "tt_buffer": "6b2472719ad967ec1ed9d374",
-   "capa": true
-  },
-  {
-   "id": "V07",
-   "quando": "2026-12-20T18:00",
-   "ig": "https://www.instagram.com/reel/DhL1A1SAu0n/",
-   "ig_media_id": "18149608171609402",
-   "yt": "https://www.youtube.com/watch?v=VO-mN2j-IXE",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
-   "tt_buffer": "6b247271c0c7ba1de1622283",
-   "capa": true
-  },
-  {
-   "id": "V09",
-   "quando": "2026-12-21T06:00",
-   "ig": "https://www.instagram.com/reel/DhNHh8HMe1-/",
-   "ig_media_id": "18128897326932182",
-   "yt": "https://www.youtube.com/watch?v=-31PlRJPOjU",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
-   "tt_buffer": "6b25c3ed0f5247b3d59c1590",
-   "capa": true
-  },
-  {
-   "id": "D19",
-   "quando": "2026-12-21T12:00",
-   "ig": "https://www.instagram.com/reel/DhNwuSozufR/",
-   "ig_media_id": "18025124531967623",
-   "yt": "https://www.youtube.com/watch?v=7oboIwCan9c",
-   "tt_buffer": "6b25c3ed0f5247b3d59c1591",
-   "capa": true
-  },
-  {
-   "id": "V10",
-   "quando": "2026-12-21T18:00",
-   "ig": "https://www.instagram.com/reel/DhOZ6ztvH3L/",
-   "ig_media_id": "18242512978318723",
-   "yt": "https://www.youtube.com/watch?v=A4zkLtZmtHo",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
-   "tt_buffer": "6b25c3ee2b6ec5ec49479cca",
-   "capa": true
-  },
-  {
-   "id": "V12",
-   "quando": "2026-12-22T06:00",
-   "ig": "https://www.instagram.com/reel/DhPsMbzz6LK/",
-   "ig_media_id": "17964334980016625",
-   "yt": "https://www.youtube.com/watch?v=PEKgJOHlmrI",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
-   "tt_buffer": "6b27156ccdca2b4c2a478769",
-   "capa": true
-  },
-  {
-   "id": "D21",
-   "quando": "2026-12-22T12:00",
-   "ig": "https://www.instagram.com/reel/DhQVYv5BeyS/",
-   "ig_media_id": "18384606430244250",
-   "yt": "https://www.youtube.com/watch?v=12vygO5ew94",
-   "tt_buffer": "6b27156dcdca2b4c2a4789d1",
-   "capa": true
-  },
-  {
-   "id": "V14",
-   "quando": "2026-12-22T18:00",
-   "ig": "https://www.instagram.com/reel/DhRAhaNR31c/",
-   "ig_media_id": "17982155727190775",
-   "yt": "https://www.youtube.com/watch?v=fRg0gPTp-zg",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
-   "tt_buffer": "6b27156d544619e160cc6564",
-   "capa": true
-  },
-  {
-   "id": "V15",
-   "quando": "2026-12-23T06:00",
-   "ig": "https://www.instagram.com/reel/DhSS3pNIk0o/",
-   "ig_media_id": "18122751512044246",
-   "yt": "https://www.youtube.com/watch?v=inKFh7yQeq8",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
-   "tt_buffer": "6b2866ebe5e3a1422b35a16e",
-   "capa": true
-  },
-  {
-   "id": "D22",
-   "quando": "2026-12-23T12:00",
-   "ig": "https://www.instagram.com/reel/DhS6K9LBNCw/",
-   "ig_media_id": "17921943882520688",
-   "yt": "https://www.youtube.com/watch?v=VIez0PkStq8",
-   "tt_buffer": "6b2866ec544619e16047720d",
-   "capa": true
-  },
-  {
-   "id": "V17",
-   "quando": "2026-12-23T18:00",
-   "ig": "https://www.instagram.com/reel/DhTjhqXgyUj/",
-   "ig_media_id": "18128171302978790",
-   "yt": "https://www.youtube.com/watch?v=I8WXXZsCBC4",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
-   "tt_buffer": "6b2866ec69ca630ae25bc10b",
-   "capa": true
-  },
-  {
-   "id": "V18",
-   "quando": "2026-12-24T06:00",
-   "ig": "https://www.instagram.com/reel/DhU12IJt1ZS/",
-   "ig_media_id": "17954307966361613",
-   "yt": "https://www.youtube.com/watch?v=gQL7h9Dd1r4",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722793461803470081",
-   "tt_buffer": "6b29bb72b3b57be55d035189",
-   "capa": true
-  },
-  {
-   "id": "D23",
-   "quando": "2026-12-24T12:00",
-   "ig": "https://www.instagram.com/reel/DhVfUvQq9BG/",
-   "ig_media_id": "18344619028272187",
-   "yt": "https://www.youtube.com/watch?v=viIHuCc99W0",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722886984523435272",
-   "tt_buffer": "6b29bb72b3fbd43a639ace5c",
-   "capa": true
-  },
-  {
-   "id": "V19",
-   "quando": "2026-12-24T18:00",
-   "ig": "https://www.instagram.com/reel/DhWKO7nIn0z/",
-   "ig_media_id": "17997447396091376",
-   "yt": "https://www.youtube.com/watch?v=kjzpCwyAFEU",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722979061940751636",
-   "tt_buffer": "6b29bb73b3fbd43a639ace90",
-   "capa": true
-  },
-  {
-   "id": "V20",
-   "quando": "2026-12-25T06:00",
-   "ig": "https://www.instagram.com/reel/DhXcA1yBsF0/",
-   "ig_media_id": "18404655070205312",
-   "yt": "https://www.youtube.com/watch?v=Fu2uq2ORY3M",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
-   "tt_buffer": "6b2b0c9fa30292cd8330d65d",
-   "capa": true
-  },
-  {
-   "id": "D25",
-   "quando": "2026-12-25T12:00",
-   "ig": "https://www.instagram.com/reel/DhYFU9UBq9E/",
-   "ig_media_id": "17920691121473191",
-   "yt": "https://www.youtube.com/watch?v=8G06WUww8LQ",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
-   "tt_buffer": "6b2b0ca026d3a0dbe54c7096",
-   "capa": true
-  },
-  {
-   "id": "V21",
-   "quando": "2026-12-25T18:00",
-   "ig": "https://www.instagram.com/reel/DhYuYg2BYDq/",
-   "ig_media_id": "18118452827146844",
-   "yt": "https://www.youtube.com/watch?v=DpRbSG2n9KE",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
-   "tt_buffer": "6b2b0ca0a30292cd8330d65f",
-   "capa": true
-  },
-  {
-   "id": "V22",
-   "quando": "2026-12-26T06:00",
-   "ig": "https://www.instagram.com/reel/DhaA5Q_BDV5/",
-   "ig_media_id": "18379519000213192",
-   "yt": "https://www.youtube.com/watch?v=a97rr9Knkyk",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723535419216022792",
-   "tt_buffer": "6b2c5b88fd474052d28d3693",
-   "capa": true
-  },
-  {
-   "id": "D30",
-   "quando": "2026-12-26T12:00",
-   "ig": "https://www.instagram.com/reel/DhaqBN7sPqI/",
-   "ig_media_id": "18113529809340113",
-   "yt": "https://www.youtube.com/watch?v=v41haKXoiLo",
-   "tt": "https://www.tiktok.com/@cortes.thatideandhela/video/7723628850923457800",
-   "tt_buffer": "6b2c5b892880381f191f8ad6",
-   "capa": true
-  },
-  {
-   "id": "V25",
-   "quando": "2026-12-26T18:00",
-   "ig": "https://www.instagram.com/reel/DhbTQTeTvgV/",
-   "ig_media_id": "18026656190729134",
-   "yt": "https://www.youtube.com/watch?v=uvs5uu_5_ls",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723721012889603380",
-   "tt_buffer": "6b2c5b89a67e7d5caa5a1ae5",
-   "capa": true
-  },
-  {
-   "id": "V26",
-   "quando": "2026-12-27T06:00",
-   "ig": "https://www.instagram.com/reel/DhclkVrMrE_/",
-   "ig_media_id": "18126235783756680",
-   "yt": "https://www.youtube.com/watch?v=Qfj03fojwqc",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723906562296696084",
-   "tt_buffer": "6b2db04489279a2ab67880a3",
-   "capa": true
-  },
-  {
-   "id": "D02",
-   "quando": "2026-12-27T12:00",
-   "ig": "https://www.instagram.com/reel/DhdOsgohU8P/",
-   "ig_media_id": "18159393259529523",
-   "yt": "https://www.youtube.com/watch?v=bA5lhOl4iic",
-   "tt_buffer": "6b312c42463a1e36786d593a",
-   "capa": false,
-   "obs": "D38 pulado (revisão automática: começo possivelmente cortado). D02 sem capa no Drive/repo: saiu sem capa nas 3 redes."
-  },
-  {
-   "id": "V27",
-   "quando": "2026-12-27T18:00",
-   "ig": "https://www.instagram.com/reel/Dhd4Gsthb6N/",
-   "ig_media_id": "18125407277320789",
-   "yt": "https://www.youtube.com/watch?v=Lzm3KwFS5iA",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
-   "tt_buffer": "6b2db0451190b2fe845f05ff",
-   "capa": true,
-   "obs": "Instagram falhou na 1ª tentativa (erro de processamento), saiu na 2ª."
-  },
-  {
-   "id": "V28",
-   "quando": "2026-12-28T06:00",
-   "ig": "https://www.instagram.com/reel/DhfKdw7zQbn/",
-   "ig_media_id": "18117613610176827",
-   "yt": "https://www.youtube.com/watch?v=mXE2ZntouDc",
-   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
-   "tt_buffer": "6b2f01246a8dfd2bf7fb7dbb",
-   "capa": true
-  }
- ],
- "proximos": [
-  "V29",
-  "V31",
-  "V36",
-  "V39",
-  "V43",
-  "V44",
-  "V45",
-  "V46",
-  "V47",
-  "V48",
-  "V49",
-  "V50",
-  "V51",
-  "V52",
-  "V53",
-  "V54",
-  "V55",
-  "V58",
-  "V60",
-  "V62",
-  "V34",
-  "V35",
-  "V63",
-  "V64",
-  "V65",
-  "V66",
-  "V67",
-  "V68",
-  "V69",
-  "V70",
-  "V71",
-  "V72",
-  "V75",
-  "V76",
-  "V77",
-  "V78",
-  "V79",
-  "V83",
-  "V84",
-  "V40",
-  "V129",
-  "V134",
-  "V136",
-  "V138",
-  "V91",
-  "V137",
-  "V141",
-  "V142",
-  "V144",
-  "V146",
-  "V148",
-  "V149",
-  "V150",
-  "V151",
-  "V153",
-  "V155",
-  "V156",
-  "V157",
-  "V158",
-  "V159",
-  "V160",
-  "V161",
-  "V163",
-  "V164",
-  "V165",
-  "V166",
-  "V167",
-  "V168",
-  "V93",
-  "V95",
-  "V97",
-  "V96",
-  "V98",
-  "V99",
-  "V100",
-  "V102",
-  "V104",
-  "V107",
-  "V108",
-  "V109",
-  "V110",
-  "V111",
-  "V112",
-  "V113",
-  "V118",
-  "V119",
-  "V120",
-  "V128",
-  "V169",
-  "V170",
-  "V173",
-  "V174",
-  "V175",
-  "V176",
-  "V177",
-  "V180",
-  "V181",
-  "V182",
-  "V183",
-  "V132",
-  "V133",
-  "V178"
- ],
- "titulo_yt_especial": {
-  "C05": "O medo de falar em público tem outra causa | Tathi Deândhela #shorts"
- },
- "em_ajuste": {
-  "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00.",
-  "V184": "Eudes 20/12 (lista única): vc engoliu a palavra vc dele",
-  "V40": "Eudes 20/12 (lista única): A trilha parece está acelerada e não está bacana — já agendado (17/01 06:00), continua na fila (regra 19/12); se corrigir antes, sai corrigido"
- },
- "vagas": [
-  "2026-12-03T12:00"
- ],
- "depoimentos": [
-  "D38",
-  "D39",
-  "D41",
-  "D42",
-  "D43",
-  "D44",
-  "D46",
-  "D47",
-  "D48",
-  "D49",
-  "D50",
-  "D51",
-  "D52",
-  "D53",
-  "D54",
-  "D55",
-  "D56",
-  "D57",
-  "D58",
-  "D59",
-  "D60",
-  "D61",
-  "D62",
-  "D63",
-  "D64",
-  "D65",
-  "D66",
-  "D67",
-  "D68",
-  "D69"
- ],
- "depoimentos_ajuste": {
-  "D09": "Eudes 15/12 (lista única): esta aparecendo a voz da entrevistadora e nao foi revisado o audio deles",
-  "D10": "começar pelo gancho (corrigido 05/12, aguardando o Eudes)",
-  "D13": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
-  "D14": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo; o audio esta com problema revise",
-  "D05": "Eudes 15/12 (lista única): o audio com problema e com muito ruido de fundo",
-  "D06": "Eudes 15/12 (lista única): Pode excluir esse vídeo",
-  "D16": "Eudes 15/12 (lista única): a cor esta errada e o rosto esta estourado",
-  "D18": "Eudes 15/12 (lista única): o audio esta com problema revise",
-  "D20": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
-  "D24": "Eudes 15/12 (lista única): revise o audio se esta com problema ou se é porque o video esta em baixa qualidade",
-  "D26": "Eudes 15/12 (lista única): o audio esta com problema revise",
-  "D28": "Eudes 15/12 (lista única): precisa corrigir o audio",
-  "D29": "Eudes 15/12 (lista única): a fala esta picotada",
-  "D31": "Eudes 15/12 (lista única): esta aparecendo ela falando com a entrevistadora, revise o audio",
-  "D32": "Eudes 15/12 (lista única): o audio esta com problema revise",
-  "D36": "Eudes 15/12 (lista única): o audio esta com problema",
-  "D37": "Eudes 15/12 (lista única): A cor desse vídeo está errado"
- },
- "falhas": [
-  "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
-  "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45."
- ],
- "sem_youtube_ainda": [],
- "youtube_postado": {
-  "D03": "U_zT6LZsD1M",
-  "C17": "UJV0NPmx8qI",
-  "D07": "ZyYtjeXs87U (06/12 12h)",
-  "C14": "ojxZgTEBSRM (06/12 18h)",
-  "C13": {
-   "video": "dzrTHeEO6dw",
-   "quando": "2026-12-06T06:00-03:00",
-   "com_trilha": true
-  },
-  "C12": {
-   "video": "lT3bK3HRatw",
-   "quando": "2026-12-06T05:10-03:00 (publico, atrasado de 05/12 18h)",
-   "com_trilha": true
-  },
-  "C15": {
-   "video": "owCa4lk7dzU",
-   "quando": "2026-12-07T06:00-03:00",
-   "com_trilha": true
-  },
-  "D08": {
-   "video": "ZhunFkFZics",
-   "quando": "2026-12-07T12:00-03:00",
-   "com_trilha": true
-  },
-  "C16": {
-   "video": "_2Ff0iHy6Yk",
-   "quando": "2026-12-07T18:00-03:00",
-   "com_trilha": true
-  },
-  "C20": {
-   "video": "yO0cIPn79BI",
-   "quando": "2026-12-11T06:04-03:00",
-   "com_trilha": true
-  },
-  "D12": {
-   "video": "t2bp6sKB_Wg",
-   "quando": "2026-12-11T12:00-03:00",
-   "com_trilha": true
-  },
-  "C21": {
-   "video": "bBdvErry2_A",
-   "quando": "2026-12-11T18:04-03:00",
-   "com_trilha": true
-  },
-  "C26": {
-   "video": "vRq1JJ-DB_s",
-   "quando": "2026-12-12T06:05-03:00",
-   "com_trilha": false
-  },
-  "C38": {
-   "video": "mP7XJHFVFIc",
-   "quando": "2026-12-12T12:00-03:00",
-   "com_trilha": false
-  },
-  "C44": {
-   "video": "lHAiUKHGU14",
-   "quando": "2026-12-12T18:07-03:00",
-   "com_trilha": false
-  },
-  "C50": {
-   "video": "_Li4JOEDfTE",
-   "quando": "2026-12-13T06:00-03:00",
-   "com_trilha": false
-  },
-  "C30": {
-   "video": "4tSOav35iRI",
-   "quando": "2026-12-13T12:06-03:00",
-   "com_trilha": false
-  },
-  "C37": {
-   "video": "UZM5UJQ8w1A",
-   "quando": "2026-12-13T18:07-03:00",
-   "com_trilha": false
-  },
-  "C42": {
-   "video": "cDKD5ANkTwo",
-   "quando": "2026-12-14T06:06-03:00",
-   "com_trilha": false
-  },
-  "C47": {
-   "video": "xvMNQ5w2m_Y",
-   "quando": "2026-12-14T12:06-03:00",
-   "com_trilha": false
-  },
-  "C28": {
-   "video": "mJSqck-PseI",
-   "quando": "2026-12-14T18:06-03:00",
-   "com_trilha": false
-  },
-  "C31": {
-   "video": "ep1NnanOyAU",
-   "quando": "2026-12-15T06:06-03:00",
-   "com_trilha": false
-  },
-  "C43": {
-   "video": "2ySzrTdHr5Y",
-   "quando": "2026-12-15T12:05-03:00",
-   "com_trilha": false
-  },
-  "C45": {
-   "video": "Slx8I00YzS4",
-   "quando": "2026-12-15T18:05-03:00",
-   "com_trilha": false
-  },
-  "C48": {
-   "video": "qTX5MTm9IiY",
-   "quando": "2026-12-16T06:00-03:00",
-   "com_trilha": false
-  },
-  "C52": {
-   "video": "zfRL0yqhAM4",
-   "quando": "2026-12-16T12:07-03:00",
-   "com_trilha": false
-  },
-  "C55": {
-   "video": "1jg0Sqe1Jcg",
-   "quando": "2026-12-16T18:06-03:00",
-   "com_trilha": false
-  },
-  "C51": {
-   "video": "kN-j6W6W9zg",
-   "quando": "2026-12-17T06:10-03:00",
-   "com_trilha": false
-  },
-  "C53": {
-   "video": "HqdG6TUHDXY",
-   "quando": "2026-12-17T12:07-03:00",
-   "com_trilha": false
-  },
-  "C60": {
-   "video": "GcTy9iypM3Y",
-   "quando": "2026-12-17T18:15-03:00",
-   "com_trilha": false
-  },
-  "V01": {
-   "video": "27de_9N1Lbo",
-   "quando": "2026-12-18T06:05-03:00",
-   "com_trilha": true
-  },
-  "D01": {
-   "video": "Bj_DdhJH3lE",
-   "quando": "2026-12-18T12:06-03:00",
-   "com_trilha": true
-  },
-  "V02": {
-   "video": "Lq6NoXcuxt0",
-   "quando": "2026-12-18T18:06-03:00",
-   "com_trilha": true
-  },
-  "V03": {
-   "video": "-XJhvJcLbrk",
-   "quando": "2026-12-19T06:16-03:00",
-   "com_trilha": true
-  },
-  "D15": {
-   "video": "DCHsDZ74m2o",
-   "quando": "2026-12-19T12:00-03:00",
-   "capa": true
-  },
-  "V04": {
-   "video": "vbiEgbecA_M",
-   "quando": "2026-12-19T18:15-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V05": {
-   "video": "BqWpbooV7pg",
-   "quando": "2026-12-20T06:08-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "D17": {
-   "video": "1wufOybz_R8",
-   "quando": "2026-12-20T12:00-03:00",
-   "com_trilha": true
-  },
-  "V07": {
-   "video": "VO-mN2j-IXE",
-   "quando": "2026-12-20T18:05-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V09": {
-   "video": "-31PlRJPOjU",
-   "quando": "2026-12-21T06:08-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "D19": {
-   "video": "7oboIwCan9c",
-   "quando": "2026-12-21T12:07-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V10": {
-   "video": "A4zkLtZmtHo",
-   "quando": "2026-12-21T18:07-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V12": {
-   "video": "PEKgJOHlmrI",
-   "quando": "2026-12-22T06:07-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "D21": {
-   "video": "12vygO5ew94",
-   "quando": "2026-12-22T12:00-03:00",
-   "com_trilha": true
-  },
-  "V14": {
-   "video": "fRg0gPTp-zg",
-   "quando": "2026-12-22T18:24-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V15": {
-   "video": "inKFh7yQeq8",
-   "quando": "2026-12-23T06:22-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "D22": {
-   "video": "VIez0PkStq8",
-   "quando": "2026-12-23T12:05-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V17": {
-   "video": "I8WXXZsCBC4",
-   "quando": "2026-12-23T18:00-03:00",
-   "capa": true
-  },
-  "V18": {
-   "video": "gQL7h9Dd1r4",
-   "quando": "2026-12-24T06:00-03:00",
-   "capa": true
-  },
-  "D23": {
-   "video": "viIHuCc99W0",
-   "quando": "2026-12-24T12:07-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V19": {
-   "video": "kjzpCwyAFEU",
-   "quando": "2026-12-24T18:25-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V20": {
-   "video": "Fu2uq2ORY3M",
-   "quando": "2026-12-25T06:00-03:00"
-  },
-  "D25": {
-   "video": "8G06WUww8LQ",
-   "quando": "2026-12-25T12:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V21": "DpRbSG2n9KE",
-  "V22": {
-   "video": "a97rr9Knkyk",
-   "quando": "2026-12-26T06:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "D30": {
-   "video": "v41haKXoiLo",
-   "quando": "2026-12-26T12:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V25": {
-   "video": "uvs5uu_5_ls",
-   "quando": "2026-12-26T18:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V26": {
-   "video": "Qfj03fojwqc",
-   "quando": "2026-12-27T06:00-03:00",
-   "com_trilha": true
-  },
-  "D02": {
-   "video": "bA5lhOl4iic",
-   "quando": "2026-12-27T12:18-03:00",
-   "com_trilha": true,
-   "capa": false
-  },
-  "V27": {
-   "video": "Lzm3KwFS5iA",
-   "quando": "2026-12-27T18:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  },
-  "V28": {
-   "video": "mXE2ZntouDc",
-   "quando": "2026-12-28T06:20-03:00",
-   "com_trilha": true,
-   "capa": true
-  }
- },
- "sem_tiktok": [],
- "tiktok_buffer": [
-  {
-   "id": "C20",
-   "quando": "2026-12-11T06:00",
-   "buffer_post": "6b1ac53aa40cefe7b8d6a220"
-  },
-  {
-   "id": "D12",
-   "quando": "2026-12-11T12:00",
-   "buffer_post": "6b1ac53ab7365a90c6c132f6"
-  },
-  {
-   "id": "C21",
-   "quando": "2026-12-11T18:00",
-   "buffer_post": "6b1ac53ba001f2f92d7eaeb1"
-  },
-  {
-   "id": "C26",
-   "quando": "2026-12-12T06:00",
-   "buffer_post": "6b1d3a26669944ad5fd083d9",
-   "obs": "postado na hora às 09:12 a pedido do Eudes (não estava agendado no Buffer)"
-  },
-  {
-   "id": "C38",
-   "quando": "2026-12-12T12:00",
-   "buffer_post": "6b1d3c976424bceeb215f206"
-  },
-  {
-   "id": "C44",
-   "quando": "2026-12-12T18:00",
-   "buffer_post": "6b1d3c97e4127730e15ce13c"
-  },
-  {
-   "id": "C50",
-   "quando": "2026-12-13T06:00",
-   "buffer_post": "6b1d3c986424bceeb215f207"
-  },
-  {
-   "id": "C30",
-   "quando": "2026-12-13T12:00",
-   "buffer_post": "6b1d3c986424bceeb215f209"
-  },
-  {
-   "id": "C37",
-   "quando": "2026-12-13T18:00",
-   "buffer_post": "6b1d3c99e4127730e15ce14c"
-  },
-  {
-   "id": "C42",
-   "quando": "2026-12-14T06:00",
-   "buffer_post": "6b1d3c996424bceeb215f20b"
-  },
-  {
-   "id": "C47",
-   "quando": "2026-12-14T12:00",
-   "buffer_post": "6b1d3c9abc9ba00e32651318"
-  },
-  {
-   "id": "C28",
-   "quando": "2026-12-14T18:00",
-   "buffer_post": "6b1d3c9a669944ad5fd14bcb"
-  },
-  {
-   "id": "C31",
-   "quando": "2026-12-15T06:00",
-   "buffer_post": "6b1d3c9b6424bceeb215f223"
-  },
-  {
-   "id": "C43",
-   "quando": "2026-12-15T12:00",
-   "buffer_post": "6b1d3c9ce4127730e15ce153"
-  },
-  {
-   "id": "C19",
-   "quando": "2026-12-12T09:21",
-   "buffer_post": "6b1d3c546424bceeb215e3d9",
-   "obs": "atrasado: saiu no IG/YT em 10/12 18:00 e faltava no TikTok"
-  },
-  {
-   "id": "C45",
-   "quando": "2026-12-15T18:00",
-   "buffer_post": "6b1ddb02576400542845b621"
-  },
-  {
-   "id": "C48",
-   "quando": "2026-12-16T06:00",
-   "buffer_post": "6b1f2d464e5641fbccf09ca3"
-  },
-  {
-   "id": "C52",
-   "quando": "2026-12-16T12:00",
-   "buffer_post": "6b1f2d47bee0e9daae0e1144"
-  },
-  {
-   "id": "C55",
-   "quando": "2026-12-16T18:00",
-   "buffer_post": "6b1f2d47bee0e9daae0e1146"
-  },
-  {
-   "id": "C51",
-   "quando": "2026-12-17T06:00",
-   "buffer_post": "6b207dfede170f7913b961fe"
-  },
-  {
-   "id": "C53",
-   "quando": "2026-12-17T12:00",
-   "buffer_post": "6b207dfef00666398b94eb45"
-  },
-  {
-   "id": "C60",
-   "quando": "2026-12-17T18:00",
-   "buffer_post": "6b207dfff00666398b94eb46"
-  },
-  {
-   "id": "V01",
-   "quando": "2026-12-18T06:00",
-   "buffer_post": "6b21cf7271a67a0ed8d6edbd"
-  },
-  {
-   "id": "D01",
-   "quando": "2026-12-18T12:00",
-   "buffer_post": "6b21cf72cb7ccd93779f7fda"
-  },
-  {
-   "id": "V02",
-   "quando": "2026-12-18T18:00",
-   "buffer_post": "6b21cf7371a67a0ed8d6edc0"
-  },
-  {
-   "id": "V03",
-   "quando": "2026-12-19T06:00",
-   "buffer_post": "6b23210755ab2eb5f02a7543"
-  },
-  {
-   "id": "D15",
-   "quando": "2026-12-19T12:00",
-   "buffer_post": "6b23210855ab2eb5f02a7544"
-  },
-  {
-   "id": "V04",
-   "quando": "2026-12-19T18:00",
-   "buffer_post": "6b2321089d055cc19dabe05f"
-  },
-  {
-   "id": "V05",
-   "quando": "2026-12-20T06:00",
-   "buffer_post": "6b2472704487d8c9690a47fd"
-  },
-  {
-   "id": "D17",
-   "quando": "2026-12-20T12:00",
-   "buffer_post": "6b2472719ad967ec1ed9d374"
-  },
-  {
-   "id": "V07",
-   "quando": "2026-12-20T18:00",
-   "buffer_post": "6b247271c0c7ba1de1622283"
-  },
-  {
-   "id": "V09",
-   "quando": "2026-12-21T06:00",
-   "buffer_post": "6b25c3ed0f5247b3d59c1590"
-  },
-  {
-   "id": "D19",
-   "quando": "2026-12-21T12:00",
-   "buffer_post": "6b25c3ed0f5247b3d59c1591"
-  },
-  {
-   "id": "V10",
-   "quando": "2026-12-21T18:00",
-   "buffer_post": "6b25c3ee2b6ec5ec49479cca"
-  },
-  {
-   "id": "V12",
-   "quando": "2026-12-22T06:00",
-   "buffer_post": "6b27156ccdca2b4c2a478769"
-  },
-  {
-   "id": "D21",
-   "quando": "2026-12-22T12:00",
-   "buffer_post": "6b27156dcdca2b4c2a4789d1"
-  },
-  {
-   "id": "V14",
-   "quando": "2026-12-22T18:00",
-   "buffer_post": "6b27156d544619e160cc6564"
-  },
-  {
-   "id": "V15",
-   "quando": "2026-12-23T06:00",
-   "buffer_post": "6b2866ebe5e3a1422b35a16e"
-  },
-  {
-   "id": "D22",
-   "quando": "2026-12-23T12:00",
-   "buffer_post": "6b2866ec544619e16047720d"
-  },
-  {
-   "id": "V17",
-   "quando": "2026-12-23T18:00",
-   "buffer_post": "6b2866ec69ca630ae25bc10b"
-  },
-  {
-   "id": "V18",
-   "quando": "2026-12-24T06:00",
-   "buffer_post": "6b29bb72b3b57be55d035189"
-  },
-  {
-   "id": "D23",
-   "quando": "2026-12-24T12:00",
-   "buffer_post": "6b29bb72b3fbd43a639ace5c"
-  },
-  {
-   "id": "V19",
-   "quando": "2026-12-24T18:00",
-   "buffer_post": "6b29bb73b3fbd43a639ace90"
-  },
-  {
-   "id": "V20",
-   "quando": "2026-12-25T06:00",
-   "buffer_post": "6b2b0c9fa30292cd8330d65d"
-  },
-  {
-   "id": "D25",
-   "quando": "2026-12-25T12:00",
-   "buffer_post": "6b2b0ca026d3a0dbe54c7096"
-  },
-  {
-   "id": "V21",
-   "quando": "2026-12-25T18:00",
-   "buffer_post": "6b2b0ca0a30292cd8330d65f"
-  },
-  {
-   "id": "V22",
-   "quando": "2026-12-26T06:00",
-   "buffer_post": "6b2c5b88fd474052d28d3693"
-  },
-  {
-   "id": "D30",
-   "quando": "2026-12-26T12:00",
-   "buffer_post": "6b2c5b892880381f191f8ad6"
-  },
-  {
-   "id": "V25",
-   "quando": "2026-12-26T18:00",
-   "buffer_post": "6b2c5b89a67e7d5caa5a1ae5"
-  },
-  {
-   "id": "V26",
-   "quando": "2026-12-27T06:00",
-   "buffer_post": "6b2db04489279a2ab67880a3"
-  },
-  {
-   "id": "V27",
-   "quando": "2026-12-27T18:00",
-   "buffer_post": "6b2db0451190b2fe845f05ff"
-  },
-  {
-   "id": "V28",
-   "quando": "2026-12-28T06:00",
-   "buffer_post": "6b2f01246a8dfd2bf7fb7dbb"
-  },
-  {
-   "id": "V29",
-   "quando": "2026-12-28T18:00",
-   "buffer_post": "6b2f01246a8dfd2bf7fb7f86"
-  },
-  {
-   "id": "V31",
-   "quando": "2026-12-29T06:00",
-   "buffer_post": "6b3052f23c62c36970d90737"
-  },
-  {
-   "id": "V36",
-   "quando": "2026-12-29T18:00",
-   "buffer_post": "6b3052f2b240e18b872b02a7"
-  },
-  {
-   "id": "D02",
-   "quando": "2026-12-27T12:00",
-   "buffer_post": "6b312c42463a1e36786d593a"
-  },
-  {
-   "id": "V39",
-   "quando": "2026-12-30T06:00",
-   "buffer_post": "6b31a451463a1e36789ddaf6"
-  },
-  {
-   "id": "V43",
-   "quando": "2026-12-30T18:00",
-   "buffer_post": "6b31a451d04507edc8ac2295"
-  }
- ],
- "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
- "regra_12h_temporaria": "Até os depoimentos serem refeitos com o nome certo, às 12:00 posta o próximo de \"proximos\" (corte), não depoimento.",
- "aguardando_aprovacao": [],
- "regra_aprovacao": "Desde 11/12: só entra em proximos/depoimentos o que o Eudes aprovar na página de aprovação (artifact ffba80bc-60bb-4f33-a9b1-a9b404215eb8, coleção videos). A tarefa \"Agendar aprovados Tathi\" move os aprovados para cá.",
- "removidos_da_fila": [
-  {
-   "id": "C22",
-   "quando": "2026-12-11T23:22",
-   "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
-  },
-  {
-   "id": "C23",
-   "quando": "2026-12-11T23:22",
-   "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
-  },
-  {
-   "id": "C24",
-   "quando": "2026-12-11T23:22",
-   "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
-  },
-  {
-   "id": "C25",
-   "quando": "2026-12-11T23:22",
-   "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
-  }
- ],
- "regra_padrao_v3": "Desde 11/12: cortes no padrão novo (pasta videos/v3, cópia em videos/web): legenda + lente leve + fala da Tathi no final, SEM trilha — não colocar crédito de música (Scott Buckley) na legenda desses posts.",
- "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora.",
- "regra_texto_igual": "Pedido do Eudes 12/12/2026: todo post sai IGUAL em todas as redes (mesmo vídeo e mesmo texto). Usar o campo 'texto' de fila-meta.json como legenda do Instagram, legenda do TikTok e descrição do YouTube; o título do YouTube é o campo 'yt'. Modelo do texto: frase de abertura do corte + '✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct.' + '#tathideandhela #palestrante #oratoria #cortes'. Aplicado em 12/12 aos posts C44, C50, C30, C37, C42, C47, C28, C31, C43 (TikTok já editado no Buffer). Cortes novos já entram assim.",
- "aprovados_sem_arquivo": {
-  "atualizado": "2026-12-23T14:50",
-  "cortes": [
-   "V34",
-   "V35",
-   "V129",
-   "V134",
-   "V136",
-   "V138",
-   "V91",
-   "V137",
-   "V141",
-   "V142",
-   "V144",
-   "V146",
-   "V148",
-   "V149",
-   "V150",
-   "V151",
-   "V153",
-   "V155",
-   "V156",
-   "V157",
-   "V158",
-   "V159",
-   "V160",
-   "V161",
-   "V163",
-   "V164",
-   "V165",
-   "V166",
-   "V167",
-   "V168",
-   "V93",
-   "V95",
-   "V97",
-   "V96",
-   "V98",
-   "V99",
-   "V100",
-   "V102",
-   "V104",
-   "V107",
-   "V108",
-   "V109",
-   "V110",
-   "V111",
-   "V112",
-   "V113",
-   "V118",
-   "V119",
-   "V120",
-   "V128",
-   "V169",
-   "V170",
-   "V173",
-   "V174",
-   "V175",
-   "V176",
-   "V177",
-   "V180",
-   "V181",
-   "V182",
-   "V183",
-   "V132",
-   "V133",
-   "V178"
+  "regra": "3 videos por dia nas 3 redes (Instagram, TikTok, YouTube), horarios 06:00, 12:00 e 18:00 (America/Sao_Paulo). Nunca repostar corte ja postado. Sempre o arquivo de D:\\SOCIAL MEDIA THATI\\cortes-v2\\Cxx.mp4 (trilha epica). Legenda com credito Scott Buckley. YouTube: SEM musica (pedido 02/12 23:33) - arquivo D:\\SOCIAL MEDIA THATI\\cortes-yt\\Cxx.mp4 (gerar com whisper\\yt_sem_musica.py); legenda do YT sem credito de musica. DEPOIMENTOS (pedido 04/12): todo dia o post das 12:00 é um depoimento aprovado (fila 'depoimentos'), 06:00 e 18:00 continuam cortes. Arquivo leve para postar: D:\\SOCIAL MEDIA THATI\\web\\Xxx.mp4 (subido em cortes-thati/videos/web/). YouTube dos vídeos novos: só quando o HD 07 (BCKSTG 11) estiver ligado, para tirar a música. YouTube COM trilha autorizado pelo Eudes em 05/12 15:22 (enquanto não houver versão sem música). ROTINA (10/12): tarefa agendada 'Postar cortes Thati' roda às 06:00, 12:00 e 18:00 e posta o próximo da fila; o arquivo leve precisa estar em cortes-thati/videos/web/ (deixar sempre 3 dias de folga hospedados). TikTok: Windsor recusa URL do github.io; usar Supermetrics TIKBA enquanto houver acesso, senão registrar em sem_tiktok.",
+  "ja_postados_antes": [
+    "C02",
+    "C04",
+    "C06",
+    "C07",
+    "C08"
   ],
-  "depoimentos": [],
-  "motivo": "Aprovados e já na fila; arquivo leve sendo hospedado aos poucos (I:\\SOCIAL MEDIA THATI\\web). Ordem da fila conta."
- },
- "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q.",
- "regra_capa": "Ordem do Eudes 16/12/2026: todo post sai com capa. Capa = cortes-thati/thumbs/<ID>.jpg (cópia das capas do Drive; quadro do vídeo em cortes-thati/capas-proximos.json e no capas-proximos.json do Drive). Instagram: cover_url = raw thumbs/<ID>.jpg. YouTube: depois do upload, youtube_update_video_thumbnail com a mesma imagem. TikTok (Buffer): assets [{video:{id, metadata:{thumbnailOffset: ms}}}]. Sem capa na lista: posta sem e avisa 'Falta capa: <ID>'.",
- "versao_nova_nao_hospedada": {
-  "V48": "Eudes aprovou 21/12 a versão refeita (sem o \"Boa,\" no começo), mas videos/web/V48.mp4 ainda é a versão antiga. Subir a nova antes de 02/01 06:00; continua na fila no mesmo horário.",
-  "V64": "Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário."
- }
+  "agendados": [
+    {
+      "id": "C34",
+      "quando": "2026-12-02T06:00"
+    },
+    {
+      "id": "C35",
+      "quando": "2026-12-02T12:00"
+    },
+    {
+      "id": "C33",
+      "quando": "2026-12-02T18:00"
+    },
+    {
+      "id": "C03",
+      "quando": "2026-12-03T06:00"
+    },
+    {
+      "id": "C01",
+      "quando": "2026-12-03T18:00"
+    },
+    {
+      "id": "C10",
+      "quando": "2026-12-04T06:00"
+    },
+    {
+      "id": "C11",
+      "quando": "2026-12-04T12:00"
+    },
+    {
+      "id": "C09",
+      "quando": "2026-12-04T18:00"
+    },
+    {
+      "id": "C12",
+      "quando": "2026-12-05T18:00"
+    },
+    {
+      "id": "D03",
+      "quando": "2026-12-05T12:00"
+    },
+    {
+      "id": "C13",
+      "quando": "2026-12-06T06:00"
+    },
+    {
+      "id": "D07",
+      "quando": "2026-12-06T12:00"
+    },
+    {
+      "id": "C14",
+      "quando": "2026-12-06T18:00"
+    },
+    {
+      "id": "C15",
+      "quando": "2026-12-07T06:00"
+    },
+    {
+      "id": "D08",
+      "quando": "2026-12-07T12:00"
+    },
+    {
+      "id": "C16",
+      "quando": "2026-12-07T18:00"
+    },
+    {
+      "id": "C17",
+      "quando": "2026-12-05T15:25",
+      "nota": "repõe o 06:00 que falhou"
+    },
+    {
+      "id": "C18",
+      "quando": "2026-12-10T10:45",
+      "nota": "repõe o 06:00 de 10/12"
+    },
+    {
+      "id": "D11",
+      "quando": "2026-12-10T12:00"
+    },
+    {
+      "id": "C19",
+      "quando": "2026-12-10T18:00"
+    },
+    {
+      "id": "C20",
+      "quando": "2026-12-11T06:00",
+      "ig": "https://www.instagram.com/reel/DgzXOe2zHoL/"
+    },
+    {
+      "id": "D12",
+      "quando": "2026-12-11T12:00",
+      "ig": "https://www.instagram.com/reel/Dg0AaV6Nm_6/"
+    },
+    {
+      "id": "C21",
+      "quando": "2026-12-11T18:00",
+      "ig": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
+      "yt": "https://www.youtube.com/watch?v=bBdvErry2_A"
+    },
+    {
+      "id": "C26",
+      "quando": "2026-12-12T06:00",
+      "ig": "https://www.instagram.com/reel/Dg18HnuTH_b/",
+      "yt": "https://www.youtube.com/watch?v=vRq1JJ-DB_s"
+    },
+    {
+      "id": "C38",
+      "quando": "2026-12-12T12:00",
+      "ig": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
+      "yt": "https://www.youtube.com/watch?v=mP7XJHFVFIc",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718432675731655943"
+    },
+    {
+      "id": "C44",
+      "quando": "2026-12-12T18:00",
+      "ig": "https://www.instagram.com/reel/Dg3Oulssqbf/",
+      "yt": "https://www.youtube.com/watch?v=lHAiUKHGU14",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718525387986210068"
+    },
+    {
+      "id": "C50",
+      "quando": "2026-12-13T06:00",
+      "ig": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
+      "yt": "https://www.youtube.com/watch?v=_Li4JOEDfTE",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718711142020926741"
+    },
+    {
+      "id": "C30",
+      "quando": "2026-12-13T12:00",
+      "ig": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
+      "yt": "https://www.youtube.com/watch?v=4tSOav35iRI",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718804306161421576"
+    },
+    {
+      "id": "C37",
+      "quando": "2026-12-13T18:00",
+      "ig": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
+      "yt": "https://www.youtube.com/watch?v=UZM5UJQ8w1A",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7718896699145538837"
+    },
+    {
+      "id": "C42",
+      "quando": "2026-12-14T06:00",
+      "ig": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
+      "yt": "https://www.youtube.com/watch?v=cDKD5ANkTwo",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719082370946714901"
+    },
+    {
+      "id": "C47",
+      "quando": "2026-12-14T12:00",
+      "ig": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
+      "yt": "https://www.youtube.com/watch?v=xvMNQ5w2m_Y",
+      "tt_buffer": "6b1d3c9abc9ba00e32651318"
+    },
+    {
+      "id": "C28",
+      "quando": "2026-12-14T18:00",
+      "ig": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
+      "yt": "https://www.youtube.com/watch?v=mJSqck-PseI",
+      "tt_buffer": "6b1d3c9a669944ad5fd14bcb"
+    },
+    {
+      "id": "C31",
+      "quando": "2026-12-15T06:00",
+      "ig": "https://www.instagram.com/reel/Dg9qoEKNz__/",
+      "yt": "https://www.youtube.com/watch?v=ep1NnanOyAU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719453700627909908"
+    },
+    {
+      "id": "C43",
+      "quando": "2026-12-15T12:00",
+      "ig": "https://www.instagram.com/reel/Dg-UDOaMweZ/",
+      "yt": "https://www.youtube.com/watch?v=2ySzrTdHr5Y",
+      "tt_buffer": "6b1d3c9ce4127730e15ce153"
+    },
+    {
+      "id": "C45",
+      "quando": "2026-12-15T18:00",
+      "ig": "https://www.instagram.com/reel/Dg-9AHetqvI/",
+      "yt": "https://www.youtube.com/watch?v=Slx8I00YzS4",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719639207853002004",
+      "tt_buffer": "6b1ddb02576400542845b621"
+    },
+    {
+      "id": "C48",
+      "quando": "2026-12-16T06:00",
+      "ig": "https://www.instagram.com/reel/DhAPgXsxt5l/",
+      "yt": "https://www.youtube.com/watch?v=qTX5MTm9IiY",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7719824771990686982",
+      "tt_buffer": "6b1f2d464e5641fbccf09ca3"
+    },
+    {
+      "id": "C52",
+      "quando": "2026-12-16T12:00",
+      "ig": "https://www.instagram.com/reel/DhA44ODPojj/",
+      "yt": "https://www.youtube.com/watch?v=zfRL0yqhAM4",
+      "tt_buffer": "6b1f2d47bee0e9daae0e1144"
+    },
+    {
+      "id": "C55",
+      "quando": "2026-12-16T18:00",
+      "ig": "https://www.instagram.com/reel/DhBh52bK_Fn/",
+      "yt": "https://www.youtube.com/watch?v=1jg0Sqe1Jcg",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720010415769455893",
+      "tt_buffer": "6b1f2d47bee0e9daae0e1146",
+      "capa": true
+    },
+    {
+      "id": "C51",
+      "quando": "2026-12-17T06:00",
+      "ig": "https://www.instagram.com/reel/DhC0TiKxhVp/",
+      "yt": "https://www.youtube.com/watch?v=kN-j6W6W9zg",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720195976668908821",
+      "tt_buffer": "6b207dfede170f7913b961fe",
+      "capa": true
+    },
+    {
+      "id": "C53",
+      "quando": "2026-12-17T12:00",
+      "ig": "https://www.instagram.com/reel/DhDdgAhNoRp/",
+      "yt": "https://www.youtube.com/watch?v=HqdG6TUHDXY",
+      "tt_buffer": "6b207dfef00666398b94eb45",
+      "capa": true
+    },
+    {
+      "id": "C60",
+      "quando": "2026-12-17T18:00",
+      "ig": "https://www.instagram.com/reel/DhEHd43ReoH/",
+      "yt": "https://www.youtube.com/watch?v=GcTy9iypM3Y",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720381725129608466",
+      "tt_buffer": "6b207dfff00666398b94eb46",
+      "capa": true
+    },
+    {
+      "id": "V01",
+      "quando": "2026-12-18T06:00",
+      "ig": "https://www.instagram.com/reel/DhFY_dJp0Yq/",
+      "yt": "https://www.youtube.com/watch?v=27de_9N1Lbo",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720566935808789780",
+      "tt_buffer": "6b21cf7271a67a0ed8d6edbd",
+      "capa": true
+    },
+    {
+      "id": "D01",
+      "quando": "2026-12-18T12:00",
+      "ig": "https://www.instagram.com/reel/DhGCOjyBD4F/",
+      "yt": "https://www.youtube.com/watch?v=Bj_DdhJH3lE",
+      "tt_buffer": "6b21cf72cb7ccd93779f7fda",
+      "capa": true
+    },
+    {
+      "id": "V02",
+      "quando": "2026-12-18T18:00",
+      "ig": "https://www.instagram.com/reel/DhGra3TsfDt/",
+      "yt": "https://www.youtube.com/watch?v=Lq6NoXcuxt0",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720752483089321217",
+      "tt_buffer": "6b21cf7371a67a0ed8d6edc0",
+      "capa": true
+    },
+    {
+      "id": "V03",
+      "quando": "2026-12-19T06:00",
+      "ig": "https://www.instagram.com/reel/DhH-2U9OzOW/",
+      "yt": "https://www.youtube.com/watch?v=-XJhvJcLbrk",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7720937924186918196",
+      "tt_buffer": "6b23210755ab2eb5f02a7543",
+      "capa": true
+    },
+    {
+      "id": "D15",
+      "quando": "2026-12-19T12:00",
+      "ig": "https://www.instagram.com/reel/DhIoKhThHG4/",
+      "yt": "https://www.youtube.com/watch?v=DCHsDZ74m2o",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721031335149620486",
+      "tt_buffer": "6b23210855ab2eb5f02a7544",
+      "capa": true
+    },
+    {
+      "id": "V04",
+      "quando": "2026-12-19T18:00",
+      "ig": "https://www.instagram.com/reel/DhJRS7Bhzuu/",
+      "ig_media_id": "18442193659145158",
+      "yt": "https://www.youtube.com/watch?v=vbiEgbecA_M",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721123472801287425",
+      "tt_buffer": "6b2321089d055cc19dabe05f",
+      "capa": true
+    },
+    {
+      "id": "V05",
+      "quando": "2026-12-20T06:00",
+      "ig": "https://www.instagram.com/reel/DhKin20Nqmk/",
+      "yt": "https://www.youtube.com/watch?v=BqWpbooV7pg",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721308830398827784",
+      "tt_buffer": "6b2472704487d8c9690a47fd",
+      "capa": true
+    },
+    {
+      "id": "D17",
+      "quando": "2026-12-20T12:00",
+      "ig": "https://www.instagram.com/reel/DhLLyZPqf9X/",
+      "ig_media_id": "18122719720795314",
+      "yt": "https://www.youtube.com/watch?v=1wufOybz_R8",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721402304879971591",
+      "tt_buffer": "6b2472719ad967ec1ed9d374",
+      "capa": true
+    },
+    {
+      "id": "V07",
+      "quando": "2026-12-20T18:00",
+      "ig": "https://www.instagram.com/reel/DhL1A1SAu0n/",
+      "ig_media_id": "18149608171609402",
+      "yt": "https://www.youtube.com/watch?v=VO-mN2j-IXE",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721494441692761396",
+      "tt_buffer": "6b247271c0c7ba1de1622283",
+      "capa": true
+    },
+    {
+      "id": "V09",
+      "quando": "2026-12-21T06:00",
+      "ig": "https://www.instagram.com/reel/DhNHh8HMe1-/",
+      "ig_media_id": "18128897326932182",
+      "yt": "https://www.youtube.com/watch?v=-31PlRJPOjU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721680129348406548",
+      "tt_buffer": "6b25c3ed0f5247b3d59c1590",
+      "capa": true
+    },
+    {
+      "id": "D19",
+      "quando": "2026-12-21T12:00",
+      "ig": "https://www.instagram.com/reel/DhNwuSozufR/",
+      "ig_media_id": "18025124531967623",
+      "yt": "https://www.youtube.com/watch?v=7oboIwCan9c",
+      "tt_buffer": "6b25c3ed0f5247b3d59c1591",
+      "capa": true
+    },
+    {
+      "id": "V10",
+      "quando": "2026-12-21T18:00",
+      "ig": "https://www.instagram.com/reel/DhOZ6ztvH3L/",
+      "ig_media_id": "18242512978318723",
+      "yt": "https://www.youtube.com/watch?v=A4zkLtZmtHo",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7721866027511844117",
+      "tt_buffer": "6b25c3ee2b6ec5ec49479cca",
+      "capa": true
+    },
+    {
+      "id": "V12",
+      "quando": "2026-12-22T06:00",
+      "ig": "https://www.instagram.com/reel/DhPsMbzz6LK/",
+      "ig_media_id": "17964334980016625",
+      "yt": "https://www.youtube.com/watch?v=PEKgJOHlmrI",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722051309024677121",
+      "tt_buffer": "6b27156ccdca2b4c2a478769",
+      "capa": true
+    },
+    {
+      "id": "D21",
+      "quando": "2026-12-22T12:00",
+      "ig": "https://www.instagram.com/reel/DhQVYv5BeyS/",
+      "ig_media_id": "18384606430244250",
+      "yt": "https://www.youtube.com/watch?v=12vygO5ew94",
+      "tt_buffer": "6b27156dcdca2b4c2a4789d1",
+      "capa": true
+    },
+    {
+      "id": "V14",
+      "quando": "2026-12-22T18:00",
+      "ig": "https://www.instagram.com/reel/DhRAhaNR31c/",
+      "ig_media_id": "17982155727190775",
+      "yt": "https://www.youtube.com/watch?v=fRg0gPTp-zg",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722236808628686100",
+      "tt_buffer": "6b27156d544619e160cc6564",
+      "capa": true
+    },
+    {
+      "id": "V15",
+      "quando": "2026-12-23T06:00",
+      "ig": "https://www.instagram.com/reel/DhSS3pNIk0o/",
+      "ig_media_id": "18122751512044246",
+      "yt": "https://www.youtube.com/watch?v=inKFh7yQeq8",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722422166955805958",
+      "tt_buffer": "6b2866ebe5e3a1422b35a16e",
+      "capa": true
+    },
+    {
+      "id": "D22",
+      "quando": "2026-12-23T12:00",
+      "ig": "https://www.instagram.com/reel/DhS6K9LBNCw/",
+      "ig_media_id": "17921943882520688",
+      "yt": "https://www.youtube.com/watch?v=VIez0PkStq8",
+      "tt_buffer": "6b2866ec544619e16047720d",
+      "capa": true
+    },
+    {
+      "id": "V17",
+      "quando": "2026-12-23T18:00",
+      "ig": "https://www.instagram.com/reel/DhTjhqXgyUj/",
+      "ig_media_id": "18128171302978790",
+      "yt": "https://www.youtube.com/watch?v=I8WXXZsCBC4",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722608109025234196",
+      "tt_buffer": "6b2866ec69ca630ae25bc10b",
+      "capa": true
+    },
+    {
+      "id": "V18",
+      "quando": "2026-12-24T06:00",
+      "ig": "https://www.instagram.com/reel/DhU12IJt1ZS/",
+      "ig_media_id": "17954307966361613",
+      "yt": "https://www.youtube.com/watch?v=gQL7h9Dd1r4",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722793461803470081",
+      "tt_buffer": "6b29bb72b3b57be55d035189",
+      "capa": true
+    },
+    {
+      "id": "D23",
+      "quando": "2026-12-24T12:00",
+      "ig": "https://www.instagram.com/reel/DhVfUvQq9BG/",
+      "ig_media_id": "18344619028272187",
+      "yt": "https://www.youtube.com/watch?v=viIHuCc99W0",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722886984523435272",
+      "tt_buffer": "6b29bb72b3fbd43a639ace5c",
+      "capa": true
+    },
+    {
+      "id": "V19",
+      "quando": "2026-12-24T18:00",
+      "ig": "https://www.instagram.com/reel/DhWKO7nIn0z/",
+      "ig_media_id": "17997447396091376",
+      "yt": "https://www.youtube.com/watch?v=kjzpCwyAFEU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7722979061940751636",
+      "tt_buffer": "6b29bb73b3fbd43a639ace90",
+      "capa": true
+    },
+    {
+      "id": "V20",
+      "quando": "2026-12-25T06:00",
+      "ig": "https://www.instagram.com/reel/DhXcA1yBsF0/",
+      "ig_media_id": "18404655070205312",
+      "yt": "https://www.youtube.com/watch?v=Fu2uq2ORY3M",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
+      "tt_buffer": "6b2b0c9fa30292cd8330d65d",
+      "capa": true
+    },
+    {
+      "id": "D25",
+      "quando": "2026-12-25T12:00",
+      "ig": "https://www.instagram.com/reel/DhYFU9UBq9E/",
+      "ig_media_id": "17920691121473191",
+      "yt": "https://www.youtube.com/watch?v=8G06WUww8LQ",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
+      "tt_buffer": "6b2b0ca026d3a0dbe54c7096",
+      "capa": true
+    },
+    {
+      "id": "V21",
+      "quando": "2026-12-25T18:00",
+      "ig": "https://www.instagram.com/reel/DhYuYg2BYDq/",
+      "ig_media_id": "18118452827146844",
+      "yt": "https://www.youtube.com/watch?v=DpRbSG2n9KE",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723350046757948673",
+      "tt_buffer": "6b2b0ca0a30292cd8330d65f",
+      "capa": true
+    },
+    {
+      "id": "V22",
+      "quando": "2026-12-26T06:00",
+      "ig": "https://www.instagram.com/reel/DhaA5Q_BDV5/",
+      "ig_media_id": "18379519000213192",
+      "yt": "https://www.youtube.com/watch?v=a97rr9Knkyk",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723535419216022792",
+      "tt_buffer": "6b2c5b88fd474052d28d3693",
+      "capa": true
+    },
+    {
+      "id": "D30",
+      "quando": "2026-12-26T12:00",
+      "ig": "https://www.instagram.com/reel/DhaqBN7sPqI/",
+      "ig_media_id": "18113529809340113",
+      "yt": "https://www.youtube.com/watch?v=v41haKXoiLo",
+      "tt": "https://www.tiktok.com/@cortes.thatideandhela/video/7723628850923457800",
+      "tt_buffer": "6b2c5b892880381f191f8ad6",
+      "capa": true
+    },
+    {
+      "id": "V25",
+      "quando": "2026-12-26T18:00",
+      "ig": "https://www.instagram.com/reel/DhbTQTeTvgV/",
+      "ig_media_id": "18026656190729134",
+      "yt": "https://www.youtube.com/watch?v=uvs5uu_5_ls",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723721012889603380",
+      "tt_buffer": "6b2c5b89a67e7d5caa5a1ae5",
+      "capa": true
+    },
+    {
+      "id": "V26",
+      "quando": "2026-12-27T06:00",
+      "ig": "https://www.instagram.com/reel/DhclkVrMrE_/",
+      "ig_media_id": "18126235783756680",
+      "yt": "https://www.youtube.com/watch?v=Qfj03fojwqc",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7723906562296696084",
+      "tt_buffer": "6b2db04489279a2ab67880a3",
+      "capa": true
+    },
+    {
+      "id": "D02",
+      "quando": "2026-12-27T12:00",
+      "ig": "https://www.instagram.com/reel/DhdOsgohU8P/",
+      "ig_media_id": "18159393259529523",
+      "yt": "https://www.youtube.com/watch?v=bA5lhOl4iic",
+      "tt_buffer": "6b312c42463a1e36786d593a",
+      "capa": false,
+      "obs": "D38 pulado (revisão automática: começo possivelmente cortado). D02 sem capa no Drive/repo: saiu sem capa nas 3 redes."
+    },
+    {
+      "id": "V27",
+      "quando": "2026-12-27T18:00",
+      "ig": "https://www.instagram.com/reel/Dhd4Gsthb6N/",
+      "ig_media_id": "18125407277320789",
+      "yt": "https://www.youtube.com/watch?v=Lzm3KwFS5iA",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
+      "tt_buffer": "6b2db0451190b2fe845f05ff",
+      "capa": true,
+      "obs": "Instagram falhou na 1ª tentativa (erro de processamento), saiu na 2ª."
+    },
+    {
+      "id": "V28",
+      "quando": "2026-12-28T06:00",
+      "ig": "https://www.instagram.com/reel/DhfKdw7zQbn/",
+      "ig_media_id": "18117613610176827",
+      "yt": "https://www.youtube.com/watch?v=mXE2ZntouDc",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
+      "tt_buffer": "6b2f01246a8dfd2bf7fb7dbb",
+      "capa": true
+    },
+    {
+      "id": "V45",
+      "quando": "2026-12-28T12:00",
+      "ig": "https://www.instagram.com/reel/Dhfz6ryp_uP/",
+      "ig_media_id": "18145800916785600",
+      "yt": "https://www.youtube.com/watch?v=37AKOFhMIpc",
+      "tt_buffer": "6b327ea09efd29bb471ae742",
+      "capa": false,
+      "obs": "Vaga 12h: depoimentos D38-D42 com problema na revisão e D38+ sem título/legenda na fila-meta; seguiu regra_12h_temporaria com corte. V44 pulado (revisão: 1ª palavra possivelmente cortada). V45 sem capa no Drive/repo: saiu sem capa nas 3 redes."
+    }
+  ],
+  "proximos": [
+    "V29",
+    "V31",
+    "V36",
+    "V39",
+    "V43",
+    "V44",
+    "V46",
+    "V47",
+    "V48",
+    "V49",
+    "V50",
+    "V51",
+    "V52",
+    "V53",
+    "V54",
+    "V55",
+    "V58",
+    "V60",
+    "V62",
+    "V34",
+    "V35",
+    "V63",
+    "V64",
+    "V65",
+    "V66",
+    "V67",
+    "V68",
+    "V69",
+    "V70",
+    "V71",
+    "V72",
+    "V75",
+    "V76",
+    "V77",
+    "V78",
+    "V79",
+    "V83",
+    "V84",
+    "V40",
+    "V129",
+    "V134",
+    "V136",
+    "V138",
+    "V91",
+    "V137",
+    "V141",
+    "V142",
+    "V144",
+    "V146",
+    "V148",
+    "V149",
+    "V150",
+    "V151",
+    "V153",
+    "V155",
+    "V156",
+    "V157",
+    "V158",
+    "V159",
+    "V160",
+    "V161",
+    "V163",
+    "V164",
+    "V165",
+    "V166",
+    "V167",
+    "V168",
+    "V93",
+    "V95",
+    "V97",
+    "V96",
+    "V98",
+    "V99",
+    "V100",
+    "V102",
+    "V104",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V118",
+    "V119",
+    "V120",
+    "V128",
+    "V169",
+    "V170",
+    "V173",
+    "V174",
+    "V175",
+    "V176",
+    "V177",
+    "V180",
+    "V181",
+    "V182",
+    "V183",
+    "V132",
+    "V133",
+    "V178"
+  ],
+  "titulo_yt_especial": {
+    "C05": "O medo de falar em público tem outra causa | Tathi Deândhela #shorts"
+  },
+  "em_ajuste": {
+    "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00.",
+    "V184": "Eudes 20/12 (lista única): vc engoliu a palavra vc dele",
+    "V40": "Eudes 20/12 (lista única): A trilha parece está acelerada e não está bacana — já agendado (17/01 06:00), continua na fila (regra 19/12); se corrigir antes, sai corrigido"
+  },
+  "vagas": [
+    "2026-12-03T12:00"
+  ],
+  "depoimentos": [
+    "D38",
+    "D39",
+    "D41",
+    "D42",
+    "D43",
+    "D44",
+    "D46",
+    "D47",
+    "D48",
+    "D49",
+    "D50",
+    "D51",
+    "D52",
+    "D53",
+    "D54",
+    "D55",
+    "D56",
+    "D57",
+    "D58",
+    "D59",
+    "D60",
+    "D61",
+    "D62",
+    "D63",
+    "D64",
+    "D65",
+    "D66",
+    "D67",
+    "D68",
+    "D69"
+  ],
+  "depoimentos_ajuste": {
+    "D09": "Eudes 15/12 (lista única): esta aparecendo a voz da entrevistadora e nao foi revisado o audio deles",
+    "D10": "começar pelo gancho (corrigido 05/12, aguardando o Eudes)",
+    "D13": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D14": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo; o audio esta com problema revise",
+    "D05": "Eudes 15/12 (lista única): o audio com problema e com muito ruido de fundo",
+    "D06": "Eudes 15/12 (lista única): Pode excluir esse vídeo",
+    "D16": "Eudes 15/12 (lista única): a cor esta errada e o rosto esta estourado",
+    "D18": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D20": "Eudes 15/12 (lista única): onde esta o gancho do video e porque a apresentação esta vindo antes do foco forte do conteudo",
+    "D24": "Eudes 15/12 (lista única): revise o audio se esta com problema ou se é porque o video esta em baixa qualidade",
+    "D26": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D28": "Eudes 15/12 (lista única): precisa corrigir o audio",
+    "D29": "Eudes 15/12 (lista única): a fala esta picotada",
+    "D31": "Eudes 15/12 (lista única): esta aparecendo ela falando com a entrevistadora, revise o audio",
+    "D32": "Eudes 15/12 (lista única): o audio esta com problema revise",
+    "D36": "Eudes 15/12 (lista única): o audio esta com problema",
+    "D37": "Eudes 15/12 (lista única): A cor desse vídeo está errado"
+  },
+  "falhas": [
+    "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
+    "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45."
+  ],
+  "sem_youtube_ainda": [],
+  "youtube_postado": {
+    "D03": "U_zT6LZsD1M",
+    "C17": "UJV0NPmx8qI",
+    "D07": "ZyYtjeXs87U (06/12 12h)",
+    "C14": "ojxZgTEBSRM (06/12 18h)",
+    "C13": {
+      "video": "dzrTHeEO6dw",
+      "quando": "2026-12-06T06:00-03:00",
+      "com_trilha": true
+    },
+    "C12": {
+      "video": "lT3bK3HRatw",
+      "quando": "2026-12-06T05:10-03:00 (publico, atrasado de 05/12 18h)",
+      "com_trilha": true
+    },
+    "C15": {
+      "video": "owCa4lk7dzU",
+      "quando": "2026-12-07T06:00-03:00",
+      "com_trilha": true
+    },
+    "D08": {
+      "video": "ZhunFkFZics",
+      "quando": "2026-12-07T12:00-03:00",
+      "com_trilha": true
+    },
+    "C16": {
+      "video": "_2Ff0iHy6Yk",
+      "quando": "2026-12-07T18:00-03:00",
+      "com_trilha": true
+    },
+    "C20": {
+      "video": "yO0cIPn79BI",
+      "quando": "2026-12-11T06:04-03:00",
+      "com_trilha": true
+    },
+    "D12": {
+      "video": "t2bp6sKB_Wg",
+      "quando": "2026-12-11T12:00-03:00",
+      "com_trilha": true
+    },
+    "C21": {
+      "video": "bBdvErry2_A",
+      "quando": "2026-12-11T18:04-03:00",
+      "com_trilha": true
+    },
+    "C26": {
+      "video": "vRq1JJ-DB_s",
+      "quando": "2026-12-12T06:05-03:00",
+      "com_trilha": false
+    },
+    "C38": {
+      "video": "mP7XJHFVFIc",
+      "quando": "2026-12-12T12:00-03:00",
+      "com_trilha": false
+    },
+    "C44": {
+      "video": "lHAiUKHGU14",
+      "quando": "2026-12-12T18:07-03:00",
+      "com_trilha": false
+    },
+    "C50": {
+      "video": "_Li4JOEDfTE",
+      "quando": "2026-12-13T06:00-03:00",
+      "com_trilha": false
+    },
+    "C30": {
+      "video": "4tSOav35iRI",
+      "quando": "2026-12-13T12:06-03:00",
+      "com_trilha": false
+    },
+    "C37": {
+      "video": "UZM5UJQ8w1A",
+      "quando": "2026-12-13T18:07-03:00",
+      "com_trilha": false
+    },
+    "C42": {
+      "video": "cDKD5ANkTwo",
+      "quando": "2026-12-14T06:06-03:00",
+      "com_trilha": false
+    },
+    "C47": {
+      "video": "xvMNQ5w2m_Y",
+      "quando": "2026-12-14T12:06-03:00",
+      "com_trilha": false
+    },
+    "C28": {
+      "video": "mJSqck-PseI",
+      "quando": "2026-12-14T18:06-03:00",
+      "com_trilha": false
+    },
+    "C31": {
+      "video": "ep1NnanOyAU",
+      "quando": "2026-12-15T06:06-03:00",
+      "com_trilha": false
+    },
+    "C43": {
+      "video": "2ySzrTdHr5Y",
+      "quando": "2026-12-15T12:05-03:00",
+      "com_trilha": false
+    },
+    "C45": {
+      "video": "Slx8I00YzS4",
+      "quando": "2026-12-15T18:05-03:00",
+      "com_trilha": false
+    },
+    "C48": {
+      "video": "qTX5MTm9IiY",
+      "quando": "2026-12-16T06:00-03:00",
+      "com_trilha": false
+    },
+    "C52": {
+      "video": "zfRL0yqhAM4",
+      "quando": "2026-12-16T12:07-03:00",
+      "com_trilha": false
+    },
+    "C55": {
+      "video": "1jg0Sqe1Jcg",
+      "quando": "2026-12-16T18:06-03:00",
+      "com_trilha": false
+    },
+    "C51": {
+      "video": "kN-j6W6W9zg",
+      "quando": "2026-12-17T06:10-03:00",
+      "com_trilha": false
+    },
+    "C53": {
+      "video": "HqdG6TUHDXY",
+      "quando": "2026-12-17T12:07-03:00",
+      "com_trilha": false
+    },
+    "C60": {
+      "video": "GcTy9iypM3Y",
+      "quando": "2026-12-17T18:15-03:00",
+      "com_trilha": false
+    },
+    "V01": {
+      "video": "27de_9N1Lbo",
+      "quando": "2026-12-18T06:05-03:00",
+      "com_trilha": true
+    },
+    "D01": {
+      "video": "Bj_DdhJH3lE",
+      "quando": "2026-12-18T12:06-03:00",
+      "com_trilha": true
+    },
+    "V02": {
+      "video": "Lq6NoXcuxt0",
+      "quando": "2026-12-18T18:06-03:00",
+      "com_trilha": true
+    },
+    "V03": {
+      "video": "-XJhvJcLbrk",
+      "quando": "2026-12-19T06:16-03:00",
+      "com_trilha": true
+    },
+    "D15": {
+      "video": "DCHsDZ74m2o",
+      "quando": "2026-12-19T12:00-03:00",
+      "capa": true
+    },
+    "V04": {
+      "video": "vbiEgbecA_M",
+      "quando": "2026-12-19T18:15-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V05": {
+      "video": "BqWpbooV7pg",
+      "quando": "2026-12-20T06:08-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "D17": {
+      "video": "1wufOybz_R8",
+      "quando": "2026-12-20T12:00-03:00",
+      "com_trilha": true
+    },
+    "V07": {
+      "video": "VO-mN2j-IXE",
+      "quando": "2026-12-20T18:05-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V09": {
+      "video": "-31PlRJPOjU",
+      "quando": "2026-12-21T06:08-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "D19": {
+      "video": "7oboIwCan9c",
+      "quando": "2026-12-21T12:07-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V10": {
+      "video": "A4zkLtZmtHo",
+      "quando": "2026-12-21T18:07-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V12": {
+      "video": "PEKgJOHlmrI",
+      "quando": "2026-12-22T06:07-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "D21": {
+      "video": "12vygO5ew94",
+      "quando": "2026-12-22T12:00-03:00",
+      "com_trilha": true
+    },
+    "V14": {
+      "video": "fRg0gPTp-zg",
+      "quando": "2026-12-22T18:24-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V15": {
+      "video": "inKFh7yQeq8",
+      "quando": "2026-12-23T06:22-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "D22": {
+      "video": "VIez0PkStq8",
+      "quando": "2026-12-23T12:05-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V17": {
+      "video": "I8WXXZsCBC4",
+      "quando": "2026-12-23T18:00-03:00",
+      "capa": true
+    },
+    "V18": {
+      "video": "gQL7h9Dd1r4",
+      "quando": "2026-12-24T06:00-03:00",
+      "capa": true
+    },
+    "D23": {
+      "video": "viIHuCc99W0",
+      "quando": "2026-12-24T12:07-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V19": {
+      "video": "kjzpCwyAFEU",
+      "quando": "2026-12-24T18:25-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V20": {
+      "video": "Fu2uq2ORY3M",
+      "quando": "2026-12-25T06:00-03:00"
+    },
+    "D25": {
+      "video": "8G06WUww8LQ",
+      "quando": "2026-12-25T12:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V21": "DpRbSG2n9KE",
+    "V22": {
+      "video": "a97rr9Knkyk",
+      "quando": "2026-12-26T06:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "D30": {
+      "video": "v41haKXoiLo",
+      "quando": "2026-12-26T12:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V25": {
+      "video": "uvs5uu_5_ls",
+      "quando": "2026-12-26T18:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V26": {
+      "video": "Qfj03fojwqc",
+      "quando": "2026-12-27T06:00-03:00",
+      "com_trilha": true
+    },
+    "D02": {
+      "video": "bA5lhOl4iic",
+      "quando": "2026-12-27T12:18-03:00",
+      "com_trilha": true,
+      "capa": false
+    },
+    "V27": {
+      "video": "Lzm3KwFS5iA",
+      "quando": "2026-12-27T18:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V28": {
+      "video": "mXE2ZntouDc",
+      "quando": "2026-12-28T06:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V45": {
+      "video": "37AKOFhMIpc",
+      "quando": "2026-12-28T12:22-03:00",
+      "com_trilha": true
+    }
+  },
+  "sem_tiktok": [],
+  "tiktok_buffer": [
+    {
+      "id": "C20",
+      "quando": "2026-12-11T06:00",
+      "buffer_post": "6b1ac53aa40cefe7b8d6a220"
+    },
+    {
+      "id": "D12",
+      "quando": "2026-12-11T12:00",
+      "buffer_post": "6b1ac53ab7365a90c6c132f6"
+    },
+    {
+      "id": "C21",
+      "quando": "2026-12-11T18:00",
+      "buffer_post": "6b1ac53ba001f2f92d7eaeb1"
+    },
+    {
+      "id": "C26",
+      "quando": "2026-12-12T06:00",
+      "buffer_post": "6b1d3a26669944ad5fd083d9",
+      "obs": "postado na hora às 09:12 a pedido do Eudes (não estava agendado no Buffer)"
+    },
+    {
+      "id": "C38",
+      "quando": "2026-12-12T12:00",
+      "buffer_post": "6b1d3c976424bceeb215f206"
+    },
+    {
+      "id": "C44",
+      "quando": "2026-12-12T18:00",
+      "buffer_post": "6b1d3c97e4127730e15ce13c"
+    },
+    {
+      "id": "C50",
+      "quando": "2026-12-13T06:00",
+      "buffer_post": "6b1d3c986424bceeb215f207"
+    },
+    {
+      "id": "C30",
+      "quando": "2026-12-13T12:00",
+      "buffer_post": "6b1d3c986424bceeb215f209"
+    },
+    {
+      "id": "C37",
+      "quando": "2026-12-13T18:00",
+      "buffer_post": "6b1d3c99e4127730e15ce14c"
+    },
+    {
+      "id": "C42",
+      "quando": "2026-12-14T06:00",
+      "buffer_post": "6b1d3c996424bceeb215f20b"
+    },
+    {
+      "id": "C47",
+      "quando": "2026-12-14T12:00",
+      "buffer_post": "6b1d3c9abc9ba00e32651318"
+    },
+    {
+      "id": "C28",
+      "quando": "2026-12-14T18:00",
+      "buffer_post": "6b1d3c9a669944ad5fd14bcb"
+    },
+    {
+      "id": "C31",
+      "quando": "2026-12-15T06:00",
+      "buffer_post": "6b1d3c9b6424bceeb215f223"
+    },
+    {
+      "id": "C43",
+      "quando": "2026-12-15T12:00",
+      "buffer_post": "6b1d3c9ce4127730e15ce153"
+    },
+    {
+      "id": "C19",
+      "quando": "2026-12-12T09:21",
+      "buffer_post": "6b1d3c546424bceeb215e3d9",
+      "obs": "atrasado: saiu no IG/YT em 10/12 18:00 e faltava no TikTok"
+    },
+    {
+      "id": "C45",
+      "quando": "2026-12-15T18:00",
+      "buffer_post": "6b1ddb02576400542845b621"
+    },
+    {
+      "id": "C48",
+      "quando": "2026-12-16T06:00",
+      "buffer_post": "6b1f2d464e5641fbccf09ca3"
+    },
+    {
+      "id": "C52",
+      "quando": "2026-12-16T12:00",
+      "buffer_post": "6b1f2d47bee0e9daae0e1144"
+    },
+    {
+      "id": "C55",
+      "quando": "2026-12-16T18:00",
+      "buffer_post": "6b1f2d47bee0e9daae0e1146"
+    },
+    {
+      "id": "C51",
+      "quando": "2026-12-17T06:00",
+      "buffer_post": "6b207dfede170f7913b961fe"
+    },
+    {
+      "id": "C53",
+      "quando": "2026-12-17T12:00",
+      "buffer_post": "6b207dfef00666398b94eb45"
+    },
+    {
+      "id": "C60",
+      "quando": "2026-12-17T18:00",
+      "buffer_post": "6b207dfff00666398b94eb46"
+    },
+    {
+      "id": "V01",
+      "quando": "2026-12-18T06:00",
+      "buffer_post": "6b21cf7271a67a0ed8d6edbd"
+    },
+    {
+      "id": "D01",
+      "quando": "2026-12-18T12:00",
+      "buffer_post": "6b21cf72cb7ccd93779f7fda"
+    },
+    {
+      "id": "V02",
+      "quando": "2026-12-18T18:00",
+      "buffer_post": "6b21cf7371a67a0ed8d6edc0"
+    },
+    {
+      "id": "V03",
+      "quando": "2026-12-19T06:00",
+      "buffer_post": "6b23210755ab2eb5f02a7543"
+    },
+    {
+      "id": "D15",
+      "quando": "2026-12-19T12:00",
+      "buffer_post": "6b23210855ab2eb5f02a7544"
+    },
+    {
+      "id": "V04",
+      "quando": "2026-12-19T18:00",
+      "buffer_post": "6b2321089d055cc19dabe05f"
+    },
+    {
+      "id": "V05",
+      "quando": "2026-12-20T06:00",
+      "buffer_post": "6b2472704487d8c9690a47fd"
+    },
+    {
+      "id": "D17",
+      "quando": "2026-12-20T12:00",
+      "buffer_post": "6b2472719ad967ec1ed9d374"
+    },
+    {
+      "id": "V07",
+      "quando": "2026-12-20T18:00",
+      "buffer_post": "6b247271c0c7ba1de1622283"
+    },
+    {
+      "id": "V09",
+      "quando": "2026-12-21T06:00",
+      "buffer_post": "6b25c3ed0f5247b3d59c1590"
+    },
+    {
+      "id": "D19",
+      "quando": "2026-12-21T12:00",
+      "buffer_post": "6b25c3ed0f5247b3d59c1591"
+    },
+    {
+      "id": "V10",
+      "quando": "2026-12-21T18:00",
+      "buffer_post": "6b25c3ee2b6ec5ec49479cca"
+    },
+    {
+      "id": "V12",
+      "quando": "2026-12-22T06:00",
+      "buffer_post": "6b27156ccdca2b4c2a478769"
+    },
+    {
+      "id": "D21",
+      "quando": "2026-12-22T12:00",
+      "buffer_post": "6b27156dcdca2b4c2a4789d1"
+    },
+    {
+      "id": "V14",
+      "quando": "2026-12-22T18:00",
+      "buffer_post": "6b27156d544619e160cc6564"
+    },
+    {
+      "id": "V15",
+      "quando": "2026-12-23T06:00",
+      "buffer_post": "6b2866ebe5e3a1422b35a16e"
+    },
+    {
+      "id": "D22",
+      "quando": "2026-12-23T12:00",
+      "buffer_post": "6b2866ec544619e16047720d"
+    },
+    {
+      "id": "V17",
+      "quando": "2026-12-23T18:00",
+      "buffer_post": "6b2866ec69ca630ae25bc10b"
+    },
+    {
+      "id": "V18",
+      "quando": "2026-12-24T06:00",
+      "buffer_post": "6b29bb72b3b57be55d035189"
+    },
+    {
+      "id": "D23",
+      "quando": "2026-12-24T12:00",
+      "buffer_post": "6b29bb72b3fbd43a639ace5c"
+    },
+    {
+      "id": "V19",
+      "quando": "2026-12-24T18:00",
+      "buffer_post": "6b29bb73b3fbd43a639ace90"
+    },
+    {
+      "id": "V20",
+      "quando": "2026-12-25T06:00",
+      "buffer_post": "6b2b0c9fa30292cd8330d65d"
+    },
+    {
+      "id": "D25",
+      "quando": "2026-12-25T12:00",
+      "buffer_post": "6b2b0ca026d3a0dbe54c7096"
+    },
+    {
+      "id": "V21",
+      "quando": "2026-12-25T18:00",
+      "buffer_post": "6b2b0ca0a30292cd8330d65f"
+    },
+    {
+      "id": "V22",
+      "quando": "2026-12-26T06:00",
+      "buffer_post": "6b2c5b88fd474052d28d3693"
+    },
+    {
+      "id": "D30",
+      "quando": "2026-12-26T12:00",
+      "buffer_post": "6b2c5b892880381f191f8ad6"
+    },
+    {
+      "id": "V25",
+      "quando": "2026-12-26T18:00",
+      "buffer_post": "6b2c5b89a67e7d5caa5a1ae5"
+    },
+    {
+      "id": "V26",
+      "quando": "2026-12-27T06:00",
+      "buffer_post": "6b2db04489279a2ab67880a3"
+    },
+    {
+      "id": "V27",
+      "quando": "2026-12-27T18:00",
+      "buffer_post": "6b2db0451190b2fe845f05ff"
+    },
+    {
+      "id": "V28",
+      "quando": "2026-12-28T06:00",
+      "buffer_post": "6b2f01246a8dfd2bf7fb7dbb"
+    },
+    {
+      "id": "V29",
+      "quando": "2026-12-28T18:00",
+      "buffer_post": "6b2f01246a8dfd2bf7fb7f86"
+    },
+    {
+      "id": "V31",
+      "quando": "2026-12-29T06:00",
+      "buffer_post": "6b3052f23c62c36970d90737"
+    },
+    {
+      "id": "V36",
+      "quando": "2026-12-29T18:00",
+      "buffer_post": "6b3052f2b240e18b872b02a7"
+    },
+    {
+      "id": "D02",
+      "quando": "2026-12-27T12:00",
+      "buffer_post": "6b312c42463a1e36786d593a"
+    },
+    {
+      "id": "V39",
+      "quando": "2026-12-30T06:00",
+      "buffer_post": "6b31a451463a1e36789ddaf6"
+    },
+    {
+      "id": "V43",
+      "quando": "2026-12-30T18:00",
+      "buffer_post": "6b31a451d04507edc8ac2295"
+    },
+    {
+      "id": "V45",
+      "quando": "2026-12-28T12:00",
+      "buffer_post": "6b327ea09efd29bb471ae742"
+    }
+  ],
+  "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
+  "regra_12h_temporaria": "Até os depoimentos serem refeitos com o nome certo, às 12:00 posta o próximo de \"proximos\" (corte), não depoimento.",
+  "aguardando_aprovacao": [],
+  "regra_aprovacao": "Desde 11/12: só entra em proximos/depoimentos o que o Eudes aprovar na página de aprovação (artifact ffba80bc-60bb-4f33-a9b1-a9b404215eb8, coleção videos). A tarefa \"Agendar aprovados Tathi\" move os aprovados para cá.",
+  "removidos_da_fila": [
+    {
+      "id": "C22",
+      "quando": "2026-12-11T23:22",
+      "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
+    },
+    {
+      "id": "C23",
+      "quando": "2026-12-11T23:22",
+      "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
+    },
+    {
+      "id": "C24",
+      "quando": "2026-12-11T23:22",
+      "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
+    },
+    {
+      "id": "C25",
+      "quando": "2026-12-11T23:22",
+      "motivo": "estilo antigo com plano aberto; Eudes mandou tirar e colocar um novo. Post do TikTok no Buffer foi para rascunho."
+    }
+  ],
+  "regra_padrao_v3": "Desde 11/12: cortes no padrão novo (pasta videos/v3, cópia em videos/web): legenda + lente leve + fala da Tathi no final, SEM trilha — não colocar crédito de música (Scott Buckley) na legenda desses posts.",
+  "regra_tiktok_igual": "Pedido do Eudes 12/12: todo corte postado no Instagram e no YouTube tem que sair também no TikTok (mesmo ID, mesma vaga). Se a vaga não estiver agendada no Buffer, a tarefa de postagem posta no TikTok pelo Buffer na hora.",
+  "regra_texto_igual": "Pedido do Eudes 12/12/2026: todo post sai IGUAL em todas as redes (mesmo vídeo e mesmo texto). Usar o campo 'texto' de fila-meta.json como legenda do Instagram, legenda do TikTok e descrição do YouTube; o título do YouTube é o campo 'yt'. Modelo do texto: frase de abertura do corte + '✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct.' + '#tathideandhela #palestrante #oratoria #cortes'. Aplicado em 12/12 aos posts C44, C50, C30, C37, C42, C47, C28, C31, C43 (TikTok já editado no Buffer). Cortes novos já entram assim.",
+  "aprovados_sem_arquivo": {
+    "atualizado": "2026-12-23T14:50",
+    "cortes": [
+      "V34",
+      "V35",
+      "V129",
+      "V134",
+      "V136",
+      "V138",
+      "V91",
+      "V137",
+      "V141",
+      "V142",
+      "V144",
+      "V146",
+      "V148",
+      "V149",
+      "V150",
+      "V151",
+      "V153",
+      "V155",
+      "V156",
+      "V157",
+      "V158",
+      "V159",
+      "V160",
+      "V161",
+      "V163",
+      "V164",
+      "V165",
+      "V166",
+      "V167",
+      "V168",
+      "V93",
+      "V95",
+      "V97",
+      "V96",
+      "V98",
+      "V99",
+      "V100",
+      "V102",
+      "V104",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V118",
+      "V119",
+      "V120",
+      "V128",
+      "V169",
+      "V170",
+      "V173",
+      "V174",
+      "V175",
+      "V176",
+      "V177",
+      "V180",
+      "V181",
+      "V182",
+      "V183",
+      "V132",
+      "V133",
+      "V178"
+    ],
+    "depoimentos": [],
+    "motivo": "Aprovados e já na fila; arquivo leve sendo hospedado aos poucos (I:\\SOCIAL MEDIA THATI\\web). Ordem da fila conta."
+  },
+  "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q.",
+  "regra_capa": "Ordem do Eudes 16/12/2026: todo post sai com capa. Capa = cortes-thati/thumbs/<ID>.jpg (cópia das capas do Drive; quadro do vídeo em cortes-thati/capas-proximos.json e no capas-proximos.json do Drive). Instagram: cover_url = raw thumbs/<ID>.jpg. YouTube: depois do upload, youtube_update_video_thumbnail com a mesma imagem. TikTok (Buffer): assets [{video:{id, metadata:{thumbnailOffset: ms}}}]. Sem capa na lista: posta sem e avisa 'Falta capa: <ID>'.",
+  "versao_nova_nao_hospedada": {
+    "V48": "Eudes aprovou 21/12 a versão refeita (sem o \"Boa,\" no começo), mas videos/web/V48.mp4 ainda é a versão antiga. Subir a nova antes de 02/01 06:00; continua na fila no mesmo horário.",
+    "V64": "Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário."
+  }
 }
