@@ -530,10 +530,19 @@
    "tt_buffer": "6b2db0451190b2fe845f05ff",
    "capa": true,
    "obs": "Instagram falhou na 1ª tentativa (erro de processamento), saiu na 2ª."
+  },
+  {
+   "id": "V28",
+   "quando": "2026-12-28T06:00",
+   "ig": "https://www.instagram.com/reel/DhfKdw7zQbn/",
+   "ig_media_id": "18117613610176827",
+   "yt": "https://www.youtube.com/watch?v=mXE2ZntouDc",
+   "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
+   "tt_buffer": "6b2f01246a8dfd2bf7fb7dbb",
+   "capa": true
   }
  ],
  "proximos": [
-  "V28",
   "V29",
   "V31",
   "V36",
@@ -999,6 +1008,12 @@
   "V27": {
    "video": "Lzm3KwFS5iA",
    "quando": "2026-12-27T18:20-03:00",
+   "com_trilha": true,
+   "capa": true
+  },
+  "V28": {
+   "video": "mXE2ZntouDc",
+   "quando": "2026-12-28T06:20-03:00",
    "com_trilha": true,
    "capa": true
   }
