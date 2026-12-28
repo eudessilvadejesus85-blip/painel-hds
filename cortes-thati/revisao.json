@@ -899,7 +899,21 @@
       "pausas": [
         "152.6 (fim)"
       ]
+    },
+    "D43": {
+      "data": "2026-12-28",
+      "resultado": "ok",
+      "obs": "começa já na fala forte (\"Estava passando um momento terrível da minha vida, vivendo de cestas básicas\"), sem voz da entrevistadora, história com começo, meio e fim; sem pausa longa; áudio limpo (pico -1,5 dB)",
+      "ruido_db": "-inf",
+      "pausas": []
+    },
+    "D44": {
+      "data": "2026-12-28",
+      "resultado": "problema",
+      "obs": "começa com a apresentação (\"Eu sou Fátima Ziegler...\") antes do gancho forte — mesmo ponto que o Eudes apontou em D13/D14/D20; áudio limpo, sem pausa longa. Continua agendado (regra 19/12)",
+      "ruido_db": "-inf",
+      "pausas": []
     }
   },
-  "atualizado": "2026-12-28T08:45"
+  "atualizado": "2026-12-28T14:40"
 }
