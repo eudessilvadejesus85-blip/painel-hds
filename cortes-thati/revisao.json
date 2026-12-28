@@ -889,7 +889,17 @@
           1.2
         ]
       ]
+    },
+    "D42": {
+      "id": "D42",
+      "data": "2026-12-28",
+      "resultado": "problema",
+      "obs": "começo forte (\"3 de maio de 2024, eu saí de dentro da minha residência com tudo perdido\"), história completa, áudio limpo (pico -1,5 dB); mas o fim parece cortado no meio da frase (\"resiliência é tudo, não dá para deixar.\") e tem 1,5 s de silêncio no fim",
+      "ruido_db": "-inf",
+      "pausas": [
+        "152.6 (fim)"
+      ]
     }
   },
-  "atualizado": "2026-12-27T08:45"
+  "atualizado": "2026-12-28T08:45"
 }
