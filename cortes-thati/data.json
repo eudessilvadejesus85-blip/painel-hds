@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:22:13Z",
+ "atualizado": "2026-12-28T21:19:48Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5329,8 +5329,9 @@
   }
  ],
  "canal2_fila": {
-  "proximo": "C13",
+  "proximo": "V25",
   "gaveta": [
+   "V25",
    "C13",
    "V19",
    "C14",
@@ -5347,21 +5348,21 @@
    "V14",
    "C18",
    "C21",
-   "C44",
    "V04",
+   "C44",
    "V20",
    "V15",
    "V10",
    "D23",
    "C31",
    "V02",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L05",
-  "calculado": "2026-12-28 17:22",
+  "calculado": "2026-12-28 18:19",
   "notas": [
    {
     "corte": "V25",
@@ -5409,7 +5410,7 @@
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
     "nota": 3.34,
-    "views": 1294,
+    "views": 1296,
     "semana": "2026-S52"
    },
    {
@@ -5427,18 +5428,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V01",
-    "titulo": "Em uma hora dava para ganhar 5 mil",
-    "nota": 2.93,
-    "views": 397,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 2.93,
     "views": 1347,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V01",
+    "titulo": "Em uma hora dava para ganhar 5 mil",
+    "nota": 2.93,
+    "views": 397,
+    "semana": "2026-S51"
    },
    {
     "corte": "C14",
@@ -5535,7 +5536,7 @@
     "corte": "V28",
     "titulo": "A beleza vem do palco",
     "nota": 1.57,
-    "views": 410,
+    "views": 411,
     "semana": "2026-S53"
    },
    {
@@ -5546,18 +5547,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.51,
-    "views": 528,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
     "views": 460,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.51,
+    "views": 528,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -5609,24 +5610,17 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.34,
+    "views": 563,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C21",
     "titulo": "Por que quem ganha na loteria fica pobre",
     "nota": 1.34,
     "views": 450,
-    "semana": "2026-S50"
-   },
-   {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.33,
-    "views": 558,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C44",
-    "titulo": "15 mil reais por hora?",
-    "nota": 1.32,
-    "views": 397,
     "semana": "2026-S50"
    },
    {
@@ -5635,6 +5629,13 @@
     "nota": 1.32,
     "views": 300,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C44",
+    "titulo": "15 mil reais por hora?",
+    "nota": 1.32,
+    "views": 397,
+    "semana": "2026-S50"
    },
    {
     "corte": "V20",
