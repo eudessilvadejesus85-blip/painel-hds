@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-28T10:18:45Z",
+ "atualizado": "2026-12-28T11:19:56Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 48,
-   "visualizacoes": 7450,
-   "curtidas": 194,
+   "visualizacoes": 7455,
+   "curtidas": 197,
    "comentarios": 5,
    "compartilhamentos": 9,
    "salvamentos": 9,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12249,
+   "visualizacoes": 12294,
    "curtidas": 272,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 65,
-   "visualizacoes": 19640,
-   "curtidas": 417,
+   "visualizacoes": 19724,
+   "curtidas": 420,
    "comentarios": 7,
    "compartilhamentos": 20,
    "salvamentos": null,
@@ -46,14 +46,14 @@
   {
    "post": "C11",
    "titulo": "Nunca é sobre você",
-   "ig_views": 123,
+   "ig_views": 122,
    "tt_views": 286,
    "yt_views": 1151
   },
   {
    "post": "C13",
    "titulo": "Travou? Entre em movimento",
-   "ig_views": 123,
+   "ig_views": 122,
    "tt_views": 156,
    "yt_views": 1208
   },
@@ -65,13 +65,6 @@
    "yt_views": 1114
   },
   {
-   "post": "C09",
-   "titulo": "Esqueça o \"vai com medo mesmo\"",
-   "ig_views": 21,
-   "tt_views": 102,
-   "yt_views": 1159
-  },
-  {
    "post": "C55",
    "titulo": "Perdi os dois pais e decidi dar certo",
    "ig_views": 89,
@@ -79,11 +72,18 @@
    "yt_views": 1067
   },
   {
+   "post": "C09",
+   "titulo": "Esqueça o \"vai com medo mesmo\"",
+   "ig_views": 20,
+   "tt_views": 102,
+   "yt_views": 1159
+  },
+  {
    "post": "V26",
    "titulo": "Palestrante de 250 mil a hora",
    "ig_views": 317,
-   "tt_views": 126,
-   "yt_views": 738
+   "tt_views": 129,
+   "yt_views": 775
   },
   {
    "post": "C48",
@@ -95,49 +95,49 @@
   {
    "post": "C60",
    "titulo": "Ele ficou milionário vendendo pipa",
-   "ig_views": 65,
+   "ig_views": 64,
    "tt_views": 99,
    "yt_views": 741
   },
   {
    "post": "C12",
    "titulo": "Sua pior fase pode virar sua melhor palestra",
-   "ig_views": 119,
+   "ig_views": 118,
    "tt_views": 149,
    "yt_views": 616
   },
   {
    "post": "C10",
    "titulo": "Ninguém dá carona estando a pé",
-   "ig_views": 114,
+   "ig_views": 113,
    "tt_views": 205,
    "yt_views": 426
   },
   {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 164,
+   "ig_views": 163,
    "tt_views": 315,
    "yt_views": 248
   },
   {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 99,
+   "ig_views": 98,
    "tt_views": 305,
    "yt_views": 322
   },
   {
    "post": "C50",
    "titulo": "83 anos e começando a palestrar",
-   "ig_views": 54,
+   "ig_views": 53,
    "tt_views": 337,
    "yt_views": 316
   },
   {
    "post": "C15",
    "titulo": "A fama não vem antes. Ela vem depois",
-   "ig_views": 66,
+   "ig_views": 65,
    "tt_views": 141,
    "yt_views": 420
   },
@@ -151,7 +151,7 @@
   {
    "post": "V17",
    "titulo": "Perfeição não existe",
-   "ig_views": 49,
+   "ig_views": 48,
    "tt_views": 223,
    "yt_views": 330
   },
@@ -160,7 +160,7 @@
    "titulo": "Tem frase que só faz sentido na vigésima vez",
    "ig_views": 111,
    "tt_views": 225,
-   "yt_views": 234
+   "yt_views": 235
   },
   {
    "post": "C08",
@@ -170,18 +170,18 @@
    "yt_views": 402
   },
   {
-   "post": "V15",
-   "titulo": "Cobrar barato espanta o cliente",
-   "ig_views": 126,
-   "tt_views": 88,
-   "yt_views": 294
-  },
-  {
    "post": "V27",
    "titulo": "Perfeccionistas de plantão",
-   "ig_views": 94,
-   "tt_views": 124,
+   "ig_views": 96,
+   "tt_views": 126,
    "yt_views": 288
+  },
+  {
+   "post": "V15",
+   "titulo": "Cobrar barato espanta o cliente",
+   "ig_views": 125,
+   "tt_views": 88,
+   "yt_views": 294
   },
   {
    "post": "C45",
@@ -200,23 +200,16 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 153,
+   "ig_views": 149,
    "tt_views": 224,
    "yt_views": 112
   },
   {
    "post": "V12",
    "titulo": "Nunca que eu vou estar na TV",
-   "ig_views": 12,
+   "ig_views": 13,
    "tt_views": 156,
    "yt_views": 294
-  },
-  {
-   "post": "C38",
-   "titulo": "Eu perdi 1,3 milhão em um ano",
-   "ig_views": 195,
-   "tt_views": 150,
-   "yt_views": 115
   },
   {
    "post": "V07",
@@ -226,30 +219,37 @@
    "yt_views": 50
   },
   {
+   "post": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "ig_views": 194,
+   "tt_views": 150,
+   "yt_views": 115
+  },
+  {
    "post": "V09",
    "titulo": "Um capítulo na frente dos alunos",
-   "ig_views": 59,
+   "ig_views": 58,
    "tt_views": 162,
    "yt_views": 231
   },
   {
    "post": "C21",
    "titulo": "Por que quem ganha na loteria fica pobre",
-   "ig_views": 7,
+   "ig_views": 6,
    "tt_views": 183,
    "yt_views": 260
   },
   {
    "post": "C30",
    "titulo": "A palestra que eu mais vendo para empresas",
-   "ig_views": 118,
+   "ig_views": 117,
    "tt_views": 281,
    "yt_views": 47
   },
   {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
-   "ig_views": 86,
+   "ig_views": 85,
    "tt_views": 166,
    "yt_views": 189
   },
@@ -257,13 +257,13 @@
    "post": "V20",
    "titulo": "Linguagem técnica não conecta",
    "ig_views": 116,
-   "tt_views": 225,
+   "tt_views": 234,
    "yt_views": 88
   },
   {
    "post": "C03",
    "titulo": "Eu fiz o trabalho. Ela levou o emprego.",
-   "ig_views": 54,
+   "ig_views": 53,
    "tt_views": 160,
    "yt_views": 212
   },
@@ -275,13 +275,6 @@
    "yt_views": 149
   },
   {
-   "post": "C44",
-   "titulo": "15 mil reais por hora?",
-   "ig_views": 133,
-   "tt_views": 206,
-   "yt_views": 58
-  },
-  {
    "post": "V01",
    "titulo": "Em uma hora dava para ganhar 5 mil",
    "ig_views": 237,
@@ -289,25 +282,25 @@
    "yt_views": 37
   },
   {
+   "post": "C44",
+   "titulo": "15 mil reais por hora?",
+   "ig_views": 132,
+   "tt_views": 206,
+   "yt_views": 58
+  },
+  {
    "post": "C18",
    "titulo": "O truque dos 7 minutos",
-   "ig_views": 78,
+   "ig_views": 75,
    "tt_views": 152,
    "yt_views": 154
   },
   {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
-   "ig_views": 4,
+   "ig_views": 3,
    "tt_views": 175,
    "yt_views": 198
-  },
-  {
-   "post": "C17",
-   "titulo": "Quer escrever um livro? Comece pelo palco",
-   "ig_views": 69,
-   "tt_views": 174,
-   "yt_views": 133
   },
   {
    "post": "C04",
@@ -315,6 +308,13 @@
    "ig_views": 134,
    "tt_views": 131,
    "yt_views": 110
+  },
+  {
+   "post": "C17",
+   "titulo": "Quer escrever um livro? Comece pelo palco",
+   "ig_views": 68,
+   "tt_views": 174,
+   "yt_views": 133
   },
   {
    "post": "L07",
@@ -326,7 +326,7 @@
   {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 12,
+   "ig_views": 11,
    "tt_views": 135,
    "yt_views": 211
   },
@@ -345,39 +345,32 @@
    "yt_views": 37
   },
   {
-   "post": "V10",
-   "titulo": "Palestra nunca é sobre nós",
-   "ig_views": 141,
-   "tt_views": 148,
-   "yt_views": 62
-  },
-  {
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 137,
+   "ig_views": 140,
    "tt_views": 182,
    "yt_views": 31
   },
   {
+   "post": "V10",
+   "titulo": "Palestra nunca é sobre nós",
+   "ig_views": 140,
+   "tt_views": 148,
+   "yt_views": 62
+  },
+  {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
-   "ig_views": 43,
+   "ig_views": 41,
    "tt_views": 218,
    "yt_views": 81
   },
   {
    "post": "C19",
    "titulo": "O maior inimigo está na sua cabeça",
-   "ig_views": 46,
+   "ig_views": 44,
    "tt_views": 286,
    "yt_views": 6
-  },
-  {
-   "post": "D12",
-   "titulo": "15 milhões de dívida não me definiram",
-   "ig_views": 4,
-   "tt_views": 276,
-   "yt_views": 23
   },
   {
    "post": "D25",
@@ -387,16 +380,23 @@
    "yt_views": 178
   },
   {
+   "post": "D12",
+   "titulo": "15 milhões de dívida não me definiram",
+   "ig_views": 3,
+   "tt_views": 276,
+   "yt_views": 23
+  },
+  {
    "post": "V04",
    "titulo": "Deu branco no palco? Ria de si mesmo",
-   "ig_views": 65,
+   "ig_views": 64,
    "tt_views": 144,
    "yt_views": 92
   },
   {
    "post": "C16",
    "titulo": "Palestrei depois de uma celebridade",
-   "ig_views": 69,
+   "ig_views": 68,
    "tt_views": 119,
    "yt_views": 101
   },
@@ -431,7 +431,7 @@
   {
    "post": "C51",
    "titulo": "A pandemia cancelou todas as minhas palestras",
-   "ig_views": 31,
+   "ig_views": 30,
    "tt_views": 94,
    "yt_views": 150
   },
@@ -445,21 +445,21 @@
   {
    "post": "C20",
    "titulo": "Palestra de graça atrapalha",
-   "ig_views": 16,
+   "ig_views": 15,
    "tt_views": 133,
    "yt_views": 100
   },
   {
    "post": "D03",
    "titulo": "D03",
-   "ig_views": 65,
+   "ig_views": 64,
    "tt_views": 115,
    "yt_views": 64
   },
   {
    "post": "D21",
    "titulo": "A gente ensina o que a gente é",
-   "ig_views": 23,
+   "ig_views": 26,
    "tt_views": 148,
    "yt_views": 68
   },
@@ -473,7 +473,7 @@
   {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
-   "ig_views": 12,
+   "ig_views": 11,
    "tt_views": 94,
    "yt_views": 94
   },
@@ -487,7 +487,7 @@
   {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
-   "ig_views": 18,
+   "ig_views": 17,
    "tt_views": 164,
    "yt_views": 9
   },
@@ -501,21 +501,28 @@
   {
    "post": "D02",
    "titulo": "Da última fila ao palco: placa de R$ 1 milhão",
-   "ig_views": 18,
+   "ig_views": 19,
    "tt_views": 106,
-   "yt_views": 45
+   "yt_views": 46
   },
   {
    "post": "V03",
    "titulo": "Já palestrei até com blackout",
-   "ig_views": 21,
+   "ig_views": 20,
    "tt_views": 119,
    "yt_views": 27
   },
   {
+   "post": "V28",
+   "titulo": "A beleza vem do palco",
+   "ig_views": 64,
+   "tt_views": 55,
+   "yt_views": 45
+  },
+  {
    "post": "D19",
    "titulo": "13 anos e já palestrante",
-   "ig_views": 55,
+   "ig_views": 54,
    "tt_views": 105,
    "yt_views": 1
   },
@@ -543,28 +550,28 @@
   {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
-   "ig_views": 7,
+   "ig_views": 6,
    "tt_views": 84,
    "yt_views": 53
   },
   {
    "post": "C53",
    "titulo": "Aqueles cursos que você nunca abriu",
-   "ig_views": 20,
+   "ig_views": 19,
    "tt_views": 84,
    "yt_views": 33
   },
   {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
-   "ig_views": 12,
+   "ig_views": 11,
    "tt_views": 97,
    "yt_views": 19
   },
   {
    "post": "D07",
    "titulo": "D07",
-   "ig_views": 11,
+   "ig_views": 10,
    "tt_views": 112,
    "yt_views": 0
   },
@@ -611,13 +618,6 @@
    "yt_views": 67
   },
   {
-   "post": "V28",
-   "titulo": "A beleza vem do palco",
-   "ig_views": 21,
-   "tt_views": 24,
-   "yt_views": 0
-  },
-  {
    "post": "L04",
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
@@ -632,8 +632,8 @@
    "texto": "A beleza vem do palco | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mXE2ZntouDc",
    "capa": "thumbs/V28.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 45,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -644,8 +644,8 @@
    "texto": "A beleza vem do palco",
    "link": "https://www.instagram.com/reel/DhfKdw7zQbn/",
    "capa": "thumbs/V28.jpg",
-   "views": 21,
-   "curtidas": 0,
+   "views": 64,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -656,7 +656,7 @@
    "texto": "A beleza vem do palco ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
    "capa": "thumbs/V28.jpg",
-   "views": 24,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -668,7 +668,7 @@
    "texto": "Perfeccionistas de plantão",
    "link": "https://www.instagram.com/reel/Dhd4Gsthb6N/",
    "capa": "thumbs/V27.jpg",
-   "views": 94,
+   "views": 96,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 1,
@@ -692,7 +692,7 @@
    "texto": "Perfeccionistas de plantão ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
    "capa": "thumbs/V27.jpg",
-   "views": 124,
+   "views": 126,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -716,7 +716,7 @@
    "texto": "Da última fila ao palco: placa de R$ 1 milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/bA5lhOl4iic",
    "capa": "thumbs/D02.jpg",
-   "views": 45,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -728,7 +728,7 @@
    "texto": "Da última fila ao palco: placa de R$ 1 milhão 🏆 O depoimento de Shirley Dantas, de Aracaju (SE).",
    "link": "https://www.instagram.com/reel/DhdOsgohU8P/",
    "capa": "thumbs/D02.jpg",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -740,7 +740,7 @@
    "texto": "Palestrante de 250 mil a hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Qfj03fojwqc",
    "capa": "thumbs/V26.jpg",
-   "views": 738,
+   "views": 775,
    "curtidas": 15,
    "comentarios": 1,
    "compart": 0,
@@ -764,7 +764,7 @@
    "texto": "Palestrante de 250 mil a hora ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723906562296696084",
    "capa": "thumbs/V26.jpg",
-   "views": 126,
+   "views": 129,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -848,7 +848,7 @@
    "texto": "Tem frase que só faz sentido na vigésima vez | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/a97rr9Knkyk",
    "capa": "thumbs/V22.jpg",
-   "views": 234,
+   "views": 235,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -992,7 +992,7 @@
    "texto": "Linguagem técnica não conecta ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723164633279827221",
    "capa": "thumbs/V20.jpg",
-   "views": 225,
+   "views": 234,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1124,7 +1124,7 @@
    "texto": "Perfeição não existe",
    "link": "https://www.instagram.com/reel/DhTjhqXgyUj/",
    "capa": "thumbs/V17.jpg",
-   "views": 49,
+   "views": 48,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1160,7 +1160,7 @@
    "texto": "Se a Tathi estivesse no Japão, eu ia atrás 🎤",
    "link": "https://www.instagram.com/reel/DhS6K9LBNCw/",
    "capa": "thumbs/D22.jpg",
-   "views": 7,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1208,7 +1208,7 @@
    "texto": "Cobrar barato espanta o cliente",
    "link": "https://www.instagram.com/reel/DhSS3pNIk0o/",
    "capa": "thumbs/V15.jpg",
-   "views": 126,
+   "views": 125,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1244,8 +1244,8 @@
    "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://www.instagram.com/reel/DhRAhaNR31c/",
    "capa": "thumbs/V14.jpg",
-   "views": 137,
-   "curtidas": 6,
+   "views": 140,
+   "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1280,8 +1280,8 @@
    "texto": "A gente ensina o que a gente é 🎤 O depoimento de Júlia Nunes.",
    "link": "https://www.instagram.com/reel/DhQVYv5BeyS/",
    "capa": "thumbs/D21.jpg",
-   "views": 23,
-   "curtidas": 1,
+   "views": 26,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -1316,7 +1316,7 @@
    "texto": "Nunca que eu vou estar na TV",
    "link": "https://www.instagram.com/reel/DhPsMbzz6LK/",
    "capa": "thumbs/V12.jpg",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1352,7 +1352,7 @@
    "texto": "Palestra nunca é sobre nós",
    "link": "https://www.instagram.com/reel/DhOZ6ztvH3L/",
    "capa": "thumbs/V10.jpg",
-   "views": 141,
+   "views": 140,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1400,7 +1400,7 @@
    "texto": "13 anos e já palestrante 🎤 O depoimento de Augusto César.",
    "link": "https://www.instagram.com/reel/DhNwuSozufR/",
    "capa": "thumbs/D19.jpg",
-   "views": 55,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1436,7 +1436,7 @@
    "texto": "Um capítulo na frente dos alunos",
    "link": "https://www.instagram.com/reel/DhNHh8HMe1-/",
    "capa": "thumbs/V09.jpg",
-   "views": 59,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1580,7 +1580,7 @@
    "texto": "Deu branco no palco? Ria de si mesmo",
    "link": "https://www.instagram.com/reel/DhJRS7Bhzuu/",
    "capa": "thumbs/V04.jpg",
-   "views": 65,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1604,7 +1604,7 @@
    "texto": "22 anos na aviação, longe do filho. Até a virada. 🎤 O depoimento de Thaís Monsores.",
    "link": "https://www.instagram.com/reel/DhIoKhThHG4/",
    "capa": "thumbs/D15.jpg",
-   "views": 12,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1652,7 +1652,7 @@
    "texto": "Já palestrei até com blackout",
    "link": "https://www.instagram.com/reel/DhH-2U9OzOW/",
    "capa": "thumbs/V03.jpg",
-   "views": 21,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1808,7 +1808,7 @@
    "texto": "Ele vende pipa. Sim, pipa. E fatura milhões com palestras. 🪁",
    "link": "https://www.instagram.com/reel/DhEHd43ReoH/",
    "capa": "thumbs/C60.jpg",
-   "views": 65,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1844,7 +1844,7 @@
    "texto": "Sabe aqueles cursos que você comprou e nunca abriu? Dá para transformar em dinheiro. 📚",
    "link": "https://www.instagram.com/reel/DhDdgAhNoRp/",
    "capa": "thumbs/C53.jpg",
-   "views": 20,
+   "views": 19,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1880,7 +1880,7 @@
    "texto": "A pandemia cancelou todos os contratos. Ela fez 3 lives por dia e a empresa triplicou. 🚀",
    "link": "https://www.instagram.com/reel/DhC0TiKxhVp/",
    "capa": "thumbs/C51.jpg",
-   "views": 31,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -2156,7 +2156,7 @@
    "texto": "\"Você sempre é feliz assim?\" Se você for se moldar ao que todo mundo espera, você está lascado. 😅",
    "link": "https://www.instagram.com/reel/Dg8YMU3hx_o/",
    "capa": "thumbs/C28.jpg",
-   "views": 43,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2192,8 +2192,8 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 153,
-   "curtidas": 5,
+   "views": 149,
+   "curtidas": 4,
    "comentarios": 2,
    "compart": 0,
    "salvos": 0
@@ -2228,7 +2228,7 @@
    "texto": "Não existe história ruim. Existe história mal contada. 📖",
    "link": "https://www.instagram.com/reel/Dg7F0cIRQAA/",
    "capa": "thumbs/C42.jpg",
-   "views": 12,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2264,7 +2264,7 @@
    "texto": "Do ponto de ônibus à meia-noite ao primeiro milhão aos 27 anos. 🚗",
    "link": "https://www.instagram.com/reel/Dg5zs7gvM_b/",
    "capa": "thumbs/C37.jpg",
-   "views": 99,
+   "views": 98,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2288,7 +2288,7 @@
    "texto": "Nenhuma empresa me contrata para ensinar o time a ser palestrante. O que elas compram? 💼",
    "link": "https://www.instagram.com/reel/Dg5KSIJTZRT/",
    "capa": "thumbs/C30.jpg",
-   "views": 118,
+   "views": 117,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2324,7 +2324,7 @@
    "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪",
    "link": "https://www.instagram.com/reel/Dg4hFOCBvo4/",
    "capa": "thumbs/C50.jpg",
-   "views": 54,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2360,7 +2360,7 @@
    "texto": "Como alguém ganha em uma hora o que muitos ganham em um mês? 💸",
    "link": "https://www.instagram.com/reel/Dg3Oulssqbf/",
    "capa": "thumbs/C44.jpg",
-   "views": 133,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2396,7 +2396,7 @@
    "texto": "Perdi R$ 1,3 milhão, vendi meu carro, fiz empréstimo de R$ 100 mil... e até minha mãe duvidou. 💔",
    "link": "https://www.instagram.com/reel/Dg2lr2DBCz2/",
    "capa": "thumbs/C38.jpg",
-   "views": 195,
+   "views": 194,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2468,7 +2468,7 @@
    "texto": "Quer um ano diferente fazendo as mesmas coisas? Einstein chamava isso de insanidade. 🔄",
    "link": "https://www.instagram.com/reel/Dg18HnuTH_b/",
    "capa": "thumbs/C26.jpg",
-   "views": 86,
+   "views": 85,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2492,7 +2492,7 @@
    "texto": "Por que tanta gente que ganha na loteria volta a ficar pobre em menos de um ano? 💰",
    "link": "https://www.instagram.com/reel/Dg0ptL3pTVl/",
    "capa": "thumbs/C21.jpg",
-   "views": 7,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2540,7 +2540,7 @@
    "texto": "15 milhões de dívida não definiram quem ela é 🎤 O depoimento de Tatiana Valentim.",
    "link": "https://www.instagram.com/reel/Dg0AaV6Nm_6/",
    "capa": "thumbs/D12.jpg",
-   "views": 4,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2564,7 +2564,7 @@
    "texto": "Você acha que está ajudando quando faz palestra de graça? A Thati explica por que está atrapalhando. 💸",
    "link": "https://www.instagram.com/reel/DgzXOe2zHoL/",
    "capa": "thumbs/C20.jpg",
-   "views": 16,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2612,7 +2612,7 @@
    "texto": "Qualquer pessoa pode desistir de você. Menos você. 🔥 Recomece quantas vezes for necessário.",
    "link": "https://www.instagram.com/reel/DgyE-DGhvto/",
    "capa": "thumbs/C19.jpg",
-   "views": 46,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2636,7 +2636,7 @@
    "texto": "Em 10 dias, 32 mil só com o conhecimento dela. 💰 O depoimento da Tami Kaufman.",
    "link": "https://www.instagram.com/reel/DgxcXLTBfEh/",
    "capa": "thumbs/D11.jpg",
-   "views": 18,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2672,7 +2672,7 @@
    "texto": "O truque que os palestrantes usam para ninguém dormir na palestra. ⏱️",
    "link": "https://www.instagram.com/reel/DgxSniAT7HJ/",
    "capa": "thumbs/C18.jpg",
-   "views": 78,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2708,7 +2708,7 @@
    "texto": "Ela subiu ao palco depois de uma celebridade da internet e ganhou mais de 2 mil seguidores em uma hora. 🌟",
    "link": "https://www.instagram.com/reel/DgqWwWbBmEy/",
    "capa": "thumbs/C16.jpg",
-   "views": 69,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2768,7 +2768,7 @@
    "texto": "Esperar ficar famoso para começar é como esperar a dor de cabeça passar para tomar o remédio. 💊",
    "link": "https://www.instagram.com/reel/DgpE6kZv_n7/",
    "capa": "thumbs/C15.jpg",
-   "views": 66,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2804,7 +2804,7 @@
    "texto": "\"Será que o mercado de palestras vai saturar?\" Faz a conta com a Thati. 📊",
    "link": "https://www.instagram.com/reel/DgnypjVRHZ_/",
    "capa": "thumbs/C14.jpg",
-   "views": 164,
+   "views": 163,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -2840,7 +2840,7 @@
    "texto": "Ele ainda nem palestrava. E uma conversa dele já tinha mudado a palestra de outra pessoa. 🎤",
    "link": "https://www.instagram.com/reel/DgnKtGZAM7-/",
    "capa": "thumbs/D07.jpg",
-   "views": 11,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2876,7 +2876,7 @@
    "texto": "Para quem quer ser memorável, não existe \"travei\". 🚀 Se travou, entre em movimento.",
    "link": "https://www.instagram.com/reel/Dgmfou7tsKH/",
    "capa": "thumbs/C13.jpg",
-   "views": 123,
+   "views": 122,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -2924,7 +2924,7 @@
    "texto": "Está vivendo a pior fase da sua vida? Anota tudo. ✍️ Quem vê você dar a volta por cima passa a acreditar que também consegue.",
    "link": "https://www.instagram.com/reel/DglNz9Fqyte/",
    "capa": "thumbs/C12.jpg",
-   "views": 119,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -2972,7 +2972,7 @@
    "texto": "Quer escrever um livro? A Thati diz que a ordem está errada. 📚 Primeiro o palco, depois o livro.",
    "link": "https://www.instagram.com/reel/Dgk6afnB8er/",
    "capa": "thumbs/C17.jpg",
-   "views": 69,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -2996,7 +2996,7 @@
    "texto": "82 anos, comemorados com salto de paraquedas. E campeão entre 80 palestrantes. 🪂",
    "link": "https://www.instagram.com/reel/Dgkk6pvB6NZ/",
    "capa": "thumbs/D03.jpg",
-   "views": 65,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -3020,7 +3020,7 @@
    "texto": "\"Vai com medo mesmo\"? A Thati discorda. O medo fica; o que muda é a sua preparação. 💪",
    "link": "https://www.instagram.com/reel/DgipauDpJun/",
    "capa": "thumbs/C09.jpg",
-   "views": 21,
+   "views": 20,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -3068,7 +3068,7 @@
    "texto": "Ter uma história linda não te dá o direito de falar só de você. 🎤 Nunca é sobre nós, é sobre a transformação que a gente gera.",
    "link": "https://www.instagram.com/reel/Dgh_Wx5pr8p/",
    "capa": "thumbs/C11.jpg",
-   "views": 123,
+   "views": 122,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -3092,7 +3092,7 @@
    "texto": "Ninguém consegue dar carona estando a pé. 🚗 Por que querer ficar rico não é feio.",
    "link": "https://www.instagram.com/reel/DghWQnBJsZs/",
    "capa": "thumbs/C10.jpg",
-   "views": 114,
+   "views": 113,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -3128,7 +3128,7 @@
    "texto": "O segredo para ficar rico cabe numa frase só. 💰 Quanto mais você ajuda outras pessoas a prosperar, mais a riqueza chega até você.",
    "link": "https://www.instagram.com/reel/DggE4o9yijk/",
    "capa": "thumbs/C01.jpg",
-   "views": 12,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -3164,7 +3164,7 @@
    "texto": "Ela fez o trabalho inteiro. A amiga subiu no palco, pegou o troféu e levou o emprego. 🏆 A lição que mudou a carreira da Thati.",
    "link": "https://www.instagram.com/reel/Dgexwh-BUHO/",
    "capa": "thumbs/C03.jpg",
-   "views": 54,
+   "views": 53,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -3212,7 +3212,7 @@
    "texto": "Como saber se a sua palestra tem pegada comercial? A Thati ensina o teste. ✅",
    "link": "https://www.instagram.com/reel/DgdfaUpBysp/",
    "capa": "thumbs/C33.jpg",
-   "views": 4,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -3925,8 +3925,8 @@
  ],
  "totais": {
   "seguidores": 131,
-  "visualizacoes": 39339,
-  "interacoes": 941,
+  "visualizacoes": 39473,
+  "interacoes": 947,
   "compartilhamentos": 30,
   "salvamentos": 16,
   "posts": 236
@@ -3962,7 +3962,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 10,
-    "visualizacoes": 1202,
+    "visualizacoes": 1205,
     "curtidas": 31,
     "comentarios": 1,
     "compartilhamentos": 2,
@@ -3978,7 +3978,7 @@
     "texto": "Repetindo os mesmos padrões? Assim não muda | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/rJ8pSNRJlbg",
     "capa": "thumbs/C26.jpg",
-    "views": 270,
+    "views": 273,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -4510,7 +4510,7 @@
   ],
   "totais": {
    "seguidores": 15,
-   "visualizacoes": 1672,
+   "visualizacoes": 1675,
    "posts": 36
   }
  },
@@ -4531,7 +4531,7 @@
      },
      "c2": {
       "quando": "2026-12-27 09:25",
-      "views": 270,
+      "views": 273,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -4542,7 +4542,7 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-12 06:05",
-      "views": 86,
+      "views": 85,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -4660,8 +4660,8 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-14 12:06",
-      "views": 153,
-      "curtidas": 5,
+      "views": 149,
+      "curtidas": 4,
       "comentarios": 2,
       "compart": 0,
       "salvos": 0,
@@ -4838,7 +4838,7 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-17 18:13",
-      "views": 65,
+      "views": 64,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -4970,7 +4970,7 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-13 06:06",
-      "views": 54,
+      "views": 53,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5036,7 +5036,7 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-07 06:11",
-      "views": 66,
+      "views": 65,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5257,71 +5257,64 @@
    "V18",
    "V21",
    "C45",
-   "V22",
    "C38",
-   "C52",
-   "V09",
    "C30",
-   "V14",
+   "C52",
+   "V22",
+   "V09",
    "C28",
+   "C18",
+   "V14",
+   "C21",
+   "C44",
    "V04",
    "V15",
    "V10",
-   "C18",
-   "C21",
-   "C44",
-   "D23",
-   "V02",
-   "V20",
    "C31",
-   "C42",
-   "V12",
+   "D23",
+   "V20",
    "C51",
-   "C16"
+   "V02",
+   "C42",
+   "C16",
+   "V12"
   ],
   "longo": "L05",
-  "calculado": "2026-12-28 07:18",
+  "calculado": "2026-12-28 08:20",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 15.13,
-    "views": 3724,
+    "nota": 13.63,
+    "views": 3730,
     "semana": "2026-S52"
    },
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.31,
-    "views": 1280,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V07",
-    "titulo": "O silêncio dos bons",
-    "nota": 5.02,
-    "views": 460,
+    "nota": 5.45,
+    "views": 1282,
     "semana": "2026-S51"
    },
    {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
-    "nota": 4.14,
-    "views": 903,
+    "nota": 4.04,
+    "views": 905,
     "semana": "2026-S51"
    },
    {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
-    "nota": 4.1,
-    "views": 1097,
+    "nota": 3.98,
+    "views": 1099,
     "semana": "2026-S51"
    },
    {
-    "corte": "V01",
-    "titulo": "Em uma hora dava para ganhar 5 mil",
-    "nota": 3.57,
-    "views": 396,
+    "corte": "V07",
+    "titulo": "O silêncio dos bons",
+    "nota": 3.75,
+    "views": 460,
     "semana": "2026-S51"
    },
    {
@@ -5330,20 +5323,6 @@
     "nota": 3.47,
     "views": 1487,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 3.29,
-    "views": 485,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V19",
-    "titulo": "Eu não vou deixar de ser eu",
-    "nota": 3.18,
-    "views": 1342,
-    "semana": "2026-S52"
    },
    {
     "corte": "C11",
@@ -5355,15 +5334,29 @@
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 2.97,
-    "views": 871,
+    "nota": 3.13,
+    "views": 1181,
     "semana": "2026-S52"
    },
    {
-    "corte": "V05",
-    "titulo": "O antídoto para se sentir incapaz",
-    "nota": 2.32,
-    "views": 355,
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.93,
+    "views": 489,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V19",
+    "titulo": "Eu não vou deixar de ser eu",
+    "nota": 2.92,
+    "views": 1345,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V01",
+    "titulo": "Em uma hora dava para ganhar 5 mil",
+    "nota": 2.87,
+    "views": 397,
     "semana": "2026-S51"
    },
    {
@@ -5402,11 +5395,25 @@
     "semana": "2026-S48"
    },
    {
+    "corte": "V05",
+    "titulo": "O antídoto para se sentir incapaz",
+    "nota": 2.04,
+    "views": 355,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
     "views": 745,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.95,
+    "views": 441,
+    "semana": "2026-S50"
    },
    {
     "corte": "C50",
@@ -5416,13 +5423,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.9,
-    "views": 601,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.88,
@@ -5430,46 +5430,32 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.87,
-    "views": 440,
-    "semana": "2026-S50"
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.78,
+    "views": 602,
+    "semana": "2026-S52"
    },
    {
     "corte": "V18",
     "titulo": "O feedback que mudou meu jogo",
-    "nota": 1.81,
+    "nota": 1.68,
     "views": 493,
     "semana": "2026-S52"
    },
    {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.68,
-    "views": 601,
+    "nota": 1.56,
+    "views": 603,
     "semana": "2026-S52"
    },
    {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.6,
-    "views": 502,
+    "nota": 1.56,
+    "views": 503,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V22",
-    "titulo": "Tem frase que só faz sentido na vigésima vez",
-    "nota": 1.53,
-    "views": 541,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.51,
-    "views": 459,
-    "semana": "2026-S50"
    },
    {
     "corte": "C08",
@@ -5479,18 +5465,11 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
-    "views": 356,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.47,
-    "views": 451,
-    "semana": "2026-S52"
+    "views": 460,
+    "semana": "2026-S50"
    },
    {
     "corte": "C30",
@@ -5500,46 +5479,46 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V14",
-    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
-    "views": 349,
+    "views": 357,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V22",
+    "titulo": "Tem frase que só faz sentido na vigésima vez",
+    "nota": 1.45,
+    "views": 570,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
     "semana": "2026-S52"
    },
    {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.45,
-    "views": 340,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V04",
-    "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.42,
-    "views": 300,
-    "semana": "2026-S51"
-   },
-   {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
     "nota": 1.41,
-    "views": 507,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V10",
-    "titulo": "Palestra nunca é sobre nós",
-    "nota": 1.35,
-    "views": 350,
-    "semana": "2026-S52"
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
-    "nota": 1.34,
-    "views": 381,
+    "nota": 1.35,
+    "views": 384,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "nota": 1.34,
+    "views": 350,
+    "semana": "2026-S52"
    },
    {
     "corte": "C21",
@@ -5552,15 +5531,36 @@
     "corte": "C44",
     "titulo": "15 mil reais por hora?",
     "nota": 1.32,
-    "views": 396,
+    "views": 397,
     "semana": "2026-S50"
    },
    {
-    "corte": "D23",
-    "titulo": "Não tem desculpa para quem quer",
-    "nota": 1.24,
-    "views": 401,
+    "corte": "V04",
+    "titulo": "Deu branco no palco? Ria de si mesmo",
+    "nota": 1.31,
+    "views": 301,
+    "semana": "2026-S51"
+   },
+   {
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
+    "nota": 1.28,
+    "views": 508,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V10",
+    "titulo": "Palestra nunca é sobre nós",
+    "nota": 1.25,
+    "views": 351,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "C04",
+    "titulo": "Treine até falarem que você tem talento",
+    "nota": 1.2,
+    "views": 375,
+    "semana": "2026-S48"
    }
   ]
  }
