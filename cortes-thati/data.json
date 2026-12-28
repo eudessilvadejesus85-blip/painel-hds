@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T00:18:59Z",
+ "atualizado": "2026-12-28T01:17:52Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5186,8 +5186,8 @@
    "V04",
    "V14",
    "V15",
-   "C21",
    "C18",
+   "C21",
    "C44",
    "V10",
    "V02",
@@ -5200,7 +5200,7 @@
    "C16"
   ],
   "longo": "L05",
-  "calculado": "2026-12-27 21:19",
+  "calculado": "2026-12-27 22:18",
   "notas": [
    {
     "corte": "V25",
@@ -5448,17 +5448,17 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C21",
-    "titulo": "Por que quem ganha na loteria fica pobre",
-    "nota": 1.34,
-    "views": 450,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.34,
     "views": 381,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "C21",
+    "titulo": "Por que quem ganha na loteria fica pobre",
+    "nota": 1.34,
+    "views": 450,
     "semana": "2026-S50"
    },
    {
