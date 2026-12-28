@@ -335,6 +335,34 @@
    "gancho": "Nada? Repetido os mesmos padrões, o mesmo estilo de vida?",
    "capa_ms": 35500,
    "base": "c2-src"
+  },
+  {
+   "corte": "C45",
+   "rede": "Instagram",
+   "quando": "2026-12-28 09:36",
+   "media_id": "17928670524221083",
+   "link": "https://www.instagram.com/reel/DhfgJNROzBV/",
+   "capa": true,
+   "versao": "c2-ig",
+   "arquivo": "videos/c2/C45-ig.mp4",
+   "duracao_s": 53.9,
+   "gancho": "O mercado paga 15 mil reais por hora, né? Por mês não.",
+   "capa_ms": 30000,
+   "base": "c2-src"
+  },
+  {
+   "corte": "C45",
+   "rede": "YouTube",
+   "quando": "2026-12-28 09:36",
+   "video_id": "kYu3RoAOFJQ",
+   "link": "https://youtu.be/kYu3RoAOFJQ",
+   "capa": true,
+   "versao": "c2-yt",
+   "arquivo": "videos/c2/C45-yt.mp4",
+   "duracao_s": 52.667,
+   "gancho": "Claro, você não se preparou? Você não fez o básico.",
+   "capa_ms": 16000,
+   "base": "c2-src"
   }
  ],
  "agendados_yt": [
