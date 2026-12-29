@@ -363,6 +363,14 @@
    "gancho": "Claro, você não se preparou? Você não fez o básico.",
    "capa_ms": 16000,
    "base": "c2-src"
+  },
+  {
+   "corte": "V02",
+   "rede": "TikTok",
+   "quando": "2026-12-28 20:08",
+   "buffer_post": "6b32ebb0f01cea63a0b7bbe1",
+   "capa": true,
+   "capa_ms": 3000
   }
  ],
  "agendados_yt": [
@@ -659,20 +667,6 @@
    "titulo": "O antídoto para se sentir incapaz"
   },
   {
-   "corte": "C10",
-   "nota": 1.95,
-   "views": 745,
-   "redes": {
-    "Instagram": 114,
-    "TikTok": 205,
-    "YouTube": 426
-   },
-   "no_ar": "2026-12-04 06:00",
-   "semana": "2026-S49",
-   "horas": 603,
-   "titulo": "Ninguém dá carona estando a pé"
-  },
-  {
    "corte": "C26",
    "nota": 1.95,
    "views": 441,
@@ -685,6 +679,20 @@
    "semana": "2026-S50",
    "horas": 411,
    "titulo": "O que você está fazendo diferente?"
+  },
+  {
+   "corte": "C10",
+   "nota": 1.95,
+   "views": 745,
+   "redes": {
+    "Instagram": 114,
+    "TikTok": 205,
+    "YouTube": 426
+   },
+   "no_ar": "2026-12-04 06:00",
+   "semana": "2026-S49",
+   "horas": 603,
+   "titulo": "Ninguém dá carona estando a pé"
   },
   {
    "corte": "C50",
@@ -799,20 +807,6 @@
    "titulo": "Eu perdi 1,3 milhão em um ano"
   },
   {
-   "corte": "C52",
-   "nota": 1.46,
-   "views": 357,
-   "redes": {
-    "YouTube": 160,
-    "Instagram": 10,
-    "TikTok": 187
-   },
-   "no_ar": "2026-12-16 12:06",
-   "semana": "2026-S51",
-   "horas": 309,
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
-  },
-  {
    "corte": "C30",
    "nota": 1.46,
    "views": 446,
@@ -825,6 +819,20 @@
    "semana": "2026-S50",
    "horas": 381,
    "titulo": "A palestra que eu mais vendo para empresas"
+  },
+  {
+   "corte": "C52",
+   "nota": 1.46,
+   "views": 357,
+   "redes": {
+    "YouTube": 160,
+    "Instagram": 10,
+    "TikTok": 187
+   },
+   "no_ar": "2026-12-16 12:06",
+   "semana": "2026-S51",
+   "horas": 309,
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia"
   },
   {
    "corte": "V22",
@@ -953,20 +961,6 @@
    "titulo": "Deu branco no palco? Ria de si mesmo"
   },
   {
-   "corte": "V15",
-   "nota": 1.28,
-   "views": 508,
-   "redes": {
-    "YouTube": 294,
-    "Instagram": 126,
-    "TikTok": 88
-   },
-   "no_ar": "2026-12-23 06:01",
-   "semana": "2026-S52",
-   "horas": 147,
-   "titulo": "Cobrar barato espanta o cliente"
-  },
-  {
    "corte": "V20",
    "nota": 1.28,
    "views": 476,
@@ -979,6 +973,20 @@
    "semana": "2026-S52",
    "horas": 99,
    "titulo": "Linguagem técnica não conecta"
+  },
+  {
+   "corte": "V15",
+   "nota": 1.28,
+   "views": 508,
+   "redes": {
+    "YouTube": 294,
+    "Instagram": 126,
+    "TikTok": 88
+   },
+   "no_ar": "2026-12-23 06:01",
+   "semana": "2026-S52",
+   "horas": 147,
+   "titulo": "Cobrar barato espanta o cliente"
   },
   {
    "corte": "V10",
@@ -1037,20 +1045,6 @@
    "titulo": "Não tem desculpa para quem quer"
   },
   {
-   "corte": "V02",
-   "nota": 1.12,
-   "views": 264,
-   "redes": {
-    "YouTube": 86,
-    "Instagram": 80,
-    "TikTok": 98
-   },
-   "no_ar": "2026-12-18 18:02",
-   "semana": "2026-S51",
-   "horas": 255,
-   "titulo": "Eu me sentia o chulé da barata"
-  },
-  {
    "corte": "C42",
    "nota": 1.12,
    "views": 358,
@@ -1077,6 +1071,20 @@
    "semana": "2026-S51",
    "horas": 291,
    "titulo": "A pandemia cancelou todas as minhas palestras"
+  },
+  {
+   "corte": "V02",
+   "nota": 1.12,
+   "views": 264,
+   "redes": {
+    "YouTube": 86,
+    "Instagram": 80,
+    "TikTok": 98
+   },
+   "no_ar": "2026-12-18 18:02",
+   "semana": "2026-S51",
+   "horas": 255,
+   "titulo": "Eu me sentia o chulé da barata"
   },
   {
    "corte": "C16",
@@ -1219,20 +1227,6 @@
    "titulo": "O médico que não pode fazer propaganda"
   },
   {
-   "corte": "C35",
-   "nota": 0.73,
-   "views": 286,
-   "redes": {
-    "Instagram": 32,
-    "TikTok": 169,
-    "YouTube": 85
-   },
-   "no_ar": "2026-12-02 12:00",
-   "semana": "2026-S49",
-   "horas": 645,
-   "titulo": "Ninguém te contrata? Olha a sua bio"
-  },
-  {
    "corte": "C20",
    "nota": 0.73,
    "views": 249,
@@ -1245,6 +1239,20 @@
    "semana": "2026-S50",
    "horas": 435,
    "titulo": "Palestra de graça atrapalha"
+  },
+  {
+   "corte": "C35",
+   "nota": 0.73,
+   "views": 286,
+   "redes": {
+    "Instagram": 32,
+    "TikTok": 169,
+    "YouTube": 85
+   },
+   "no_ar": "2026-12-02 12:00",
+   "semana": "2026-S49",
+   "horas": 645,
+   "titulo": "Ninguém te contrata? Olha a sua bio"
   },
   {
    "corte": "D21",
@@ -1275,20 +1283,6 @@
    "titulo": "O maior inimigo está na sua cabeça"
   },
   {
-   "corte": "D01",
-   "nota": 0.69,
-   "views": 153,
-   "redes": {
-    "YouTube": 20,
-    "Instagram": 14,
-    "TikTok": 119
-   },
-   "no_ar": "2026-12-18 12:05",
-   "semana": "2026-S51",
-   "horas": 261,
-   "titulo": "Da depressão e falência ao palco para mil pessoas"
-  },
-  {
    "corte": "C33",
    "nota": 0.69,
    "views": 377,
@@ -1301,6 +1295,20 @@
    "semana": "2026-S49",
    "horas": 639,
    "titulo": "Sua palestra vende? Faça esse teste"
+  },
+  {
+   "corte": "D01",
+   "nota": 0.69,
+   "views": 153,
+   "redes": {
+    "YouTube": 20,
+    "Instagram": 14,
+    "TikTok": 119
+   },
+   "no_ar": "2026-12-18 12:05",
+   "semana": "2026-S51",
+   "horas": 261,
+   "titulo": "Da depressão e falência ao palco para mil pessoas"
   },
   {
    "corte": "C07",
@@ -1345,6 +1353,19 @@
    "titulo": "Hoje eu não dou conta dos convites"
   },
   {
+   "corte": "D08",
+   "nota": 0.59,
+   "views": 159,
+   "redes": {
+    "TikTok": 89,
+    "YouTube": 70
+   },
+   "no_ar": "2026-12-07 12:00",
+   "semana": "2026-S50",
+   "horas": 525,
+   "titulo": "D08"
+  },
+  {
    "corte": "C01",
    "nota": 0.59,
    "views": 200,
@@ -1357,19 +1378,6 @@
    "semana": "2026-S49",
    "horas": 615,
    "titulo": "O segredo para ficar rico"
-  },
-  {
-   "corte": "D08",
-   "nota": 0.59,
-   "views": 159,
-   "redes": {
-    "TikTok": 89,
-    "YouTube": 70
-   },
-   "no_ar": "2026-12-07 12:00",
-   "semana": "2026-S50",
-   "horas": 525,
-   "titulo": "D08"
   },
   {
    "corte": "D25",
@@ -1537,8 +1545,8 @@
   "V18",
   "V21",
   "C38",
-  "C52",
   "C30",
+  "C52",
   "V22",
   "C28",
   "V09",
@@ -1547,12 +1555,11 @@
   "C21",
   "C44",
   "V04",
-  "V15",
   "V20",
+  "V15",
   "V10",
   "C31",
   "D23",
-  "V02",
   "C42",
   "C51",
   "C16",
@@ -1569,7 +1576,7 @@
   "arquivo": "https://raw.githubusercontent.com/eudessilvadejesus85-blip/painel-hds/main/cortes-thati/yt-longo/L06.mp4",
   "thumb": "yt-longo/L06.jpg"
  },
- "calculado": "2026-12-29 09:20",
+ "calculado": "2026-12-29 09:28",
  "bloqueados_motivo": {
   "D07": "música reivindicada no YouTube (bloqueado)",
   "C37": "frame com luz laranja no rosto: corrigir a cor antes",
