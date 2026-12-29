@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:20:50Z",
+ "atualizado": "2026-12-29T13:20:31Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,7 +27,7 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 66,
-   "visualizacoes": 20940,
+   "visualizacoes": 20943,
    "curtidas": 437,
    "comentarios": 7,
    "compartilhamentos": 33,
@@ -97,7 +97,7 @@
    "titulo": "A beleza vem do palco",
    "ig_views": 173,
    "tt_views": 156,
-   "yt_views": 740
+   "yt_views": 743
   },
   {
    "post": "C60",
@@ -693,7 +693,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-28 19:11",
-   "texto": "Vídeo longo · Todos os meus contratos foram cancelados e a empresa triplicou: na crise, acelere",
+   "texto": "Vídeo longo · Na crise, acelere",
    "link": "https://youtu.be/uiLJpK-B1c8",
    "capa": "thumbs/L08.jpg",
    "views": 37,
@@ -792,7 +792,7 @@
    "texto": "A beleza vem do palco | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mXE2ZntouDc",
    "capa": "thumbs/V28.jpg",
-   "views": 740,
+   "views": 743,
    "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
@@ -1041,7 +1041,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-25 19:06",
-   "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
+   "texto": "Vídeo longo · Gênio não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
    "views": 393,
@@ -1269,7 +1269,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
+   "texto": "Vídeo longo · Conte sua história",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 75,
@@ -1497,7 +1497,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
+   "texto": "Vídeo longo · Não comece assim",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 81,
@@ -1833,7 +1833,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
+   "texto": "Vídeo longo · Cobre o seu valor",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 46,
@@ -2061,7 +2061,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+   "texto": "Vídeo longo · Como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 116,
@@ -4091,7 +4091,7 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41584,
+  "visualizacoes": 41587,
   "interacoes": 986,
   "compartilhamentos": 43,
   "salvamentos": 16,
@@ -4115,7 +4115,7 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 3,
+    "seguidores": 4,
     "visualizacoes": 191,
     "curtidas": 23,
     "comentarios": 0,
@@ -4715,12 +4715,12 @@
    {
     "data": "2026-12-29",
     "instagram": 4,
-    "tiktok": 3,
+    "tiktok": 4,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 17,
+   "seguidores": 18,
    "visualizacoes": 2220,
    "posts": 39
   }
@@ -5541,30 +5541,28 @@
    "V17",
    "V18",
    "V21",
-   "C38",
-   "C52",
    "C30",
+   "C52",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
    "C44",
    "V04",
-   "V15",
    "V20",
+   "V15",
    "V10",
    "C31",
    "D23",
-   "V02",
    "C42",
    "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 09:20",
+  "calculado": "2026-12-29 10:20",
   "notas": [
    {
     "corte": "V25",
@@ -5693,18 +5691,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 745,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
     "views": 441,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5749,6 +5747,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.51,
+    "views": 460,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.51,
@@ -5756,10 +5761,10 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.51,
-    "views": 460,
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
     "semana": "2026-S50"
    },
    {
@@ -5768,13 +5773,6 @@
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -5791,18 +5789,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 342,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 452,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
@@ -5840,10 +5838,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
+    "corte": "V20",
+    "titulo": "Linguagem técnica não conecta",
     "nota": 1.28,
-    "views": 508,
+    "views": 476,
     "semana": "2026-S52"
    }
   ]
