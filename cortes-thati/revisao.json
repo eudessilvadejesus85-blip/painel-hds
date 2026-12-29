@@ -622,10 +622,10 @@
       ]
     },
     "L10": {
-      "data": "2026-12-22",
+      "data": "2026-12-29",
       "resultado": "problema",
-      "obs": "começa em \"Então a gente precisa ter, tipo...\" (continuação, sem gancho forte); áudio limpo, fim fecha",
-      "ruido_db": "-49.5",
+      "obs": "revisado de novo (arquivo trocado 22/12 à noite): continua começando em \"Então a gente precisa ter, tipo, qual que é a minha evolução...\" (continuação de fala, sem gancho forte) e cita \"a Cris trouxe\" sem dizer quem é; áudio limpo (ruído -49 dB, pico -1,3 dB, sem estouro), sem pausa longa (maior 2,4 s aos 4:13), fim fecha com o convite final",
+      "ruido_db": "-49.450194",
       "pausas": [
         [
           253.6,
@@ -915,5 +915,5 @@
       "pausas": []
     }
   },
-  "atualizado": "2026-12-28T14:40"
+  "atualizado": "2026-12-29T11:55"
 }
