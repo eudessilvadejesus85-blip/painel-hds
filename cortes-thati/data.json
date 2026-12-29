@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T00:23:00Z",
+ "atualizado": "2026-12-29T01:26:01Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5443,29 +5443,29 @@
    "V18",
    "V21",
    "C38",
-   "C30",
    "V22",
+   "C30",
    "C52",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
    "C44",
    "V04",
-   "V15",
    "V20",
+   "V15",
    "V10",
    "D23",
    "C31",
+   "C42",
    "C51",
    "V02",
-   "C42",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-28 21:23",
+  "calculado": "2026-12-28 22:26",
   "notas": [
    {
     "corte": "V25",
@@ -5513,7 +5513,7 @@
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
     "nota": 3.35,
-    "views": 1299,
+    "views": 1301,
     "semana": "2026-S52"
    },
    {
@@ -5587,13 +5587,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 745,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
@@ -5601,11 +5594,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 1.93,
-    "views": 424,
-    "semana": "2026-S53"
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5620,6 +5613,13 @@
     "nota": 1.88,
     "views": 627,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 1.85,
+    "views": 431,
+    "semana": "2026-S53"
    },
    {
     "corte": "V17",
@@ -5664,18 +5664,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.46,
     "views": 571,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -5685,18 +5685,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 451,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 451,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
@@ -5741,10 +5741,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
+    "corte": "V20",
+    "titulo": "Linguagem técnica não conecta",
     "nota": 1.29,
-    "views": 507,
+    "views": 476,
     "semana": "2026-S52"
    }
   ]
