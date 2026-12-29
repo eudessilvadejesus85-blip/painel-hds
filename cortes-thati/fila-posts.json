@@ -579,10 +579,19 @@
       "tt_buffer": "6b33d011816c717eb7295f4a",
       "capa": false,
       "obs": "Vaga 12h: depoimentos sem título/legenda na fila-meta e D38 com problema na revisão; seguiu regra_12h_temporaria. V44, V48 e V49 pulados (revisão: problema). V50 sem capa no Drive/repo: saiu sem capa nas 3 redes."
+    },
+    {
+      "id": "V36",
+      "quando": "2026-12-29T18:00",
+      "ig": "https://www.instagram.com/reel/DhjCdgCMZ4K/",
+      "ig_media_id": "18664330354043817",
+      "yt": "https://www.youtube.com/watch?v=kBjw3SWjbNU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7724834736165768454",
+      "tt_buffer": "6b3052f2b240e18b872b02a7",
+      "capa": true
     }
   ],
   "proximos": [
-    "V36",
     "V39",
     "V43",
     "V44",
@@ -1071,6 +1080,11 @@
     "V50": {
       "video": "vz1o6agkak8",
       "quando": "2026-12-29T12:20-03:00"
+    },
+    "V36": {
+      "video": "kBjw3SWjbNU",
+      "quando": "2026-12-29T18:27-03:00",
+      "com_trilha": true
     }
   },
   "sem_tiktok": [],
