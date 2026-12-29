@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T16:21:44Z",
+ "atualizado": "2026-12-29T17:22:41Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4115,7 +4115,7 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 4,
+    "seguidores": 5,
     "visualizacoes": 250,
     "curtidas": 27,
     "comentarios": 0,
@@ -4128,15 +4128,28 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 10,
-    "visualizacoes": 1581,
-    "curtidas": 37,
+    "visualizacoes": 1705,
+    "curtidas": 38,
     "comentarios": 1,
     "compartilhamentos": 6,
     "salvamentos": null,
-    "posts": 17
+    "posts": 18
    }
   ],
   "feed": [
+   {
+    "rede": "YouTube",
+    "corte": "C38",
+    "quando": "2026-12-29 09:32",
+    "texto": "Precisei aprender novos jogos depois de perder 1,3 milhão | Tathi Deândhela #shorts",
+    "link": "https://youtube.com/shorts/AwMVxSGcr_Q",
+    "capa": "thumbs/C38.jpg",
+    "views": 96,
+    "curtidas": 1,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": null
+   },
    {
     "rede": "TikTok",
     "corte": "C38",
@@ -4170,7 +4183,7 @@
     "texto": "Você não fez o básico: 15 mil por hora de palestra | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/kYu3RoAOFJQ",
     "capa": "thumbs/C45.jpg",
-    "views": 317,
+    "views": 328,
     "curtidas": 5,
     "comentarios": 0,
     "compart": 0,
@@ -4196,7 +4209,7 @@
     "texto": "Repetindo os mesmos padrões? Assim não muda | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/rJ8pSNRJlbg",
     "capa": "thumbs/C26.jpg",
-    "views": 286,
+    "views": 287,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -4222,7 +4235,7 @@
     "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
-    "views": 91,
+    "views": 106,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 1,
@@ -4534,7 +4547,7 @@
     "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
-    "views": 9,
+    "views": 10,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4728,14 +4741,14 @@
    {
     "data": "2026-12-29",
     "instagram": 4,
-    "tiktok": 4,
+    "tiktok": 5,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 18,
-   "visualizacoes": 2279,
-   "posts": 40
+   "seguidores": 19,
+   "visualizacoes": 2403,
+   "posts": 41
   }
  },
  "comparacao": [
@@ -4743,6 +4756,26 @@
    "corte": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
    "redes": {
+    "YouTube": {
+     "c1": {
+      "quando": "2026-12-12 12:08",
+      "views": 115,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/mP7XJHFVFIc"
+     },
+     "c2": {
+      "quando": "2026-12-29 09:32",
+      "views": 96,
+      "curtidas": 1,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": null,
+      "link": "https://youtube.com/shorts/AwMVxSGcr_Q"
+     }
+    },
     "TikTok": {
      "c1": {
       "quando": "2026-12-12 12:00",
@@ -4807,7 +4840,7 @@
      },
      "c2": {
       "quando": "2026-12-28 09:29",
-      "views": 317,
+      "views": 328,
       "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
@@ -4853,7 +4886,7 @@
      },
      "c2": {
       "quando": "2026-12-27 09:25",
-      "views": 286,
+      "views": 287,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -4899,7 +4932,7 @@
      },
      "c2": {
       "quando": "2026-12-26 10:39",
-      "views": 91,
+      "views": 106,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 1,
@@ -5413,7 +5446,7 @@
      },
      "c2": {
       "quando": "2026-12-19 10:24",
-      "views": 9,
+      "views": 10,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -5580,8 +5613,8 @@
    "V17",
    "V18",
    "V21",
-   "C30",
    "C52",
+   "C30",
    "V22",
    "C28",
    "V09",
@@ -5590,18 +5623,18 @@
    "C21",
    "C44",
    "V04",
-   "V20",
    "V15",
+   "V20",
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 13:21",
+  "calculado": "2026-12-29 14:22",
   "notas": [
    {
     "corte": "V25",
@@ -5695,17 +5728,17 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.18,
-    "views": 884,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
     "nota": 2.18,
     "views": 1282,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.18,
+    "views": 884,
     "semana": "2026-S49"
    },
    {
@@ -5800,18 +5833,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -5877,10 +5910,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V20",
-    "titulo": "Linguagem técnica não conecta",
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
     "nota": 1.28,
-    "views": 476,
+    "views": 508,
     "semana": "2026-S52"
    }
   ]
