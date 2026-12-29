@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T22:21:33Z",
+ "atualizado": "2026-12-29T23:25:41Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -767,7 +767,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-28 19:11",
-   "texto": "Vídeo longo · Na crise, acelere",
+   "texto": "Vídeo longo · Todos os meus contratos foram cancelados e a empresa triplicou: na crise, acelere",
    "link": "https://youtu.be/uiLJpK-B1c8",
    "capa": "thumbs/L08.jpg",
    "views": 54,
@@ -1115,7 +1115,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-25 19:06",
-   "texto": "Vídeo longo · Gênio não basta",
+   "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
    "views": 394,
@@ -1343,7 +1343,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Conte sua história",
+   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 76,
@@ -1571,7 +1571,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Não comece assim",
+   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 83,
@@ -1907,7 +1907,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor",
+   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 46,
@@ -2135,7 +2135,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 116,
@@ -4190,7 +4190,7 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 6,
-    "visualizacoes": 291,
+    "visualizacoes": 298,
     "curtidas": 30,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -4244,7 +4244,7 @@
     "texto": "\"Agora vai dar certo\"... e não ia. 😶 R$ 1,3 milhão de prejuízo em um ano por falta de conhecimento. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #empreendedora #negocios #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076",
     "capa": "thumbs/C38.jpg",
-    "views": 90,
+    "views": 97,
     "curtidas": 6,
     "comentarios": 0,
     "compart": 0,
@@ -4834,7 +4834,7 @@
   ],
   "totais": {
    "seguidores": 20,
-   "visualizacoes": 2497,
+   "visualizacoes": 2504,
    "posts": 42
   }
  },
@@ -4895,7 +4895,7 @@
      },
      "c2": {
       "quando": "2026-12-29 09:31",
-      "views": 90,
+      "views": 97,
       "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
@@ -5731,8 +5731,8 @@
    "C21",
    "C44",
    "V04",
-   "V20",
    "V15",
+   "V20",
    "V10",
    "C31",
    "D23",
@@ -5742,7 +5742,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 19:21",
+  "calculado": "2026-12-29 20:26",
   "notas": [
    {
     "corte": "V25",
@@ -5757,6 +5757,13 @@
     "nota": 5.45,
     "views": 1282,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 4.51,
+    "views": 1164,
+    "semana": "2026-S53"
    },
    {
     "corte": "C60",
@@ -5780,13 +5787,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 3.75,
-    "views": 1158,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
     "nota": 3.63,
@@ -5796,14 +5796,14 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.48,
+    "nota": 3.46,
     "views": 1487,
     "semana": "2026-S49"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.2,
+    "nota": 3.17,
     "views": 1560,
     "semana": "2026-S49"
    },
@@ -5831,21 +5831,21 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.33,
+    "nota": 2.28,
     "views": 727,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.18,
+    "nota": 2.24,
     "views": 1282,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.18,
+    "nota": 2.17,
     "views": 884,
     "semana": "2026-S49"
    },
@@ -5871,18 +5871,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.95,
-    "views": 441,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
     "views": 745,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.95,
+    "views": 441,
+    "semana": "2026-S50"
    },
    {
     "corte": "C50",
@@ -5906,6 +5906,13 @@
     "semana": "2026-S52"
    },
    {
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 1.74,
+    "views": 438,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
     "nota": 1.69,
@@ -5923,7 +5930,7 @@
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
     "nota": 1.56,
-    "views": 631,
+    "views": 632,
     "semana": "2026-S52"
    },
    {
@@ -6009,13 +6016,6 @@
     "nota": 1.32,
     "views": 397,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.31,
-    "views": 400,
-    "semana": "2026-S53"
    },
    {
     "corte": "V04",
