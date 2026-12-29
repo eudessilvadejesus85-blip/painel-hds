@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T17:22:41Z",
+ "atualizado": "2026-12-29T18:21:56Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 66,
-   "visualizacoes": 20940,
-   "curtidas": 437,
+   "visualizacoes": 21267,
+   "curtidas": 447,
    "comentarios": 7,
    "compartilhamentos": 33,
    "salvamentos": null,
-   "posts": 88
+   "posts": 89
   }
  ],
  "cortes": [
@@ -62,7 +62,7 @@
    "titulo": "Palestrante de 250 mil a hora",
    "ig_views": 318,
    "tt_views": 143,
-   "yt_views": 930
+   "yt_views": 935
   },
   {
    "post": "V19",
@@ -86,18 +86,18 @@
    "yt_views": 1067
   },
   {
+   "post": "V28",
+   "titulo": "A beleza vem do palco",
+   "ig_views": 173,
+   "tt_views": 184,
+   "yt_views": 785
+  },
+  {
    "post": "C48",
    "titulo": "Eu invisto 1 milhão por ano em mim",
    "ig_views": 123,
    "tt_views": 297,
    "yt_views": 679
-  },
-  {
-   "post": "V28",
-   "titulo": "A beleza vem do palco",
-   "ig_views": 173,
-   "tt_views": 184,
-   "yt_views": 740
   },
   {
    "post": "C60",
@@ -146,7 +146,7 @@
    "titulo": "Perfeccionistas de plantão",
    "ig_views": 118,
    "tt_views": 184,
-   "yt_views": 326
+   "yt_views": 328
   },
   {
    "post": "C15",
@@ -167,7 +167,7 @@
    "titulo": "A mesma palestra 500 vezes",
    "ig_views": 111,
    "tt_views": 160,
-   "yt_views": 330
+   "yt_views": 332
   },
   {
    "post": "V22",
@@ -331,6 +331,13 @@
    "yt_views": 133
   },
   {
+   "post": "V31",
+   "titulo": "Hoje eu não dou conta dos convites",
+   "ig_views": 19,
+   "tt_views": 71,
+   "yt_views": 272
+  },
+  {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
    "ig_views": 12,
@@ -380,6 +387,13 @@
    "yt_views": 6
   },
   {
+   "post": "V29",
+   "titulo": "Os pássaros cantam para ficar felizes",
+   "ig_views": 47,
+   "tt_views": 162,
+   "yt_views": 118
+  },
+  {
    "post": "D12",
    "titulo": "15 milhões de dívida não me definiram",
    "ig_views": 4,
@@ -399,13 +413,6 @@
    "ig_views": 65,
    "tt_views": 144,
    "yt_views": 92
-  },
-  {
-   "post": "V29",
-   "titulo": "Os pássaros cantam para ficar felizes",
-   "ig_views": 47,
-   "tt_views": 162,
-   "yt_views": 91
   },
   {
    "post": "C16",
@@ -450,18 +457,18 @@
    "yt_views": 150
   },
   {
+   "post": "V45",
+   "titulo": "Só 97? A nota que me fez criar o método",
+   "ig_views": 107,
+   "tt_views": 93,
+   "yt_views": 69
+  },
+  {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 80,
    "tt_views": 98,
    "yt_views": 86
-  },
-  {
-   "post": "V45",
-   "titulo": "Só 97? A nota que me fez criar o método",
-   "ig_views": 107,
-   "tt_views": 93,
-   "yt_views": 64
   },
   {
    "post": "C20",
@@ -562,13 +569,6 @@
    "yt_views": 20
   },
   {
-   "post": "V31",
-   "titulo": "Hoje eu não dou conta dos convites",
-   "ig_views": 19,
-   "tt_views": 71,
-   "yt_views": 63
-  },
-  {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
    "ig_views": 7,
@@ -622,14 +622,14 @@
    "titulo": "Vídeo longo · Não comece assim",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 81
+   "yt_views": 83
   },
   {
    "post": "L06",
    "titulo": "Vídeo longo · Conte sua história",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 75
+   "yt_views": 76
   },
   {
    "post": "L02",
@@ -639,6 +639,13 @@
    "yt_views": 69
   },
   {
+   "post": "L08",
+   "titulo": "Vídeo longo · Na crise, acelere",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 51
+  },
+  {
    "post": "L04",
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
@@ -646,22 +653,34 @@
    "yt_views": 46
   },
   {
-   "post": "L08",
-   "titulo": "Vídeo longo · Na crise, acelere",
+   "post": "V50",
+   "titulo": "Estar em movimento extermina as travas",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 37
+   "yt_views": 15
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-29 12:22",
+   "texto": "Estar em movimento extermina as travas | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/vz1o6agkak8",
+   "capa": "thumbs/V50.jpg",
+   "views": 15,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-29 06:22",
    "texto": "Hoje eu não dou conta dos convites | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xYgPH_bf8-E",
    "capa": "thumbs/V31.jpg",
-   "views": 63,
-   "curtidas": 1,
+   "views": 272,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -696,7 +715,7 @@
    "texto": "Vídeo longo · Todos os meus contratos foram cancelados e a empresa triplicou: na crise, acelere",
    "link": "https://youtu.be/uiLJpK-B1c8",
    "capa": "thumbs/L08.jpg",
-   "views": 37,
+   "views": 51,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -708,7 +727,7 @@
    "texto": "Os pássaros cantam para ficar felizes | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/AuEkC13B93k",
    "capa": "thumbs/V29.jpg",
-   "views": 91,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -768,7 +787,7 @@
    "texto": "Só 97? A nota que me fez criar o método | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/37AKOFhMIpc",
    "capa": "thumbs/V45.jpg",
-   "views": 64,
+   "views": 69,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -792,8 +811,8 @@
    "texto": "A beleza vem do palco | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mXE2ZntouDc",
    "capa": "thumbs/V28.jpg",
-   "views": 740,
-   "curtidas": 13,
+   "views": 785,
+   "curtidas": 14,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -840,8 +859,8 @@
    "texto": "Perfeccionistas de plantão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Lzm3KwFS5iA",
    "capa": "thumbs/V27.jpg",
-   "views": 326,
-   "curtidas": 4,
+   "views": 328,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -900,7 +919,7 @@
    "texto": "Palestrante de 250 mil a hora | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Qfj03fojwqc",
    "capa": "thumbs/V26.jpg",
-   "views": 930,
+   "views": 935,
    "curtidas": 17,
    "comentarios": 1,
    "compart": 0,
@@ -1056,8 +1075,8 @@
    "texto": "A mesma palestra 500 vezes | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/DpRbSG2n9KE",
    "capa": "thumbs/V21.jpg",
-   "views": 330,
-   "curtidas": 8,
+   "views": 332,
+   "curtidas": 9,
    "comentarios": 0,
    "compart": 1,
    "salvos": null
@@ -1272,7 +1291,7 @@
    "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
-   "views": 75,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 1,
@@ -1500,7 +1519,7 @@
    "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
-   "views": 81,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 4,
@@ -4091,11 +4110,11 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41643,
-  "interacoes": 985,
+  "visualizacoes": 41970,
+  "interacoes": 995,
   "compartilhamentos": 43,
   "salvamentos": 14,
-  "posts": 247
+  "posts": 248
  },
  "canal2": {
   "canais": [
@@ -5616,8 +5635,8 @@
    "C52",
    "C30",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
@@ -5634,7 +5653,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 14:22",
+  "calculado": "2026-12-29 15:22",
   "notas": [
    {
     "corte": "V25",
@@ -5728,17 +5747,17 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.18,
-    "views": 1282,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.18,
     "views": 884,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.18,
+    "views": 1282,
     "semana": "2026-S49"
    },
    {
@@ -5763,18 +5782,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 745,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
     "views": 441,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5861,18 +5880,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 342,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 452,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
