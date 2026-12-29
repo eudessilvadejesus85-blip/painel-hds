@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-29T14:29:23Z",
+ "atualizado": "2026-12-29T15:22:12Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 50,
-   "visualizacoes": 7813,
+   "visualizacoes": 7815,
    "curtidas": 201,
    "comentarios": 5,
    "compartilhamentos": 9,
@@ -16,18 +16,18 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12882,
+   "visualizacoes": 12888,
    "curtidas": 278,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 7,
+   "salvamentos": 5,
    "posts": 81
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 66,
-   "visualizacoes": 20943,
+   "visualizacoes": 20940,
    "curtidas": 437,
    "comentarios": 7,
    "compartilhamentos": 33,
@@ -96,8 +96,8 @@
    "post": "V28",
    "titulo": "A beleza vem do palco",
    "ig_views": 173,
-   "tt_views": 181,
-   "yt_views": 743
+   "tt_views": 184,
+   "yt_views": 740
   },
   {
    "post": "C60",
@@ -310,6 +310,13 @@
    "yt_views": 155
   },
   {
+   "post": "C04",
+   "titulo": "Treine até falarem que você tem talento",
+   "ig_views": 136,
+   "tt_views": 131,
+   "yt_views": 110
+  },
+  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 4,
@@ -322,13 +329,6 @@
    "ig_views": 69,
    "tt_views": 174,
    "yt_views": 133
-  },
-  {
-   "post": "C04",
-   "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 134,
-   "tt_views": 131,
-   "yt_views": 110
   },
   {
    "post": "C42",
@@ -460,7 +460,7 @@
    "post": "V45",
    "titulo": "Só 97? A nota que me fez criar o método",
    "ig_views": 107,
-   "tt_views": 92,
+   "tt_views": 93,
    "yt_views": 64
   },
   {
@@ -565,7 +565,7 @@
    "post": "V31",
    "titulo": "Hoje eu não dou conta dos convites",
    "ig_views": 19,
-   "tt_views": 69,
+   "tt_views": 71,
    "yt_views": 63
   },
   {
@@ -684,7 +684,7 @@
    "texto": "Hoje eu não dou conta dos convites ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724648843131833618",
    "capa": "thumbs/V31.jpg",
-   "views": 69,
+   "views": 71,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -756,7 +756,7 @@
    "texto": "Só 97? A nota que me fez criar o método ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724375509928398081",
    "capa": "thumbs/V45.jpg",
-   "views": 92,
+   "views": 93,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -792,7 +792,7 @@
    "texto": "A beleza vem do palco | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mXE2ZntouDc",
    "capa": "thumbs/V28.jpg",
-   "views": 743,
+   "views": 740,
    "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
@@ -816,7 +816,7 @@
    "texto": "A beleza vem do palco ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
    "capa": "thumbs/V28.jpg",
-   "views": 181,
+   "views": 184,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -3196,7 +3196,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3304,7 +3304,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3504,7 +3504,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 134,
+   "views": 136,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -4091,10 +4091,10 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41638,
-  "interacoes": 987,
+  "visualizacoes": 41643,
+  "interacoes": 985,
   "compartilhamentos": 43,
-  "salvamentos": 16,
+  "salvamentos": 14,
   "posts": 247
  },
  "canal2": {
@@ -4115,9 +4115,9 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 4,
-    "visualizacoes": 219,
-    "curtidas": 26,
+    "seguidores": 3,
+    "visualizacoes": 250,
+    "curtidas": 27,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 1,
@@ -4144,8 +4144,8 @@
     "texto": "\"Agora vai dar certo\"... e não ia. 😶 R$ 1,3 milhão de prejuízo em um ano por falta de conhecimento. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #empreendedora #negocios #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076",
     "capa": "thumbs/C38.jpg",
-    "views": 20,
-    "curtidas": 2,
+    "views": 51,
+    "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
     "salvos": 1
@@ -4728,13 +4728,13 @@
    {
     "data": "2026-12-29",
     "instagram": 4,
-    "tiktok": 4,
+    "tiktok": 3,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 18,
-   "visualizacoes": 2248,
+   "seguidores": 17,
+   "visualizacoes": 2279,
    "posts": 40
   }
  },
@@ -4755,8 +4755,8 @@
      },
      "c2": {
       "quando": "2026-12-29 09:31",
-      "views": 20,
-      "curtidas": 2,
+      "views": 51,
+      "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
       "salvos": 1,
@@ -5583,25 +5583,25 @@
    "C30",
    "C52",
    "V22",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
    "C44",
    "V04",
-   "V20",
    "V15",
+   "V20",
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 11:29",
+  "calculado": "2026-12-29 12:22",
   "notas": [
    {
     "corte": "V25",
@@ -5620,8 +5620,8 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 4.25,
-    "views": 1072,
+    "nota": 4.52,
+    "views": 1097,
     "semana": "2026-S53"
    },
    {
@@ -5730,18 +5730,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.95,
-    "views": 441,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
     "views": 745,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.95,
+    "views": 441,
+    "semana": "2026-S50"
    },
    {
     "corte": "C50",
@@ -5828,18 +5828,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
@@ -5877,10 +5877,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V20",
-    "titulo": "Linguagem técnica não conecta",
+    "corte": "V15",
+    "titulo": "Cobrar barato espanta o cliente",
     "nota": 1.28,
-    "views": 476,
+    "views": 508,
     "semana": "2026-S52"
    }
   ]
