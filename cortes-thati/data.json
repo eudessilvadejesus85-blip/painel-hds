@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T15:22:12Z",
+ "atualizado": "2026-12-29T16:21:44Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4115,7 +4115,7 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 3,
+    "seguidores": 4,
     "visualizacoes": 250,
     "curtidas": 27,
     "comentarios": 0,
@@ -4728,12 +4728,12 @@
    {
     "data": "2026-12-29",
     "instagram": 4,
-    "tiktok": 3,
+    "tiktok": 4,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 17,
+   "seguidores": 18,
    "visualizacoes": 2279,
    "posts": 40
   }
@@ -5590,18 +5590,18 @@
    "C21",
    "C44",
    "V04",
-   "V15",
    "V20",
+   "V15",
    "V10",
    "C31",
    "D23",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 12:22",
+  "calculado": "2026-12-29 13:21",
   "notas": [
    {
     "corte": "V25",
@@ -5648,7 +5648,7 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.46,
+    "nota": 3.48,
     "views": 1487,
     "semana": "2026-S49"
    },
@@ -5662,7 +5662,7 @@
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.17,
+    "nota": 3.2,
     "views": 1560,
     "semana": "2026-S49"
    },
@@ -5690,22 +5690,22 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
+    "nota": 2.33,
     "views": 727,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
-    "views": 1282,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
+    "nota": 2.18,
     "views": 884,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.18,
+    "views": 1282,
     "semana": "2026-S49"
    },
    {
@@ -5877,10 +5877,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V15",
-    "titulo": "Cobrar barato espanta o cliente",
+    "corte": "V20",
+    "titulo": "Linguagem técnica não conecta",
     "nota": 1.28,
-    "views": 508,
+    "views": 476,
     "semana": "2026-S52"
    }
   ]
