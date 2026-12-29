@@ -60,6 +60,7 @@ h2::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, r
 .canal h3 a.perfil { font: 500 11px var(--mono); color: var(--mu); text-decoration: none; border-bottom: 1px dotted currentColor; }
 .canal h3 a.perfil:hover, .canal h3 a.perfil:focus-visible { color: var(--c); }
 .mini { display:grid; grid-template-columns: repeat(auto-fit,minmax(64px,1fr)); gap:6px; margin-top:12px; }
+.mini.seis { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .mini div { background: rgba(255,255,255,.035); border-radius:8px; padding:8px; }
 .mini b { display:block; font: 600 16px var(--mono); color:#fff; font-variant-numeric: tabular-nums; }
 .mini small { color: var(--mu); font-size: 10.5px; letter-spacing:.08em; text-transform: uppercase; }
@@ -314,8 +315,8 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
         else h.append(mk('small', null, c.perfil || ''));
         card.append(h);
         const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos · canal 1' : 'seguidores · canal 1'));
-        const mini = mk('div', 'mini');
-        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.'], ['posts', 'posts']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
+        const mini = mk('div', 'mini seis');
+        for (const [f, r] of [['posts', 'posts'], ['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
         card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar);
         const c2 = (D.canal2 && D.canal2.canais || []).find((x) => x.canal === c.canal);
         const blk = mk('div', 'c2'); const l1 = mk('div', 'lin'); l1.append(mk('span', 'tag', 'Canal 2 · Melhores cortes'));
