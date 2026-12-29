@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-29T10:24:43Z",
+ "atualizado": "2026-12-29T11:18:50Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 50,
-   "visualizacoes": 7801,
-   "curtidas": 202,
+   "visualizacoes": 7813,
+   "curtidas": 201,
    "comentarios": 5,
    "compartilhamentos": 9,
    "salvamentos": 9,
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12804,
+   "visualizacoes": 12831,
    "curtidas": 277,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -27,8 +27,8 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 66,
-   "visualizacoes": 20879,
-   "curtidas": 436,
+   "visualizacoes": 20940,
+   "curtidas": 437,
    "comentarios": 7,
    "compartilhamentos": 33,
    "salvamentos": null,
@@ -96,8 +96,8 @@
    "post": "V28",
    "titulo": "A beleza vem do palco",
    "ig_views": 173,
-   "tt_views": 153,
-   "yt_views": 743
+   "tt_views": 156,
+   "yt_views": 740
   },
   {
    "post": "C60",
@@ -207,7 +207,7 @@
   {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
-   "ig_views": 154,
+   "ig_views": 153,
    "tt_views": 224,
    "yt_views": 112
   },
@@ -310,13 +310,6 @@
    "yt_views": 155
   },
   {
-   "post": "C04",
-   "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 136,
-   "tt_views": 131,
-   "yt_views": 110
-  },
-  {
    "post": "C33",
    "titulo": "Sua palestra vende? Faça esse teste",
    "ig_views": 4,
@@ -329,6 +322,13 @@
    "ig_views": 69,
    "tt_views": 174,
    "yt_views": 133
+  },
+  {
+   "post": "C04",
+   "titulo": "Treine até falarem que você tem talento",
+   "ig_views": 134,
+   "tt_views": 131,
+   "yt_views": 110
   },
   {
    "post": "C42",
@@ -403,7 +403,7 @@
   {
    "post": "V29",
    "titulo": "Os pássaros cantam para ficar felizes",
-   "ig_views": 42,
+   "ig_views": 47,
    "tt_views": 162,
    "yt_views": 91
   },
@@ -461,7 +461,7 @@
    "titulo": "Só 97? A nota que me fez criar o método",
    "ig_views": 107,
    "tt_views": 89,
-   "yt_views": 63
+   "yt_views": 64
   },
   {
    "post": "C20",
@@ -576,6 +576,13 @@
    "yt_views": 33
   },
   {
+   "post": "V31",
+   "titulo": "Hoje eu não dou conta dos convites",
+   "ig_views": 19,
+   "tt_views": 47,
+   "yt_views": 63
+  },
+  {
    "post": "D15",
    "titulo": "22 anos na aviação, longe do filho: a virada",
    "ig_views": 12,
@@ -644,13 +651,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 37
-  },
-  {
-   "post": "V31",
-   "titulo": "Hoje eu não dou conta dos convites",
-   "ig_views": 9,
-   "tt_views": 23,
-   "yt_views": 0
   }
  ],
  "feed": [
@@ -660,8 +660,8 @@
    "texto": "Hoje eu não dou conta dos convites | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xYgPH_bf8-E",
    "capa": "thumbs/V31.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 63,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -672,7 +672,7 @@
    "texto": "Hoje eu não dou conta dos convites",
    "link": "https://www.instagram.com/reel/DhhvkEJBbcn/",
    "capa": "thumbs/V31.jpg",
-   "views": 9,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -684,7 +684,7 @@
    "texto": "Hoje eu não dou conta dos convites ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724648843131833618",
    "capa": "thumbs/V31.jpg",
-   "views": 23,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -720,7 +720,7 @@
    "texto": "Os pássaros cantam para ficar felizes",
    "link": "https://www.instagram.com/reel/DhgdD3yNiSs/",
    "capa": "thumbs/V29.jpg",
-   "views": 42,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -768,7 +768,7 @@
    "texto": "Só 97? A nota que me fez criar o método | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/37AKOFhMIpc",
    "capa": "thumbs/V45.jpg",
-   "views": 63,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -792,7 +792,7 @@
    "texto": "A beleza vem do palco | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/mXE2ZntouDc",
    "capa": "thumbs/V28.jpg",
-   "views": 743,
+   "views": 740,
    "curtidas": 13,
    "comentarios": 0,
    "compart": 0,
@@ -816,7 +816,7 @@
    "texto": "A beleza vem do palco ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
    "capa": "thumbs/V28.jpg",
-   "views": 153,
+   "views": 156,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -2352,8 +2352,8 @@
    "texto": "Montaram um curso com Einstein de professor. 100% dos alunos desistiram. Por quê? 🧠",
    "link": "https://www.instagram.com/reel/Dg7vCi4RQ3k/",
    "capa": "thumbs/C47.jpg",
-   "views": 154,
-   "curtidas": 6,
+   "views": 153,
+   "curtidas": 5,
    "comentarios": 2,
    "compart": 0,
    "salvos": 0
@@ -3504,7 +3504,7 @@
    "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
    "link": "https://www.instagram.com/reel/DgWNordvrTG/",
    "capa": "thumbs/C04.jpg",
-   "views": 136,
+   "views": 134,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 1,
@@ -4091,7 +4091,7 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41484,
+  "visualizacoes": 41584,
   "interacoes": 986,
   "compartilhamentos": 43,
   "salvamentos": 16,
@@ -4943,8 +4943,8 @@
     "Instagram": {
      "c1": {
       "quando": "2026-12-14 12:06",
-      "views": 154,
-      "curtidas": 6,
+      "views": 153,
+      "curtidas": 5,
       "comentarios": 2,
       "compart": 0,
       "salvos": 0,
@@ -5557,20 +5557,20 @@
    "V10",
    "C31",
    "D23",
-   "V02",
    "C51",
    "C42",
+   "V02",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 07:24",
+  "calculado": "2026-12-29 08:18",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.79,
-    "views": 3732,
+    "nota": 13.74,
+    "views": 3733,
     "semana": "2026-S52"
    },
    {
@@ -5579,6 +5579,13 @@
     "nota": 5.45,
     "views": 1282,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 4.4,
+    "views": 1069,
+    "semana": "2026-S53"
    },
    {
     "corte": "C60",
@@ -5604,15 +5611,15 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.47,
+    "nota": 3.46,
     "views": 1487,
     "semana": "2026-S49"
    },
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.35,
-    "views": 1302,
+    "nota": 3.42,
+    "views": 1391,
     "semana": "2026-S52"
    },
    {
@@ -5625,15 +5632,15 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.93,
-    "views": 489,
+    "nota": 2.99,
+    "views": 490,
     "semana": "2026-S51"
    },
    {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
-    "nota": 2.93,
-    "views": 1347,
+    "nota": 2.92,
+    "views": 1348,
     "semana": "2026-S52"
    },
    {
@@ -5681,8 +5688,8 @@
    {
     "corte": "V05",
     "titulo": "O antídoto para se sentir incapaz",
-    "nota": 2.04,
-    "views": 355,
+    "nota": 2.05,
+    "views": 356,
     "semana": "2026-S51"
    },
    {
@@ -5714,31 +5721,24 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 1.87,
-    "views": 440,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V17",
     "titulo": "Perfeição não existe",
     "nota": 1.78,
-    "views": 602,
+    "views": 603,
     "semana": "2026-S52"
    },
    {
     "corte": "V18",
     "titulo": "O feedback que mudou meu jogo",
-    "nota": 1.69,
-    "views": 493,
+    "nota": 1.68,
+    "views": 494,
     "semana": "2026-S52"
    },
    {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.57,
-    "views": 603,
+    "nota": 1.66,
+    "views": 601,
     "semana": "2026-S52"
    },
    {
@@ -5779,8 +5779,15 @@
    {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
-    "nota": 1.46,
-    "views": 571,
+    "nota": 1.45,
+    "views": 572,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.42,
+    "views": 628,
     "semana": "2026-S52"
    },
    {
@@ -5794,28 +5801,21 @@
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
-    "views": 451,
+    "views": 452,
     "semana": "2026-S52"
    },
    {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
-    "nota": 1.4,
-    "views": 353,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
     "nota": 1.39,
-    "views": 592,
+    "views": 353,
     "semana": "2026-S52"
    },
    {
     "corte": "C18",
     "titulo": "O truque dos 7 minutos",
     "nota": 1.35,
-    "views": 384,
+    "views": 385,
     "semana": "2026-S50"
    },
    {
@@ -5842,8 +5842,8 @@
    {
     "corte": "V15",
     "titulo": "Cobrar barato espanta o cliente",
-    "nota": 1.29,
-    "views": 507,
+    "nota": 1.28,
+    "views": 508,
     "semana": "2026-S52"
    }
   ]
