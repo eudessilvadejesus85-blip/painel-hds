@@ -315,7 +315,7 @@ h3.grupo { font: 600 11px/1 var(--mono); letter-spacing:.26em; text-transform:up
         card.append(h);
         const n = mk('div', 'num', '0'); n.dataset.f = 'seguidores'; card.append(n, mk('div', 'sub', c.canal === 'YouTube' ? 'inscritos · canal 1' : 'seguidores · canal 1'));
         const mini = mk('div', 'mini');
-        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
+        for (const [f, r] of [['visualizacoes', 'views'], ['curtidas', 'curtidas'], ['comentarios', 'coment.'], ['compartilhamentos', 'compart.'], ['salvamentos', 'salvam.'], ['posts', 'posts']]) { const d = mk('div'); const b = mk('b', null, '0'); b.dataset.f = f; d.append(b, mk('small', null, r)); mini.append(d); }
         card.append(mini); const bar = mk('div', 'barra'); bar.append(mk('i')); card.append(bar);
         const c2 = (D.canal2 && D.canal2.canais || []).find((x) => x.canal === c.canal);
         const blk = mk('div', 'c2'); const l1 = mk('div', 'lin'); l1.append(mk('span', 'tag', 'Canal 2 · Melhores cortes'));
