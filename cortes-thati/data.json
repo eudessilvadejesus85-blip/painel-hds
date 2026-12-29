@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T11:18:50Z",
+ "atualizado": "2026-12-29T12:20:50Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5542,8 +5542,8 @@
    "V18",
    "V21",
    "C38",
-   "C30",
    "C52",
+   "C30",
    "V22",
    "C28",
    "V09",
@@ -5557,14 +5557,14 @@
    "V10",
    "C31",
    "D23",
-   "C51",
-   "C42",
    "V02",
+   "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 08:18",
+  "calculado": "2026-12-29 09:20",
   "notas": [
    {
     "corte": "V25",
@@ -5583,7 +5583,7 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 4.4,
+    "nota": 4.24,
     "views": 1069,
     "semana": "2026-S53"
    },
@@ -5632,8 +5632,8 @@
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.99,
-    "views": 490,
+    "nota": 2.93,
+    "views": 489,
     "semana": "2026-S51"
    },
    {
@@ -5763,18 +5763,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
