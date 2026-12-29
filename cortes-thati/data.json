@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T20:21:25Z",
+ "atualizado": "2026-12-29T21:28:03Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -20,7 +20,7 @@
    "curtidas": 278,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 7,
+   "salvamentos": 5,
    "posts": 82
   },
   {
@@ -3239,7 +3239,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3347,7 +3347,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -4135,9 +4135,9 @@
  "totais": {
   "seguidores": 134,
   "visualizacoes": 42173,
-  "interacoes": 1006,
+  "interacoes": 1004,
   "compartilhamentos": 46,
-  "salvamentos": 16,
+  "salvamentos": 14,
   "posts": 250
  },
  "canal2": {
@@ -5681,19 +5681,20 @@
   "proximo": "V25",
   "gaveta": [
    "V25",
-   "C13",
    "V26",
+   "C13",
    "V19",
    "C14",
    "C12",
    "V17",
    "V21",
    "V18",
+   "V27",
    "C52",
    "C30",
    "V22",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
@@ -5710,7 +5711,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 17:21",
+  "calculado": "2026-12-29 18:28",
   "notas": [
    {
     "corte": "V25",
@@ -5741,6 +5742,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 3.75,
+    "views": 1158,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
     "nota": 3.75,
@@ -5748,38 +5756,31 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 3.74,
-    "views": 1143,
-    "semana": "2026-S53"
+    "corte": "V26",
+    "titulo": "Palestrante de 250 mil a hora",
+    "nota": 3.63,
+    "views": 1398,
+    "semana": "2026-S52"
    },
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.48,
+    "nota": 3.46,
     "views": 1487,
     "semana": "2026-S49"
    },
    {
-    "corte": "V26",
-    "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.43,
-    "views": 1396,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.2,
+    "nota": 3.17,
     "views": 1560,
     "semana": "2026-S49"
    },
    {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.93,
-    "views": 489,
+    "nota": 2.99,
+    "views": 490,
     "semana": "2026-S51"
    },
    {
@@ -5799,22 +5800,22 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.33,
+    "nota": 2.28,
     "views": 727,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.18,
-    "views": 884,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.18,
+    "nota": 2.24,
     "views": 1282,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.17,
+    "views": 884,
     "semana": "2026-S49"
    },
    {
@@ -5839,18 +5840,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.95,
-    "views": 745,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
     "views": 441,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.95,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5888,6 +5889,13 @@
     "semana": "2026-S52"
    },
    {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.56,
+    "views": 631,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.56,
@@ -5895,18 +5903,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.51,
-    "views": 528,
-    "semana": "2026-S48"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
     "views": 460,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.51,
+    "views": 528,
+    "semana": "2026-S48"
    },
    {
     "corte": "C52",
@@ -5923,24 +5931,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.45,
-    "views": 630,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
     "views": 572,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
     "semana": "2026-S52"
    },
    {
@@ -5949,6 +5943,13 @@
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
@@ -5982,7 +5983,7 @@
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
     "nota": 1.31,
-    "views": 396,
+    "views": 400,
     "semana": "2026-S53"
    },
    {
