@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-29T18:21:56Z",
+ "atualizado": "2026-12-29T19:40:59Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 50,
-   "visualizacoes": 7815,
-   "curtidas": 201,
+   "visualizacoes": 7884,
+   "curtidas": 205,
    "comentarios": 5,
    "compartilhamentos": 9,
    "salvamentos": 9,
-   "posts": 78
+   "posts": 79
   },
   {
    "canal": "TikTok",
@@ -88,7 +88,7 @@
   {
    "post": "V28",
    "titulo": "A beleza vem do palco",
-   "ig_views": 173,
+   "ig_views": 174,
    "tt_views": 184,
    "yt_views": 785
   },
@@ -296,6 +296,13 @@
    "yt_views": 37
   },
   {
+   "post": "V31",
+   "titulo": "Hoje eu não dou conta dos convites",
+   "ig_views": 53,
+   "tt_views": 71,
+   "yt_views": 272
+  },
+  {
    "post": "L07",
    "titulo": "Vídeo longo · Gênio não basta",
    "ig_views": 0,
@@ -329,13 +336,6 @@
    "ig_views": 69,
    "tt_views": 174,
    "yt_views": 133
-  },
-  {
-   "post": "V31",
-   "titulo": "Hoje eu não dou conta dos convites",
-   "ig_views": 19,
-   "tt_views": 71,
-   "yt_views": 272
   },
   {
    "post": "C42",
@@ -373,6 +373,13 @@
    "yt_views": 62
   },
   {
+   "post": "V29",
+   "titulo": "Os pássaros cantam para ficar felizes",
+   "ig_views": 71,
+   "tt_views": 162,
+   "yt_views": 118
+  },
+  {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
    "ig_views": 43,
@@ -385,13 +392,6 @@
    "ig_views": 46,
    "tt_views": 286,
    "yt_views": 6
-  },
-  {
-   "post": "V29",
-   "titulo": "Os pássaros cantam para ficar felizes",
-   "ig_views": 47,
-   "tt_views": 162,
-   "yt_views": 118
   },
   {
    "post": "D12",
@@ -459,7 +459,7 @@
   {
    "post": "V45",
    "titulo": "Só 97? A nota que me fez criar o método",
-   "ig_views": 107,
+   "ig_views": 108,
    "tt_views": 93,
    "yt_views": 69
   },
@@ -655,7 +655,7 @@
   {
    "post": "V50",
    "titulo": "Estar em movimento extermina as travas",
-   "ig_views": 0,
+   "ig_views": 9,
    "tt_views": 0,
    "yt_views": 15
   }
@@ -672,6 +672,18 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": null
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-12-29 12:21",
+   "texto": "Estar em movimento extermina as travas",
+   "link": "https://www.instagram.com/reel/DhiYsJCK29i/",
+   "capa": "thumbs/V50.jpg",
+   "views": 9,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -691,7 +703,7 @@
    "texto": "Hoje eu não dou conta dos convites",
    "link": "https://www.instagram.com/reel/DhhvkEJBbcn/",
    "capa": "thumbs/V31.jpg",
-   "views": 19,
+   "views": 53,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -739,8 +751,8 @@
    "texto": "Os pássaros cantam para ficar felizes",
    "link": "https://www.instagram.com/reel/DhgdD3yNiSs/",
    "capa": "thumbs/V29.jpg",
-   "views": 47,
-   "curtidas": 2,
+   "views": 71,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -799,8 +811,8 @@
    "texto": "Só 97? A nota que me fez criar o método",
    "link": "https://www.instagram.com/reel/Dhfz6ryp_uP/",
    "capa": "thumbs/V45.jpg",
-   "views": 107,
-   "curtidas": 1,
+   "views": 108,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -823,8 +835,8 @@
    "texto": "A beleza vem do palco",
    "link": "https://www.instagram.com/reel/DhfKdw7zQbn/",
    "capa": "thumbs/V28.jpg",
-   "views": 173,
-   "curtidas": 2,
+   "views": 174,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -4110,11 +4122,11 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41970,
-  "interacoes": 995,
+  "visualizacoes": 42039,
+  "interacoes": 999,
   "compartilhamentos": 43,
   "salvamentos": 14,
-  "posts": 248
+  "posts": 249
  },
  "canal2": {
   "canais": [
@@ -5621,39 +5633,10 @@
   }
  ],
  "canal2_fila": {
-  "proximo": "V25",
-  "gaveta": [
-   "V25",
-   "C13",
-   "V26",
-   "V19",
-   "C14",
-   "C12",
-   "V17",
-   "V18",
-   "V21",
-   "C52",
-   "C30",
-   "V22",
-   "V09",
-   "C28",
-   "V14",
-   "C18",
-   "C21",
-   "C44",
-   "V04",
-   "V15",
-   "V20",
-   "V10",
-   "C31",
-   "D23",
-   "C42",
-   "C51",
-   "C16",
-   "V12"
-  ],
+  "proximo": null,
+  "gaveta": [],
   "longo": "L06",
-  "calculado": "2026-12-29 15:22",
+  "calculado": "2026-12-29 16:41",
   "notas": [
    {
     "corte": "V25",
@@ -5668,13 +5651,6 @@
     "nota": 5.45,
     "views": 1282,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 4.52,
-    "views": 1097,
-    "semana": "2026-S53"
    },
    {
     "corte": "C60",
@@ -5698,6 +5674,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 3.67,
+    "views": 1142,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
     "nota": 3.48,
@@ -5707,8 +5690,8 @@
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.42,
-    "views": 1391,
+    "nota": 3.43,
+    "views": 1396,
     "semana": "2026-S52"
    },
    {
@@ -5782,18 +5765,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.95,
-    "views": 441,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C10",
     "titulo": "Ninguém dá carona estando a pé",
     "nota": 1.95,
     "views": 745,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.95,
+    "views": 441,
+    "semana": "2026-S50"
    },
    {
     "corte": "C50",
@@ -5817,17 +5800,17 @@
     "semana": "2026-S52"
    },
    {
+    "corte": "V21",
+    "titulo": "A mesma palestra 500 vezes",
+    "nota": 1.69,
+    "views": 603,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "V18",
     "titulo": "O feedback que mudou meu jogo",
     "nota": 1.68,
     "views": 494,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V21",
-    "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.66,
-    "views": 601,
     "semana": "2026-S52"
    },
    {
@@ -5852,13 +5835,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 357,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
@@ -5866,17 +5842,24 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V22",
-    "titulo": "Tem frase que só faz sentido na vigésima vez",
-    "nota": 1.45,
-    "views": 572,
-    "semana": "2026-S52"
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 357,
+    "semana": "2026-S51"
    },
    {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
-    "nota": 1.42,
-    "views": 628,
+    "nota": 1.45,
+    "views": 630,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V22",
+    "titulo": "Tem frase que só faz sentido na vigésima vez",
+    "nota": 1.45,
+    "views": 572,
     "semana": "2026-S52"
    },
    {
