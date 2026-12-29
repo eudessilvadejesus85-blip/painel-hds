@@ -236,9 +236,9 @@
       ]
     },
     "L09": {
-      "data": "2026-12-19",
+      "data": "2026-12-29",
       "resultado": "ok",
-      "obs": "começo e fim ok; 11,7 s sem fala aos 8:23 e 7,8 s aos 10:35 sem silêncio (provavelmente vídeo/homenagem da mãe) — conferir; ruído -42 dB",
+      "obs": "começo e fim ok; 11,7 s sem fala aos 8:23 e 7,8 s aos 10:35 sem silêncio (provavelmente vídeo/homenagem da mãe) — conferir; ruído -42 dB | reconferido 29/12: mesmo arquivo (medições de áudio idênticas), mesmo resultado",
       "ruido_db": "-42.371841",
       "pausas": [
         [
@@ -263,9 +263,9 @@
       "pausas": []
     },
     "V47": {
-      "data": "2026-12-20",
+      "data": "2026-12-29",
       "resultado": "ok",
-      "obs": "começo forte, contexto (Joel Jota) e fim ok; sem pausa longa (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git)",
+      "obs": "começo forte, contexto (Joel Jota) e fim ok; sem pausa longa (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git) | reconferido 29/12: mesmo arquivo (medições de áudio idênticas), mesmo resultado",
       "ruido_db": "-44.599966",
       "pausas": []
     },
@@ -841,9 +841,9 @@
       "pausas": []
     },
     "V36": {
-      "data": "2026-12-26",
+      "data": "2026-12-29",
       "resultado": "problema",
-      "obs": "pausa de 1,6 s perto de 0:39 (\"11 anos… foi ali que eu comecei\"); começo forte (\"eu preciso vencer a minha timidez\"), fim fecha, áudio limpo",
+      "obs": "pausa de 1,6 s perto de 0:39 (\"11 anos… foi ali que eu comecei\"); começo forte (\"eu preciso vencer a minha timidez\"), fim fecha, áudio limpo | reconferido 29/12: mesmo arquivo (medições de áudio idênticas), mesmo resultado",
       "ruido_db": "-46.470174",
       "pausas": [
         [
@@ -915,5 +915,5 @@
       "pausas": []
     }
   },
-  "atualizado": "2026-12-29T11:55"
+  "atualizado": "2026-12-29T17:50"
 }
