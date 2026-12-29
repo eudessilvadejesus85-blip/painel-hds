@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T13:20:31Z",
+ "atualizado": "2026-12-29T14:29:23Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,8 +16,8 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12831,
-   "curtidas": 277,
+   "visualizacoes": 12882,
+   "curtidas": 278,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 7,
@@ -96,7 +96,7 @@
    "post": "V28",
    "titulo": "A beleza vem do palco",
    "ig_views": 173,
-   "tt_views": 156,
+   "tt_views": 181,
    "yt_views": 743
   },
   {
@@ -460,7 +460,7 @@
    "post": "V45",
    "titulo": "Só 97? A nota que me fez criar o método",
    "ig_views": 107,
-   "tt_views": 89,
+   "tt_views": 92,
    "yt_views": 64
   },
   {
@@ -495,7 +495,7 @@
    "post": "D02",
    "titulo": "Da última fila ao palco: placa de R$ 1 milhão",
    "ig_views": 21,
-   "tt_views": 135,
+   "tt_views": 136,
    "yt_views": 54
   },
   {
@@ -562,6 +562,13 @@
    "yt_views": 20
   },
   {
+   "post": "V31",
+   "titulo": "Hoje eu não dou conta dos convites",
+   "ig_views": 19,
+   "tt_views": 69,
+   "yt_views": 63
+  },
+  {
    "post": "D22",
    "titulo": "Se a Tathi estivesse no Japão, eu ia atrás",
    "ig_views": 7,
@@ -574,13 +581,6 @@
    "ig_views": 20,
    "tt_views": 84,
    "yt_views": 33
-  },
-  {
-   "post": "V31",
-   "titulo": "Hoje eu não dou conta dos convites",
-   "ig_views": 19,
-   "tt_views": 47,
-   "yt_views": 63
   },
   {
    "post": "D15",
@@ -684,7 +684,7 @@
    "texto": "Hoje eu não dou conta dos convites ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724648843131833618",
    "capa": "thumbs/V31.jpg",
-   "views": 47,
+   "views": 69,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -693,7 +693,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-28 19:11",
-   "texto": "Vídeo longo · Na crise, acelere",
+   "texto": "Vídeo longo · Todos os meus contratos foram cancelados e a empresa triplicou: na crise, acelere",
    "link": "https://youtu.be/uiLJpK-B1c8",
    "capa": "thumbs/L08.jpg",
    "views": 37,
@@ -756,7 +756,7 @@
    "texto": "Só 97? A nota que me fez criar o método ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724375509928398081",
    "capa": "thumbs/V45.jpg",
-   "views": 89,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -816,8 +816,8 @@
    "texto": "A beleza vem do palco ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724277759010147592",
    "capa": "thumbs/V28.jpg",
-   "views": 156,
-   "curtidas": 2,
+   "views": 181,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -864,7 +864,7 @@
    "texto": "Da última fila ao palco: placa de R$ 1 milhão 🏆 O depoimento de Shirley Dantas, de Aracaju (SE). ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #depoimento",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724003524291415302",
    "capa": "thumbs/D02.jpg",
-   "views": 135,
+   "views": 136,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1041,7 +1041,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-25 19:06",
-   "texto": "Vídeo longo · Gênio não basta",
+   "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
    "views": 393,
@@ -1269,7 +1269,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Conte sua história",
+   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 75,
@@ -1497,7 +1497,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Não comece assim",
+   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 81,
@@ -1833,7 +1833,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor",
+   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 46,
@@ -2061,7 +2061,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 116,
@@ -4091,8 +4091,8 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 41587,
-  "interacoes": 986,
+  "visualizacoes": 41638,
+  "interacoes": 987,
   "compartilhamentos": 43,
   "salvamentos": 16,
   "posts": 247
@@ -4116,12 +4116,12 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 4,
-    "visualizacoes": 191,
-    "curtidas": 23,
+    "visualizacoes": 219,
+    "curtidas": 26,
     "comentarios": 0,
     "compartilhamentos": 0,
-    "salvamentos": 0,
-    "posts": 10
+    "salvamentos": 1,
+    "posts": 11
    },
    {
     "canal": "YouTube",
@@ -4139,13 +4139,26 @@
   "feed": [
    {
     "rede": "TikTok",
+    "corte": "C38",
+    "quando": "2026-12-29 09:31",
+    "texto": "\"Agora vai dar certo\"... e não ia. 😶 R$ 1,3 milhão de prejuízo em um ano por falta de conhecimento. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #empreendedora #negocios #motivacao #fyp",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076",
+    "capa": "thumbs/C38.jpg",
+    "views": 20,
+    "curtidas": 2,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 1
+   },
+   {
+    "rede": "TikTok",
     "corte": "V02",
     "quando": "2026-12-28 20:07",
     "texto": "Ela já se sentiu o chulé da barata. Olha onde chegou 👀 Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestra #oratoria #falarempublico #carreira",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724495351310322952",
     "capa": "thumbs/V02.jpg",
-    "views": 160,
-    "curtidas": 13,
+    "views": 161,
+    "curtidas": 14,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4300,7 +4313,7 @@
     "texto": "De repente falaram pra ela: em uma hora dá pra ganhar R$ 5 mil 😳 De professora a palestrante: a virada da Tathi Deândhela. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #oratoria #palestra #carreira #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722844480075812103",
     "capa": "thumbs/V01.jpg",
-    "views": 3,
+    "views": 4,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -4313,7 +4326,7 @@
     "texto": "Do que adianta tanto conhecimento se você fica calado? 🎤 Sua mensagem pode mudar a vida de alguém. Até quando vai guardar só para você? ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #falarempublico #oratoria #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722477100300619028",
     "capa": "thumbs/V07.jpg",
-    "views": 3,
+    "views": 4,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4378,7 +4391,7 @@
     "texto": "Milionário vendendo pipa 🪁 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7722098934495087924",
     "capa": "thumbs/C60.jpg",
-    "views": 4,
+    "views": 5,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4404,7 +4417,7 @@
     "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721727957944913160",
     "capa": "thumbs/C55.jpg",
-    "views": 5,
+    "views": 6,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4456,7 +4469,7 @@
     "texto": "Perdi os dois pais e decidi dar certo 🙏 ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721723210055650567",
     "capa": "thumbs/C55.jpg",
-    "views": 4,
+    "views": 6,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4495,7 +4508,7 @@
     "texto": "83 anos e vencedor do concurso de palestrantes. E você ainda acha que é tarde? 💪 ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. #tathideandhela #palestrante #oratoria #cortes",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7721352925813001524",
     "capa": "thumbs/C50.jpg",
-    "views": 3,
+    "views": 4,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
@@ -4721,11 +4734,37 @@
   ],
   "totais": {
    "seguidores": 18,
-   "visualizacoes": 2220,
-   "posts": 39
+   "visualizacoes": 2248,
+   "posts": 40
   }
  },
  "comparacao": [
+  {
+   "corte": "C38",
+   "titulo": "Eu perdi 1,3 milhão em um ano",
+   "redes": {
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-12 12:00",
+      "views": 150,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7718432675731655943"
+     },
+     "c2": {
+      "quando": "2026-12-29 09:31",
+      "views": 20,
+      "curtidas": 2,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 1,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076"
+     }
+    }
+   }
+  },
   {
    "corte": "V02",
    "titulo": "Eu me sentia o chulé da barata",
@@ -4742,8 +4781,8 @@
      },
      "c2": {
       "quando": "2026-12-28 20:07",
-      "views": 160,
-      "curtidas": 13,
+      "views": 161,
+      "curtidas": 14,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -5018,7 +5057,7 @@
      },
      "c2": {
       "quando": "2026-12-24 09:20",
-      "views": 3,
+      "views": 4,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -5044,7 +5083,7 @@
      },
      "c2": {
       "quando": "2026-12-23 09:35",
-      "views": 3,
+      "views": 4,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5150,7 +5189,7 @@
      },
      "c2": {
       "quando": "2026-12-22 09:07",
-      "views": 4,
+      "views": 5,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5196,7 +5235,7 @@
      },
      "c2": {
       "quando": "2026-12-21 08:49",
-      "views": 4,
+      "views": 6,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5282,7 +5321,7 @@
      },
      "c2": {
       "quando": "2026-12-20 08:52",
-      "views": 3,
+      "views": 4,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
@@ -5556,13 +5595,13 @@
    "V10",
    "C31",
    "D23",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 10:20",
+  "calculado": "2026-12-29 11:29",
   "notas": [
    {
     "corte": "V25",
@@ -5581,8 +5620,8 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 4.24,
-    "views": 1069,
+    "nota": 4.25,
+    "views": 1072,
     "semana": "2026-S53"
    },
    {
@@ -5747,18 +5786,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C38",
-    "titulo": "Eu perdi 1,3 milhão em um ano",
-    "nota": 1.51,
-    "views": 460,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.51,
     "views": 528,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "C38",
+    "titulo": "Eu perdi 1,3 milhão em um ano",
+    "nota": 1.51,
+    "views": 460,
+    "semana": "2026-S50"
    },
    {
     "corte": "C30",
