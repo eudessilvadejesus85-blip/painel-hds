@@ -610,6 +610,16 @@
       "capa": true,
       "obs": "Vaga 12h: depoimentos sem título/legenda na fila-meta; seguiu regra_12h_temporaria.",
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7725117777467559189"
+    },
+    {
+      "id": "V53",
+      "quando": "2026-12-30T18:00",
+      "ig": "https://www.instagram.com/reel/Dhlmywehl2S/",
+      "ig_media_id": "18061050617589088",
+      "yt": "https://www.youtube.com/watch?v=HlX5AFLKT_Q",
+      "capa": true,
+      "tiktok": "pendente",
+      "obs": "Vaga 18h estava reservada no tiktok_buffer para V43, mas V43 já tinha saído às 12:00 nas 3 redes (o TikTok publicou V43 de novo às 18:05 — duplicado). IG/YT seguiram com V53 para não repostar V43; TikTok do V53 não saiu (trava: já havia post na janela). V44/V48/V49 pulados (revisão: problema); V46/V47/V51/V52 reservados no TikTok para outras vagas."
     }
   ],
   "proximos": [
@@ -620,7 +630,6 @@
     "V49",
     "V51",
     "V52",
-    "V53",
     "V54",
     "V55",
     "V58",
@@ -773,7 +782,8 @@
   },
   "falhas": [
     "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
-    "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45."
+    "2026-12-08 e 2026-12-09: nenhum post saiu (a fila programada acabava em 07/12 18:00 e não foi reabastecida). 10/12 06:00 saiu às 10:45.",
+    "2026-12-30T18:00: TikTok publicou V43 pela 2ª vez (já tinha saído às 12:00, buffer 6b3521ae0ddb17bb3eec4589); a reserva das 18:00 (6b31a451d04507edc8ac2295) era V43. IG/YT foram com V53."
   ],
   "sem_youtube_ainda": [],
   "youtube_postado": {
@@ -1114,9 +1124,18 @@
       "video": "trDO4yOOJmI",
       "quando": "2026-12-30T12:22-03:00",
       "com_trilha": true
+    },
+    "V53": {
+      "video": "HlX5AFLKT_Q",
+      "quando": "2026-12-30T18:00-03:00"
     }
   },
-  "sem_tiktok": [],
+  "sem_tiktok": [
+    {
+      "id": "V53",
+      "motivo": "saiu no IG/YT em 30/12 18:00; vaga do TikTok já usada pelo V43 (duplicado). Falta postar o V53 no TikTok uma vez, em vaga livre."
+    }
+  ],
   "tiktok_buffer": [
     {
       "id": "C20",
