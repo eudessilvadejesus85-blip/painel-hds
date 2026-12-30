@@ -599,10 +599,19 @@
       "tt": "https://tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
       "tt_buffer": "6b31a451463a1e36789ddaf6",
       "capa": true
+    },
+    {
+      "id": "V43",
+      "quando": "2026-12-30T12:00",
+      "ig": "https://www.instagram.com/reel/Dhk9gDxPknJ/",
+      "ig_media_id": "18128572043316731",
+      "yt": "https://www.youtube.com/watch?v=trDO4yOOJmI",
+      "tt_buffer": "6b3521ae0ddb17bb3eec4589",
+      "capa": true,
+      "obs": "Vaga 12h: depoimentos sem título/legenda na fila-meta; seguiu regra_12h_temporaria."
     }
   ],
   "proximos": [
-    "V43",
     "V44",
     "V46",
     "V47",
@@ -1099,6 +1108,11 @@
       "video": "tM41FhP35sI",
       "quando": "2026-12-30T06:20-03:00",
       "com_trilha": true
+    },
+    "V43": {
+      "video": "trDO4yOOJmI",
+      "quando": "2026-12-30T12:22-03:00",
+      "com_trilha": true
     }
   },
   "sem_tiktok": [],
@@ -1432,6 +1446,11 @@
       "id": "V52",
       "quando": "2027-01-01T18:00",
       "buffer_post": "6b34477757756705bf7f7f3f"
+    },
+    {
+      "id": "V43",
+      "quando": "2026-12-30T12:00",
+      "buffer_post": "6b3521ae0ddb17bb3eec4589"
     }
   ],
   "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
