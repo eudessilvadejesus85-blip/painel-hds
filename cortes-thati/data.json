@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T21:20:42Z",
+ "atualizado": "2026-12-30T22:19:59Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5845,8 +5845,8 @@
    "V25",
    "V26",
    "C13",
-   "V28",
    "V19",
+   "V28",
    "C14",
    "C12",
    "V21",
@@ -5855,8 +5855,8 @@
    "V17",
    "C30",
    "V22",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
@@ -5867,13 +5867,13 @@
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
-  "longo": "L06",
-  "calculado": "2026-12-30 18:20",
+  "longo": "L08",
+  "calculado": "2026-12-30 19:20",
   "notas": [
    {
     "corte": "V25",
@@ -5939,18 +5939,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 2.95,
-    "views": 1220,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 2.92,
     "views": 1348,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 2.9,
+    "views": 1220,
+    "semana": "2026-S53"
    },
    {
     "corte": "V01",
@@ -6086,18 +6086,18 @@
     "semana": "2026-S53"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -6107,18 +6107,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
