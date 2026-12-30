@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T20:21:29Z",
+ "atualizado": "2026-12-30T21:20:42Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -30,7 +30,7 @@
    "visualizacoes": 22276,
    "curtidas": 473,
    "comentarios": 9,
-   "compartilhamentos": 38,
+   "compartilhamentos": 37,
    "salvamentos": null,
    "posts": 92
   }
@@ -967,7 +967,7 @@
    "views": 857,
    "curtidas": 15,
    "comentarios": 0,
-   "compart": 1,
+   "compart": 0,
    "salvos": null
   },
   {
@@ -4186,8 +4186,8 @@
  "totais": {
   "seguidores": 138,
   "visualizacoes": 42825,
-  "interacoes": 1016,
-  "compartilhamentos": 47,
+  "interacoes": 1015,
+  "compartilhamentos": 46,
   "salvamentos": 11,
   "posts": 252
  },
@@ -4222,7 +4222,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 10,
-    "visualizacoes": 1909,
+    "visualizacoes": 1910,
     "curtidas": 40,
     "comentarios": 1,
     "compartilhamentos": 6,
@@ -4277,7 +4277,7 @@
     "texto": "Precisei aprender novos jogos depois de perder 1,3 milhão | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/AwMVxSGcr_Q",
     "capa": "thumbs/C38.jpg",
-    "views": 224,
+    "views": 225,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -4378,7 +4378,7 @@
     "rede": "YouTube",
     "corte": "L07",
     "quando": "2026-12-26 10:39",
-    "texto": "Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein | Tathi Deândhela",
+    "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
     "views": 126,
@@ -4690,7 +4690,7 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
+    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 10,
@@ -4768,7 +4768,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
+    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 8,
@@ -4899,7 +4899,7 @@
   ],
   "totais": {
    "seguidores": 21,
-   "visualizacoes": 2836,
+   "visualizacoes": 2837,
    "posts": 45
   }
  },
@@ -4986,7 +4986,7 @@
      },
      "c2": {
       "quando": "2026-12-29 09:32",
-      "views": 224,
+      "views": 225,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -5843,20 +5843,20 @@
   "proximo": "V25",
   "gaveta": [
    "V25",
-   "V28",
    "V26",
    "C13",
+   "V28",
    "V19",
    "C14",
    "C12",
-   "V17",
    "V21",
    "V18",
    "V27",
+   "V17",
    "C30",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
@@ -5867,13 +5867,13 @@
    "V10",
    "C31",
    "D23",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-30 17:21",
+  "calculado": "2026-12-30 18:20",
   "notas": [
    {
     "corte": "V25",
@@ -5885,7 +5885,7 @@
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.3,
+    "nota": 5.45,
     "views": 1282,
     "semana": "2026-S51"
    },
@@ -5895,13 +5895,6 @@
     "nota": 4.04,
     "views": 905,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 4.02,
-    "views": 1220,
-    "semana": "2026-S53"
    },
    {
     "corte": "C48",
@@ -5920,8 +5913,8 @@
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.7,
-    "views": 1406,
+    "nota": 3.71,
+    "views": 1407,
     "semana": "2026-S52"
    },
    {
@@ -5946,6 +5939,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 2.95,
+    "views": 1220,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 2.92,
@@ -5960,18 +5960,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.21,
-    "views": 1282,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.16,
     "views": 727,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.14,
+    "views": 1282,
+    "semana": "2026-S49"
    },
    {
     "corte": "C14",
@@ -6002,13 +6002,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 2.01,
-    "views": 633,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
@@ -6037,13 +6030,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.78,
-    "views": 603,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.77,
@@ -6065,13 +6051,6 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.56,
-    "views": 633,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.56,
@@ -6079,10 +6058,38 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.56,
+    "views": 633,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
     "views": 460,
+    "semana": "2026-S50"
+   },
+   {
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.48,
+    "views": 603,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 1.47,
+    "views": 638,
+    "semana": "2026-S53"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
     "semana": "2026-S50"
    },
    {
@@ -6093,17 +6100,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
-    "views": 572,
+    "views": 573,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
     "semana": "2026-S52"
    },
    {
@@ -6112,13 +6119,6 @@
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
-    "semana": "2026-S52"
    },
    {
     "corte": "V14",
