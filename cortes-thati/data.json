@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T23:25:41Z",
+ "atualizado": "2026-12-30T00:20:55Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -20,7 +20,7 @@
    "curtidas": 278,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 7,
+   "salvamentos": 5,
    "posts": 83
   },
   {
@@ -3270,7 +3270,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3378,7 +3378,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -4166,9 +4166,9 @@
  "totais": {
   "seguidores": 134,
   "visualizacoes": 42251,
-  "interacoes": 1006,
+  "interacoes": 1004,
   "compartilhamentos": 46,
-  "salvamentos": 16,
+  "salvamentos": 14,
   "posts": 252
  },
  "canal2": {
@@ -5721,8 +5721,8 @@
    "V21",
    "V18",
    "V27",
-   "C52",
    "C30",
+   "C52",
    "V22",
    "C28",
    "V09",
@@ -5742,7 +5742,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 20:26",
+  "calculado": "2026-12-29 21:21",
   "notas": [
    {
     "corte": "V25",
@@ -5927,18 +5927,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.56,
-    "views": 632,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.56,
     "views": 503,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.56,
+    "views": 632,
+    "semana": "2026-S52"
    },
    {
     "corte": "C38",
@@ -5955,18 +5955,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 357,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
     "views": 446,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 357,
+    "semana": "2026-S51"
    },
    {
     "corte": "V22",
