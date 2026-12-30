@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-30T12:25:17Z",
+ "atualizado": "2026-12-30T13:22:01Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 50,
-   "visualizacoes": 7747,
+   "visualizacoes": 7738,
    "curtidas": 211,
    "comentarios": 5,
    "compartilhamentos": 8,
@@ -16,19 +16,19 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 12642,
+   "visualizacoes": 12677,
    "curtidas": 258,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 6,
+   "salvamentos": 5,
    "posts": 80
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 68,
-   "visualizacoes": 21726,
-   "curtidas": 456,
+   "seguidores": 67,
+   "visualizacoes": 21683,
+   "curtidas": 454,
    "comentarios": 8,
    "compartilhamentos": 36,
    "salvamentos": null,
@@ -499,17 +499,10 @@
    "yt_views": 94
   },
   {
-   "post": "V36",
-   "titulo": "Eu vendi de tudo para vencer a timidez",
-   "ig_views": 37,
-   "tt_views": 87,
-   "yt_views": 73
-  },
-  {
    "post": "V50",
    "titulo": "Estar em movimento extermina as travas",
-   "ig_views": 26,
-   "tt_views": 88,
+   "ig_views": 25,
+   "tt_views": 89,
    "yt_views": 81
   },
   {
@@ -518,6 +511,13 @@
    "ig_views": 18,
    "tt_views": 164,
    "yt_views": 9
+  },
+  {
+   "post": "V36",
+   "titulo": "Eu vendi de tudo para vencer a timidez",
+   "ig_views": 31,
+   "tt_views": 88,
+   "yt_views": 71
   },
   {
    "post": "C02",
@@ -613,9 +613,9 @@
   {
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
-   "ig_views": 5,
-   "tt_views": 47,
-   "yt_views": 44
+   "ig_views": 3,
+   "tt_views": 80,
+   "yt_views": 3
   },
   {
    "post": "L01",
@@ -681,8 +681,8 @@
    "texto": "Tudo que é ruim de passar é bom de contar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/tM41FhP35sI",
    "capa": "thumbs/V39.jpg",
-   "views": 44,
-   "curtidas": 2,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 1,
    "compart": 0,
    "salvos": null
@@ -693,7 +693,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar",
    "link": "https://www.instagram.com/reel/DhkULP6A6as/",
    "capa": "thumbs/V39.jpg",
-   "views": 5,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -705,7 +705,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
    "capa": "thumbs/V39.jpg",
-   "views": 47,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -717,8 +717,8 @@
    "texto": "Eu vendi de tudo para vencer a timidez | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/kBjw3SWjbNU",
    "capa": "thumbs/V36.jpg",
-   "views": 73,
-   "curtidas": 3,
+   "views": 71,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -729,7 +729,7 @@
    "texto": "Eu vendi de tudo para vencer a timidez",
    "link": "https://www.instagram.com/reel/DhjCdgCMZ4K/",
    "capa": "thumbs/V36.jpg",
-   "views": 37,
+   "views": 31,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -741,7 +741,7 @@
    "texto": "Eu vendi de tudo para vencer a timidez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724834736165768454",
    "capa": "thumbs/V36.jpg",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -765,7 +765,7 @@
    "texto": "Estar em movimento extermina as travas",
    "link": "https://www.instagram.com/reel/DhiYsJCK29i/",
    "capa": "thumbs/V50.jpg",
-   "views": 26,
+   "views": 25,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -777,7 +777,7 @@
    "texto": "Estar em movimento extermina as travas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724746941162196232",
    "capa": "thumbs/V50.jpg",
-   "views": 88,
+   "views": 89,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -822,7 +822,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-28 19:11",
-   "texto": "Vídeo longo · Na crise, acelere",
+   "texto": "Vídeo longo · Todos os meus contratos foram cancelados e a empresa triplicou: na crise, acelere",
    "link": "https://youtu.be/uiLJpK-B1c8",
    "capa": "thumbs/L08.jpg",
    "views": 71,
@@ -1170,7 +1170,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-25 19:06",
-   "texto": "Vídeo longo · Gênio não basta",
+   "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
    "views": 395,
@@ -1398,7 +1398,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-23 18:55",
-   "texto": "Vídeo longo · Conte sua história",
+   "texto": "Vídeo longo · Storytelling: por que uma história bem contada vende mais que a técnica",
    "link": "https://youtu.be/_ZuWUvab3F0",
    "capa": "thumbs/L06.jpg",
    "views": 76,
@@ -1626,7 +1626,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-21 18:55",
-   "texto": "Vídeo longo · Não comece assim",
+   "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
    "views": 83,
@@ -1962,7 +1962,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-18 18:54",
-   "texto": "Vídeo longo · Cobre o seu valor",
+   "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
    "views": 47,
@@ -2190,7 +2190,7 @@
   {
    "rede": "YouTube",
    "quando": "2026-12-16 18:56",
-   "texto": "Vídeo longo · Como ser lembrada",
+   "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
    "link": "https://youtu.be/Rnam22jrihA",
    "capa": "thumbs/L03.jpg",
    "views": 116,
@@ -2233,7 +2233,7 @@
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3837,7 +3837,7 @@
    "data": "2026-12-30",
    "instagram": 50,
    "tiktok": 18,
-   "youtube": 68
+   "youtube": 67
   }
  ],
  "analise": [
@@ -4141,11 +4141,11 @@
   }
  ],
  "totais": {
-  "seguidores": 136,
-  "visualizacoes": 42115,
-  "interacoes": 997,
+  "seguidores": 135,
+  "visualizacoes": 42098,
+  "interacoes": 994,
   "compartilhamentos": 45,
-  "salvamentos": 14,
+  "salvamentos": 13,
   "posts": 249
  },
  "canal2": {
@@ -4167,12 +4167,12 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 7,
-    "visualizacoes": 362,
+    "visualizacoes": 377,
     "curtidas": 35,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 2,
-    "posts": 11
+    "posts": 12
    },
    {
     "canal": "YouTube",
@@ -4188,6 +4188,19 @@
    }
   ],
   "feed": [
+   {
+    "rede": "TikTok",
+    "corte": "C52",
+    "quando": "2026-12-30 09:38",
+    "texto": "Quer ter autoridade e ser referência? Um tema só 🎯 Sete palestras diferentes não trazem venda. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestras #autoridade #nicho #fyp",
+    "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725075702575336724",
+    "capa": "thumbs/C52.jpg",
+    "views": 12,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compart": 0,
+    "salvos": 0
+   },
    {
     "rede": "YouTube",
     "corte": "C38",
@@ -4221,7 +4234,7 @@
     "texto": "\"Agora vai dar certo\"... e não ia. 😶 R$ 1,3 milhão de prejuízo em um ano por falta de conhecimento. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #empreendedora #negocios #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076",
     "capa": "thumbs/C38.jpg",
-    "views": 160,
+    "views": 163,
     "curtidas": 11,
     "comentarios": 0,
     "compart": 0,
@@ -4817,11 +4830,37 @@
   ],
   "totais": {
    "seguidores": 21,
-   "visualizacoes": 2661,
-   "posts": 42
+   "visualizacoes": 2676,
+   "posts": 43
   }
  },
  "comparacao": [
+  {
+   "corte": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "redes": {
+    "TikTok": {
+     "c1": {
+      "quando": "2026-12-16 12:06",
+      "views": 187,
+      "curtidas": 4,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7719918600080870677"
+     },
+     "c2": {
+      "quando": "2026-12-30 09:38",
+      "views": 12,
+      "curtidas": 0,
+      "comentarios": 0,
+      "compart": 0,
+      "salvos": 0,
+      "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725075702575336724"
+     }
+    }
+   }
+  },
   {
    "corte": "C38",
    "titulo": "Eu perdi 1,3 milhão em um ano",
@@ -4878,7 +4917,7 @@
      },
      "c2": {
       "quando": "2026-12-29 09:31",
-      "views": 160,
+      "views": 163,
       "curtidas": 11,
       "comentarios": 0,
       "compart": 0,
@@ -5353,7 +5392,7 @@
       "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
-      "salvos": 1,
+      "salvos": 0,
       "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893"
      },
      "c2": {
@@ -5705,11 +5744,10 @@
    "V21",
    "V18",
    "V27",
-   "C52",
    "C30",
    "V22",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
@@ -5720,13 +5758,13 @@
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-30 09:25",
+  "calculado": "2026-12-30 10:22",
   "notas": [
    {
     "corte": "V25",
@@ -5780,14 +5818,14 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.46,
+    "nota": 3.33,
     "views": 1487,
     "semana": "2026-S49"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.17,
+    "nota": 3.03,
     "views": 1561,
     "semana": "2026-S49"
    },
@@ -5813,25 +5851,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C14",
-    "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
-    "views": 727,
-    "semana": "2026-S49"
-   },
-   {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
-    "views": 1282,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
     "nota": 2.22,
     "views": 590,
     "semana": "2026-S53"
+   },
+   {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.21,
+    "views": 1282,
+    "semana": "2026-S49"
    },
    {
     "corte": "C37",
@@ -5841,10 +5872,10 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.16,
-    "views": 884,
+    "corte": "C14",
+    "titulo": "Tem mercado para tanto palestrante?",
+    "nota": 2.1,
+    "views": 727,
     "semana": "2026-S49"
    },
    {
@@ -5862,18 +5893,18 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.03,
+    "views": 884,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
     "views": 441,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.94,
-    "views": 745,
-    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -5890,11 +5921,25 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.82,
+    "views": 745,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "V17",
     "titulo": "Perfeição não existe",
     "nota": 1.78,
     "views": 603,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C08",
+    "titulo": "Quanto ganha um palestrante iniciante",
+    "nota": 1.77,
+    "views": 409,
+    "semana": "2026-S48"
    },
    {
     "corte": "V21",
@@ -5932,11 +5977,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C08",
-    "titulo": "Quanto ganha um palestrante iniciante",
-    "nota": 1.51,
-    "views": 528,
-    "semana": "2026-S48"
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -5946,24 +5991,10 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
     "views": 572,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
     "semana": "2026-S52"
    },
    {
@@ -5972,6 +6003,13 @@
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
