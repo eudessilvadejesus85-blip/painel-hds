@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T14:28:17Z",
+ "atualizado": "2026-12-30T15:22:18Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -20,7 +20,7 @@
    "curtidas": 258,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 4,
+   "salvamentos": 6,
    "posts": 80
   },
   {
@@ -1441,7 +1441,7 @@
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 2
   },
   {
    "rede": "Instagram",
@@ -4143,9 +4143,9 @@
  "totais": {
   "seguidores": 136,
   "visualizacoes": 42154,
-  "interacoes": 995,
+  "interacoes": 997,
   "compartilhamentos": 45,
-  "salvamentos": 12,
+  "salvamentos": 14,
   "posts": 249
  },
  "canal2": {
@@ -5740,10 +5740,10 @@
    "V19",
    "C14",
    "C12",
-   "V17",
    "V21",
    "V18",
    "V27",
+   "V17",
    "C30",
    "V22",
    "C28",
@@ -5758,13 +5758,13 @@
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-30 11:28",
+  "calculado": "2026-12-30 12:22",
   "notas": [
    {
     "corte": "V25",
@@ -5776,14 +5776,14 @@
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.3,
+    "nota": 5.45,
     "views": 1282,
     "semana": "2026-S51"
    },
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 4.74,
+    "nota": 4.61,
     "views": 1216,
     "semana": "2026-S53"
    },
@@ -5853,7 +5853,7 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 2.29,
+    "nota": 2.22,
     "views": 590,
     "semana": "2026-S53"
    },
@@ -5928,13 +5928,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.78,
-    "views": 603,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.77,
@@ -5956,18 +5949,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.56,
-    "views": 503,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
     "nota": 1.56,
     "views": 633,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.56,
+    "views": 503,
+    "semana": "2026-S51"
    },
    {
     "corte": "C38",
@@ -5977,11 +5970,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.48,
+    "views": 603,
+    "semana": "2026-S52"
    },
    {
     "corte": "C52",
@@ -5989,6 +5982,13 @@
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
