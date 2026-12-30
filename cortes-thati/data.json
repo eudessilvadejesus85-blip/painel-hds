@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T17:32:12Z",
+ "atualizado": "2026-12-30T18:24:13Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 68,
+   "seguidores": 70,
    "visualizacoes": 22011,
    "curtidas": 464,
    "comentarios": 8,
@@ -3868,7 +3868,7 @@
    "data": "2026-12-30",
    "instagram": 50,
    "tiktok": 18,
-   "youtube": 68
+   "youtube": 70
   }
  ],
  "analise": [
@@ -4172,7 +4172,7 @@
   }
  ],
  "totais": {
-  "seguidores": 136,
+  "seguidores": 138,
   "visualizacoes": 42467,
   "interacoes": 1004,
   "compartilhamentos": 45,
@@ -5837,14 +5837,14 @@
    "V19",
    "C14",
    "C12",
+   "V17",
    "V21",
    "V18",
    "V27",
-   "V17",
    "C30",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
@@ -5861,7 +5861,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-30 14:32",
+  "calculado": "2026-12-30 15:24",
   "notas": [
    {
     "corte": "V25",
@@ -5873,16 +5873,9 @@
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.45,
+    "nota": 5.3,
     "views": 1282,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 4.69,
-    "views": 1216,
-    "semana": "2026-S53"
    },
    {
     "corte": "C60",
@@ -5890,6 +5883,13 @@
     "nota": 4.04,
     "views": 905,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 4.02,
+    "views": 1220,
+    "semana": "2026-S53"
    },
    {
     "corte": "C48",
@@ -5908,8 +5908,8 @@
    {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.67,
-    "views": 1402,
+    "nota": 3.7,
+    "views": 1406,
     "semana": "2026-S52"
    },
    {
@@ -5946,13 +5946,6 @@
     "nota": 2.87,
     "views": 397,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 2.25,
-    "views": 590,
-    "semana": "2026-S53"
    },
    {
     "corte": "C09",
@@ -5997,6 +5990,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 2.01,
+    "views": 633,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C26",
     "titulo": "O que você está fazendo diferente?",
     "nota": 1.95,
@@ -6025,6 +6025,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.78,
+    "views": 603,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.77,
@@ -6042,7 +6049,7 @@
     "corte": "V18",
     "titulo": "O feedback que mudou meu jogo",
     "nota": 1.68,
-    "views": 494,
+    "views": 495,
     "semana": "2026-S52"
    },
    {
@@ -6067,13 +6074,6 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.48,
-    "views": 603,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
@@ -6095,18 +6095,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 342,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 452,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
