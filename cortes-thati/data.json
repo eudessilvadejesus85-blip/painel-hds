@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T00:20:55Z",
+ "atualizado": "2026-12-30T01:18:46Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,11 +16,11 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 18,
-   "visualizacoes": 13013,
+   "visualizacoes": 13081,
    "curtidas": 278,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 5,
+   "salvamentos": 7,
    "posts": 83
   },
   {
@@ -145,7 +145,7 @@
    "post": "V27",
    "titulo": "Perfeccionistas de plantão",
    "ig_views": 118,
-   "tt_views": 184,
+   "tt_views": 185,
    "yt_views": 330
   },
   {
@@ -261,18 +261,18 @@
    "yt_views": 47
   },
   {
+   "post": "V31",
+   "titulo": "Hoje eu não dou conta dos convites",
+   "ig_views": 53,
+   "tt_views": 82,
+   "yt_views": 309
+  },
+  {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 86,
    "tt_views": 166,
    "yt_views": 189
-  },
-  {
-   "post": "V31",
-   "titulo": "Hoje eu não dou conta dos convites",
-   "ig_views": 53,
-   "tt_views": 76,
-   "yt_views": 309
   },
   {
    "post": "C03",
@@ -362,7 +362,7 @@
    "post": "V29",
    "titulo": "Os pássaros cantam para ficar felizes",
    "ig_views": 73,
-   "tt_views": 162,
+   "tt_views": 163,
    "yt_views": 120
   },
   {
@@ -502,7 +502,7 @@
    "post": "D02",
    "titulo": "Da última fila ao palco: placa de R$ 1 milhão",
    "ig_views": 21,
-   "tt_views": 138,
+   "tt_views": 139,
    "yt_views": 54
   },
   {
@@ -586,7 +586,7 @@
    "post": "V50",
    "titulo": "Estar em movimento extermina as travas",
    "ig_views": 9,
-   "tt_views": 85,
+   "tt_views": 87,
    "yt_views": 35
   },
   {
@@ -616,6 +616,13 @@
    "ig_views": 2,
    "tt_views": 102,
    "yt_views": 8
+  },
+  {
+   "post": "V36",
+   "titulo": "Eu vendi de tudo para vencer a timidez",
+   "ig_views": 0,
+   "tt_views": 85,
+   "yt_views": 1
   },
   {
    "post": "L01",
@@ -658,13 +665,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 46
-  },
-  {
-   "post": "V36",
-   "titulo": "Eu vendi de tudo para vencer a timidez",
-   "ig_views": 0,
-   "tt_views": 28,
-   "yt_views": 1
   }
  ],
  "feed": [
@@ -686,7 +686,7 @@
    "texto": "Eu vendi de tudo para vencer a timidez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724834736165768454",
    "capa": "thumbs/V36.jpg",
-   "views": 28,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -722,7 +722,7 @@
    "texto": "Estar em movimento extermina as travas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724746941162196232",
    "capa": "thumbs/V50.jpg",
-   "views": 85,
+   "views": 87,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -758,7 +758,7 @@
    "texto": "Hoje eu não dou conta dos convites ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724648843131833618",
    "capa": "thumbs/V31.jpg",
-   "views": 76,
+   "views": 82,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -806,7 +806,7 @@
    "texto": "Os pássaros cantam para ficar felizes ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) · Dúvidas ou quer comprar? Manda direct. 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724468137697103122",
    "capa": "thumbs/V29.jpg",
-   "views": 84,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -926,7 +926,7 @@
    "texto": "Perfeccionistas de plantão ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724092316134214932",
    "capa": "thumbs/V27.jpg",
-   "views": 184,
+   "views": 185,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -938,7 +938,7 @@
    "texto": "Da última fila ao palco: placa de R$ 1 milhão 🏆 O depoimento de Shirley Dantas, de Aracaju (SE). ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #depoimento",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724003524291415302",
    "capa": "thumbs/D02.jpg",
-   "views": 138,
+   "views": 139,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -3270,7 +3270,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3378,7 +3378,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -4165,10 +4165,10 @@
  ],
  "totais": {
   "seguidores": 134,
-  "visualizacoes": 42251,
-  "interacoes": 1004,
+  "visualizacoes": 42319,
+  "interacoes": 1006,
   "compartilhamentos": 46,
-  "salvamentos": 14,
+  "salvamentos": 16,
   "posts": 252
  },
  "canal2": {
@@ -4189,7 +4189,7 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 6,
+    "seguidores": 7,
     "visualizacoes": 298,
     "curtidas": 30,
     "comentarios": 0,
@@ -4828,12 +4828,12 @@
    {
     "data": "2026-12-29",
     "instagram": 4,
-    "tiktok": 6,
+    "tiktok": 7,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 20,
+   "seguidores": 21,
    "visualizacoes": 2504,
    "posts": 42
   }
@@ -5721,8 +5721,8 @@
    "V21",
    "V18",
    "V27",
-   "C30",
    "C52",
+   "C30",
    "V22",
    "C28",
    "V09",
@@ -5742,7 +5742,7 @@
    "V12"
   ],
   "longo": "L06",
-  "calculado": "2026-12-29 21:21",
+  "calculado": "2026-12-29 22:19",
   "notas": [
    {
     "corte": "V25",
@@ -5796,14 +5796,14 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.46,
+    "nota": 3.48,
     "views": 1487,
     "semana": "2026-S49"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.17,
+    "nota": 3.2,
     "views": 1560,
     "semana": "2026-S49"
    },
@@ -5831,21 +5831,21 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
+    "nota": 2.33,
     "views": 727,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
+    "nota": 2.18,
     "views": 1282,
     "semana": "2026-S49"
    },
    {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.17,
+    "nota": 2.18,
     "views": 884,
     "semana": "2026-S49"
    },
@@ -5927,18 +5927,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.56,
-    "views": 503,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
     "nota": 1.56,
     "views": 632,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.56,
+    "views": 503,
+    "semana": "2026-S51"
    },
    {
     "corte": "C38",
@@ -5955,18 +5955,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
