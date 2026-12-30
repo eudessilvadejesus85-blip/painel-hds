@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T22:19:59Z",
+ "atualizado": "2026-12-30T23:18:25Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5855,8 +5855,8 @@
    "V17",
    "C30",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
@@ -5873,7 +5873,7 @@
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-30 19:20",
+  "calculado": "2026-12-30 20:18",
   "notas": [
    {
     "corte": "V25",
@@ -6051,18 +6051,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.56,
-    "views": 503,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
     "nota": 1.56,
     "views": 633,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.56,
+    "views": 503,
+    "semana": "2026-S51"
    },
    {
     "corte": "C38",
@@ -6107,18 +6107,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 342,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 452,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 342,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
