@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T21:19:27Z",
+ "atualizado": "2026-12-31T22:19:45Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 59,
+   "seguidores": 57,
    "visualizacoes": 8614,
    "curtidas": 238,
    "comentarios": 5,
@@ -4020,7 +4020,7 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 59,
+   "instagram": 57,
    "tiktok": 19,
    "youtube": 78
   }
@@ -4326,7 +4326,7 @@
   }
  ],
  "totais": {
-  "seguidores": 156,
+  "seguidores": 154,
   "visualizacoes": 45557,
   "interacoes": 1119,
   "compartilhamentos": 48,
@@ -6097,15 +6097,15 @@
   "gaveta": [
    "V25",
    "V26",
-   "V28",
    "C13",
+   "V28",
    "V19",
    "C14",
    "C12",
    "V17",
-   "V31",
    "V21",
    "V18",
+   "V31",
    "V27",
    "C30",
    "V22",
@@ -6118,16 +6118,16 @@
    "V15",
    "V20",
    "V10",
-   "D23",
    "C31",
-   "C51",
-   "C42",
+   "D23",
    "V36",
+   "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 18:19",
+  "calculado": "2026-12-31 19:19",
   "notas": [
    {
     "corte": "V25",
@@ -6135,6 +6135,13 @@
     "nota": 13.89,
     "views": 3805,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V53",
+    "titulo": "Amar apesar de, não por causa de",
+    "nota": 6.03,
+    "views": 862,
+    "semana": "2026-S53"
    },
    {
     "corte": "C55",
@@ -6149,13 +6156,6 @@
     "nota": 4.01,
     "views": 905,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V53",
-    "titulo": "Amar apesar de, não por causa de",
-    "nota": 3.98,
-    "views": 564,
-    "semana": "2026-S53"
    },
    {
     "corte": "C48",
@@ -6181,15 +6181,8 @@
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 3.43,
-    "views": 1243,
-    "semana": "2026-S53"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 3.33,
-    "views": 1223,
+    "nota": 3.3,
+    "views": 1300,
     "semana": "2026-S53"
    },
    {
@@ -6205,6 +6198,13 @@
     "nota": 3.16,
     "views": 402,
     "semana": "2026-S48"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 3.09,
+    "views": 1224,
+    "semana": "2026-S53"
    },
    {
     "corte": "C11",
@@ -6293,8 +6293,8 @@
    {
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.91,
-    "views": 528,
+    "nota": 1.9,
+    "views": 534,
     "semana": "2026-S53"
    },
    {
@@ -6319,13 +6319,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.77,
-    "views": 681,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
     "nota": 1.69,
@@ -6338,6 +6331,13 @@
     "nota": 1.68,
     "views": 497,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 1.62,
+    "views": 679,
+    "semana": "2026-S53"
    },
    {
     "corte": "V27",
@@ -6361,18 +6361,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 358,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -6382,18 +6382,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 454,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
