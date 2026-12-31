@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T18:27:04Z",
+ "atualizado": "2026-12-31T19:21:21Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -6106,21 +6106,21 @@
    "V15",
    "V20",
    "V10",
-   "D23",
    "C31",
+   "D23",
    "C42",
    "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 15:27",
+  "calculado": "2026-12-31 16:21",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.79,
-    "views": 3771,
+    "nota": 13.89,
+    "views": 3805,
     "semana": "2026-S52"
    },
    {
@@ -6168,8 +6168,8 @@
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 3.42,
-    "views": 1237,
+    "nota": 3.43,
+    "views": 1243,
     "semana": "2026-S53"
    },
    {
@@ -6194,18 +6194,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.98,
-    "views": 490,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 2.98,
     "views": 1561,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.98,
+    "views": 490,
+    "semana": "2026-S51"
    },
    {
     "corte": "V19",
@@ -6280,8 +6280,8 @@
    {
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.9,
-    "views": 525,
+    "nota": 1.91,
+    "views": 528,
     "semana": "2026-S53"
    },
    {
@@ -6299,18 +6299,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.77,
-    "views": 745,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
     "nota": 1.77,
     "views": 681,
     "semana": "2026-S53"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.77,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "V21",
