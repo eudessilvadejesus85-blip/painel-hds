@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:18:25Z",
+ "atualizado": "2026-12-31T00:20:19Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -5855,8 +5855,8 @@
    "V17",
    "C30",
    "V22",
-   "V09",
    "C28",
+   "V09",
    "V14",
    "C18",
    "C21",
@@ -5867,13 +5867,13 @@
    "V10",
    "C31",
    "D23",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-30 20:18",
+  "calculado": "2026-12-30 21:20",
   "notas": [
    {
     "corte": "V25",
@@ -6107,18 +6107,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 452,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C28",
     "titulo": "Nem Jesus agradou todo mundo",
     "nota": 1.41,
     "views": 342,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
+    "semana": "2026-S52"
    },
    {
     "corte": "V14",
