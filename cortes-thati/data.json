@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T01:19:46Z",
+ "atualizado": "2026-12-31T02:24:45Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 12903,
+   "visualizacoes": 12922,
    "curtidas": 266,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -205,18 +205,18 @@
    "yt_views": 341
   },
   {
+   "post": "V43",
+   "titulo": "O tio que me ensinou a ser divisora de águas",
+   "ig_views": 0,
+   "tt_views": 230,
+   "yt_views": 264
+  },
+  {
    "post": "C47",
    "titulo": "O gênio que não conseguia ensinar",
    "ig_views": 154,
    "tt_views": 224,
    "yt_views": 112
-  },
-  {
-   "post": "V43",
-   "titulo": "O tio que me ensinou a ser divisora de águas",
-   "ig_views": 0,
-   "tt_views": 213,
-   "yt_views": 264
   },
   {
    "post": "V20",
@@ -397,7 +397,7 @@
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
    "ig_views": 9,
-   "tt_views": 87,
+   "tt_views": 88,
    "yt_views": 223
   },
   {
@@ -509,7 +509,7 @@
    "post": "V50",
    "titulo": "Estar em movimento extermina as travas",
    "ig_views": 33,
-   "tt_views": 89,
+   "tt_views": 90,
    "yt_views": 98
   },
   {
@@ -688,7 +688,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725205912142613780",
    "capa": "thumbs/V43.jpg",
-   "views": 99,
+   "views": 111,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -724,7 +724,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725117777467559189",
    "capa": "thumbs/V43.jpg",
-   "views": 114,
+   "views": 119,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -760,7 +760,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
    "capa": "thumbs/V39.jpg",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -832,7 +832,7 @@
    "texto": "Estar em movimento extermina as travas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724746941162196232",
    "capa": "thumbs/V50.jpg",
-   "views": 89,
+   "views": 90,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -4197,7 +4197,7 @@
  ],
  "totais": {
   "seguidores": 139,
-  "visualizacoes": 42958,
+  "visualizacoes": 42977,
   "interacoes": 1024,
   "compartilhamentos": 46,
   "salvamentos": 14,
@@ -4222,7 +4222,7 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 7,
-    "visualizacoes": 497,
+    "visualizacoes": 499,
     "curtidas": 39,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -4276,7 +4276,7 @@
     "texto": "Quer ter autoridade e ser referência? Um tema só 🎯 Sete palestras diferentes não trazem venda. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestras #autoridade #nicho #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725075702575336724",
     "capa": "thumbs/C52.jpg",
-    "views": 104,
+    "views": 106,
     "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
@@ -4911,7 +4911,7 @@
   ],
   "totais": {
    "seguidores": 21,
-   "visualizacoes": 2858,
+   "visualizacoes": 2860,
    "posts": 45
   }
  },
@@ -4972,7 +4972,7 @@
      },
      "c2": {
       "quando": "2026-12-30 09:38",
-      "views": 104,
+      "views": 106,
       "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
@@ -5861,14 +5861,14 @@
    "V28",
    "C14",
    "C12",
+   "V17",
    "V21",
    "V18",
    "V27",
-   "V17",
    "C30",
    "V22",
-   "C28",
    "V09",
+   "C28",
    "V14",
    "C18",
    "C21",
@@ -5879,13 +5879,13 @@
    "V10",
    "C31",
    "D23",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-30 22:19",
+  "calculado": "2026-12-30 23:24",
   "notas": [
    {
     "corte": "V25",
@@ -5960,7 +5960,7 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 2.9,
+    "nota": 2.89,
     "views": 1220,
     "semana": "2026-S53"
    },
@@ -5972,18 +5972,18 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C09",
+    "titulo": "Esqueça o \"vai com medo mesmo\"",
+    "nota": 2.21,
+    "views": 1282,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.16,
     "views": 727,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C09",
-    "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.14,
-    "views": 1282,
-    "semana": "2026-S49"
    },
    {
     "corte": "C14",
@@ -6042,6 +6042,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.78,
+    "views": 603,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.77,
@@ -6063,18 +6070,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C45",
-    "titulo": "10 anos de medicina ou 1 hora de palestra?",
-    "nota": 1.56,
-    "views": 503,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
     "nota": 1.56,
     "views": 633,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C45",
+    "titulo": "10 anos de medicina ou 1 hora de palestra?",
+    "nota": 1.56,
+    "views": 503,
+    "semana": "2026-S51"
    },
    {
     "corte": "C38",
@@ -6084,16 +6091,16 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.48,
-    "views": 603,
-    "semana": "2026-S52"
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.47,
+    "nota": 1.46,
     "views": 638,
     "semana": "2026-S53"
    },
@@ -6105,17 +6112,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
     "views": 573,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 452,
     "semana": "2026-S52"
    },
    {
@@ -6126,11 +6133,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
     "nota": 1.41,
-    "views": 452,
-    "semana": "2026-S52"
+    "views": 477,
+    "semana": "2026-S53"
    },
    {
     "corte": "V14",
@@ -6159,13 +6166,6 @@
     "nota": 1.32,
     "views": 397,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "V04",
-    "titulo": "Deu branco no palco? Ria de si mesmo",
-    "nota": 1.31,
-    "views": 301,
-    "semana": "2026-S51"
    }
   ]
  }
