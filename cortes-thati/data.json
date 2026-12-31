@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T00:20:19Z",
+ "atualizado": "2026-12-31T01:19:46Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -15,13 +15,13 @@
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 18,
-   "visualizacoes": 12770,
-   "curtidas": 260,
+   "seguidores": 19,
+   "visualizacoes": 12903,
+   "curtidas": 266,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 3,
-   "posts": 81
+   "salvamentos": 6,
+   "posts": 82
   },
   {
    "canal": "YouTube",
@@ -212,6 +212,13 @@
    "yt_views": 112
   },
   {
+   "post": "V43",
+   "titulo": "O tio que me ensinou a ser divisora de águas",
+   "ig_views": 0,
+   "tt_views": 213,
+   "yt_views": 264
+  },
+  {
    "post": "V20",
    "titulo": "Linguagem técnica não conecta",
    "ig_views": 117,
@@ -373,13 +380,6 @@
    "yt_views": 62
   },
   {
-   "post": "V43",
-   "titulo": "O tio que me ensinou a ser divisora de águas",
-   "ig_views": 0,
-   "tt_views": 86,
-   "yt_views": 264
-  },
-  {
    "post": "C28",
    "titulo": "Nem Jesus agradou todo mundo",
    "ig_views": 43,
@@ -397,7 +397,7 @@
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
    "ig_views": 9,
-   "tt_views": 84,
+   "tt_views": 87,
    "yt_views": 223
   },
   {
@@ -411,7 +411,7 @@
    "post": "D25",
    "titulo": "Ano passado eu imaginei estar no palco",
    "ig_views": 19,
-   "tt_views": 106,
+   "tt_views": 107,
    "yt_views": 178
   },
   {
@@ -495,7 +495,7 @@
    "post": "V36",
    "titulo": "Eu vendi de tudo para vencer a timidez",
    "ig_views": 58,
-   "tt_views": 91,
+   "tt_views": 93,
    "yt_views": 91
   },
   {
@@ -683,6 +683,18 @@
  ],
  "feed": [
   {
+   "rede": "TikTok",
+   "quando": "2026-12-30 18:04",
+   "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725205912142613780",
+   "capa": "thumbs/V43.jpg",
+   "views": 99,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-12-30 12:23",
    "texto": "O tio que me ensinou a ser divisora de águas | Tathi Deândhela #shorts",
@@ -712,8 +724,8 @@
    "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725117777467559189",
    "capa": "thumbs/V43.jpg",
-   "views": 86,
-   "curtidas": 2,
+   "views": 114,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -748,7 +760,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
    "capa": "thumbs/V39.jpg",
-   "views": 84,
+   "views": 87,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -784,7 +796,7 @@
    "texto": "Eu vendi de tudo para vencer a timidez ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724834736165768454",
    "capa": "thumbs/V36.jpg",
-   "views": 91,
+   "views": 93,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1288,7 +1300,7 @@
    "texto": "Ano passado eu imaginei estar no palco 🎤 ✂️ Depoimento de aluno(a) da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #depoimento 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723257808275229959",
    "capa": "thumbs/D25.jpg",
-   "views": 106,
+   "views": 107,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1484,7 +1496,7 @@
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 2
   },
   {
    "rede": "Instagram",
@@ -3368,7 +3380,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3879,7 +3891,7 @@
   {
    "data": "2026-12-30",
    "instagram": 50,
-   "tiktok": 18,
+   "tiktok": 19,
    "youtube": 70
   }
  ],
@@ -4184,12 +4196,12 @@
   }
  ],
  "totais": {
-  "seguidores": 138,
-  "visualizacoes": 42825,
-  "interacoes": 1015,
+  "seguidores": 139,
+  "visualizacoes": 42958,
+  "interacoes": 1024,
   "compartilhamentos": 46,
-  "salvamentos": 11,
-  "posts": 252
+  "salvamentos": 14,
+  "posts": 253
  },
  "canal2": {
   "canais": [
@@ -4210,8 +4222,8 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 7,
-    "visualizacoes": 476,
-    "curtidas": 38,
+    "visualizacoes": 497,
+    "curtidas": 39,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 2,
@@ -4264,8 +4276,8 @@
     "texto": "Quer ter autoridade e ser referência? Um tema só 🎯 Sete palestras diferentes não trazem venda. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestras #autoridade #nicho #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725075702575336724",
     "capa": "thumbs/C52.jpg",
-    "views": 91,
-    "curtidas": 2,
+    "views": 104,
+    "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4303,7 +4315,7 @@
     "texto": "\"Agora vai dar certo\"... e não ia. 😶 R$ 1,3 milhão de prejuízo em um ano por falta de conhecimento. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #empreendedora #negocios #motivacao #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076",
     "capa": "thumbs/C38.jpg",
-    "views": 183,
+    "views": 191,
     "curtidas": 12,
     "comentarios": 0,
     "compart": 0,
@@ -4899,7 +4911,7 @@
   ],
   "totais": {
    "seguidores": 21,
-   "visualizacoes": 2837,
+   "visualizacoes": 2858,
    "posts": 45
   }
  },
@@ -4960,8 +4972,8 @@
      },
      "c2": {
       "quando": "2026-12-30 09:38",
-      "views": 91,
-      "curtidas": 2,
+      "views": 104,
+      "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -5026,7 +5038,7 @@
      },
      "c2": {
       "quando": "2026-12-29 09:31",
-      "views": 183,
+      "views": 191,
       "curtidas": 12,
       "comentarios": 0,
       "compart": 0,
@@ -5867,13 +5879,13 @@
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-30 21:20",
+  "calculado": "2026-12-30 22:19",
   "notas": [
    {
     "corte": "V25",
@@ -6051,18 +6063,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.56,
-    "views": 633,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C45",
     "titulo": "10 anos de medicina ou 1 hora de palestra?",
     "nota": 1.56,
     "views": 503,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.56,
+    "views": 633,
+    "semana": "2026-S52"
    },
    {
     "corte": "C38",
