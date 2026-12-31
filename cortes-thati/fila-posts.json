@@ -620,11 +620,21 @@
       "capa": true,
       "tiktok": "pendente",
       "obs": "Vaga 18h estava reservada no tiktok_buffer para V43, mas V43 já tinha saído às 12:00 nas 3 redes (o TikTok publicou V43 de novo às 18:05 — duplicado). IG/YT seguiram com V53 para não repostar V43; TikTok do V53 não saiu (trava: já havia post na janela). V44/V48/V49 pulados (revisão: problema); V46/V47/V51/V52 reservados no TikTok para outras vagas."
+    },
+    {
+      "id": "V46",
+      "quando": "2026-12-31T06:00",
+      "ig": "https://www.instagram.com/reel/Dhm6MNoBWQv/",
+      "ig_media_id": "18029982011783502",
+      "yt": "https://www.youtube.com/watch?v=DSH6Xv57PCI",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7725391169949093121",
+      "tt_buffer": "6b32f631b998d6803b0ad924",
+      "capa": true,
+      "obs": "V44 pulado (revisão: problema). TikTok já reservado no tiktok_buffer, saiu às 06:05 com quadro de capa (offset 38670)."
     }
   ],
   "proximos": [
     "V44",
-    "V46",
     "V47",
     "V48",
     "V49",
@@ -1128,6 +1138,11 @@
     "V53": {
       "video": "HlX5AFLKT_Q",
       "quando": "2026-12-30T18:00-03:00"
+    },
+    "V46": {
+      "video": "DSH6Xv57PCI",
+      "quando": "2026-12-31T06:35-03:00",
+      "com_trilha": true
     }
   },
   "sem_tiktok": [
