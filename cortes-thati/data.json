@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T15:19:31Z",
+ "atualizado": "2026-12-31T16:21:14Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 53,
+   "seguidores": 52,
    "visualizacoes": 8285,
    "curtidas": 232,
    "comentarios": 5,
@@ -27,12 +27,12 @@
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 77,
-   "visualizacoes": 23403,
-   "curtidas": 519,
+   "visualizacoes": 23418,
+   "curtidas": 521,
    "comentarios": 10,
    "compartilhamentos": 38,
    "salvamentos": null,
-   "posts": 95
+   "posts": 96
   }
  ],
  "cortes": [
@@ -90,7 +90,7 @@
    "titulo": "O tio que me ensinou a ser divisora de águas",
    "ig_views": 5,
    "tt_views": 306,
-   "yt_views": 915
+   "yt_views": 926
   },
   {
    "post": "V28",
@@ -153,7 +153,7 @@
    "titulo": "Hoje eu não dou conta dos convites",
    "ig_views": 84,
    "tt_views": 89,
-   "yt_views": 507
+   "yt_views": 508
   },
   {
    "post": "V27",
@@ -195,14 +195,14 @@
    "titulo": "Amar apesar de, não por causa de",
    "ig_views": 343,
    "tt_views": 0,
-   "yt_views": 220
+   "yt_views": 221
   },
   {
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
    "ig_views": 134,
    "tt_views": 97,
-   "yt_views": 293
+   "yt_views": 294
   },
   {
    "post": "V15",
@@ -639,18 +639,18 @@
    "yt_views": 110
   },
   {
-   "post": "L01",
-   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
+   "post": "L05",
+   "titulo": "Vídeo longo · Não comece assim",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 86
   },
   {
-   "post": "L05",
-   "titulo": "Vídeo longo · Não comece assim",
+   "post": "L01",
+   "titulo": "Vídeo longo · Nunca é sobre você: o que faz alguém pagar para te ouvir",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 85
+   "yt_views": 86
   },
   {
    "post": "C06",
@@ -695,6 +695,13 @@
    "yt_views": 49
   },
   {
+   "post": "V58",
+   "titulo": "Quem é Lewis Hamilton?",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 0
+  },
+  {
    "post": "L09",
    "titulo": "Vídeo longo · Perdi 1,3 milhão",
    "ig_views": 0,
@@ -703,6 +710,18 @@
   }
  ],
  "feed": [
+  {
+   "rede": "YouTube",
+   "quando": "2026-12-31 12:20",
+   "texto": "Quem é Lewis Hamilton? | Tathi Deândhela #shorts",
+   "link": "https://youtube.com/shorts/p2YErIQs6NE",
+   "capa": "thumbs/V58.jpg",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": null
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-31 06:32",
@@ -757,7 +776,7 @@
    "texto": "Amar apesar de, não por causa de | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/HlX5AFLKT_Q",
    "capa": "thumbs/V53.jpg",
-   "views": 220,
+   "views": 221,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
@@ -793,8 +812,8 @@
    "texto": "O tio que me ensinou a ser divisora de águas | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/trDO4yOOJmI",
    "capa": "thumbs/V43.jpg",
-   "views": 915,
-   "curtidas": 42,
+   "views": 926,
+   "curtidas": 44,
    "comentarios": 1,
    "compart": 0,
    "salvos": null
@@ -829,7 +848,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/tM41FhP35sI",
    "capa": "thumbs/V39.jpg",
-   "views": 293,
+   "views": 294,
    "curtidas": 11,
    "comentarios": 1,
    "compart": 0,
@@ -937,7 +956,7 @@
    "texto": "Hoje eu não dou conta dos convites | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xYgPH_bf8-E",
    "capa": "thumbs/V31.jpg",
-   "views": 507,
+   "views": 508,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -1777,7 +1796,7 @@
    "texto": "Vídeo longo · Como começar uma palestra: o erro que faz o público desligar",
    "link": "https://youtu.be/KshXpaYYooQ",
    "capa": "thumbs/L05.jpg",
-   "views": 85,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 4,
@@ -3977,7 +3996,7 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 53,
+   "instagram": 52,
    "tiktok": 19,
    "youtube": 77
   }
@@ -4283,12 +4302,12 @@
   }
  ],
  "totais": {
-  "seguidores": 149,
-  "visualizacoes": 44823,
-  "interacoes": 1103,
+  "seguidores": 148,
+  "visualizacoes": 44838,
+  "interacoes": 1105,
   "compartilhamentos": 48,
   "salvamentos": 18,
-  "posts": 258
+  "posts": 259
  },
  "canal2": {
   "canais": [
@@ -4321,8 +4340,8 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 10,
-    "visualizacoes": 2005,
-    "curtidas": 43,
+    "visualizacoes": 2044,
+    "curtidas": 45,
     "comentarios": 1,
     "compartilhamentos": 6,
     "salvamentos": null,
@@ -4350,8 +4369,8 @@
     "texto": "Ele deu aula em Harvard sem ser descoberto | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/RhbIjH3dZUg",
     "capa": "thumbs/V09.jpg",
-    "views": 57,
-    "curtidas": 3,
+    "views": 96,
+    "curtidas": 5,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -5043,7 +5062,7 @@
   ],
   "totais": {
    "seguidores": 21,
-   "visualizacoes": 3022,
+   "visualizacoes": 3061,
    "posts": 48
   }
  },
@@ -5084,8 +5103,8 @@
      },
      "c2": {
       "quando": "2026-12-31 09:33",
-      "views": 57,
-      "curtidas": 3,
+      "views": 96,
+      "curtidas": 5,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -6083,19 +6102,19 @@
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 12:19",
+  "calculado": "2026-12-31 13:21",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.74,
-    "views": 3738,
+    "nota": 13.79,
+    "views": 3771,
     "semana": "2026-S52"
    },
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.27,
+    "nota": 5.42,
     "views": 1282,
     "semana": "2026-S51"
    },
@@ -6124,7 +6143,7 @@
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
     "nota": 3.74,
-    "views": 554,
+    "views": 563,
     "semana": "2026-S53"
    },
    {
@@ -6179,15 +6198,15 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 2.86,
+    "nota": 2.83,
     "views": 1223,
     "semana": "2026-S53"
    },
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 2.73,
-    "views": 1169,
+    "nota": 2.82,
+    "views": 1226,
     "semana": "2026-S53"
    },
    {
@@ -6284,8 +6303,8 @@
    {
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.65,
-    "views": 519,
+    "nota": 1.67,
+    "views": 524,
     "semana": "2026-S53"
    },
    {
@@ -6312,7 +6331,7 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.5,
+    "nota": 1.48,
     "views": 680,
     "semana": "2026-S53"
    },
