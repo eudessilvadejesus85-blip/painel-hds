@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-31T11:17:51Z",
+ "atualizado": "2026-12-31T12:18:38Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 52,
-   "visualizacoes": 8218,
-   "curtidas": 231,
+   "seguidores": 53,
+   "visualizacoes": 8211,
+   "curtidas": 229,
    "comentarios": 5,
    "compartilhamentos": 8,
    "salvamentos": 11,
-   "posts": 81
+   "posts": 80
   },
   {
    "canal": "TikTok",
@@ -296,18 +296,18 @@
    "yt_views": 214
   },
   {
-   "post": "C08",
-   "titulo": "Quanto ganha um palestrante iniciante",
-   "ig_views": 7,
-   "tt_views": 0,
-   "yt_views": 402
-  },
-  {
    "post": "D23",
    "titulo": "Não tem desculpa para quem quer",
    "ig_views": 56,
    "tt_views": 196,
    "yt_views": 150
+  },
+  {
+   "post": "C08",
+   "titulo": "Quanto ganha um palestrante iniciante",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 402
   },
   {
    "post": "V01",
@@ -3740,18 +3740,6 @@
    "salvos": 0
   },
   {
-   "rede": "Instagram",
-   "quando": "2026-12-01 18:42",
-   "texto": "Quanto ganha um palestrante iniciante? 💰",
-   "link": "https://www.instagram.com/reel/Dga-Coxu1TN/",
-   "capa": "thumbs/C08.jpg",
-   "views": 7,
-   "curtidas": 2,
-   "comentarios": 0,
-   "compart": 0,
-   "salvos": 0
-  },
-  {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
    "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
@@ -3989,7 +3977,7 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 52,
+   "instagram": 53,
    "tiktok": 19,
    "youtube": 77
   }
@@ -4295,12 +4283,12 @@
   }
  ],
  "totais": {
-  "seguidores": 148,
-  "visualizacoes": 44583,
-  "interacoes": 1093,
+  "seguidores": 149,
+  "visualizacoes": 44576,
+  "interacoes": 1091,
   "compartilhamentos": 47,
   "salvamentos": 16,
-  "posts": 259
+  "posts": 258
  },
  "canal2": {
   "canais": [
@@ -5966,11 +5954,11 @@
    "V28",
    "C14",
    "C12",
+   "V17",
    "V21",
    "V18",
    "V27",
    "V31",
-   "V17",
    "C30",
    "V22",
    "V09",
@@ -5985,13 +5973,13 @@
    "V10",
    "D23",
    "C31",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 08:18",
+  "calculado": "2026-12-31 09:19",
   "notas": [
    {
     "corte": "V25",
@@ -6003,7 +5991,7 @@
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.42,
+    "nota": 5.27,
     "views": 1282,
     "semana": "2026-S51"
    },
@@ -6057,18 +6045,18 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V53",
+    "titulo": "Amar apesar de, não por causa de",
+    "nota": 2.92,
+    "views": 490,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 2.92,
     "views": 1350,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 2.89,
-    "views": 1223,
-    "semana": "2026-S53"
    },
    {
     "corte": "V01",
@@ -6078,17 +6066,17 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V43",
-    "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 2.75,
-    "views": 1154,
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 2.86,
+    "views": 1223,
     "semana": "2026-S53"
    },
    {
-    "corte": "V53",
-    "titulo": "Amar apesar de, não por causa de",
-    "nota": 2.49,
-    "views": 434,
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
+    "nota": 2.73,
+    "views": 1168,
     "semana": "2026-S53"
    },
    {
@@ -6162,6 +6150,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.78,
+    "views": 605,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "C08",
     "titulo": "Quanto ganha um palestrante iniciante",
     "nota": 1.77,
@@ -6185,7 +6180,7 @@
    {
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.67,
+    "nota": 1.65,
     "views": 519,
     "semana": "2026-S53"
    },
@@ -6213,23 +6208,9 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.51,
-    "views": 679,
+    "nota": 1.5,
+    "views": 680,
     "semana": "2026-S53"
-   },
-   {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.48,
-    "views": 605,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 358,
-    "semana": "2026-S51"
    },
    {
     "corte": "C30",
@@ -6237,6 +6218,13 @@
     "nota": 1.46,
     "views": 446,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 358,
+    "semana": "2026-S51"
    },
    {
     "corte": "V22",
