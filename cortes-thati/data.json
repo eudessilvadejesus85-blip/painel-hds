@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T13:20:20Z",
+ "atualizado": "2026-12-31T14:21:30Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 52,
+   "seguidores": 53,
    "visualizacoes": 8285,
    "curtidas": 232,
    "comentarios": 5,
@@ -3977,7 +3977,7 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 52,
+   "instagram": 53,
    "tiktok": 19,
    "youtube": 77
   }
@@ -4283,7 +4283,7 @@
   }
  ],
  "totais": {
-  "seguidores": 148,
+  "seguidores": 149,
   "visualizacoes": 44650,
   "interacoes": 1096,
   "compartilhamentos": 48,
@@ -6011,13 +6011,13 @@
    "V10",
    "D23",
    "C31",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 10:20",
+  "calculado": "2026-12-31 11:21",
   "notas": [
    {
     "corte": "V25",
@@ -6055,6 +6055,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V53",
+    "titulo": "Amar apesar de, não por causa de",
+    "nota": 3.74,
+    "views": 554,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
     "nota": 3.7,
@@ -6076,13 +6083,6 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.98,
-    "views": 490,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 2.98,
@@ -6090,11 +6090,11 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V53",
-    "titulo": "Amar apesar de, não por causa de",
-    "nota": 2.92,
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.98,
     "views": 490,
-    "semana": "2026-S53"
+    "semana": "2026-S51"
    },
    {
     "corte": "V19",
@@ -6121,7 +6121,7 @@
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
     "nota": 2.73,
-    "views": 1168,
+    "views": 1169,
     "semana": "2026-S53"
    },
    {
@@ -6251,18 +6251,18 @@
     "semana": "2026-S53"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 358,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
     "views": 446,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 358,
+    "semana": "2026-S51"
    },
    {
     "corte": "V22",
