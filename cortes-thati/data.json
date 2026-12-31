@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T17:20:52Z",
+ "atualizado": "2026-12-31T18:27:04Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 53,
+   "seguidores": 54,
    "visualizacoes": 8285,
    "curtidas": 232,
    "comentarios": 5,
@@ -16,17 +16,17 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 13135,
-   "curtidas": 271,
+   "visualizacoes": 13258,
+   "curtidas": 272,
    "comentarios": 0,
    "compartilhamentos": 1,
    "salvamentos": 6,
-   "posts": 83
+   "posts": 84
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 77,
+   "seguidores": 78,
    "visualizacoes": 23418,
    "curtidas": 521,
    "comentarios": 10,
@@ -40,7 +40,7 @@
    "post": "V25",
    "titulo": "Ninguém sai da Ferrari chorando",
    "ig_views": 2228,
-   "tt_views": 494,
+   "tt_views": 528,
    "yt_views": 1049
   },
   {
@@ -89,7 +89,7 @@
    "post": "V43",
    "titulo": "O tio que me ensinou a ser divisora de águas",
    "ig_views": 5,
-   "tt_views": 306,
+   "tt_views": 312,
    "yt_views": 926
   },
   {
@@ -201,7 +201,7 @@
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
    "ig_views": 134,
-   "tt_views": 97,
+   "tt_views": 100,
    "yt_views": 294
   },
   {
@@ -590,18 +590,18 @@
    "yt_views": 55
   },
   {
+   "post": "V46",
+   "titulo": "Você é aluna? Não, eu sou a professora",
+   "ig_views": 17,
+   "tt_views": 102,
+   "yt_views": 20
+  },
+  {
    "post": "C53",
    "titulo": "Aqueles cursos que você nunca abriu",
    "ig_views": 20,
    "tt_views": 84,
    "yt_views": 33
-  },
-  {
-   "post": "V46",
-   "titulo": "Você é aluna? Não, eu sou a professora",
-   "ig_views": 17,
-   "tt_views": 95,
-   "yt_views": 20
   },
   {
    "post": "D15",
@@ -674,6 +674,13 @@
    "yt_views": 76
   },
   {
+   "post": "V58",
+   "titulo": "Quem é Lewis Hamilton?",
+   "ig_views": 0,
+   "tt_views": 73,
+   "yt_views": 0
+  },
+  {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
@@ -700,16 +707,21 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "V58",
-   "titulo": "Quem é Lewis Hamilton?",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "TikTok",
+   "quando": "2026-12-31 12:20",
+   "texto": "Quem é Lewis Hamilton? ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #cortes",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725488450568342836",
+   "capa": "thumbs/V58.jpg",
+   "views": 73,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "YouTube",
    "quando": "2026-12-31 12:20",
@@ -752,7 +764,7 @@
    "texto": "Você é aluna? Não, eu sou a professora ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725391169949093121",
    "capa": "thumbs/V46.jpg",
-   "views": 95,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -800,7 +812,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725205912142613780",
    "capa": "thumbs/V43.jpg",
-   "views": 171,
+   "views": 175,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -836,7 +848,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725117777467559189",
    "capa": "thumbs/V43.jpg",
-   "views": 135,
+   "views": 137,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -872,7 +884,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
    "capa": "thumbs/V39.jpg",
-   "views": 97,
+   "views": 100,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1256,8 +1268,8 @@
    "texto": "Ninguém sai da Ferrari chorando ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7723721012889603380",
    "capa": "thumbs/V25.jpg",
-   "views": 494,
-   "curtidas": 9,
+   "views": 528,
+   "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -3996,9 +4008,9 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 53,
+   "instagram": 54,
    "tiktok": 19,
-   "youtube": 77
+   "youtube": 78
   }
  ],
  "analise": [
@@ -4302,12 +4314,12 @@
   }
  ],
  "totais": {
-  "seguidores": 149,
-  "visualizacoes": 44838,
-  "interacoes": 1105,
+  "seguidores": 151,
+  "visualizacoes": 44961,
+  "interacoes": 1106,
   "compartilhamentos": 48,
   "salvamentos": 18,
-  "posts": 259
+  "posts": 260
  },
  "canal2": {
   "canais": [
@@ -4327,9 +4339,9 @@
     "canal": "TikTok",
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
-    "seguidores": 7,
-    "visualizacoes": 560,
-    "curtidas": 43,
+    "seguidores": 8,
+    "visualizacoes": 617,
+    "curtidas": 50,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 2,
@@ -4356,8 +4368,8 @@
     "texto": "Se você buscar nos livros e nos cursos, você vai conseguir passar. 📚 Você não precisa saber tudo, só estar um passo à frente de quem aprende com você. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #aprendizado #ensinar #desenvolvimentopessoal #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725445246317808917",
     "capa": "thumbs/V09.jpg",
-    "views": 46,
-    "curtidas": 4,
+    "views": 103,
+    "curtidas": 11,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4535,7 +4547,7 @@
     "rede": "YouTube",
     "corte": "L07",
     "quando": "2026-12-26 10:39",
-    "texto": "Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein | Tathi Deândhela",
+    "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
     "views": 129,
@@ -4847,7 +4859,7 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
+    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 11,
@@ -4925,7 +4937,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
+    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 10,
@@ -5056,13 +5068,13 @@
    {
     "data": "2026-12-31",
     "instagram": 4,
-    "tiktok": 7,
+    "tiktok": 8,
     "youtube": 10
    }
   ],
   "totais": {
-   "seguidores": 21,
-   "visualizacoes": 3061,
+   "seguidores": 22,
+   "visualizacoes": 3118,
    "posts": 48
   }
  },
@@ -5083,8 +5095,8 @@
      },
      "c2": {
       "quando": "2026-12-31 09:33",
-      "views": 46,
-      "curtidas": 4,
+      "views": 103,
+      "curtidas": 11,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -6096,13 +6108,13 @@
    "V10",
    "D23",
    "C31",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 14:20",
+  "calculado": "2026-12-31 15:27",
   "notas": [
    {
     "corte": "V25",
@@ -6182,18 +6194,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C11",
-    "titulo": "Nunca é sobre você",
-    "nota": 2.98,
-    "views": 1561,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
     "nota": 2.98,
     "views": 490,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C11",
+    "titulo": "Nunca é sobre você",
+    "nota": 2.98,
+    "views": 1561,
+    "semana": "2026-S49"
    },
    {
     "corte": "V19",
@@ -6336,18 +6348,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 358,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -6357,18 +6369,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 454,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
