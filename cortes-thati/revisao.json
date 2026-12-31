@@ -1006,7 +1006,18 @@
           1.3
         ]
       ]
+    },
+    "D46": {
+      "id": "D46",
+      "data": "2026-12-31",
+      "arquivo_data": "2026-12-29",
+      "resultado": "problema",
+      "obs": "começa em \"Eu digo que Tata tem sido um divisor de águas na minha vida, né?\" (\"né?\" no fim da 1ª frase); perto de 1:15 parece emenda (\"por quê? Então quebrei essa barreira\" — a explicação some); fim fecha (\"transformar vidas através da palestra\"); áudio limpo (pico -1,5 dB); 1,8 s de silêncio no fim. Continua agendado 03/01 12:00 (regra 19/12)",
+      "ruido_db": "-inf",
+      "pausas": [
+        "102.3 (fim)"
+      ]
     }
   },
-  "atualizado": "2026-12-29T17:50"
+  "atualizado": "2026-12-31T17:45"
 }
