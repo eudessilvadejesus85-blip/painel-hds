@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T16:21:14Z",
+ "atualizado": "2026-12-31T17:20:52Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 52,
+   "seguidores": 53,
    "visualizacoes": 8285,
    "curtidas": 232,
    "comentarios": 5,
@@ -695,15 +695,15 @@
    "yt_views": 49
   },
   {
-   "post": "V58",
-   "titulo": "Quem é Lewis Hamilton?",
+   "post": "L09",
+   "titulo": "Vídeo longo · Perdi 1,3 milhão",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 0
   },
   {
-   "post": "L09",
-   "titulo": "Vídeo longo · Perdi 1,3 milhão",
+   "post": "V58",
+   "titulo": "Quem é Lewis Hamilton?",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 0
@@ -3996,7 +3996,7 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 52,
+   "instagram": 53,
    "tiktok": 19,
    "youtube": 77
   }
@@ -4302,7 +4302,7 @@
   }
  ],
  "totais": {
-  "seguidores": 148,
+  "seguidores": 149,
   "visualizacoes": 44838,
   "interacoes": 1105,
   "compartilhamentos": 48,
@@ -4535,7 +4535,7 @@
     "rede": "YouTube",
     "corte": "L07",
     "quando": "2026-12-26 10:39",
-    "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
+    "texto": "Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein | Tathi Deândhela",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
     "views": 129,
@@ -4847,7 +4847,7 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 11,
@@ -4925,7 +4925,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 10,
@@ -6073,16 +6073,16 @@
   "gaveta": [
    "V25",
    "V26",
+   "V28",
    "C13",
    "V19",
-   "V28",
    "C14",
    "C12",
    "V17",
+   "V31",
    "V21",
    "V18",
    "V27",
-   "V31",
    "C30",
    "V22",
    "C28",
@@ -6094,15 +6094,15 @@
    "V15",
    "V20",
    "V10",
-   "C31",
    "D23",
-   "C42",
+   "C31",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 13:21",
+  "calculado": "2026-12-31 14:20",
   "notas": [
    {
     "corte": "V25",
@@ -6126,6 +6126,13 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V53",
+    "titulo": "Amar apesar de, não por causa de",
+    "nota": 3.98,
+    "views": 564,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C48",
     "titulo": "Eu invisto 1 milhão por ano em mim",
     "nota": 3.97,
@@ -6140,18 +6147,25 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V53",
-    "titulo": "Amar apesar de, não por causa de",
-    "nota": 3.74,
-    "views": 563,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V26",
     "titulo": "Palestrante de 250 mil a hora",
     "nota": 3.7,
     "views": 1411,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
+    "nota": 3.42,
+    "views": 1237,
+    "semana": "2026-S53"
+   },
+   {
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 3.33,
+    "views": 1223,
+    "semana": "2026-S53"
    },
    {
     "corte": "C13",
@@ -6168,18 +6182,18 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.98,
-    "views": 490,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 2.98,
     "views": 1561,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.98,
+    "views": 490,
+    "semana": "2026-S51"
    },
    {
     "corte": "V19",
@@ -6194,20 +6208,6 @@
     "nota": 2.87,
     "views": 398,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 2.83,
-    "views": 1223,
-    "semana": "2026-S53"
-   },
-   {
-    "corte": "V43",
-    "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 2.82,
-    "views": 1226,
-    "semana": "2026-S53"
    },
    {
     "corte": "C09",
@@ -6266,6 +6266,13 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 1.9,
+    "views": 525,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C15",
     "titulo": "A fama não vem antes. Ela vem depois",
     "nota": 1.88,
@@ -6287,6 +6294,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 1.77,
+    "views": 681,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
     "nota": 1.69,
@@ -6299,13 +6313,6 @@
     "nota": 1.68,
     "views": 497,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.67,
-    "views": 524,
-    "semana": "2026-S53"
    },
    {
     "corte": "V27",
@@ -6329,11 +6336,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.48,
-    "views": 680,
-    "semana": "2026-S53"
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -6341,13 +6348,6 @@
     "nota": 1.46,
     "views": 358,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
    },
    {
     "corte": "V22",
