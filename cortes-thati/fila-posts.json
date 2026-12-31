@@ -635,17 +635,27 @@
     {
       "id": "V58",
       "quando": "2026-12-31T12:00",
-      "ig": "(link ainda não disponível no Windsor — cache)",
+      "ig": "https://www.instagram.com/reel/DhniJRduh3Z/",
       "ig_media_id": "18227671093342647",
       "yt": "https://www.youtube.com/watch?v=p2YErIQs6NE",
       "tt_buffer": "6b3672c90ddb17bb3e7d3893",
       "capa": true,
       "obs": "Vaga 12h: depoimentos aguardando refazer (regra_12h_temporaria). V44/V48/V49 pulados (revisão: problema); V47/V51/V52/V54/V55 reservados no TikTok para outras vagas. Capa: IG cover_url, YT thumbnail, TikTok offset 21000."
+    },
+    {
+      "id": "V47",
+      "quando": "2026-12-31T18:00",
+      "ig": "https://www.instagram.com/reel/DhoLLKJBpCj/",
+      "ig_media_id": "18096991793240683",
+      "yt": "https://www.youtube.com/watch?v=Gh6wRn95sbU",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7725576915536416007",
+      "tt_buffer": "6b32f6326e77178542fc2c32",
+      "capa": true,
+      "obs": "TikTok já reservado no tiktok_buffer (saiu 18:05 com quadro de capa, offset 9230). Capa: IG cover_url, YT thumbnail."
     }
   ],
   "proximos": [
     "V44",
-    "V47",
     "V48",
     "V49",
     "V51",
@@ -1156,6 +1166,12 @@
     "V58": {
       "video": "p2YErIQs6NE",
       "quando": "2026-12-31T12:20-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V47": {
+      "video": "Gh6wRn95sbU",
+      "quando": "2026-12-31T18:17-03:00",
       "com_trilha": true,
       "capa": true
     }
