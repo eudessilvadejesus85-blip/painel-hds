@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-31T19:21:21Z",
+ "atualizado": "2026-12-31T20:21:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 54,
+   "seguidores": 57,
    "visualizacoes": 8285,
    "curtidas": 232,
    "comentarios": 5,
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 78,
+   "seguidores": 77,
    "visualizacoes": 23418,
    "curtidas": 521,
    "comentarios": 10,
@@ -4008,9 +4008,9 @@
   },
   {
    "data": "2026-12-31",
-   "instagram": 54,
+   "instagram": 57,
    "tiktok": 19,
-   "youtube": 78
+   "youtube": 77
   }
  ],
  "analise": [
@@ -4314,7 +4314,7 @@
   }
  ],
  "totais": {
-  "seguidores": 151,
+  "seguidores": 153,
   "visualizacoes": 44961,
   "interacoes": 1106,
   "compartilhamentos": 48,
@@ -6106,15 +6106,15 @@
    "V15",
    "V20",
    "V10",
-   "C31",
    "D23",
-   "C42",
+   "C31",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 16:21",
+  "calculado": "2026-12-31 17:22",
   "notas": [
    {
     "corte": "V25",
@@ -6348,18 +6348,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 358,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
     "views": 446,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 358,
+    "semana": "2026-S51"
    },
    {
     "corte": "V22",
