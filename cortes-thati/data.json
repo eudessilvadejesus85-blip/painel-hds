@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T01:23:05Z",
+ "atualizado": "2027-01-01T02:19:07Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4578,7 +4578,7 @@
     "rede": "YouTube",
     "corte": "L07",
     "quando": "2026-12-26 10:39",
-    "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
+    "texto": "Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein | Tathi Deândhela",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
     "views": 130,
@@ -4890,7 +4890,7 @@
     "rede": "YouTube",
     "corte": "L02",
     "quando": "2026-12-19 10:24",
-    "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
+    "texto": "Travou? Entre em movimento: como destravar sua carreira | Tathi Deândhela",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
     "views": 12,
@@ -4968,7 +4968,7 @@
     "rede": "YouTube",
     "corte": "L03",
     "quando": "2026-12-18 14:58",
-    "texto": "Vídeo longo · Quem não é visto não é lembrado: como ser lembrada",
+    "texto": "Quem não é visto não é lembrado: como ser lembrada | Tathi Deândhela",
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 10,
@@ -6146,7 +6146,7 @@
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 22:23",
+  "calculado": "2026-12-31 23:19",
   "notas": [
    {
     "corte": "V25",
@@ -6303,18 +6303,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.91,
-    "views": 538,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
     "nota": 1.91,
     "views": 707,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 1.91,
+    "views": 538,
+    "semana": "2026-S53"
    },
    {
     "corte": "C15",
