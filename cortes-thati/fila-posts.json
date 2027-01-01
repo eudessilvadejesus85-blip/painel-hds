@@ -652,13 +652,23 @@
       "tt_buffer": "6b32f6326e77178542fc2c32",
       "capa": true,
       "obs": "TikTok já reservado no tiktok_buffer (saiu 18:05 com quadro de capa, offset 9230). Capa: IG cover_url, YT thumbnail."
+    },
+    {
+      "id": "V51",
+      "quando": "2027-01-01T06:00",
+      "ig": "https://www.instagram.com/reel/DhpogK8hDGw/",
+      "ig_media_id": "18134499394880799",
+      "yt": "https://www.youtube.com/watch?v=i9JQfkZnC3w",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7725762179743354118",
+      "tt_buffer": "6b34477783506ddaddfd2c37",
+      "capa": true,
+      "obs": "Tarefa começou atrasada (07:52); TikTok já tinha saído às 06:03 pelo Buffer (offset 46670), então IG/YT saíram ~07:55 para bater com o TikTok. Capa: IG cover_url, YT thumbnail."
     }
   ],
   "proximos": [
     "V44",
     "V48",
     "V49",
-    "V51",
     "V52",
     "V54",
     "V55",
@@ -1172,6 +1182,12 @@
     "V47": {
       "video": "Gh6wRn95sbU",
       "quando": "2026-12-31T18:17-03:00",
+      "com_trilha": true,
+      "capa": true
+    },
+    "V51": {
+      "video": "i9JQfkZnC3w",
+      "quando": "2027-01-01T07:55-03:00",
       "com_trilha": true,
       "capa": true
     }
