@@ -676,21 +676,12 @@
     }
   ],
   "proximos": [
-    "V44",
-    "V48",
-    "V49",
     "V52",
     "V54",
     "V55",
     "V60",
     "V62",
-    "V34",
-    "V35",
-    "V63",
-    "V64",
     "V66",
-    "V67",
-    "V68",
     "V69",
     "V70",
     "V71",
@@ -698,11 +689,10 @@
     "V75",
     "V76",
     "V77",
-    "V78",
     "V79",
     "V83",
-    "V84",
-    "V40",
+    "V34",
+    "V35",
     "V129",
     "V134",
     "V136",
@@ -772,19 +762,22 @@
   },
   "em_ajuste": {
     "C32": "Eudes pediu ajuste em 02/12: rosto da mulher (não é a Tathi) descentralizado (~0:27-0:31). Não agendar até refazer; volta para a vaga 03/12 12:00.",
-    "V40": "Eudes 20/12 (lista única): A trilha parece está acelerada e não está bacana — já agendado (17/01 06:00), continua na fila (regra 19/12); se corrigir antes, sai corrigido"
+    "V40": "Eudes 20/12: a trilha parece acelerada e não está bacana. Tirado da agenda de 17/01 em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito); volta quando corrigido e aprovado de novo.",
+    "V44": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: abre com som cheio no quadro 0: 1ª palavra (\"Tathi,\") pode estar cortada — ouvir o 1º segundo; abre no meio de um diálogo (\"ele\" só vira \"meu líder\" depois); áudio limpo, fim fecha bem Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V48": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: arquivo hospedado ainda é a versão antiga: começa com \"boa,\" solto. A versão refeita aprovada (abre em \"Ele entrou cantando\") precisa ser hospedada. Resto ok: fala inteira, fecha em \"ali foi a minha inspiração\", sem pausa longa | Eudes aprovou 21/12 a versão refeita (sem o \"Boa,\" no começo), mas videos/web/V48.mp4 ainda é a versão antiga. Subir a nova antes de 02/01 06:00; continua na fila no mesmo horário. Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V49": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começo parece cortado no meio da frase (\"você chegar para palestrar e você ver os outros palestrantes...\") (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git) Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V63": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa em \"Eu apoiei ele no início\" sem dizer quem é \"ele\" (só depois aparece \"amor\"/pipa) (arquivo hospedado de 19/12; a versão refeita r3 da página ainda não está no git) Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V64": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: arquivo hospedado ainda é a versão ANTIGA: começa com \"isso.\" antes de \"Quando eu estava conversando com o Marcelo Serrado\"; subir a refeita antes de 09/01 06:00 | Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário. Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V67": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa forte (\"Eu contratei uma pessoa que depois eu descobri que ela era espiã\"), áudio limpo (ruído -53 dB), sem pausa longa; mas a última frase antes da chamada parece cortada (\"sujar a mão de terra e fazer a...\"). Arquivo hospedado é de 19/12, antes do enquadramento refeito aprovado em 30/12 | Eudes aprovou 30/12 a versão com enquadramento refeito (21/12); videos/web/V67.mp4 é de 19/12 e a fala final parece cortada (\"sujar a mão de terra e fazer a...\") antes da chamada. Conferir e subir a nova antes de 09/01 06:00; continua na fila. Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V68": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa no meio (\"esses bens materiais / esses perrengues aí que você está falando\") sem dizer do que fala; última frase cortada antes do convite final Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V78": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: arquivo hospedado ainda é a versão ANTIGA: começa com \"Legal, gente.\" solto antes de \"Até eu posso errar nas copies\" (a refeita aprovada em 30/12 já tira isso). Resto ok: fecha em \"vou regravar tudo de novo\", ruído -53 dB, pausa de 1,6 s aos 30 s | Eudes aprovou 30/12 a versão refeita (abre em \"Até eu posso errar nas copies\"), mas videos/web/V78.mp4 ainda é a antiga (começa com \"Legal, gente.\"). Subir a nova antes de 13/01 18:00; continua na fila no mesmo horário. Volta para a fila quando for corrigido, revisado e aprovado de novo.",
+    "V84": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa com \"Isso aqui eu lembro que uma vez o Fábio viu meu pitch\" — \"isso aqui\" sem dizer o quê e o Fábio sem apresentar Volta para a fila quando for corrigido, revisado e aprovado de novo."
   },
   "vagas": [
     "2026-12-03T12:00"
   ],
   "depoimentos": [
-    "D38",
-    "D39",
-    "D41",
-    "D42",
     "D43",
-    "D44",
-    "D46",
     "D47",
     "D48",
     "D49",
@@ -826,7 +819,13 @@
     "D31": "Eudes 15/12 (lista única): esta aparecendo ela falando com a entrevistadora, revise o audio",
     "D32": "Eudes 15/12 (lista única): o audio esta com problema revise",
     "D36": "Eudes 15/12 (lista única): o audio esta com problema",
-    "D37": "Eudes 15/12 (lista única): A cor desse vídeo está errado"
+    "D37": "Eudes 15/12 (lista única): A cor desse vídeo está errado",
+    "D38": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: primeira frase confusa (\"Eu não tenho uma placa de clientes cá\"), conferir se o começo está cortado; 1,4 s de silêncio no fim; resto ok",
+    "D39": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa \"Meu maior medo naquele momento, sim,\" sem dizer que momento (parece resposta à entrevistadora); emendas soltas (\"o quanto tu já transformou eu entrei na Império…\", \"Porque é o meu primeiro ano no PPG…\"); pausa 1,3 s perto de 0:41; áudio limpo",
+    "D41": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começo forte (\"Só fazendo esse áudio de três minutos, eu faturei 300 mil reais\"), áudio limpo; mas tem emenda solta perto de 1:20: a frase para no meio (\"isso faz todo...\") e volta com \"Tá, Tati, eu posso te falar...\", com cara de resposta à entrevistadora",
+    "D42": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começo forte (\"3 de maio de 2024, eu saí de dentro da minha residência com tudo perdido\"), história completa, áudio limpo (pico -1,5 dB); mas o fim parece cortado no meio da frase (\"resiliência é tudo, não dá para deixar.\") e tem 1,5 s de silêncio no fim",
+    "D44": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa com a apresentação (\"Eu sou Fátima Ziegler...\") antes do gancho forte — mesmo ponto que o Eudes apontou em D13/D14/D20; áudio limpo, sem pausa longa. Continua agendado (regra 19/12)",
+    "D46": "Tirado da fila em 01/01/2027 a pedido do Eudes (substituir o que não está bem feito). Revisão: começa em \"Eu digo que Tata tem sido um divisor de águas na minha vida, né?\" (\"né?\" no fim da 1ª frase); perto de 1:15 parece emenda (\"por quê? Então quebrei essa barreira\" — a explicação some); fim fecha (\"transformar vidas através da palestra\"); áudio limpo (pico -1,5 dB); 1,8 s de silêncio no fim. Continua agendado 03/01 12:00 (regra 19/12)"
   },
   "falhas": [
     "2026-12-05T06:00 não saiu: a fila programada acabava em 04/12 18:00",
@@ -1680,13 +1679,54 @@
   "regra_lista_unica": "Desde 15/12/2026 a página de aprovação é a lista única (artifact 9a657012-4bdc-4b9d-9939-e282745b40e9). A página antiga (ffba80bc...) fica só com aprovados/agendados. Duplicados: V66=Q08, V70=Q04, V71=Q07, V72=Q01 — vão os V, nunca os Q.",
   "regra_capa": "Ordem do Eudes 16/12/2026: todo post sai com capa. Capa = cortes-thati/thumbs/<ID>.jpg (cópia das capas do Drive; quadro do vídeo em cortes-thati/capas-proximos.json e no capas-proximos.json do Drive). Instagram: cover_url = raw thumbs/<ID>.jpg. YouTube: depois do upload, youtube_update_video_thumbnail com a mesma imagem. TikTok (Buffer): assets [{video:{id, metadata:{thumbnailOffset: ms}}}]. Sem capa na lista: posta sem e avisa 'Falta capa: <ID>'.",
   "versao_nova_nao_hospedada": {
-    "V48": "Eudes aprovou 21/12 a versão refeita (sem o \"Boa,\" no começo), mas videos/web/V48.mp4 ainda é a versão antiga. Subir a nova antes de 02/01 06:00; continua na fila no mesmo horário.",
-    "V64": "Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário.",
-    "V78": "Eudes aprovou 30/12 a versão refeita (abre em \"Até eu posso errar nas copies\"), mas videos/web/V78.mp4 ainda é a antiga (começa com \"Legal, gente.\"). Subir a nova antes de 13/01 18:00; continua na fila no mesmo horário.",
-    "V67": "Eudes aprovou 30/12 a versão com enquadramento refeito (21/12); videos/web/V67.mp4 é de 19/12 e a fala final parece cortada (\"sujar a mão de terra e fazer a...\") antes da chamada. Conferir e subir a nova antes de 09/01 06:00; continua na fila."
+    "V48": "Eudes aprovou 21/12 a versão refeita (sem o \"Boa,\" no começo), mas videos/web/V48.mp4 ainda é a versão antiga. Subir a nova antes de 02/01 06:00; continua na fila no mesmo horário. [01/01/2027: tirado da fila até subir a versão nova]",
+    "V64": "Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário. [01/01/2027: tirado da fila até subir a versão nova]",
+    "V78": "Eudes aprovou 30/12 a versão refeita (abre em \"Até eu posso errar nas copies\"), mas videos/web/V78.mp4 ainda é a antiga (começa com \"Legal, gente.\"). Subir a nova antes de 13/01 18:00; continua na fila no mesmo horário. [01/01/2027: tirado da fila até subir a versão nova]",
+    "V67": "Eudes aprovou 30/12 a versão com enquadramento refeito (21/12); videos/web/V67.mp4 é de 19/12 e a fala final parece cortada (\"sujar a mão de terra e fazer a...\") antes da chamada. Conferir e subir a nova antes de 09/01 06:00; continua na fila. [01/01/2027: tirado da fila até subir a versão nova]"
   },
   "sem_arquivo": [
     "V34",
     "V35"
-  ]
+  ],
+  "substituicoes_2027_01_01": {
+    "motivo": "Eudes pediu em 01/01/2027: substituir o que não está bem feito",
+    "cortes_tirados": [
+      "V44",
+      "V48",
+      "V49",
+      "V63",
+      "V64",
+      "V67",
+      "V68",
+      "V78",
+      "V84",
+      "V40"
+    ],
+    "depoimentos_tirados": [
+      "D38",
+      "D39",
+      "D41",
+      "D42",
+      "D44",
+      "D46"
+    ],
+    "longos_tirados": [
+      "L10",
+      "L11",
+      "L12",
+      "L15"
+    ],
+    "novas_datas_cortes": {
+      "V66": "04/01 06:00",
+      "V69": "04/01 18:00",
+      "V70": "05/01 06:00",
+      "V71": "05/01 18:00",
+      "V72": "06/01 06:00",
+      "V75": "06/01 18:00",
+      "V76": "07/01 06:00",
+      "V77": "07/01 18:00",
+      "V79": "08/01 06:00",
+      "V83": "08/01 18:00"
+    }
+  }
 }
