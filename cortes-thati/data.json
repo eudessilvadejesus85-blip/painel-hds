@@ -1,10 +1,10 @@
 {
- "atualizado": "2027-01-01T14:21:33Z",
+ "atualizado": "2027-01-01T15:21:01Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 62,
+   "seguidores": 61,
    "visualizacoes": 9136,
    "curtidas": 247,
    "comentarios": 6,
@@ -20,13 +20,13 @@
    "curtidas": 298,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 6,
+   "salvamentos": 7,
    "posts": 91
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 79,
+   "seguidores": 78,
    "visualizacoes": 24128,
    "curtidas": 532,
    "comentarios": 11,
@@ -513,18 +513,18 @@
    "yt_views": 137
   },
   {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 78,
-   "tt_views": 3,
-   "yt_views": 184
-  },
-  {
    "post": "V02",
    "titulo": "Eu me sentia o chulé da barata",
    "ig_views": 80,
    "tt_views": 98,
    "yt_views": 87
+  },
+  {
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 78,
+   "tt_views": 3,
+   "yt_views": 184
   },
   {
    "post": "C20",
@@ -801,7 +801,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "Instagram",
@@ -4251,9 +4251,9 @@
   },
   {
    "data": "2027-01-01",
-   "instagram": 62,
+   "instagram": 61,
    "tiktok": 19,
-   "youtube": 79
+   "youtube": 78
   }
  ],
  "analise": [
@@ -4557,11 +4557,11 @@
   }
  ],
  "totais": {
-  "seguidores": 160,
+  "seguidores": 158,
   "visualizacoes": 47348,
-  "interacoes": 1162,
+  "interacoes": 1163,
   "compartilhamentos": 49,
-  "salvamentos": 19,
+  "salvamentos": 20,
   "posts": 278
  },
  "canal2": {
@@ -4594,7 +4594,7 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 15,
+    "seguidores": 14,
     "visualizacoes": 2599,
     "curtidas": 70,
     "comentarios": 1,
@@ -5344,11 +5344,11 @@
     "data": "2027-01-01",
     "instagram": 4,
     "tiktok": 8,
-    "youtube": 15
+    "youtube": 14
    }
   ],
   "totais": {
-   "seguidores": 27,
+   "seguidores": 26,
    "visualizacoes": 3795,
    "posts": 50
   }
@@ -6405,6 +6405,7 @@
   "proximo": "V25",
   "gaveta": [
    "V25",
+   "V43",
    "V26",
    "C13",
    "V28",
@@ -6432,11 +6433,10 @@
    "D23",
    "C51",
    "C42",
-   "C16",
-   "V12"
+   "C16"
   ],
   "longo": "L08",
-  "calculado": "2027-01-01 11:21",
+  "calculado": "2027-01-01 12:21",
   "notas": [
    {
     "corte": "V25",
@@ -6449,7 +6449,7 @@
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
     "nota": 6.39,
-    "views": 915,
+    "views": 918,
     "semana": "2026-S53"
    },
    {
@@ -6476,8 +6476,8 @@
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 3.79,
-    "views": 1410,
+    "nota": 3.78,
+    "views": 1421,
     "semana": "2026-S53"
    },
    {
@@ -6504,7 +6504,7 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 3.35,
+    "nota": 3.34,
     "views": 1223,
     "semana": "2026-S53"
    },
@@ -6551,18 +6551,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C37",
-    "titulo": "Do Celtinha ao primeiro milhão",
-    "nota": 2.16,
-    "views": 727,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.16,
     "views": 884,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.16,
+    "views": 727,
+    "semana": "2026-S50"
    },
    {
     "corte": "V05",
@@ -6575,7 +6575,7 @@
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
     "nota": 2.03,
-    "views": 554,
+    "views": 559,
     "semana": "2026-S53"
    },
    {
@@ -6610,7 +6610,7 @@
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
     "nota": 1.79,
-    "views": 686,
+    "views": 689,
     "semana": "2026-S53"
    },
    {
@@ -6687,15 +6687,8 @@
     "corte": "V46",
     "titulo": "Você é aluna? Não, eu sou a professora",
     "nota": 1.42,
-    "views": 325,
+    "views": 329,
     "semana": "2026-S53"
-   },
-   {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
    },
    {
     "corte": "V09",
@@ -6705,6 +6698,13 @@
     "semana": "2026-S52"
    },
    {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
+   },
+   {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 1.39,
@@ -6712,11 +6712,11 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.36,
-    "views": 380,
-    "semana": "2026-S48"
+    "corte": "C18",
+    "titulo": "O truque dos 7 minutos",
+    "nota": 1.35,
+    "views": 386,
+    "semana": "2026-S50"
    }
   ]
  }
