@@ -634,9 +634,10 @@
       ]
     },
     "L11": {
-      "data": "2026-12-22",
+      "data": "2027-01-01",
+      "arquivo_data": "2026-12-22",
       "resultado": "problema",
-      "obs": "começo forte e fim ok; ouvir 9:31–9:49: buracos de 2,5/2,9/4,3 s sem fala da Tathi (tem som, pode ser outra voz ou plateia)",
+      "obs": "revisado de novo (arquivo final de 22/12 à noite): começo forte (\"Eu não quero que vocês se apeguem a circunstâncias\") e fim ok com o convite da Tathi; áudio limpo, sem estouro; ouvir 9:19–9:49: buracos de 2,5/2,9/4,3 s sem fala da Tathi (tem som, pode ser outra voz ou plateia)",
       "ruido_db": "-51.0",
       "pausas": [
         [
@@ -1019,5 +1020,5 @@
       ]
     }
   },
-  "atualizado": "2026-12-31T17:45"
+  "atualizado": "2027-01-01T11:55"
 }
