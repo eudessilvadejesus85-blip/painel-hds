@@ -663,6 +663,16 @@
       "tt_buffer": "6b34477783506ddaddfd2c37",
       "capa": true,
       "obs": "Tarefa começou atrasada (07:52); TikTok já tinha saído às 06:03 pelo Buffer (offset 46670), então IG/YT saíram ~07:55 para bater com o TikTok. Capa: IG cover_url, YT thumbnail."
+    },
+    {
+      "id": "V65",
+      "quando": "2027-01-01T12:00",
+      "ig": "(link ainda não apareceu no Windsor; media id 18081123122779797)",
+      "ig_media_id": "18081123122779797",
+      "yt": "https://www.youtube.com/watch?v=qwkUs02tg6Y",
+      "tt_buffer": "6b37c481392b2fb2d3c0fb3c",
+      "capa": true,
+      "obs": "Vaga 12h (regra_12h_temporaria). Pulados: V44/V48/V49/V63/V64 (revisão: problema), V34/V35 (sem arquivo), V52/V54/V55/V60/V62 (reservados no TikTok p/ outras vagas). Saiu ~12:21. Capa: IG cover_url, YT thumbnail, TikTok offset 61330."
     }
   ],
   "proximos": [
@@ -678,7 +688,6 @@
     "V35",
     "V63",
     "V64",
-    "V65",
     "V66",
     "V67",
     "V68",
@@ -1190,7 +1199,8 @@
       "quando": "2027-01-01T07:55-03:00",
       "com_trilha": true,
       "capa": true
-    }
+    },
+    "V65": "qwkUs02tg6Y"
   },
   "sem_tiktok": [
     {
@@ -1559,6 +1569,11 @@
       "id": "V62",
       "quando": "2027-01-03T18:00",
       "buffer_post": "6b36ec0c2d966fc1e375b7cd"
+    },
+    {
+      "id": "V65",
+      "quando": "2027-01-01T12:00",
+      "buffer_post": "6b37c481392b2fb2d3c0fb3c"
     }
   ],
   "regra_tiktok": "Desde 10/12 o TikTok sai pelo Buffer (grátis, canal 6b1ac5135ead0a865d83213a). A tarefa 'Abastecer TikTok no Buffer' agenda os próximos posts e grava aqui em tiktok_buffer; a tarefa de postagem usa o mesmo ID da vaga para IG e YouTube.",
@@ -1669,5 +1684,9 @@
     "V64": "Eudes aprovou 22/12 a versão refeita (abre direto em \"Quando eu estava conversando com o Marcelo Serrado\"), mas videos/web/V64.mp4 ainda é a antiga (começa com \"isso.\"). Subir a nova antes de 09/01 06:00; continua na fila no mesmo horário.",
     "V78": "Eudes aprovou 30/12 a versão refeita (abre em \"Até eu posso errar nas copies\"), mas videos/web/V78.mp4 ainda é a antiga (começa com \"Legal, gente.\"). Subir a nova antes de 13/01 18:00; continua na fila no mesmo horário.",
     "V67": "Eudes aprovou 30/12 a versão com enquadramento refeito (21/12); videos/web/V67.mp4 é de 19/12 e a fala final parece cortada (\"sujar a mão de terra e fazer a...\") antes da chamada. Conferir e subir a nova antes de 09/01 06:00; continua na fila."
-  }
+  },
+  "sem_arquivo": [
+    "V34",
+    "V35"
+  ]
 }
