@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T22:20:07Z",
+ "atualizado": "2027-01-01T23:20:08Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -135,18 +135,18 @@
    "yt_views": 426
   },
   {
-   "post": "C14",
-   "titulo": "Tem mercado para tanto palestrante?",
-   "ig_views": 164,
-   "tt_views": 315,
-   "yt_views": 248
-  },
-  {
    "post": "C37",
    "titulo": "Do Celtinha ao primeiro milhão",
    "ig_views": 99,
    "tt_views": 305,
    "yt_views": 323
+  },
+  {
+   "post": "C14",
+   "titulo": "Tem mercado para tanto palestrante?",
+   "ig_views": 164,
+   "tt_views": 315,
+   "yt_views": 248
   },
   {
    "post": "C50",
@@ -380,18 +380,18 @@
    "yt_views": 60
   },
   {
-   "post": "C42",
-   "titulo": "Não existe história ruim. Existe história mal contada",
-   "ig_views": 12,
-   "tt_views": 135,
-   "yt_views": 211
-  },
-  {
    "post": "C52",
    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
    "ig_views": 10,
    "tt_views": 187,
    "yt_views": 161
+  },
+  {
+   "post": "C42",
+   "titulo": "Não existe história ruim. Existe história mal contada",
+   "ig_views": 12,
+   "tt_views": 135,
+   "yt_views": 211
   },
   {
    "post": "V05",
@@ -6526,12 +6526,12 @@
    "V10",
    "C31",
    "D23",
-   "V36",
    "C42",
-   "C51"
+   "C51",
+   "V36"
   ],
   "longo": "L09",
-  "calculado": "2027-01-01 19:20",
+  "calculado": "2027-01-01 20:20",
   "notas": [
    {
     "corte": "V25",
@@ -6543,7 +6543,7 @@
    {
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
-    "nota": 6.06,
+    "nota": 5.67,
     "views": 921,
     "semana": "2026-S53"
    },
@@ -6557,7 +6557,7 @@
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 4.1,
+    "nota": 4.09,
     "views": 1458,
     "semana": "2026-S53"
    },
@@ -6599,7 +6599,7 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 3.41,
+    "nota": 3.37,
     "views": 1223,
     "semana": "2026-S53"
    },
@@ -6646,13 +6646,6 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.16,
-    "views": 884,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C37",
     "titulo": "Do Celtinha ao primeiro milhão",
     "nota": 2.16,
@@ -6660,9 +6653,16 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.16,
+    "views": 884,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "V39",
     "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 2.15,
+    "nota": 2.1,
     "views": 570,
     "semana": "2026-S53"
    },
@@ -6704,7 +6704,7 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.87,
+    "nota": 1.85,
     "views": 696,
     "semana": "2026-S53"
    },
@@ -6758,11 +6758,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V46",
-    "titulo": "Você é aluna? Não, eu sou a professora",
-    "nota": 1.5,
-    "views": 372,
-    "semana": "2026-S53"
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "C52",
@@ -6772,18 +6772,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
     "views": 575,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V46",
+    "titulo": "Você é aluna? Não, eu sou a professora",
+    "nota": 1.45,
+    "views": 372,
+    "semana": "2026-S53"
    },
    {
     "corte": "C28",
