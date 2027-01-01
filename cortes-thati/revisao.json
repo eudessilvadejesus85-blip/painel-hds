@@ -1018,7 +1018,35 @@
       "pausas": [
         "102.3 (fim)"
       ]
+    },
+    "L17": {
+      "data": "2027-01-01",
+      "resultado": "ok",
+      "obs": "começa forte (\"Eu tenho aprendido, no meu dia a dia, a me sentir confortável e ser esticada todos os dias\"); cita \"quando o Matheus abriu aqui\" (abertura do evento, dá para entender); fecha na mensagem do palestrante + chamada final; ruído -44 dB, sem estouro; maior buraco 2,4 s aos 2:39",
+      "ruido_db": "-44.2",
+      "pausas": [
+        [
+          159.2,
+          2.4
+        ]
+      ]
+    },
+    "L18": {
+      "data": "2027-01-01",
+      "resultado": "ok",
+      "obs": "começa forte (\"Eu quero ver velocidade\"), conta de imersões (80 pessoas x 15 mil) com começo, meio e fim; fecha em \"não era só pagantes no início\" + chamada final; ruído -45 dB, sem estouro; buracos de 2 a 3,1 s aos 3:07–3:18 e 2,8 s aos 10:32 são perguntas à plateia (efeito)",
+      "ruido_db": "-45.5",
+      "pausas": [
+        [
+          195.5,
+          3.1
+        ],
+        [
+          632.0,
+          2.8
+        ]
+      ]
     }
   },
-  "atualizado": "2027-01-01T11:55"
+  "atualizado": "2027-01-01T12:45"
 }
