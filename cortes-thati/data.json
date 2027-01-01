@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T23:18:46Z",
+ "atualizado": "2027-01-01T00:29:21Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -4382,9 +4382,9 @@
     "canal": "YouTube",
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
-    "seguidores": 10,
-    "visualizacoes": 2004,
-    "curtidas": 43,
+    "seguidores": 11,
+    "visualizacoes": 2274,
+    "curtidas": 58,
     "comentarios": 1,
     "compartilhamentos": 6,
     "salvamentos": null,
@@ -4412,8 +4412,8 @@
     "texto": "Ele deu aula em Harvard sem ser descoberto | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/RhbIjH3dZUg",
     "capa": "thumbs/V09.jpg",
-    "views": 57,
-    "curtidas": 3,
+    "views": 321,
+    "curtidas": 18,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -4438,7 +4438,7 @@
     "texto": "Qual a vantagem de ter um tema só? | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/xNgOZLoPR0Y",
     "capa": "thumbs/C52.jpg",
-    "views": 53,
+    "views": 56,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4477,7 +4477,7 @@
     "texto": "Precisei aprender novos jogos depois de perder 1,3 milhão | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/AwMVxSGcr_Q",
     "capa": "thumbs/C38.jpg",
-    "views": 243,
+    "views": 244,
     "curtidas": 2,
     "comentarios": 0,
     "compart": 0,
@@ -4581,7 +4581,7 @@
     "texto": "Vídeo longo · Ele era um gênio, mas 100% dos alunos desistiram: a lição de Einstein",
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
-    "views": 129,
+    "views": 130,
     "curtidas": 1,
     "comentarios": 0,
     "compart": 1,
@@ -4893,7 +4893,7 @@
     "texto": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
     "link": "https://youtu.be/7oTM2GtFENY",
     "capa": "thumbs/L02.jpg",
-    "views": 11,
+    "views": 12,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -5100,12 +5100,12 @@
     "data": "2026-12-31",
     "instagram": 4,
     "tiktok": 8,
-    "youtube": 10
+    "youtube": 11
    }
   ],
   "totais": {
-   "seguidores": 22,
-   "visualizacoes": 3116,
+   "seguidores": 23,
+   "visualizacoes": 3386,
    "posts": 48
   }
  },
@@ -5146,8 +5146,8 @@
      },
      "c2": {
       "quando": "2026-12-31 09:33",
-      "views": 57,
-      "curtidas": 3,
+      "views": 321,
+      "curtidas": 18,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -5192,7 +5192,7 @@
      },
      "c2": {
       "quando": "2026-12-30 09:39",
-      "views": 53,
+      "views": 56,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -5258,7 +5258,7 @@
      },
      "c2": {
       "quando": "2026-12-29 09:32",
-      "views": 243,
+      "views": 244,
       "curtidas": 2,
       "comentarios": 0,
       "compart": 0,
@@ -5442,7 +5442,7 @@
      },
      "c2": {
       "quando": "2026-12-26 10:39",
-      "views": 129,
+      "views": 130,
       "curtidas": 1,
       "comentarios": 0,
       "compart": 1,
@@ -5956,7 +5956,7 @@
      },
      "c2": {
       "quando": "2026-12-19 10:24",
-      "views": 11,
+      "views": 12,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -6137,22 +6137,22 @@
    "V15",
    "V20",
    "V10",
-   "C31",
    "D23",
+   "C31",
    "V36",
-   "C42",
    "C51",
+   "C42",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 20:18",
+  "calculado": "2026-12-31 21:29",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.89,
-    "views": 3805,
+    "nota": 13.97,
+    "views": 3819,
     "semana": "2026-S52"
    },
    {
@@ -6200,8 +6200,8 @@
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 3.3,
-    "views": 1300,
+    "nota": 3.42,
+    "views": 1327,
     "semana": "2026-S53"
    },
    {
@@ -6226,18 +6226,18 @@
     "semana": "2026-S53"
    },
    {
-    "corte": "C11",
-    "titulo": "Nunca é sobre você",
-    "nota": 2.98,
-    "views": 1561,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
     "nota": 2.98,
     "views": 490,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C11",
+    "titulo": "Nunca é sobre você",
+    "nota": 2.98,
+    "views": 1561,
+    "semana": "2026-S49"
    },
    {
     "corte": "V19",
@@ -6303,18 +6303,18 @@
     "semana": "2026-S50"
    },
    {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 1.91,
+    "views": 538,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C50",
     "titulo": "83 anos e começando a palestrar",
     "nota": 1.91,
     "views": 707,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.9,
-    "views": 534,
-    "semana": "2026-S53"
    },
    {
     "corte": "C15",
@@ -6380,18 +6380,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 358,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C30",
     "titulo": "A palestra que eu mais vendo para empresas",
     "nota": 1.46,
     "views": 446,
     "semana": "2026-S50"
+   },
+   {
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 358,
+    "semana": "2026-S51"
    },
    {
     "corte": "V22",
