@@ -1,34 +1,34 @@
 {
- "atualizado": "2027-01-01T11:18:55Z",
+ "atualizado": "2027-01-01T12:20:24Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 62,
-   "visualizacoes": 8809,
-   "curtidas": 240,
+   "visualizacoes": 9124,
+   "curtidas": 247,
    "comentarios": 6,
-   "compartilhamentos": 9,
-   "salvamentos": 12,
-   "posts": 83
+   "compartilhamentos": 10,
+   "salvamentos": 13,
+   "posts": 89
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 13542,
-   "curtidas": 274,
+   "visualizacoes": 14014,
+   "curtidas": 296,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 5,
-   "posts": 86
+   "salvamentos": 8,
+   "posts": 91
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 78,
-   "visualizacoes": 24004,
-   "curtidas": 529,
+   "visualizacoes": 24045,
+   "curtidas": 530,
    "comentarios": 11,
    "compartilhamentos": 38,
    "salvamentos": null,
@@ -67,9 +67,9 @@
   {
    "post": "V43",
    "titulo": "O tio que me ensinou a ser divisora de águas",
-   "ig_views": 7,
+   "ig_views": 6,
    "tt_views": 341,
-   "yt_views": 1053
+   "yt_views": 1062
   },
   {
    "post": "V19",
@@ -160,7 +160,7 @@
    "titulo": "Hoje eu não dou conta dos convites",
    "ig_views": 84,
    "tt_views": 89,
-   "yt_views": 512
+   "yt_views": 513
   },
   {
    "post": "V27",
@@ -203,6 +203,13 @@
    "ig_views": 136,
    "tt_views": 112,
    "yt_views": 306
+  },
+  {
+   "post": "C08",
+   "titulo": "Quanto ganha um palestrante iniciante",
+   "ig_views": 7,
+   "tt_views": 119,
+   "yt_views": 402
   },
   {
    "post": "V15",
@@ -303,13 +310,6 @@
    "yt_views": 150
   },
   {
-   "post": "C08",
-   "titulo": "Quanto ganha um palestrante iniciante",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 402
-  },
-  {
    "post": "L07",
    "titulo": "Vídeo longo · Gênio não basta",
    "ig_views": 0,
@@ -341,8 +341,15 @@
    "post": "V58",
    "titulo": "Quem é Lewis Hamilton?",
    "ig_views": 28,
-   "tt_views": 105,
+   "tt_views": 104,
    "yt_views": 252
+  },
+  {
+   "post": "C04",
+   "titulo": "Treine até falarem que você tem talento",
+   "ig_views": 139,
+   "tt_views": 131,
+   "yt_views": 110
   },
   {
    "post": "C33",
@@ -389,7 +396,7 @@
   {
    "post": "V14",
    "titulo": "Esteja em grandes palcos para ficar famoso",
-   "ig_views": 140,
+   "ig_views": 141,
    "tt_views": 182,
    "yt_views": 32
   },
@@ -417,7 +424,7 @@
   {
    "post": "V46",
    "titulo": "Você é aluna? Não, eu sou a professora",
-   "ig_views": 126,
+   "ig_views": 124,
    "tt_views": 148,
    "yt_views": 51
   },
@@ -445,7 +452,7 @@
   {
    "post": "V36",
    "titulo": "Eu vendi de tudo para vencer a timidez",
-   "ig_views": 72,
+   "ig_views": 71,
    "tt_views": 93,
    "yt_views": 126
   },
@@ -471,6 +478,13 @@
    "yt_views": 85
   },
   {
+   "post": "C06",
+   "titulo": "O médico que não pode fazer propaganda",
+   "ig_views": 76,
+   "tt_views": 130,
+   "yt_views": 78
+  },
+  {
    "post": "V45",
    "titulo": "Só 97? A nota que me fez criar o método",
    "ig_views": 109,
@@ -492,11 +506,11 @@
    "yt_views": 150
   },
   {
-   "post": "V50",
-   "titulo": "Estar em movimento extermina as travas",
-   "ig_views": 37,
-   "tt_views": 92,
-   "yt_views": 137
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 78,
+   "tt_views": 3,
+   "yt_views": 184
   },
   {
    "post": "V02",
@@ -504,6 +518,13 @@
    "ig_views": 80,
    "tt_views": 98,
    "yt_views": 87
+  },
+  {
+   "post": "V50",
+   "titulo": "Estar em movimento extermina as travas",
+   "ig_views": 35,
+   "tt_views": 92,
+   "yt_views": 137
   },
   {
    "post": "C20",
@@ -548,18 +569,18 @@
    "yt_views": 94
   },
   {
+   "post": "C07",
+   "titulo": "O bilionário que quer palestrar de graça",
+   "ig_views": 20,
+   "tt_views": 117,
+   "yt_views": 61
+  },
+  {
    "post": "D11",
    "titulo": "Em 10 dias, 32 mil só com o meu conhecimento",
    "ig_views": 18,
    "tt_views": 164,
    "yt_views": 9
-  },
-  {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 184
   },
   {
    "post": "V03",
@@ -571,9 +592,9 @@
   {
    "post": "V47",
    "titulo": "Escreva suas frases: quem repete mais, ganha",
-   "ig_views": 39,
+   "ig_views": 34,
    "tt_views": 101,
-   "yt_views": 28
+   "yt_views": 31
   },
   {
    "post": "D19",
@@ -646,13 +667,6 @@
    "yt_views": 8
   },
   {
-   "post": "C04",
-   "titulo": "Treine até falarem que você tem talento",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 110
-  },
-  {
    "post": "L08",
    "titulo": "Vídeo longo · Na crise, acelere",
    "ig_views": 0,
@@ -674,13 +688,6 @@
    "yt_views": 86
   },
   {
-   "post": "C06",
-   "titulo": "O médico que não pode fazer propaganda",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 78
-  },
-  {
    "post": "L06",
    "titulo": "Vídeo longo · Conte sua história",
    "ig_views": 0,
@@ -688,25 +695,18 @@
    "yt_views": 77
   },
   {
+   "post": "L09",
+   "titulo": "Vídeo longo · Perdi 1,3 milhão",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 71
+  },
+  {
    "post": "L02",
    "titulo": "Vídeo longo · Travou? Entre em movimento: como destravar sua carreira",
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 70
-  },
-  {
-   "post": "L09",
-   "titulo": "Vídeo longo · Perdi 1,3 milhão",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 67
-  },
-  {
-   "post": "C07",
-   "titulo": "O bilionário que quer palestrar de graça",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 61
   },
   {
    "post": "L04",
@@ -719,7 +719,14 @@
    "post": "V51",
    "titulo": "Eu ganhava R$ 5 por hora e me achei rica",
    "ig_views": 1,
-   "tt_views": 48,
+   "tt_views": 21,
+   "yt_views": 24
+  },
+  {
+   "post": "teste-01",
+   "titulo": "Por dentro da Imersão Palcos Milionários",
+   "ig_views": 5,
+   "tt_views": 0,
    "yt_views": 0
   }
  ],
@@ -742,7 +749,7 @@
    "texto": "Eu ganhava R$ 5 por hora e me achei rica | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/i9JQfkZnC3w",
    "capa": "thumbs/V51.jpg",
-   "views": 0,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -754,7 +761,7 @@
    "texto": "Eu ganhava R$ 5 por hora e me achei rica ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725762179743354118",
    "capa": "thumbs/V51.jpg",
-   "views": 48,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -766,7 +773,7 @@
    "texto": "Escreva suas frases: quem repete mais, ganha | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Gh6wRn95sbU",
    "capa": "thumbs/V47.jpg",
-   "views": 28,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -778,7 +785,7 @@
    "texto": "Escreva suas frases: quem repete mais, ganha",
    "link": "https://www.instagram.com/reel/DhoLLKJBpCj/",
    "capa": "thumbs/V47.jpg",
-   "views": 39,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -814,7 +821,7 @@
    "texto": "Quem é Lewis Hamilton? ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct 🎵 Música: Scott Buckley (CC BY 4.0) #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725488450568342836",
    "capa": "thumbs/V58.jpg",
-   "views": 105,
+   "views": 104,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -850,7 +857,7 @@
    "texto": "Você é aluna? Não, eu sou a professora",
    "link": "https://www.instagram.com/reel/Dhm6MNoBWQv/",
    "capa": "thumbs/V46.jpg",
-   "views": 126,
+   "views": 124,
    "curtidas": 4,
    "comentarios": 1,
    "compart": 0,
@@ -874,7 +881,7 @@
    "texto": "Vídeo longo · Perdi 1,3 milhão",
    "link": "https://youtu.be/_njgcCmXsyA",
    "capa": "thumbs/L09.jpg",
-   "views": 67,
+   "views": 71,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -887,7 +894,7 @@
    "link": "https://youtube.com/shorts/HlX5AFLKT_Q",
    "capa": "thumbs/V53.jpg",
    "views": 237,
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -922,7 +929,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/trDO4yOOJmI",
    "capa": "thumbs/V43.jpg",
-   "views": 1053,
+   "views": 1062,
    "curtidas": 48,
    "comentarios": 1,
    "compart": 0,
@@ -934,7 +941,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas",
    "link": "https://www.instagram.com/reel/Dhk9gDxPknJ/",
    "capa": "thumbs/V43.jpg",
-   "views": 7,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1006,7 +1013,7 @@
    "texto": "Eu vendi de tudo para vencer a timidez",
    "link": "https://www.instagram.com/reel/DhjCdgCMZ4K/",
    "capa": "thumbs/V36.jpg",
-   "views": 72,
+   "views": 71,
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
@@ -1042,7 +1049,7 @@
    "texto": "Estar em movimento extermina as travas",
    "link": "https://www.instagram.com/reel/DhiYsJCK29i/",
    "capa": "thumbs/V50.jpg",
-   "views": 37,
+   "views": 35,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -1066,7 +1073,7 @@
    "texto": "Hoje eu não dou conta dos convites | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/xYgPH_bf8-E",
    "capa": "thumbs/V31.jpg",
-   "views": 512,
+   "views": 513,
    "curtidas": 10,
    "comentarios": 0,
    "compart": 0,
@@ -1718,7 +1725,7 @@
    "curtidas": 8,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 2
   },
   {
    "rede": "Instagram",
@@ -1810,7 +1817,7 @@
    "texto": "Esteja em grandes palcos para ficar famoso",
    "link": "https://www.instagram.com/reel/DhRAhaNR31c/",
    "capa": "thumbs/V14.jpg",
-   "views": 140,
+   "views": 141,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -3869,6 +3876,102 @@
    "salvos": 0
   },
   {
+   "rede": "Instagram",
+   "quando": "2026-12-01 18:42",
+   "texto": "Quanto ganha um palestrante iniciante? 💰",
+   "link": "https://www.instagram.com/reel/Dga-Coxu1TN/",
+   "capa": "thumbs/C08.jpg",
+   "views": 7,
+   "curtidas": 2,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-30 19:15",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔",
+   "link": "https://www.instagram.com/reel/DgYdBfquqYw/",
+   "capa": "thumbs/C07.jpg",
+   "views": 20,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-29 23:17",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer. 👀",
+   "link": "https://www.instagram.com/reel/DgWT5Och6b-/",
+   "capa": "thumbs/C06.jpg",
+   "views": 76,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-29 22:22",
+   "texto": "Ninguém nasce com talento. Treine até falarem que você tem. 🎤",
+   "link": "https://www.instagram.com/reel/DgWNordvrTG/",
+   "capa": "thumbs/C04.jpg",
+   "views": 139,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 1,
+   "salvos": 1
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Quanto ganha um palestrante iniciante? 💰 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768556759977237",
+   "capa": "thumbs/C08.jpg",
+   "views": 119,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "O bilionário que quer palestrar de graça. Por quê? 🤔 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #palestrante #oratoria #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768545477217557",
+   "capa": "thumbs/C07.jpg",
+   "views": 117,
+   "curtidas": 4,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Médico não pode fazer propaganda. Então... olha o que dá pra fazer 👀 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #marketing #palestrante #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768464955018517",
+   "capa": "thumbs/C06.jpg",
+   "views": 130,
+   "curtidas": 5,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-29 22:21",
+   "texto": "Ninguém nasce com talento: treine até falarem que você tem 🎤 ✂️ Corte autorizado da Thati Deandhela (@tathi_deandhela) · Dúvidas? Direct #thatideandhela #cortes #oratoria #palestrante #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7713768352606407944",
+   "capa": "thumbs/C04.jpg",
+   "views": 131,
+   "curtidas": 8,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 1
+  },
+  {
    "rede": "YouTube",
    "quando": "2026-11-29 20:00",
    "texto": "Quanto ganha um palestrante iniciante | Thati Deandhela #shorts",
@@ -3927,6 +4030,42 @@
    "comentarios": 0,
    "compart": 0,
    "salvos": null
+  },
+  {
+   "rede": "TikTok",
+   "quando": "2026-11-27 18:40",
+   "texto": "Seu medo não é de fracassar… é do que vão falar 👀 ✂️ Corte autorizado da Thati Deandhela · Dúvidas? Direct #thatideandhela #cortes #oratoria #fyp",
+   "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7712969450084961542",
+   "capa": "thumbs/C02.jpg",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-27 16:00",
+   "texto": "Você não tem medo de errar. Você tem medo do que vão falar se você errar. 🎤 Por que falar em público assusta mais do que morrer.",
+   "link": "https://www.instagram.com/reel/DgQYRgGTtNn/",
+   "capa": "thumbs/C02.jpg",
+   "views": 78,
+   "curtidas": 3,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
+  {
+   "rede": "Instagram",
+   "quando": "2026-11-26 23:04",
+   "texto": "Isso é a Imersão Palcos Milionários. 🎤",
+   "link": "https://www.instagram.com/reel/DgOkBsCNx4G/",
+   "capa": "capa-teste-01.jpg",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
   }
  ],
  "base": [
@@ -4419,11 +4558,11 @@
  ],
  "totais": {
   "seguidores": 159,
-  "visualizacoes": 46355,
-  "interacoes": 1125,
-  "compartilhamentos": 48,
-  "salvamentos": 17,
-  "posts": 267
+  "visualizacoes": 47183,
+  "interacoes": 1160,
+  "compartilhamentos": 49,
+  "salvamentos": 21,
+  "posts": 278
  },
  "canal2": {
   "canais": [
@@ -4456,8 +4595,8 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 14,
-    "visualizacoes": 2414,
-    "curtidas": 62,
+    "visualizacoes": 2436,
+    "curtidas": 65,
     "comentarios": 1,
     "compartilhamentos": 6,
     "salvamentos": null,
@@ -4485,8 +4624,8 @@
     "texto": "Ele deu aula em Harvard sem ser descoberto | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/RhbIjH3dZUg",
     "capa": "thumbs/V09.jpg",
-    "views": 430,
-    "curtidas": 22,
+    "views": 452,
+    "curtidas": 23,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -4655,7 +4794,7 @@
     "link": "https://youtu.be/TP5FyGk3IdE",
     "capa": "thumbs/L07.jpg",
     "views": 132,
-    "curtidas": 1,
+    "curtidas": 2,
     "comentarios": 0,
     "compart": 1,
     "salvos": null
@@ -5045,7 +5184,7 @@
     "link": "https://youtu.be/pCaPNPsUdN4",
     "capa": "thumbs/L03.jpg",
     "views": 10,
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0,
     "compart": 0,
     "salvos": null
@@ -5184,7 +5323,7 @@
   ],
   "totais": {
    "seguidores": 26,
-   "visualizacoes": 3578,
+   "visualizacoes": 3600,
    "posts": 48
   }
  },
@@ -5225,8 +5364,8 @@
      },
      "c2": {
       "quando": "2026-12-31 09:33",
-      "views": 430,
-      "curtidas": 22,
+      "views": 452,
+      "curtidas": 23,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -5522,7 +5661,7 @@
      "c2": {
       "quando": "2026-12-26 10:39",
       "views": 132,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
       "compart": 1,
       "salvos": null,
@@ -6128,7 +6267,7 @@
      "c2": {
       "quando": "2026-12-18 14:58",
       "views": 10,
-      "curtidas": 0,
+      "curtidas": 1,
       "comentarios": 0,
       "compart": 0,
       "salvos": null,
@@ -6195,17 +6334,17 @@
   "gaveta": [
    "V25",
    "V26",
+   "V28",
    "C13",
    "V19",
-   "V28",
    "C14",
-   "C12",
    "V39",
-   "V17",
+   "C12",
+   "V31",
    "V21",
    "V18",
    "V27",
-   "V31",
+   "V17",
    "C30",
    "V22",
    "C28",
@@ -6217,27 +6356,27 @@
    "V15",
    "V20",
    "V10",
-   "C31",
+   "V36",
    "D23",
+   "C31",
    "C42",
    "C51",
-   "C16",
-   "V12"
+   "C16"
   ],
   "longo": "L08",
-  "calculado": "2027-01-01 08:18",
+  "calculado": "2027-01-01 09:20",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
     "nota": 13.97,
-    "views": 3819,
+    "views": 3820,
     "semana": "2026-S52"
    },
    {
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
-    "nota": 5.57,
+    "nota": 6.35,
     "views": 915,
     "semana": "2026-S53"
    },
@@ -6263,10 +6402,17 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
+    "nota": 3.78,
+    "views": 1401,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V07",
     "titulo": "O silêncio dos bons",
-    "nota": 3.76,
-    "views": 461,
+    "nota": 3.78,
+    "views": 464,
     "semana": "2026-S51"
    },
    {
@@ -6277,10 +6423,10 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V43",
-    "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 3.36,
-    "views": 1388,
+    "corte": "V28",
+    "titulo": "A beleza vem do palco",
+    "nota": 3.35,
+    "views": 1223,
     "semana": "2026-S53"
    },
    {
@@ -6298,13 +6444,6 @@
     "semana": "2026-S48"
    },
    {
-    "corte": "C11",
-    "titulo": "Nunca é sobre você",
-    "nota": 2.98,
-    "views": 1561,
-    "semana": "2026-S49"
-   },
-   {
     "corte": "C47",
     "titulo": "O gênio que não conseguia ensinar",
     "nota": 2.98,
@@ -6312,18 +6451,18 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C11",
+    "titulo": "Nunca é sobre você",
+    "nota": 2.98,
+    "views": 1561,
+    "semana": "2026-S49"
+   },
+   {
     "corte": "V19",
     "titulo": "Eu não vou deixar de ser eu",
     "nota": 2.92,
     "views": 1350,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "V28",
-    "titulo": "A beleza vem do palco",
-    "nota": 2.91,
-    "views": 1223,
-    "semana": "2026-S53"
    },
    {
     "corte": "V01",
@@ -6368,6 +6507,13 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 2.03,
+    "views": 554,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 1.98,
@@ -6396,18 +6542,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 1.81,
-    "views": 554,
+    "corte": "V31",
+    "titulo": "Hoje eu não dou conta dos convites",
+    "nota": 1.79,
+    "views": 685,
     "semana": "2026-S53"
-   },
-   {
-    "corte": "V17",
-    "titulo": "Perfeição não existe",
-    "nota": 1.78,
-    "views": 605,
-    "semana": "2026-S52"
    },
    {
     "corte": "C10",
@@ -6445,13 +6584,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V31",
-    "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.53,
-    "views": 685,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "C38",
     "titulo": "Eu perdi 1,3 milhão em um ano",
     "nota": 1.51,
@@ -6459,11 +6591,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
+    "corte": "V17",
+    "titulo": "Perfeição não existe",
+    "nota": 1.48,
+    "views": 605,
+    "semana": "2026-S52"
    },
    {
     "corte": "C52",
@@ -6473,10 +6605,31 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "V22",
     "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.45,
     "views": 575,
+    "semana": "2026-S52"
+   },
+   {
+    "corte": "V46",
+    "titulo": "Você é aluna? Não, eu sou a professora",
+    "nota": 1.42,
+    "views": 325,
+    "semana": "2026-S53"
+   },
+   {
+    "corte": "V09",
+    "titulo": "Um capítulo na frente dos alunos",
+    "nota": 1.41,
+    "views": 454,
     "semana": "2026-S52"
    },
    {
@@ -6487,25 +6640,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
-    "nota": 1.41,
-    "views": 454,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 1.39,
     "views": 354,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C18",
-    "titulo": "O truque dos 7 minutos",
-    "nota": 1.35,
-    "views": 386,
-    "semana": "2026-S50"
    }
   ]
  }
