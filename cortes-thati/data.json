@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T00:29:21Z",
+ "atualizado": "2027-01-01T01:23:05Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -6140,13 +6140,13 @@
    "D23",
    "C31",
    "V36",
-   "C51",
    "C42",
+   "C51",
    "C16",
    "V12"
   ],
   "longo": "L08",
-  "calculado": "2026-12-31 21:29",
+  "calculado": "2026-12-31 22:23",
   "notas": [
    {
     "corte": "V25",
@@ -6226,18 +6226,18 @@
     "semana": "2026-S53"
    },
    {
-    "corte": "C47",
-    "titulo": "O gênio que não conseguia ensinar",
-    "nota": 2.98,
-    "views": 490,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
     "nota": 2.98,
     "views": 1561,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C47",
+    "titulo": "O gênio que não conseguia ensinar",
+    "nota": 2.98,
+    "views": 490,
+    "semana": "2026-S51"
    },
    {
     "corte": "V19",
@@ -6380,18 +6380,18 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 358,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
@@ -6401,18 +6401,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 454,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
