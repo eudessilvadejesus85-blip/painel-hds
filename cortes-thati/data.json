@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T10:20:16Z",
+ "atualizado": "2027-01-02T11:20:25Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 14616,
+   "visualizacoes": 14651,
    "curtidas": 310,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -26,9 +26,9 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 80,
-   "visualizacoes": 24814,
-   "curtidas": 544,
+   "seguidores": 81,
+   "visualizacoes": 24859,
+   "curtidas": 550,
    "comentarios": 12,
    "compartilhamentos": 40,
    "salvamentos": null,
@@ -55,7 +55,7 @@
    "titulo": "O tio que me ensinou a ser divisora de águas",
    "ig_views": 8,
    "tt_views": 342,
-   "yt_views": 1163
+   "yt_views": 1169
   },
   {
    "post": "C13",
@@ -408,18 +408,18 @@
    "yt_views": 32
   },
   {
+   "post": "V52",
+   "titulo": "O crachá que fechou um contrato no restaurante",
+   "ig_views": 82,
+   "tt_views": 219,
+   "yt_views": 51
+  },
+  {
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 141,
    "tt_views": 148,
    "yt_views": 62
-  },
-  {
-   "post": "V52",
-   "titulo": "O crachá que fechou um contrato no restaurante",
-   "ig_views": 82,
-   "tt_views": 215,
-   "yt_views": 49
   },
   {
    "post": "C28",
@@ -702,6 +702,13 @@
    "yt_views": 105
   },
   {
+   "post": "V54",
+   "titulo": "Os cachorrinhos sabem quando a gente está com medo",
+   "ig_views": 5,
+   "tt_views": 62,
+   "yt_views": 35
+  },
+  {
    "post": "L05",
    "titulo": "Vídeo longo · Não comece assim",
    "ig_views": 0,
@@ -737,18 +744,11 @@
    "yt_views": 53
   },
   {
-   "post": "V54",
-   "titulo": "Os cachorrinhos sabem quando a gente está com medo",
-   "ig_views": 5,
-   "tt_views": 31,
-   "yt_views": 0
-  },
-  {
    "post": "L13",
    "titulo": "Vídeo longo · Sem medo de ouvir um não",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 9
+   "yt_views": 11
   },
   {
    "post": "teste-01",
@@ -765,8 +765,8 @@
    "texto": "Os cachorrinhos sabem quando a gente está com medo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ol-BfPjCMek",
    "capa": "thumbs/V54.jpg",
-   "views": 0,
-   "curtidas": 0,
+   "views": 35,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -789,7 +789,7 @@
    "texto": "Os cachorrinhos sabem quando a gente está com medo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7726133065369701638",
    "capa": "thumbs/V54.jpg",
-   "views": 31,
+   "views": 62,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -801,8 +801,8 @@
    "texto": "Vídeo longo · Sem medo de ouvir um não: confiança, ousadia e os autógrafos da Fórmula 1",
    "link": "https://youtu.be/IKTtMWmJamI",
    "capa": "thumbs/L13.jpg",
-   "views": 9,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -813,8 +813,8 @@
    "texto": "O crachá que fechou um contrato no restaurante | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Mtg9VarnCZ0",
    "capa": "thumbs/V52.jpg",
-   "views": 49,
-   "curtidas": 3,
+   "views": 51,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -837,7 +837,7 @@
    "texto": "O crachá que fechou um contrato no restaurante ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725947897971232021",
    "capa": "thumbs/V52.jpg",
-   "views": 215,
+   "views": 219,
    "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
@@ -1077,7 +1077,7 @@
    "texto": "O tio que me ensinou a ser divisora de águas | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/trDO4yOOJmI",
    "capa": "thumbs/V43.jpg",
-   "views": 1163,
+   "views": 1169,
    "curtidas": 49,
    "comentarios": 1,
    "compart": 1,
@@ -1858,7 +1858,7 @@
    "link": "https://youtube.com/shorts/I8WXXZsCBC4",
    "capa": "thumbs/V17.jpg",
    "views": 333,
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2086,7 +2086,7 @@
    "link": "https://youtube.com/shorts/A4zkLtZmtHo",
    "capa": "thumbs/V10.jpg",
    "views": 62,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2974,7 +2974,7 @@
    "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
    "capa": "thumbs/C37.jpg",
    "views": 323,
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -4407,7 +4407,7 @@
    "data": "2027-01-02",
    "instagram": 64,
    "tiktok": 19,
-   "youtube": 80
+   "youtube": 81
   }
  ],
  "analise": [
@@ -4711,9 +4711,9 @@
   }
  ],
  "totais": {
-  "seguidores": 163,
-  "visualizacoes": 48899,
-  "interacoes": 1207,
+  "seguidores": 164,
+  "visualizacoes": 48979,
+  "interacoes": 1213,
   "compartilhamentos": 51,
   "salvamentos": 20,
   "posts": 288
@@ -4737,11 +4737,11 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 8,
-    "visualizacoes": 801,
-    "curtidas": 58,
+    "visualizacoes": 803,
+    "curtidas": 59,
     "comentarios": 0,
     "compartilhamentos": 0,
-    "salvamentos": 0,
+    "salvamentos": 2,
     "posts": 14
    },
    {
@@ -4749,7 +4749,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 15,
-    "visualizacoes": 2890,
+    "visualizacoes": 2892,
     "curtidas": 76,
     "comentarios": 1,
     "compartilhamentos": 6,
@@ -4765,8 +4765,8 @@
     "texto": "Nós somos recompensados pelo resultado que a gente gera 💸 Por isso uma hora de palestra pode valer um mês de trabalho. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestra #dinheiro #oratoria",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725816100071410964",
     "capa": "thumbs/C44.jpg",
-    "views": 150,
-    "curtidas": 3,
+    "views": 152,
+    "curtidas": 4,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4791,7 +4791,7 @@
     "texto": "Como ganhar 15 mil em uma hora de palestra? | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/7c_snjaqOmY",
     "capa": "thumbs/C44.jpg",
-    "views": 324,
+    "views": 326,
     "curtidas": 7,
     "comentarios": 0,
     "compart": 0,
@@ -4912,7 +4912,7 @@
     "curtidas": 12,
     "comentarios": 0,
     "compart": 0,
-    "salvos": 0
+    "salvos": 2
    },
    {
     "rede": "TikTok",
@@ -5522,7 +5522,7 @@
   ],
   "totais": {
    "seguidores": 27,
-   "visualizacoes": 4257,
+   "visualizacoes": 4261,
    "posts": 51
   }
  },
@@ -5543,8 +5543,8 @@
      },
      "c2": {
       "quando": "2027-01-01 09:32",
-      "views": 150,
-      "curtidas": 3,
+      "views": 152,
+      "curtidas": 4,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -5583,7 +5583,7 @@
      },
      "c2": {
       "quando": "2027-01-01 09:31",
-      "views": 324,
+      "views": 326,
       "curtidas": 7,
       "comentarios": 0,
       "compart": 0,
@@ -5785,7 +5785,7 @@
       "curtidas": 12,
       "comentarios": 0,
       "compart": 0,
-      "salvos": 0,
+      "salvos": 2,
       "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076"
      }
     }
@@ -6609,27 +6609,27 @@
    "V39",
    "V31",
    "V17",
-   "V21",
-   "V18",
    "V46",
+   "V18",
+   "V21",
    "V27",
    "C30",
    "V22",
    "C28",
    "V14",
+   "V04",
    "C18",
    "C21",
-   "V04",
    "V15",
    "V20",
    "V10",
-   "D23",
    "C31",
+   "D23",
    "C42",
    "C51"
   ],
   "longo": "L09",
-  "calculado": "2027-01-02 07:20",
+  "calculado": "2027-01-02 08:20",
   "notas": [
    {
     "corte": "V25",
@@ -6641,8 +6641,8 @@
    {
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
-    "nota": 5.5,
-    "views": 923,
+    "nota": 5.56,
+    "views": 925,
     "semana": "2026-S53"
    },
    {
@@ -6653,18 +6653,18 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
+    "nota": 4.13,
+    "views": 1513,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.01,
     "views": 905,
     "semana": "2026-S51"
-   },
-   {
-    "corte": "V43",
-    "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 4.01,
-    "views": 1459,
-    "semana": "2026-S53"
    },
    {
     "corte": "C48",
@@ -6690,21 +6690,21 @@
    {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
-    "nota": 3.46,
-    "views": 1487,
+    "nota": 3.56,
+    "views": 1488,
     "semana": "2026-S49"
    },
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 3.28,
+    "nota": 3.33,
     "views": 1223,
     "semana": "2026-S53"
    },
    {
     "corte": "C11",
     "titulo": "Nunca é sobre você",
-    "nota": 3.17,
+    "nota": 3.21,
     "views": 1561,
     "semana": "2026-S49"
    },
@@ -6732,15 +6732,22 @@
    {
     "corte": "C14",
     "titulo": "Tem mercado para tanto palestrante?",
-    "nota": 2.28,
+    "nota": 2.29,
     "views": 727,
     "semana": "2026-S49"
    },
    {
     "corte": "C09",
     "titulo": "Esqueça o \"vai com medo mesmo\"",
-    "nota": 2.24,
+    "nota": 2.28,
     "views": 1282,
+    "semana": "2026-S49"
+   },
+   {
+    "corte": "C12",
+    "titulo": "Sua pior fase pode virar sua melhor palestra",
+    "nota": 2.2,
+    "views": 884,
     "semana": "2026-S49"
    },
    {
@@ -6751,25 +6758,32 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C12",
-    "titulo": "Sua pior fase pode virar sua melhor palestra",
-    "nota": 2.16,
-    "views": 884,
-    "semana": "2026-S49"
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 2.07,
+    "views": 574,
+    "semana": "2026-S53"
    },
    {
     "corte": "V05",
     "titulo": "O antídoto para se sentir incapaz",
     "nota": 2.05,
-    "views": 357,
+    "views": 358,
     "semana": "2026-S51"
    },
    {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 2.04,
-    "views": 573,
+    "corte": "V52",
+    "titulo": "O crachá que fechou um contrato no restaurante",
+    "nota": 1.98,
+    "views": 346,
     "semana": "2026-S53"
+   },
+   {
+    "corte": "C10",
+    "titulo": "Ninguém dá carona estando a pé",
+    "nota": 1.97,
+    "views": 745,
+    "semana": "2026-S49"
    },
    {
     "corte": "C26",
@@ -6777,13 +6791,6 @@
     "nota": 1.95,
     "views": 441,
     "semana": "2026-S50"
-   },
-   {
-    "corte": "C10",
-    "titulo": "Ninguém dá carona estando a pé",
-    "nota": 1.94,
-    "views": 745,
-    "semana": "2026-S49"
    },
    {
     "corte": "C50",
@@ -6802,8 +6809,8 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.8,
-    "views": 696,
+    "nota": 1.85,
+    "views": 710,
     "semana": "2026-S53"
    },
    {
@@ -6814,11 +6821,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V52",
-    "titulo": "O crachá que fechou um contrato no restaurante",
-    "nota": 1.77,
-    "views": 184,
+    "corte": "V46",
+    "titulo": "Você é aluna? Não, eu sou a professora",
+    "nota": 1.72,
+    "views": 462,
     "semana": "2026-S53"
+   },
+   {
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 1.72,
+    "views": 498,
+    "semana": "2026-S52"
    },
    {
     "corte": "V21",
@@ -6828,24 +6842,10 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 1.68,
-    "views": 497,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V46",
-    "titulo": "Você é aluna? Não, eu sou a professora",
-    "nota": 1.63,
-    "views": 445,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V27",
     "titulo": "Perfeccionistas de plantão",
-    "nota": 1.56,
-    "views": 638,
+    "nota": 1.58,
+    "views": 641,
     "semana": "2026-S52"
    },
    {
@@ -6905,11 +6905,11 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V14",
-    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "corte": "V47",
+    "titulo": "Escreva suas frases: quem repete mais, ganha",
     "nota": 1.39,
-    "views": 355,
-    "semana": "2026-S52"
+    "views": 310,
+    "semana": "2026-S53"
    }
   ]
  }
