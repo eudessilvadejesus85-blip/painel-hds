@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T11:20:25Z",
+ "atualizado": "2027-01-02T12:21:12Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -26,7 +26,7 @@
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 81,
+   "seguidores": 80,
    "visualizacoes": 24859,
    "curtidas": 550,
    "comentarios": 12,
@@ -4407,7 +4407,7 @@
    "data": "2027-01-02",
    "instagram": 64,
    "tiktok": 19,
-   "youtube": 81
+   "youtube": 80
   }
  ],
  "analise": [
@@ -4711,7 +4711,7 @@
   }
  ],
  "totais": {
-  "seguidores": 164,
+  "seguidores": 163,
   "visualizacoes": 48979,
   "interacoes": 1213,
   "compartilhamentos": 51,
@@ -6600,8 +6600,8 @@
    "V25",
    "V53",
    "V43",
-   "V26",
    "C13",
+   "V26",
    "V28",
    "V19",
    "C14",
@@ -6610,8 +6610,8 @@
    "V31",
    "V17",
    "V46",
-   "V18",
    "V21",
+   "V18",
    "V27",
    "C30",
    "V22",
@@ -6620,28 +6620,28 @@
    "V04",
    "C18",
    "C21",
-   "V15",
    "V20",
    "V10",
+   "V15",
    "C31",
    "D23",
    "C42",
    "C51"
   ],
   "longo": "L09",
-  "calculado": "2027-01-02 08:20",
+  "calculado": "2027-01-02 09:21",
   "notas": [
    {
     "corte": "V25",
     "titulo": "Ninguém sai da Ferrari chorando",
-    "nota": 13.97,
+    "nota": 13.79,
     "views": 3820,
     "semana": "2026-S52"
    },
    {
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
-    "nota": 5.56,
+    "nota": 5.5,
     "views": 925,
     "semana": "2026-S53"
    },
@@ -6653,18 +6653,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V43",
-    "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 4.13,
-    "views": 1513,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "C60",
     "titulo": "Ele ficou milionário vendendo pipa",
     "nota": 4.01,
     "views": 905,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V43",
+    "titulo": "O tio que me ensinou a ser divisora de águas",
+    "nota": 3.99,
+    "views": 1519,
+    "semana": "2026-S53"
    },
    {
     "corte": "C48",
@@ -6681,13 +6681,6 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V26",
-    "titulo": "Palestrante de 250 mil a hora",
-    "nota": 3.7,
-    "views": 1411,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "C13",
     "titulo": "Travou? Entre em movimento",
     "nota": 3.56,
@@ -6695,9 +6688,16 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "V26",
+    "titulo": "Palestrante de 250 mil a hora",
+    "nota": 3.48,
+    "views": 1411,
+    "semana": "2026-S52"
+   },
+   {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 3.33,
+    "nota": 3.26,
     "views": 1223,
     "semana": "2026-S53"
    },
@@ -6716,18 +6716,18 @@
     "semana": "2026-S51"
    },
    {
-    "corte": "V19",
-    "titulo": "Eu não vou deixar de ser eu",
-    "nota": 2.92,
-    "views": 1350,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V01",
     "titulo": "Em uma hora dava para ganhar 5 mil",
     "nota": 2.87,
     "views": 398,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V19",
+    "titulo": "Eu não vou deixar de ser eu",
+    "nota": 2.65,
+    "views": 1350,
+    "semana": "2026-S52"
    },
    {
     "corte": "C14",
@@ -6744,25 +6744,18 @@
     "semana": "2026-S49"
    },
    {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.21,
+    "views": 727,
+    "semana": "2026-S50"
+   },
+   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.2,
     "views": 884,
     "semana": "2026-S49"
-   },
-   {
-    "corte": "C37",
-    "titulo": "Do Celtinha ao primeiro milhão",
-    "nota": 2.16,
-    "views": 727,
-    "semana": "2026-S50"
-   },
-   {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 2.07,
-    "views": 574,
-    "semana": "2026-S53"
    },
    {
     "corte": "V05",
@@ -6772,10 +6765,17 @@
     "semana": "2026-S51"
    },
    {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 2.02,
+    "views": 574,
+    "semana": "2026-S53"
+   },
+   {
     "corte": "V52",
     "titulo": "O crachá que fechou um contrato no restaurante",
-    "nota": 1.98,
-    "views": 346,
+    "nota": 2.0,
+    "views": 352,
     "semana": "2026-S53"
    },
    {
@@ -6809,7 +6809,7 @@
    {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.85,
+    "nota": 1.81,
     "views": 710,
     "semana": "2026-S53"
    },
@@ -6823,29 +6823,15 @@
    {
     "corte": "V46",
     "titulo": "Você é aluna? Não, eu sou a professora",
-    "nota": 1.72,
+    "nota": 1.71,
     "views": 462,
     "semana": "2026-S53"
    },
    {
-    "corte": "V18",
-    "titulo": "O feedback que mudou meu jogo",
-    "nota": 1.72,
-    "views": 498,
-    "semana": "2026-S52"
-   },
-   {
     "corte": "V21",
     "titulo": "A mesma palestra 500 vezes",
-    "nota": 1.69,
+    "nota": 1.59,
     "views": 606,
-    "semana": "2026-S52"
-   },
-   {
-    "corte": "V27",
-    "titulo": "Perfeccionistas de plantão",
-    "nota": 1.58,
-    "views": 641,
     "semana": "2026-S52"
    },
    {
@@ -6854,6 +6840,13 @@
     "nota": 1.55,
     "views": 503,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V18",
+    "titulo": "O feedback que mudou meu jogo",
+    "nota": 1.52,
+    "views": 498,
+    "semana": "2026-S52"
    },
    {
     "corte": "C08",
@@ -6870,11 +6863,11 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C52",
-    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-    "nota": 1.46,
-    "views": 358,
-    "semana": "2026-S51"
+    "corte": "V27",
+    "titulo": "Perfeccionistas de plantão",
+    "nota": 1.51,
+    "views": 641,
+    "semana": "2026-S52"
    },
    {
     "corte": "C30",
@@ -6884,17 +6877,17 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "V22",
-    "titulo": "Tem frase que só faz sentido na vigésima vez",
-    "nota": 1.45,
-    "views": 575,
-    "semana": "2026-S52"
+    "corte": "C52",
+    "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+    "nota": 1.46,
+    "views": 358,
+    "semana": "2026-S51"
    },
    {
-    "corte": "V09",
-    "titulo": "Um capítulo na frente dos alunos",
+    "corte": "V22",
+    "titulo": "Tem frase que só faz sentido na vigésima vez",
     "nota": 1.41,
-    "views": 454,
+    "views": 575,
     "semana": "2026-S52"
    },
    {
@@ -6910,6 +6903,13 @@
     "nota": 1.39,
     "views": 310,
     "semana": "2026-S53"
+   },
+   {
+    "corte": "V14",
+    "titulo": "Esteja em grandes palcos para ficar famoso",
+    "nota": 1.38,
+    "views": 355,
+    "semana": "2026-S52"
    }
   ]
  }
