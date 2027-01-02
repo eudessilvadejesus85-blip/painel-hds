@@ -1046,7 +1046,48 @@
           2.8
         ]
       ]
+    },
+    "D47": {
+      "id": "D47",
+      "data": "2027-01-02",
+      "arquivo_data": "2026-12-31",
+      "resultado": "problema",
+      "obs": "começa bem (\"Muitas vezes a gente não se valoriza...\"), fecha em \"colocar um valor de memorável\"; perto de 1:40 \"3, 2, 1.\" solto (contagem de gravação); ~1,4 s de silêncio no fim. Sai 04/01 12:00 (continua, regra 19/12)",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          40.3,
+          1.0
+        ],
+        "116.2 (fim)"
+      ]
+    },
+    "D48": {
+      "id": "D48",
+      "data": "2027-01-02",
+      "arquivo_data": "2026-12-31",
+      "resultado": "problema",
+      "obs": "começa com a apresentação (\"Meu nome é Tiana Magalhães...\"), gancho (50% a mais) só perto de 1:20; pausa 1,7 s aos 1:05; ~1,4 s de silêncio no fim. Sai 05/01 12:00 (continua, regra 19/12)",
+      "ruido_db": "-inf",
+      "pausas": [
+        [
+          65.5,
+          1.7
+        ],
+        "110.3 (fim)"
+      ]
+    },
+    "D49": {
+      "id": "D49",
+      "data": "2027-01-02",
+      "arquivo_data": "2026-12-31",
+      "resultado": "problema",
+      "obs": "começo forte (\"No primeiro dia, confesso que a minha arrogância...\"), fecha bem; perto de 1:15 emenda picotada (\"A Tati sabe onde eu estou errando. A equipe da Tati, outra coisa então, que veio a decisão...\"). Sai 06/01 12:00 (continua, regra 19/12)",
+      "ruido_db": "-inf",
+      "pausas": [
+        "91.0 (fim)"
+      ]
     }
   },
-  "atualizado": "2027-01-01T12:45"
+  "atualizado": "2027-01-02T11:50"
 }
