@@ -1,26 +1,26 @@
 {
- "atualizado": "2027-01-01T23:20:08Z",
+ "atualizado": "2027-01-02T00:18:25Z",
  "canais": [
   {
    "canal": "Instagram",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 64,
-   "visualizacoes": 9270,
-   "curtidas": 251,
+   "visualizacoes": 9373,
+   "curtidas": 254,
    "comentarios": 7,
    "compartilhamentos": 10,
    "salvamentos": 13,
-   "posts": 90
+   "posts": 91
   },
   {
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 14247,
+   "visualizacoes": 14248,
    "curtidas": 298,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 8,
+   "salvamentos": 5,
    "posts": 93
   },
   {
@@ -109,7 +109,7 @@
   {
    "post": "V53",
    "titulo": "Amar apesar de, não por causa de",
-   "ig_views": 680,
+   "ig_views": 681,
    "tt_views": 0,
    "yt_views": 241
   },
@@ -135,18 +135,18 @@
    "yt_views": 426
   },
   {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 99,
-   "tt_views": 305,
-   "yt_views": 323
-  },
-  {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 164,
    "tt_views": 315,
    "yt_views": 248
+  },
+  {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 99,
+   "tt_views": 305,
+   "yt_views": 323
   },
   {
    "post": "C50",
@@ -380,18 +380,18 @@
    "yt_views": 60
   },
   {
-   "post": "C52",
-   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
-   "ig_views": 10,
-   "tt_views": 187,
-   "yt_views": 161
-  },
-  {
    "post": "C42",
    "titulo": "Não existe história ruim. Existe história mal contada",
    "ig_views": 12,
    "tt_views": 135,
    "yt_views": 211
+  },
+  {
+   "post": "C52",
+   "titulo": "Eu tinha 7 palestras. Por isso não vendia",
+   "ig_views": 10,
+   "tt_views": 187,
+   "yt_views": 161
   },
   {
    "post": "V05",
@@ -485,6 +485,13 @@
    "yt_views": 78
   },
   {
+   "post": "V47",
+   "titulo": "Escreva suas frases: quem repete mais, ganha",
+   "ig_views": 111,
+   "tt_views": 138,
+   "yt_views": 34
+  },
+  {
    "post": "V45",
    "titulo": "Só 97? A nota que me fez criar o método",
    "ig_views": 109,
@@ -509,15 +516,8 @@
    "post": "V50",
    "titulo": "Estar em movimento extermina as travas",
    "ig_views": 38,
-   "tt_views": 92,
+   "tt_views": 93,
    "yt_views": 137
-  },
-  {
-   "post": "V02",
-   "titulo": "Eu me sentia o chulé da barata",
-   "ig_views": 80,
-   "tt_views": 98,
-   "yt_views": 87
   },
   {
    "post": "C02",
@@ -527,11 +527,11 @@
    "yt_views": 184
   },
   {
-   "post": "V47",
-   "titulo": "Escreva suas frases: quem repete mais, ganha",
-   "ig_views": 83,
-   "tt_views": 138,
-   "yt_views": 34
+   "post": "V02",
+   "titulo": "Eu me sentia o chulé da barata",
+   "ig_views": 80,
+   "tt_views": 98,
+   "yt_views": 87
   },
   {
    "post": "C20",
@@ -569,6 +569,20 @@
    "yt_views": 57
   },
   {
+   "post": "V65",
+   "titulo": "Eu tinha sete palestras e por isso não vendia",
+   "ig_views": 112,
+   "tt_views": 77,
+   "yt_views": 19
+  },
+  {
+   "post": "V51",
+   "titulo": "Eu ganhava R$ 5 por hora e me achei rica",
+   "ig_views": 20,
+   "tt_views": 74,
+   "yt_views": 112
+  },
+  {
    "post": "C01",
    "titulo": "O segredo para ficar rico",
    "ig_views": 12,
@@ -581,13 +595,6 @@
    "ig_views": 20,
    "tt_views": 117,
    "yt_views": 61
-  },
-  {
-   "post": "V51",
-   "titulo": "Eu ganhava R$ 5 por hora e me achei rica",
-   "ig_views": 9,
-   "tt_views": 74,
-   "yt_views": 112
   },
   {
    "post": "D11",
@@ -609,13 +616,6 @@
    "ig_views": 21,
    "tt_views": 119,
    "yt_views": 28
-  },
-  {
-   "post": "V65",
-   "titulo": "Eu tinha sete palestras e por isso não vendia",
-   "ig_views": 68,
-   "tt_views": 77,
-   "yt_views": 19
   },
   {
    "post": "D19",
@@ -730,21 +730,33 @@
    "yt_views": 53
   },
   {
+   "post": "V52",
+   "titulo": "O crachá que fechou um contrato no restaurante",
+   "ig_views": 19,
+   "tt_views": 5,
+   "yt_views": 0
+  },
+  {
    "post": "teste-01",
    "titulo": "Por dentro da Imersão Palcos Milionários",
    "ig_views": 5,
    "tt_views": 0,
    "yt_views": 0
-  },
-  {
-   "post": "V52",
-   "titulo": "O crachá que fechou um contrato no restaurante",
-   "ig_views": 0,
-   "tt_views": 5,
-   "yt_views": 0
   }
  ],
  "feed": [
+  {
+   "rede": "Instagram",
+   "quando": "2027-01-01 18:21",
+   "texto": "O crachá que fechou um contrato no restaurante",
+   "link": "https://www.instagram.com/reel/DhqwRiXhBWC/",
+   "capa": "thumbs/V52.jpg",
+   "views": 19,
+   "curtidas": 1,
+   "comentarios": 0,
+   "compart": 0,
+   "salvos": 0
+  },
   {
    "rede": "TikTok",
    "quando": "2027-01-01 18:03",
@@ -775,8 +787,8 @@
    "texto": "Eu tinha sete palestras e por isso não vendia",
    "link": "https://www.instagram.com/reel/DhqHDVpAtsV/",
    "capa": "thumbs/V65.jpg",
-   "views": 68,
-   "curtidas": 3,
+   "views": 112,
+   "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0
@@ -799,7 +811,7 @@
    "texto": "Eu ganhava R$ 5 por hora e me achei rica",
    "link": "https://www.instagram.com/reel/DhpogK8hDGw/",
    "capa": "thumbs/V51.jpg",
-   "views": 9,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -847,7 +859,7 @@
    "texto": "Escreva suas frases: quem repete mais, ganha",
    "link": "https://www.instagram.com/reel/DhoLLKJBpCj/",
    "capa": "thumbs/V47.jpg",
-   "views": 83,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 1,
    "compart": 0,
@@ -967,7 +979,7 @@
    "texto": "Amar apesar de, não por causa de",
    "link": "https://www.instagram.com/reel/Dhlmywehl2S/",
    "capa": "thumbs/V53.jpg",
-   "views": 680,
+   "views": 681,
    "curtidas": 20,
    "comentarios": 0,
    "compart": 1,
@@ -1123,7 +1135,7 @@
    "texto": "Estar em movimento extermina as travas ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7724746941162196232",
    "capa": "thumbs/V50.jpg",
-   "views": 92,
+   "views": 93,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -2579,7 +2591,7 @@
    "curtidas": 6,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3083,7 +3095,7 @@
    "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -3779,7 +3791,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 1
+   "salvos": 0
   },
   {
    "rede": "YouTube",
@@ -4620,11 +4632,11 @@
  ],
  "totais": {
   "seguidores": 162,
-  "visualizacoes": 47935,
+  "visualizacoes": 48039,
   "interacoes": 1178,
   "compartilhamentos": 52,
-  "salvamentos": 21,
-  "posts": 282
+  "salvamentos": 18,
+  "posts": 283
  },
  "canal2": {
   "canais": [
@@ -4633,7 +4645,7 @@
     "perfil": "@cortesdatathi2",
     "url": "https://www.instagram.com/cortesdatathi2/",
     "seguidores": 4,
-    "visualizacoes": 536,
+    "visualizacoes": 537,
     "curtidas": 14,
     "comentarios": 0,
     "compartilhamentos": 0,
@@ -4645,8 +4657,8 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 8,
-    "visualizacoes": 728,
-    "curtidas": 57,
+    "visualizacoes": 762,
+    "curtidas": 58,
     "comentarios": 0,
     "compartilhamentos": 0,
     "salvamentos": 2,
@@ -4673,8 +4685,8 @@
     "texto": "Nós somos recompensados pelo resultado que a gente gera 💸 Por isso uma hora de palestra pode valer um mês de trabalho. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestra #dinheiro #oratoria",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725816100071410964",
     "capa": "thumbs/C44.jpg",
-    "views": 78,
-    "curtidas": 2,
+    "views": 111,
+    "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4686,7 +4698,7 @@
     "texto": "Quanto mais resultado você gera, maior a sua recompensa. 🚀",
     "link": "https://www.instagram.com/reel/DhpznEABZWA/",
     "capa": "thumbs/C44.jpg",
-    "views": 3,
+    "views": 4,
     "curtidas": 0,
     "comentarios": 0,
     "compart": 0,
@@ -4712,7 +4724,7 @@
     "texto": "Se você buscar nos livros e nos cursos, você vai conseguir passar. 📚 Você não precisa saber tudo, só estar um passo à frente de quem aprende com você. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #aprendizado #ensinar #desenvolvimentopessoal #fyp",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725445246317808917",
     "capa": "thumbs/V09.jpg",
-    "views": 129,
+    "views": 130,
     "curtidas": 16,
     "comentarios": 0,
     "compart": 0,
@@ -5424,7 +5436,7 @@
   ],
   "totais": {
    "seguidores": 27,
-   "visualizacoes": 4056,
+   "visualizacoes": 4091,
    "posts": 51
   }
  },
@@ -5445,8 +5457,8 @@
      },
      "c2": {
       "quando": "2027-01-01 09:32",
-      "views": 78,
-      "curtidas": 2,
+      "views": 111,
+      "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -5465,7 +5477,7 @@
      },
      "c2": {
       "quando": "2027-01-01 09:31",
-      "views": 3,
+      "views": 4,
       "curtidas": 0,
       "comentarios": 0,
       "compart": 0,
@@ -5511,7 +5523,7 @@
      },
      "c2": {
       "quando": "2026-12-31 09:33",
-      "views": 129,
+      "views": 130,
       "curtidas": 16,
       "comentarios": 0,
       "compart": 0,
@@ -6158,7 +6170,7 @@
       "curtidas": 6,
       "comentarios": 0,
       "compart": 0,
-      "salvos": 1,
+      "salvos": 0,
       "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7720010415769455893"
      },
      "c2": {
@@ -6524,14 +6536,14 @@
    "V15",
    "V20",
    "V10",
-   "C31",
    "D23",
+   "C31",
    "C42",
    "C51",
    "V36"
   ],
   "longo": "L09",
-  "calculado": "2027-01-01 20:20",
+  "calculado": "2027-01-01 21:18",
   "notas": [
    {
     "corte": "V25",
@@ -6646,18 +6658,18 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "C37",
-    "titulo": "Do Celtinha ao primeiro milhão",
-    "nota": 2.16,
-    "views": 727,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C12",
     "titulo": "Sua pior fase pode virar sua melhor palestra",
     "nota": 2.16,
     "views": 884,
     "semana": "2026-S49"
+   },
+   {
+    "corte": "C37",
+    "titulo": "Do Celtinha ao primeiro milhão",
+    "nota": 2.16,
+    "views": 727,
+    "semana": "2026-S50"
    },
    {
     "corte": "V39",
@@ -6786,18 +6798,18 @@
     "semana": "2026-S53"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V09",
     "titulo": "Um capítulo na frente dos alunos",
     "nota": 1.41,
     "views": 454,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
    },
    {
     "corte": "V14",
