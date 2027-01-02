@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T01:20:02Z",
+ "atualizado": "2027-01-02T02:21:09Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,7 +16,7 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 14465,
+   "visualizacoes": 14507,
    "curtidas": 308,
    "comentarios": 0,
    "compartilhamentos": 1,
@@ -201,7 +201,7 @@
    "post": "V39",
    "titulo": "Tudo que é ruim de passar é bom de contar",
    "ig_views": 137,
-   "tt_views": 126,
+   "tt_views": 127,
    "yt_views": 309
   },
   {
@@ -296,18 +296,18 @@
    "yt_views": 47
   },
   {
+   "post": "V46",
+   "titulo": "Você é aluna? Não, eu sou a professora",
+   "ig_views": 128,
+   "tt_views": 257,
+   "yt_views": 60
+  },
+  {
    "post": "C26",
    "titulo": "O que você está fazendo diferente?",
    "ig_views": 86,
    "tt_views": 166,
    "yt_views": 189
-  },
-  {
-   "post": "V46",
-   "titulo": "Você é aluna? Não, eu sou a professora",
-   "ig_views": 128,
-   "tt_views": 244,
-   "yt_views": 60
   },
   {
    "post": "C03",
@@ -446,7 +446,7 @@
    "post": "V47",
    "titulo": "Escreva suas frases: quem repete mais, ganha",
    "ig_views": 112,
-   "tt_views": 158,
+   "tt_views": 159,
    "yt_views": 34
   },
   {
@@ -604,6 +604,13 @@
    "yt_views": 9
   },
   {
+   "post": "V52",
+   "titulo": "O crachá que fechou um contrato no restaurante",
+   "ig_views": 29,
+   "tt_views": 155,
+   "yt_views": 0
+  },
+  {
    "post": "L09",
    "titulo": "Vídeo longo · Perdi 1,3 milhão",
    "ig_views": 0,
@@ -630,13 +637,6 @@
    "ig_views": 0,
    "tt_views": 89,
    "yt_views": 73
-  },
-  {
-   "post": "V52",
-   "titulo": "O crachá que fechou um contrato no restaurante",
-   "ig_views": 29,
-   "tt_views": 128,
-   "yt_views": 0
   },
   {
    "post": "C43",
@@ -763,7 +763,7 @@
    "texto": "O crachá que fechou um contrato no restaurante ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725947897971232021",
    "capa": "thumbs/V52.jpg",
-   "views": 128,
+   "views": 155,
    "curtidas": 7,
    "comentarios": 0,
    "compart": 0,
@@ -871,7 +871,7 @@
    "texto": "Escreva suas frases: quem repete mais, ganha ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725576915536416007",
    "capa": "thumbs/V47.jpg",
-   "views": 158,
+   "views": 159,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -943,7 +943,7 @@
    "texto": "Você é aluna? Não, eu sou a professora ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725391169949093121",
    "capa": "thumbs/V46.jpg",
-   "views": 244,
+   "views": 257,
    "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
@@ -1063,7 +1063,7 @@
    "texto": "Tudo que é ruim de passar é bom de contar ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725020155914292488",
    "capa": "thumbs/V39.jpg",
-   "views": 126,
+   "views": 127,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -4632,7 +4632,7 @@
  ],
  "totais": {
   "seguidores": 162,
-  "visualizacoes": 48269,
+  "visualizacoes": 48311,
   "interacoes": 1192,
   "compartilhamentos": 52,
   "salvamentos": 20,
@@ -6538,12 +6538,12 @@
    "V10",
    "C31",
    "D23",
-   "C51",
    "C42",
+   "C51",
    "C16"
   ],
   "longo": "L09",
-  "calculado": "2027-01-01 22:20",
+  "calculado": "2027-01-01 23:21",
   "notas": [
    {
     "corte": "V25",
@@ -6556,21 +6556,21 @@
     "corte": "V53",
     "titulo": "Amar apesar de, não por causa de",
     "nota": 5.5,
-    "views": 922,
+    "views": 923,
     "semana": "2026-S53"
    },
    {
     "corte": "C55",
     "titulo": "Perdi os dois pais e decidi dar certo",
-    "nota": 5.27,
+    "nota": 5.42,
     "views": 1283,
     "semana": "2026-S51"
    },
    {
     "corte": "V43",
     "titulo": "O tio que me ensinou a ser divisora de águas",
-    "nota": 4.09,
-    "views": 1458,
+    "nota": 4.01,
+    "views": 1459,
     "semana": "2026-S53"
    },
    {
@@ -6611,7 +6611,7 @@
    {
     "corte": "V28",
     "titulo": "A beleza vem do palco",
-    "nota": 3.34,
+    "nota": 3.28,
     "views": 1223,
     "semana": "2026-S53"
    },
@@ -6672,18 +6672,25 @@
     "semana": "2026-S49"
    },
    {
-    "corte": "V39",
-    "titulo": "Tudo que é ruim de passar é bom de contar",
-    "nota": 2.07,
-    "views": 570,
-    "semana": "2026-S53"
-   },
-   {
     "corte": "V05",
     "titulo": "O antídoto para se sentir incapaz",
     "nota": 2.05,
     "views": 357,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "V39",
+    "titulo": "Tudo que é ruim de passar é bom de contar",
+    "nota": 2.04,
+    "views": 572,
+    "semana": "2026-S53"
+   },
+   {
+    "corte": "C26",
+    "titulo": "O que você está fazendo diferente?",
+    "nota": 1.95,
+    "views": 441,
+    "semana": "2026-S50"
    },
    {
     "corte": "C10",
@@ -6707,16 +6714,9 @@
     "semana": "2026-S50"
    },
    {
-    "corte": "C26",
-    "titulo": "O que você está fazendo diferente?",
-    "nota": 1.88,
-    "views": 441,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "V31",
     "titulo": "Hoje eu não dou conta dos convites",
-    "nota": 1.83,
+    "nota": 1.8,
     "views": 696,
     "semana": "2026-S53"
    },
@@ -6726,6 +6726,13 @@
     "nota": 1.78,
     "views": 605,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V52",
+    "titulo": "O crachá que fechou um contrato no restaurante",
+    "nota": 1.69,
+    "views": 157,
+    "semana": "2026-S53"
    },
    {
     "corte": "V21",
@@ -6740,6 +6747,13 @@
     "nota": 1.68,
     "views": 497,
     "semana": "2026-S52"
+   },
+   {
+    "corte": "V46",
+    "titulo": "Você é aluna? Não, eu sou a professora",
+    "nota": 1.6,
+    "views": 432,
+    "semana": "2026-S53"
    },
    {
     "corte": "V27",
@@ -6791,11 +6805,11 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "V46",
-    "titulo": "Você é aluna? Não, eu sou a professora",
-    "nota": 1.43,
-    "views": 372,
-    "semana": "2026-S53"
+    "corte": "C28",
+    "titulo": "Nem Jesus agradou todo mundo",
+    "nota": 1.41,
+    "views": 343,
+    "semana": "2026-S51"
    },
    {
     "corte": "V09",
@@ -6805,25 +6819,11 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C28",
-    "titulo": "Nem Jesus agradou todo mundo",
-    "nota": 1.41,
-    "views": 343,
-    "semana": "2026-S51"
-   },
-   {
     "corte": "V14",
     "titulo": "Esteja em grandes palcos para ficar famoso",
     "nota": 1.39,
     "views": 355,
     "semana": "2026-S52"
-   },
-   {
-    "corte": "C04",
-    "titulo": "Treine até falarem que você tem talento",
-    "nota": 1.36,
-    "views": 381,
-    "semana": "2026-S48"
    }
   ]
  }
