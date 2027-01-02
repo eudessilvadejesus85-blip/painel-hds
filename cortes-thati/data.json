@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T12:21:12Z",
+ "atualizado": "2027-01-02T13:19:53Z",
  "canais": [
   {
    "canal": "Instagram",
@@ -16,21 +16,21 @@
    "canal": "TikTok",
    "perfil": "@cortes.thatideandhela",
    "seguidores": 19,
-   "visualizacoes": 14651,
+   "visualizacoes": 14616,
    "curtidas": 310,
    "comentarios": 0,
    "compartilhamentos": 1,
-   "salvamentos": 7,
+   "salvamentos": 8,
    "posts": 94
   },
   {
    "canal": "YouTube",
    "perfil": "@cortes.thatideandhela",
-   "seguidores": 80,
-   "visualizacoes": 24859,
-   "curtidas": 550,
+   "seguidores": 81,
+   "visualizacoes": 24954,
+   "curtidas": 546,
    "comentarios": 12,
-   "compartilhamentos": 40,
+   "compartilhamentos": 41,
    "salvamentos": null,
    "posts": 102
   }
@@ -55,7 +55,7 @@
    "titulo": "O tio que me ensinou a ser divisora de águas",
    "ig_views": 8,
    "tt_views": 342,
-   "yt_views": 1169
+   "yt_views": 1177
   },
   {
    "post": "C13",
@@ -111,7 +111,7 @@
    "titulo": "Amar apesar de, não por causa de",
    "ig_views": 683,
    "tt_views": 0,
-   "yt_views": 242
+   "yt_views": 246
   },
   {
    "post": "C60",
@@ -135,18 +135,18 @@
    "yt_views": 426
   },
   {
+   "post": "C37",
+   "titulo": "Do Celtinha ao primeiro milhão",
+   "ig_views": 99,
+   "tt_views": 305,
+   "yt_views": 324
+  },
+  {
    "post": "C14",
    "titulo": "Tem mercado para tanto palestrante?",
    "ig_views": 164,
    "tt_views": 315,
    "yt_views": 248
-  },
-  {
-   "post": "C37",
-   "titulo": "Do Celtinha ao primeiro milhão",
-   "ig_views": 99,
-   "tt_views": 305,
-   "yt_views": 323
   },
   {
    "post": "V31",
@@ -177,18 +177,18 @@
    "yt_views": 420
   },
   {
+   "post": "V17",
+   "titulo": "Perfeição não existe",
+   "ig_views": 49,
+   "tt_views": 223,
+   "yt_views": 334
+  },
+  {
    "post": "V21",
    "titulo": "A mesma palestra 500 vezes",
    "ig_views": 111,
    "tt_views": 160,
    "yt_views": 335
-  },
-  {
-   "post": "V17",
-   "titulo": "Perfeição não existe",
-   "ig_views": 49,
-   "tt_views": 223,
-   "yt_views": 333
   },
   {
    "post": "V22",
@@ -209,7 +209,7 @@
    "titulo": "Quem é Lewis Hamilton?",
    "ig_views": 34,
    "tt_views": 123,
-   "yt_views": 402
+   "yt_views": 406
   },
   {
    "post": "C08",
@@ -321,7 +321,7 @@
    "titulo": "Vídeo longo · Gênio não basta",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 418
+   "yt_views": 419
   },
   {
    "post": "D23",
@@ -408,18 +408,18 @@
    "yt_views": 32
   },
   {
-   "post": "V52",
-   "titulo": "O crachá que fechou um contrato no restaurante",
-   "ig_views": 82,
-   "tt_views": 219,
-   "yt_views": 51
-  },
-  {
    "post": "V10",
    "titulo": "Palestra nunca é sobre nós",
    "ig_views": 141,
    "tt_views": 148,
-   "yt_views": 62
+   "yt_views": 63
+  },
+  {
+   "post": "V52",
+   "titulo": "O crachá que fechou um contrato no restaurante",
+   "ig_views": 82,
+   "tt_views": 215,
+   "yt_views": 55
   },
   {
    "post": "C28",
@@ -492,6 +492,13 @@
    "yt_views": 85
   },
   {
+   "post": "L09",
+   "titulo": "Vídeo longo · Perdi 1,3 milhão",
+   "ig_views": 0,
+   "tt_views": 0,
+   "yt_views": 286
+  },
+  {
    "post": "C06",
    "titulo": "O médico que não pode fazer propaganda",
    "ig_views": 76,
@@ -527,11 +534,11 @@
    "yt_views": 137
   },
   {
-   "post": "L09",
-   "titulo": "Vídeo longo · Perdi 1,3 milhão",
-   "ig_views": 0,
-   "tt_views": 0,
-   "yt_views": 269
+   "post": "C02",
+   "titulo": "Seu medo não é de fracassar",
+   "ig_views": 78,
+   "tt_views": 3,
+   "yt_views": 184
   },
   {
    "post": "V02",
@@ -541,18 +548,11 @@
    "yt_views": 87
   },
   {
-   "post": "C02",
-   "titulo": "Seu medo não é de fracassar",
-   "ig_views": 78,
-   "tt_views": 3,
-   "yt_views": 184
-  },
-  {
    "post": "V51",
    "titulo": "Eu ganhava R$ 5 por hora e me achei rica",
    "ig_views": 27,
    "tt_views": 79,
-   "yt_views": 154
+   "yt_views": 155
   },
   {
    "post": "C20",
@@ -587,7 +587,7 @@
    "titulo": "Eu tinha sete palestras e por isso não vendia",
    "ig_views": 120,
    "tt_views": 81,
-   "yt_views": 27
+   "yt_views": 28
   },
   {
    "post": "D02",
@@ -688,6 +688,13 @@
    "yt_views": 0
   },
   {
+   "post": "V54",
+   "titulo": "Os cachorrinhos sabem quando a gente está com medo",
+   "ig_views": 5,
+   "tt_views": 31,
+   "yt_views": 84
+  },
+  {
    "post": "D17",
    "titulo": "Cirurgião, de terno, no palco da Tathi",
    "ig_views": 2,
@@ -700,13 +707,6 @@
    "ig_views": 0,
    "tt_views": 0,
    "yt_views": 105
-  },
-  {
-   "post": "V54",
-   "titulo": "Os cachorrinhos sabem quando a gente está com medo",
-   "ig_views": 5,
-   "tt_views": 62,
-   "yt_views": 35
   },
   {
    "post": "L05",
@@ -741,14 +741,14 @@
    "titulo": "Vídeo longo · Cobre o seu valor",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 53
+   "yt_views": 54
   },
   {
    "post": "L13",
    "titulo": "Vídeo longo · Sem medo de ouvir um não",
    "ig_views": 0,
    "tt_views": 0,
-   "yt_views": 11
+   "yt_views": 13
   },
   {
    "post": "teste-01",
@@ -765,7 +765,7 @@
    "texto": "Os cachorrinhos sabem quando a gente está com medo | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/ol-BfPjCMek",
    "capa": "thumbs/V54.jpg",
-   "views": 35,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -789,7 +789,7 @@
    "texto": "Os cachorrinhos sabem quando a gente está com medo ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7726133065369701638",
    "capa": "thumbs/V54.jpg",
-   "views": 62,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
@@ -801,8 +801,8 @@
    "texto": "Vídeo longo · Sem medo de ouvir um não: confiança, ousadia e os autógrafos da Fórmula 1",
    "link": "https://youtu.be/IKTtMWmJamI",
    "capa": "thumbs/L13.jpg",
-   "views": 11,
-   "curtidas": 1,
+   "views": 13,
+   "curtidas": 0,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -813,8 +813,8 @@
    "texto": "O crachá que fechou um contrato no restaurante | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/Mtg9VarnCZ0",
    "capa": "thumbs/V52.jpg",
-   "views": 51,
-   "curtidas": 4,
+   "views": 55,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -837,7 +837,7 @@
    "texto": "O crachá que fechou um contrato no restaurante ✂️ Corte autorizado da Tathi Deândhela · Dúvidas? Direct #tathideandhela #palestrante #oratoria #cortes 🎵 Música: Scott Buckley (CC BY 4.0) — scottbuckley.com.au",
    "link": "https://www.tiktok.com/@cortes.thatideandhela/video/7725947897971232021",
    "capa": "thumbs/V52.jpg",
-   "views": 219,
+   "views": 215,
    "curtidas": 9,
    "comentarios": 0,
    "compart": 0,
@@ -849,7 +849,7 @@
    "texto": "Eu tinha sete palestras e por isso não vendia | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/qwkUs02tg6Y",
    "capa": "thumbs/V65.jpg",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -897,7 +897,7 @@
    "texto": "Eu ganhava R$ 5 por hora e me achei rica | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/i9JQfkZnC3w",
    "capa": "thumbs/V51.jpg",
-   "views": 154,
+   "views": 155,
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
@@ -981,7 +981,7 @@
    "texto": "Quem é Lewis Hamilton? | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/p2YErIQs6NE",
    "capa": "thumbs/V58.jpg",
-   "views": 402,
+   "views": 406,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1029,7 +1029,7 @@
    "texto": "Vídeo longo · Perdi R$ 1,3 milhão em um ano e voltei a andar a pé: a minha história",
    "link": "https://youtu.be/_njgcCmXsyA",
    "capa": "thumbs/L09.jpg",
-   "views": 269,
+   "views": 286,
    "curtidas": 1,
    "comentarios": 0,
    "compart": 0,
@@ -1041,7 +1041,7 @@
    "texto": "Amar apesar de, não por causa de | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/HlX5AFLKT_Q",
    "capa": "thumbs/V53.jpg",
-   "views": 242,
+   "views": 246,
    "curtidas": 8,
    "comentarios": 0,
    "compart": 1,
@@ -1077,8 +1077,8 @@
    "texto": "O tio que me ensinou a ser divisora de águas | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/trDO4yOOJmI",
    "capa": "thumbs/V43.jpg",
-   "views": 1169,
-   "curtidas": 49,
+   "views": 1177,
+   "curtidas": 50,
    "comentarios": 1,
    "compart": 1,
    "salvos": null
@@ -1605,7 +1605,7 @@
    "texto": "Vídeo longo · A história de Einstein que mostra por que saber muito não basta",
    "link": "https://youtu.be/jf96x8xXWgA",
    "capa": "thumbs/L07.jpg",
-   "views": 418,
+   "views": 419,
    "curtidas": 5,
    "comentarios": 0,
    "compart": 4,
@@ -1857,8 +1857,8 @@
    "texto": "Perfeição não existe | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/I8WXXZsCBC4",
    "capa": "thumbs/V17.jpg",
-   "views": 333,
-   "curtidas": 4,
+   "views": 334,
+   "curtidas": 3,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2085,8 +2085,8 @@
    "texto": "Palestra nunca é sobre nós | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/A4zkLtZmtHo",
    "capa": "thumbs/V10.jpg",
-   "views": 62,
-   "curtidas": 3,
+   "views": 63,
+   "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -2397,7 +2397,7 @@
    "texto": "Vídeo longo · Cobre o seu valor: por que palestra de graça atrapalha",
    "link": "https://youtu.be/aLaygPDh7VA",
    "capa": "thumbs/L04.jpg",
-   "views": 53,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "compart": 3,
@@ -2973,8 +2973,8 @@
    "texto": "Do Celtinha ao milhão | Tathi Deândhela #shorts",
    "link": "https://youtube.com/shorts/UZM5UJQ8w1A",
    "capa": "thumbs/C37.jpg",
-   "views": 323,
-   "curtidas": 5,
+   "views": 324,
+   "curtidas": 4,
    "comentarios": 0,
    "compart": 0,
    "salvos": null
@@ -3865,7 +3865,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "compart": 0,
-   "salvos": 0
+   "salvos": 1
   },
   {
    "rede": "YouTube",
@@ -3876,7 +3876,7 @@
    "views": 94,
    "curtidas": 2,
    "comentarios": 0,
-   "compart": 0,
+   "compart": 1,
    "salvos": null
   },
   {
@@ -4407,7 +4407,7 @@
    "data": "2027-01-02",
    "instagram": 64,
    "tiktok": 19,
-   "youtube": 80
+   "youtube": 81
   }
  ],
  "analise": [
@@ -4711,11 +4711,11 @@
   }
  ],
  "totais": {
-  "seguidores": 163,
-  "visualizacoes": 48979,
-  "interacoes": 1213,
-  "compartilhamentos": 51,
-  "salvamentos": 20,
+  "seguidores": 164,
+  "visualizacoes": 49039,
+  "interacoes": 1211,
+  "compartilhamentos": 52,
+  "salvamentos": 21,
   "posts": 288
  },
  "canal2": {
@@ -4737,11 +4737,11 @@
     "perfil": "@cortesda.tathi",
     "url": "https://www.tiktok.com/@cortesda.tathi",
     "seguidores": 8,
-    "visualizacoes": 803,
-    "curtidas": 59,
+    "visualizacoes": 801,
+    "curtidas": 58,
     "comentarios": 0,
     "compartilhamentos": 0,
-    "salvamentos": 2,
+    "salvamentos": 0,
     "posts": 14
    },
    {
@@ -4749,7 +4749,7 @@
     "perfil": "Melhores cortes Tathi Deândhela",
     "url": "https://www.youtube.com/channel/UCGWsj3ea81zAXiZclwMoN8g",
     "seguidores": 15,
-    "visualizacoes": 2892,
+    "visualizacoes": 2890,
     "curtidas": 76,
     "comentarios": 1,
     "compartilhamentos": 6,
@@ -4765,8 +4765,8 @@
     "texto": "Nós somos recompensados pelo resultado que a gente gera 💸 Por isso uma hora de palestra pode valer um mês de trabalho. ✂️ Corte autorizado da Tathi Deândhela (@tathi_deandhela) #tathideandhela #palestra #dinheiro #oratoria",
     "link": "https://www.tiktok.com/@cortesda.tathi2/video/7725816100071410964",
     "capa": "thumbs/C44.jpg",
-    "views": 152,
-    "curtidas": 4,
+    "views": 150,
+    "curtidas": 3,
     "comentarios": 0,
     "compart": 0,
     "salvos": 0
@@ -4791,7 +4791,7 @@
     "texto": "Como ganhar 15 mil em uma hora de palestra? | Tathi Deândhela #shorts",
     "link": "https://youtube.com/shorts/7c_snjaqOmY",
     "capa": "thumbs/C44.jpg",
-    "views": 326,
+    "views": 324,
     "curtidas": 7,
     "comentarios": 0,
     "compart": 0,
@@ -4912,7 +4912,7 @@
     "curtidas": 12,
     "comentarios": 0,
     "compart": 0,
-    "salvos": 2
+    "salvos": 0
    },
    {
     "rede": "TikTok",
@@ -5522,7 +5522,7 @@
   ],
   "totais": {
    "seguidores": 27,
-   "visualizacoes": 4261,
+   "visualizacoes": 4257,
    "posts": 51
   }
  },
@@ -5543,8 +5543,8 @@
      },
      "c2": {
       "quando": "2027-01-01 09:32",
-      "views": 152,
-      "curtidas": 4,
+      "views": 150,
+      "curtidas": 3,
       "comentarios": 0,
       "compart": 0,
       "salvos": 0,
@@ -5583,7 +5583,7 @@
      },
      "c2": {
       "quando": "2027-01-01 09:31",
-      "views": 326,
+      "views": 324,
       "curtidas": 7,
       "comentarios": 0,
       "compart": 0,
@@ -5785,7 +5785,7 @@
       "curtidas": 12,
       "comentarios": 0,
       "compart": 0,
-      "salvos": 2,
+      "salvos": 0,
       "link": "https://www.tiktok.com/@cortesda.tathi2/video/7724702763103309076"
      }
     }
@@ -5916,7 +5916,7 @@
     "YouTube": {
      "c1": {
       "quando": "2026-12-25 19:06",
-      "views": 418,
+      "views": 419,
       "curtidas": 5,
       "comentarios": 0,
       "compart": 4,
@@ -6617,7 +6617,6 @@
    "V22",
    "C28",
    "V14",
-   "V04",
    "C18",
    "C21",
    "V20",
@@ -6626,10 +6625,11 @@
    "C31",
    "D23",
    "C42",
-   "C51"
+   "C51",
+   "C16"
   ],
   "longo": "L09",
-  "calculado": "2027-01-02 09:21",
+  "calculado": "2027-01-02 10:20",
   "notas": [
    {
     "corte": "V25",
@@ -6870,18 +6870,18 @@
     "semana": "2026-S52"
    },
    {
-    "corte": "C30",
-    "titulo": "A palestra que eu mais vendo para empresas",
-    "nota": 1.46,
-    "views": 446,
-    "semana": "2026-S50"
-   },
-   {
     "corte": "C52",
     "titulo": "Eu tinha 7 palestras. Por isso não vendia",
     "nota": 1.46,
     "views": 358,
     "semana": "2026-S51"
+   },
+   {
+    "corte": "C30",
+    "titulo": "A palestra que eu mais vendo para empresas",
+    "nota": 1.46,
+    "views": 446,
+    "semana": "2026-S50"
    },
    {
     "corte": "V22",
