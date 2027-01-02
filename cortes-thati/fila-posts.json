@@ -695,6 +695,17 @@
       "tt_buffer": "6b3599582d966fc1e3e4f48b",
       "capa": true,
       "obs": "TikTok já reservado no tiktok_buffer (saiu 06:03, offset 21670). IG/YT ~06:25. Capa: IG cover_url, YT thumbnail. Com crédito de música (não é v3)."
+    },
+    {
+      "id": "V70",
+      "quando": "2027-01-02T12:00",
+      "ig": "https://www.instagram.com/reel/Dhssj76BB0L/",
+      "ig_media_id": "18144648169635287",
+      "yt": "https://www.youtube.com/watch?v=hz_DD1vG6ws",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7726231970790788404",
+      "tt_buffer": "6b3917077dc5efb273e018ec",
+      "capa": true,
+      "obs": "Vaga 12h (regra_12h_temporaria). Pulados V55/V60/V62/V66/V69 (reservados no TikTok p/ outras vagas). Saiu ~12:27. Capa: IG cover_url, YT thumbnail, TikTok offset 60000. Com crédito de música (não é v3)."
     }
   ],
   "proximos": [
@@ -703,7 +714,6 @@
     "V62",
     "V66",
     "V69",
-    "V70",
     "V71",
     "V72",
     "V75",
@@ -1221,7 +1231,12 @@
     },
     "V65": "qwkUs02tg6Y",
     "V52": "Mtg9VarnCZ0",
-    "V54": "ol-BfPjCMek"
+    "V54": "ol-BfPjCMek",
+    "V70": {
+      "video": "hz_DD1vG6ws",
+      "quando": "2027-01-02T12:27-03:00",
+      "com_trilha": true
+    }
   },
   "sem_tiktok": [
     {
