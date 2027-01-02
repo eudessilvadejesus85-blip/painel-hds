@@ -684,10 +684,20 @@
       "tt_buffer": "6b34477757756705bf7f7f3f",
       "capa": true,
       "obs": "TikTok já reservado no tiktok_buffer (saiu 18:04, offset 62330). IG/YT ~18:25. Capa: IG cover_url, YT thumbnail. Com crédito de música (não é v3)."
+    },
+    {
+      "id": "V54",
+      "quando": "2027-01-02T06:00",
+      "ig": "https://www.instagram.com/reel/DhsC_iaBvKc/",
+      "ig_media_id": "17972995356251471",
+      "yt": "https://www.youtube.com/watch?v=ol-BfPjCMek",
+      "tt": "https://tiktok.com/@cortes.thatideandhela/video/7726133065369701638",
+      "tt_buffer": "6b3599582d966fc1e3e4f48b",
+      "capa": true,
+      "obs": "TikTok já reservado no tiktok_buffer (saiu 06:03, offset 21670). IG/YT ~06:25. Capa: IG cover_url, YT thumbnail. Com crédito de música (não é v3)."
     }
   ],
   "proximos": [
-    "V54",
     "V55",
     "V60",
     "V62",
@@ -1210,7 +1220,8 @@
       "capa": true
     },
     "V65": "qwkUs02tg6Y",
-    "V52": "Mtg9VarnCZ0"
+    "V52": "Mtg9VarnCZ0",
+    "V54": "ol-BfPjCMek"
   },
   "sem_tiktok": [
     {
